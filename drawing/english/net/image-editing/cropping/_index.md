@@ -62,9 +62,7 @@ schemas:
   - answer: Yes, Aspose.Drawing supports a wide range of formats (PNG, JPEG, BMP,
       GIF, TIFF, etc.), so you can crop virtually any image type.
     question: Can I crop images of any format using Aspose.Drawing?
-  - answer: Absolutely. You can combine `GraphicsPath`, `Matrix` transformations,
-      or use the `ImageProcessor` class for more complex selections like circular
-      crops.
+  - answer: Absolutely. You can combine `GraphicsPath` and `Matrix` transformations for more complex selections like circular crops.
     question: Are there advanced cropping options available?
   - answer: Yes. After the first crop, you can reuse the resulting bitmap as the new
       source and repeat the process to chain multiple crops.
@@ -82,7 +80,7 @@ tags:
 - Aspose.Drawing
 - .NET image processing
 - PNG conversion
-title: How to batch crop images to PNG using Aspose.Drawing for .NET
+title: Learn to batch crop images to PNG using Aspose.Drawing for .NET
 url: /net/image-editing/cropping/
 weight: 10
 ---
@@ -91,7 +89,7 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# How to batch crop images to PNG using Aspose.Drawing for .NET
+# Learn to batch crop images to PNG using Aspose.Drawing for .NET
 
 In this guide you’ll learn **how to batch crop** images to PNG using Aspose.Drawing, a modern cross‑platform alternative to System.Drawing. If you need to **crop image to PNG** quickly, reliably, and at scale in a .NET environment, you’re in the right place. We’ll walk through the exact steps to load an image, define the crop area, and save the result as a PNG file—all using Aspose.Drawing. You’ll also see how to extend the single‑image flow into a full **batch crop** pipeline that can **process multiple images** in seconds.
 
@@ -207,7 +205,7 @@ Iterate over each file path with `foreach (var file in Directory.GetFiles(source
 A: Yes, Aspose.Drawing supports a wide range of formats (PNG, JPEG, BMP, GIF, TIFF, etc.), so you can crop virtually any image type.
 
 **Q: Are there advanced cropping options available?**  
-A: Absolutely. You can combine `GraphicsPath`, `Matrix` transformations, or use the `ImageProcessor` class for more complex selections like circular crops.
+A: Absolutely. You can combine `GraphicsPath` and `Matrix` transformations for more complex selections like circular crops.
 
 **Q: Can I apply multiple crop operations to a single image?**  
 A: Yes. After the first crop, you can reuse the resulting bitmap as the new source and repeat the process to chain multiple crops.
