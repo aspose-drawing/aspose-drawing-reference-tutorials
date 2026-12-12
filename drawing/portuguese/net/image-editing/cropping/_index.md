@@ -1,14 +1,16 @@
 ---
-date: 2026-10-13
+date: 2026-12-12
 description: Aprenda a cortar imagens em lote para PNG usando a API Aspose.Drawing,
   a alternativa multiplataforma ao System.Drawing para desenvolvedores .NET.
+images:
+- /net/image-editing/cropping/og-image.png
 keywords:
 - how to batch crop
 - crop images to png
 - batch image cropping
-- convert images to png
-- batch crop images
-lastmod: 2026-10-13
+- crop multiple images
+- create image canvas
+lastmod: 2026-12-12
 linktitle: Tutorial de recorte de imagens – Aspose.Drawing
 og_description: Aprenda a cortar imagens em lote para PNG rapidamente usando Aspose.Drawing,
   a alternativa multiplataforma ao System.Drawing para desenvolvedores .NET. Siga
@@ -18,7 +20,7 @@ og_image_alt: 'Developer guide: batch crop images to PNG using Aspose.Drawing .N
 og_title: Como cortar imagens em lote para PNG com Aspose.Drawing para .NET
 schemas:
 - author: Aspose
-  dateModified: '2026-10-13'
+  dateModified: '2026-12-12'
   description: Learn how to batch crop images to PNG using the Aspose.Drawing API,
     the cross‑platform alternative to System.Drawing for .NET developers.
   headline: How to batch crop images to PNG using Aspose.Drawing for .NET
@@ -45,7 +47,7 @@ schemas:
     text: '`Rectangle` objects describe the region of the source image to keep and
       where it should be placed on the destination canvas. The `sourceRectangle` tells
       the API which part of the original image to keep. Here we pick the top‑left
-      50 × 40 pixel area. By assigning the same rectangle to `destinationRect'
+      50 × 40 pixel area. By assigning the same rectangle to `destinationRect`'
   - name: Perform the crop operation
     text: '`Graphics.DrawImage` copies the defined portion of `image` onto our blank
       `bitmap`. This is the core **crop image to PNG** operation. The method respects
@@ -55,7 +57,7 @@ schemas:
     text: '`Bitmap.Save` writes the in‑memory bitmap to a file using the specified
       format. Finally, write the canvas to disk as a PNG file. PNG preserves any alpha
       channel and provides lossless quality—ideal for UI assets.'
-  type: HowTo
+    type: HowTo
 - questions:
   - answer: Yes, Aspose.Drawing supports a wide range of formats (PNG, JPEG, BMP,
       GIF, TIFF, etc.), so you can crop virtually any image type.
@@ -89,24 +91,24 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Como fazer corte em lote de imagens para PNG usando Aspose.Drawing para .NET
+# Como cortar imagens em lote para PNG usando Aspose.Drawing para .NET
 
-Se você precisa **cortar imagem para PNG** rapidamente, de forma confiável e em escala em um ambiente .NET, está no lugar certo. Neste tutorial, percorreremos os passos exatos para carregar uma imagem, definir a área de corte e salvar o resultado como um arquivo PNG — tudo usando Aspose.Drawing, uma moderna **alternativa ao System.Drawing** que funciona multiplataforma. Você também verá como estender o fluxo de imagem única para um pipeline completo de **corte em lote**.
+Neste guia você aprenderá **como cortar em lote** imagens para PNG usando Aspose.Drawing, uma alternativa moderna e multiplataforma ao System.Drawing. Se você precisa **cortar imagem para PNG** de forma rápida, confiável e em escala em um ambiente .NET, está no lugar certo. Vamos percorrer os passos exatos para carregar uma imagem, definir a área de corte e salvar o resultado como um arquivo PNG — tudo usando Aspose.Drawing. Você também verá como estender o fluxo de uma única imagem para um pipeline completo de **corte em lote** que pode **processar várias imagens** em segundos.
 
 ## Respostas rápidas
 - **Qual biblioteca devo usar?** Aspose.Drawing for .NET (uma alternativa completa ao System.Drawing.Common)  
 - **Quanto tempo leva o corte básico?** Normalmente menos de um segundo para uma única imagem em uma CPU moderna  
 - **Posso cortar para PNG?** Sim – salve o bitmap recortado como um arquivo PNG (veja a Etapa 6)  
 - **Preciso de licença?** Um teste gratuito funciona para desenvolvimento; uma licença comercial é necessária para produção  
-- **O processamento em lote é possível?** Absolutamente – envolva os mesmos passos em um loop para processar vários arquivos em segundos  
+- **É possível processamento em lote?** Absolutamente – envolva as mesmas etapas em um loop para processar vários arquivos em segundos  
 
-## Como fazer corte em lote de imagens para PNG?
+## Como cortar imagens em lote para PNG?
 
 Carregue cada arquivo de origem com `new Bitmap(path)`, crie um `Bitmap` em branco correspondente para a área de corte, desenhe o retângulo selecionado usando `Graphics.DrawImage` e, finalmente, chame `Save("output.png", ImageFormat.Png)`. Envolva essas seis linhas dentro de um loop `foreach` que itera sobre um diretório e você terá uma solução completa de corte em lote que processa dezenas de imagens em segundos.
 
 ## Por que usar Aspose.Drawing para corte em lote?
 
-Aspose.Drawing funciona em **Windows, Linux e macOS**, processa **imagens com mais de 500 pixels em menos de 0,5 segundo** em uma CPU típica de classe servidor, e suporta **mais de 50 formatos de imagem** com preservação total do canal alfa. Como elimina dependências nativas do GDI+, você pode implantar o mesmo código em contêineres, Azure App Service ou AWS Lambda sem bibliotecas adicionais, tornando-o ideal para pipelines de imagens em grande escala.
+Aspose.Drawing funciona em **Windows, Linux e macOS**, processa **imagens de mais de 500 pixels em menos de 0,5 segundo** em uma CPU de servidor típica e suporta **mais de 50 formatos de imagem** com preservação total do canal alfa. Como elimina dependências nativas do GDI+, você pode implantar o mesmo código em contêineres, Azure App Service ou AWS Lambda sem bibliotecas extras, tornando‑o ideal para pipelines de imagem em grande escala. Para mais suporte, visite o [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44).
 
 ## O que é “crop image to PNG”?
 
@@ -114,14 +116,14 @@ A operação `crop image to PNG` extrai uma região retangular de um bitmap de o
 
 ## Por que Aspose.Drawing é uma alternativa ao System.Drawing?
 
-Aspose.Drawing funciona como um substituto direto do System.Drawing, oferecendo compatibilidade total multiplataforma, eliminando a necessidade de bibliotecas nativas GDI+. Ele suporta uma ampla gama de formatos de pixel, fornece manipulação de imagens de alto desempenho e inclui recursos avançados como tratamento de canal alfa e suporte extensivo a formatos, tornando-o adequado tanto para edições simples quanto para processamento em lote em grande escala.
+Aspose.Drawing serve como substituto direto do System.Drawing, oferecendo compatibilidade completa multiplataforma e eliminando a necessidade de bibliotecas nativas GDI+. Ele suporta uma ampla gama de formatos de pixel, oferece manipulação de imagem de alto desempenho e inclui recursos avançados como tratamento de canal alfa e suporte extensivo a formatos, sendo adequado tanto para edições simples quanto para processamento em lote em grande escala.
 
 ## Pré-requisitos
 
-Antes de mergulharmos, certifique‑se de que você tem:
+Antes de começarmos, certifique‑se de que você tem:
 
-- **Biblioteca Aspose.Drawing** integrada ao seu projeto .NET. Você pode baixá‑la na [página de download do Aspose.Drawing](https://releases.aspose.com/drawing/net/).  
-- Uma pasta que contém as imagens de origem que você deseja cortar. Substitua `"Your Document Directory"` nos trechos de código pelo caminho real em sua máquina.
+- **Aspose.Drawing library** integrada ao seu projeto .NET. Você pode baixá‑la na [Aspose.Drawing download page](https://releases.aspose.com/drawing/net/).  
+- Uma pasta que contém as imagens de origem que você deseja cortar. Substitua `"Your Document Directory"` nos trechos de código pelo caminho real na sua máquina.
 
 ## Importar namespaces
 
@@ -133,106 +135,100 @@ using System.Drawing;
 
 ## Guia passo a passo
 
-### Etapa 1: Criar um canvas bitmap
+### Etapa 1: criar uma tela bitmap
 
-`Bitmap` é a representação em memória de uma imagem do Aspose.Drawing, fornecendo acesso a nível de pixel e controle de formato.  
-
+`Bitmap` representa uma imagem armazenada na memória, permitindo manipulação em nível de pixel.  
 ```csharp
 Bitmap bitmap = new Bitmap(1000, 800, System.Drawing.Imaging.PixelFormat.Format32bppPArgb);
 ```
 
-Começamos com um canvas em branco dimensionado para conter o resultado recortado. Ajuste a largura e a altura para corresponder às dimensões da área que você pretende extrair.
+Começamos com uma tela em branco dimensionada para conter o resultado recortado. Ajuste a largura e a altura para corresponder às dimensões da área que você pretende extrair.
 
-### Etapa 2: Criar um objeto graphics
+### Etapa 2: criar um objeto graphics
 
-`Graphics` é a superfície de desenho que permite renderizar formas, texto ou outras imagens em um Bitmap.  
-
+`Graphics` fornece uma superfície de desenho para renderizar formas, texto ou outras imagens em um bitmap.  
 ```csharp
 Graphics graphics = Graphics.FromImage(bitmap);
 graphics.InterpolationMode = InterpolationMode.NearestNeighbor;
 ```
 
-Um objeto `Graphics` nos permite desenhar no canvas. O `InterpolationMode` controla como os valores dos pixels são calculados durante o redimensionamento ou transformação — `NearestNeighbor` funciona bem para bordas nítidas.
+Um objeto `Graphics` nos permite desenhar na tela. O `InterpolationMode` controla como os valores de pixel são calculados durante o redimensionamento ou transformação — `NearestNeighbor` funciona bem para bordas nítidas.
 
-### Etapa 3: Carregar a imagem para cortar
+### Etapa 3: carregar a imagem para cortar
 
 `Image` (ou `Bitmap`) carrega o arquivo de origem na memória, pronto para manipulação.  
-
 ```csharp
 Bitmap image = new Bitmap("Your Document Directory" + @"Images\aspose_logo.png");
 ```
 
 Carregue a imagem de origem. Certifique‑se de que o caminho aponta para um arquivo existente; caso contrário, uma exceção será lançada.
 
-### Etapa 4: Definir retângulos de origem e destino
+### Etapa 4: definir retângulos de origem e destino
 
-Objetos `Rectangle` descrevem a região da imagem de origem a ser mantida e onde ela deve ser colocada no canvas de destino.  
-
+`Rectangle` define uma região retangular usando valores X, Y, largura e altura.  
 ```csharp
 Rectangle sourceRectangle = new Rectangle(0, 0, 50, 40);
 Rectangle destinationRectangle = sourceRectangle;
 ```
 
-O `sourceRectangle` indica à API qual parte da imagem original deve ser mantida. Aqui selecionamos a área de 50 × 40 pixels no canto superior esquerdo. Ao atribuir o mesmo retângulo ao `destinationRectangle`, mantemos a região recortada em seu tamanho original.
+O `sourceRectangle` indica à API qual parte da imagem original deve ser mantida. Aqui selecionamos a área de 50 × 40 pixels no canto superior esquerdo. Ao atribuir o mesmo retângulo a `destinationRect`, mantemos a região recortada no tamanho original.
 
-### Etapa 5: Executar a operação de corte
+### Etapa 5: executar a operação de corte
 
-`Graphics.DrawImage` copia a porção definida de `image` para o nosso `bitmap` em branco.  
-
+`Graphics.DrawImage` copia uma parte de uma imagem para outra usando os retângulos de origem e destino especificados.  
 ```csharp
 graphics.DrawImage(image, destinationRectangle, sourceRectangle, GraphicsUnit.Pixel);
 ```
 
-Esta é a operação central de **crop image to PNG**. O método respeita o retângulo de origem e grava apenas os pixels selecionados no bitmap de destino.
+Esta é a operação central **crop image to PNG**. O método respeita o retângulo de origem e grava apenas os pixels selecionados no bitmap de destino.
 
-### Etapa 6: Salvar a imagem recortada (crop image to PNG)
+### Etapa 6: salvar a imagem recortada (crop image to PNG)
 
 `Bitmap.Save` grava o bitmap em memória em um arquivo usando o formato especificado.  
-
 ```csharp
 bitmap.Save("Your Document Directory" + @"Images\Cropping_out.png");
 ```
 
-Finalmente, grave o canvas no disco como um arquivo PNG. PNG preserva qualquer canal alfa e fornece qualidade sem perdas — ideal para recursos de UI.
+Finalmente, escreva a tela no disco como um arquivo PNG. PNG preserva qualquer canal alfa e fornece qualidade sem perdas — ideal para recursos de UI.
 
-## Como fazer corte em lote de imagens em um loop?
+## Como cortar imagens em lote em um loop?
 
-Itere sobre cada caminho de arquivo com `foreach (var file in Directory.GetFiles(sourceFolder, "*.png"))`, repita as Etapas 1‑6 dentro do loop e armazene cada resultado em uma pasta de destino. Esse padrão escala linearmente, pode ser paralelizado com `Parallel.ForEach` para ainda mais rapidez, e processa imagens de forma eficiente e rápida.
+Itere sobre cada caminho de arquivo com `foreach (var file in Directory.GetFiles(sourceFolder, "*.*"))`, repita as Etapas 1‑6 dentro do loop e armazene cada resultado em uma pasta de destino. Esse padrão escala linearmente, pode ser paralelizado com `Parallel.ForEach` para ainda mais rapidez, e processa imagens de forma eficiente e veloz.
 
 ## Armadilhas comuns e dicas
 
-- **Incompatibilidades de formato de pixel** – garanta que a imagem de origem e o bitmap do canvas compartilhem um formato de pixel compatível para evitar alterações de cor.  
+- **Incompatibilidades de formato de pixel** – garanta que a imagem de origem e o bitmap da tela compartilhem um formato de pixel compatível para evitar alterações de cor.  
 - **Descarte de objetos GDI** – envolva `Bitmap` e `Graphics` em declarações `using` ou chame `Dispose()` manualmente; caso contrário, você pode vazar recursos não gerenciados.  
-- **Erros de coordenadas** – as coordenadas do retângulo são baseadas em zero. Selecionar um retângulo que exceda os limites da imagem de origem gerará uma exceção.  
+- **Erros de coordenadas** – as coordenadas dos retângulos são baseadas em zero. Selecionar um retângulo que exceda os limites da imagem de origem gerará uma exceção.  
 
 ## Perguntas frequentes
 
 **Q: Posso cortar imagens de qualquer formato usando Aspose.Drawing?**  
-A: Sim, o Aspose.Drawing suporta uma ampla gama de formatos (PNG, JPEG, BMP, GIF, TIFF, etc.), portanto você pode cortar praticamente qualquer tipo de imagem.
+A: Sim, Aspose.Drawing suporta uma ampla gama de formatos (PNG, JPEG, BMP, GIF, TIFF, etc.), permitindo cortar praticamente qualquer tipo de imagem.
 
 **Q: Existem opções avançadas de corte disponíveis?**  
-A: Absolutamente. Você pode combinar `GraphicsPath`, transformações `Matrix`, ou usar a classe `ImageProcessor` para seleções mais complexas, como cortes circulares.
+A: Absolutamente. Você pode combinar `GraphicsPath`, transformações `Matrix` ou usar a classe `ImageProcessor` para seleções mais complexas, como cortes circulares.
 
 **Q: Posso aplicar múltiplas operações de corte a uma única imagem?**  
-A: Sim. Após o primeiro corte, você pode reutilizar o bitmap resultante como a nova fonte e repetir o processo para encadear múltiplos cortes.
+A: Sim. Após o primeiro corte, você pode reutilizar o bitmap resultante como nova fonte e repetir o processo para encadear vários cortes.
 
-**Q: O Aspose.Drawing é adequado para processamento de imagens em lote?**  
-A: De fato. Sua API leve e a ausência de dependências nativas o tornam perfeito para processar grandes coleções de imagens em servidores.
+**Q: Aspose.Drawing é adequado para processamento de imagens em lote?**  
+A: De fato. Sua API leve e a ausência de dependências nativas a tornam perfeita para processar grandes coleções de imagens em servidores.
 
 **Q: Como posso obter suporte para dúvidas relacionadas ao Aspose.Drawing?**  
-A: Acesse o [Fórum Aspose.Drawing](https://forum.aspose.com/c/drawing/44) para buscar ajuda e conectar-se com a comunidade.
-
----
-
-**Última atualização:** 2026-10-13  
-**Testado com:** Aspose.Drawing 24.11 for .NET  
-**Autor:** Aspose
+A: Acesse o [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) para buscar assistência e conectar‑se com a comunidade.
 
 ## Tutoriais relacionados
 
 - [Carregar, Converter BMP para PNG e Outros Formatos com Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Como Licenciar Aspose.Drawing para .NET – como licenciar aspose.drawing](/drawing/net/licensing/)
 - [Como Desenhar Retângulo – Transformação do Sistema de Coordenadas (Transformação de Página) usando a API Aspose.Drawing para .NET](/drawing/net/coordinate-transformations/page-transformation/)
+
+---
+
+**Última atualização:** 2026-12-12  
+**Testado com:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

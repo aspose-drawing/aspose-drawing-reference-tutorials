@@ -1,15 +1,17 @@
 ---
-date: 2026-10-13
+date: 2026-12-12
 description: Leer hoe je afbeeldingen in batch kunt bijsnijden naar PNG met de Aspose.Drawing
   API, het cross‑platform alternatief voor System.Drawing voor .NET‑ontwikkelaars.
+images:
+- /net/image-editing/cropping/og-image.png
 keywords:
 - how to batch crop
 - crop images to png
 - batch image cropping
-- convert images to png
-- batch crop images
-lastmod: 2026-10-13
-linktitle: Afbeeldingen bijsnijden tutorial – Aspose.Drawing
+- crop multiple images
+- create image canvas
+lastmod: 2026-12-12
+linktitle: Tutorial voor het bijsnijden van afbeeldingen – Aspose.Drawing
 og_description: Leer hoe je afbeeldingen in batch snel kunt bijsnijden naar PNG met
   Aspose.Drawing, het cross‑platform alternatief voor System.Drawing voor .NET‑ontwikkelaars.
   Volg stap‑voor‑stap instructies om meerdere bestanden efficiënt te verwerken.
@@ -18,7 +20,7 @@ og_image_alt: 'Developer guide: batch crop images to PNG using Aspose.Drawing .N
 og_title: Hoe afbeeldingen in batch bijsnijden naar PNG met Aspose.Drawing voor .NET
 schemas:
 - author: Aspose
-  dateModified: '2026-10-13'
+  dateModified: '2026-12-12'
   description: Learn how to batch crop images to PNG using the Aspose.Drawing API,
     the cross‑platform alternative to System.Drawing for .NET developers.
   headline: How to batch crop images to PNG using Aspose.Drawing for .NET
@@ -45,7 +47,7 @@ schemas:
     text: '`Rectangle` objects describe the region of the source image to keep and
       where it should be placed on the destination canvas. The `sourceRectangle` tells
       the API which part of the original image to keep. Here we pick the top‑left
-      50 × 40 pixel area. By assigning the same rectangle to `destinationRect'
+      50 × 40 pixel area. By assigning the same rectangle to `destinationRect`'
   - name: Perform the crop operation
     text: '`Graphics.DrawImage` copies the defined portion of `image` onto our blank
       `bitmap`. This is the core **crop image to PNG** operation. The method respects
@@ -55,7 +57,7 @@ schemas:
     text: '`Bitmap.Save` writes the in‑memory bitmap to a file using the specified
       format. Finally, write the canvas to disk as a PNG file. PNG preserves any alpha
       channel and provides lossless quality—ideal for UI assets.'
-  type: HowTo
+    type: HowTo
 - questions:
   - answer: Yes, Aspose.Drawing supports a wide range of formats (PNG, JPEG, BMP,
       GIF, TIFF, etc.), so you can crop virtually any image type.
@@ -91,41 +93,41 @@ weight: 10
 
 # Hoe afbeeldingen in batch bijsnijden naar PNG met Aspose.Drawing voor .NET
 
-Als je snel, betrouwbaar en op schaal een **crop image to PNG** wilt uitvoeren in een .NET‑omgeving, ben je hier aan het juiste adres. In deze tutorial lopen we de exacte stappen door om een afbeelding te laden, het bijsnijdgebied te definiëren en het resultaat op te slaan als een PNG‑bestand — allemaal met Aspose.Drawing, een modern **alternative to System.Drawing** dat cross‑platform werkt. Je ziet ook hoe je de single‑image‑flow kunt uitbreiden naar een volledige **batch crop**‑pipeline.
+In deze gids leer je **hoe je afbeeldingen in batch kunt bijsnijden** naar PNG met Aspose.Drawing, een modern cross‑platform alternatief voor System.Drawing. Als je **afbeeldingen naar PNG wilt bijsnijden** snel, betrouwbaar en op schaal in een .NET‑omgeving, ben je hier op de juiste plek. We lopen de exacte stappen door om een afbeelding te laden, het bijsnijdgebied te definiëren en het resultaat op te slaan als een PNG‑bestand — allemaal met Aspose.Drawing. Je ziet ook hoe je de single‑image‑flow kunt uitbreiden naar een volledige **batch‑bijsnijd**‑pipeline die **meerdere afbeeldingen** in seconden kan **verwerken**.
 
 ## Snelle antwoorden
-- **Welke bibliotheek moet ik gebruiken?** Aspose.Drawing for .NET (a full‑featured alternative to System.Drawing.Common)  
-- **Hoe lang duurt de basis‑crop?** Usually under a second for a single image on a modern CPU  
-- **Kan ik bijsnijden naar PNG?** Yes – save the cropped bitmap as a PNG file (see Step 6)  
-- **Heb ik een licentie nodig?** A free trial works for development; a commercial license is required for production  
-- **Is batchverwerking mogelijk?** Absolutely – wrap the same steps in a loop to process multiple files in seconds  
+- **Welke bibliotheek moet ik gebruiken?** Aspose.Drawing for .NET (een volledig uitgeruste alternatief voor System.Drawing.Common)  
+- **Hoe lang duurt de basis‑bijsnijding?** Meestal minder dan een seconde voor één afbeelding op een moderne CPU  
+- **Kan ik bijsnijden naar PNG?** Ja – sla de bijgesneden bitmap op als een PNG‑bestand (zie Stap 6)  
+- **Heb ik een licentie nodig?** Een gratis proefversie werkt voor ontwikkeling; een commerciële licentie is vereist voor productie  
+- **Is batchverwerking mogelijk?** Absoluut – plaats dezelfde stappen in een lus om meerdere bestanden in seconden te verwerken  
 
 ## Hoe afbeeldingen in batch bijsnijden naar PNG?
 
-Laad elk bronbestand met `new Bitmap(path)`, maak een bijpassende lege `Bitmap` voor het bijsnijdgebied, teken de geselecteerde rechthoek met `Graphics.DrawImage`, en roep tenslotte `Save("output.png", ImageFormat.Png)` aan. Plaats deze zes regels in een `foreach`‑lus die over een map itereert en je hebt een complete batch‑crop‑oplossing die tientallen afbeeldingen in enkele seconden verwerkt.
+Laad elk bronbestand met `new Bitmap(path)`, maak een bijpassende lege `Bitmap` voor het bijsnijdgebied, teken de geselecteerde rechthoek met `Graphics.DrawImage`, en roep uiteindelijk `Save("output.png", ImageFormat.Png)` aan. Plaats deze zes regels in een `foreach`‑lus die over een map itereert en je hebt een complete batch‑bijsnijd‑oplossing die tientallen afbeeldingen in seconden verwerkt.
 
 ## Waarom Aspose.Drawing gebruiken voor batch‑bijsnijden?
 
-Aspose.Drawing draait op **Windows, Linux en macOS**, verwerkt **500‑plus‑pixel afbeeldingen in minder dan 0,5 seconden** op een typische server‑klasse CPU, en ondersteunt **50+ image formats** met volledige alpha‑channel‑behoud. Omdat het native GDI+‑afhankelijkheden elimineert, kun je dezelfde code naar containers, Azure App Service of AWS Lambda inzetten zonder extra bibliotheken, wat het ideaal maakt voor grootschalige afbeeldings‑pipelines.
+Aspose.Drawing draait op **Windows, Linux en macOS**, verwerkt **500‑plus‑pixel afbeeldingen in minder dan 0,5 seconden** op een typische server‑klasse CPU, en ondersteunt **50+ afbeeldingsformaten** met volledige alfa‑kanaalbehoud. Omdat het native GDI+‑afhankelijkheden elimineert, kun je dezelfde code naar containers, Azure App Service of AWS Lambda implementeren zonder extra bibliotheken, wat het ideaal maakt voor grootschalige afbeeldings‑pipelines. Voor meer ondersteuning, bezoek het [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44).
 
-## Wat is “crop image to PNG”?
+## Wat is “afbeelding bijsnijden naar PNG”?
 
-De `crop image to PNG`‑operatie haalt een rechthoekig gebied uit een bron‑bitmap en schrijft dat gebied naar een PNG‑bestand. PNG behoudt elk alpha‑kanaal en levert verliesloze compressie, waardoor de resulterende afbeelding ideaal is voor miniaturen, iconen, UI‑assets of elke situatie waarin kwaliteit en transparantie vereist zijn.
+De `crop image to PNG`‑operatie haalt een rechthoekig gebied uit een bron‑bitmap en schrijft dat gebied naar een PNG‑bestand. PNG behoudt elk alfacanaal en levert verliesloze compressie, waardoor de resulterende afbeelding ideaal is voor miniaturen, iconen, UI‑assets of elke situatie waarin kwaliteit en transparantie vereist zijn.
 
 ## Waarom Aspose.Drawing een alternatief is voor System.Drawing?
 
-Aspose.Drawing fungeert als een drop‑in‑vervanging voor System.Drawing door volledige cross‑platform compatibiliteit te bieden en de noodzaak voor native GDI+‑bibliotheken te elimineren. Het ondersteunt een breed scala aan pixel‑formaten, levert high‑performance beeldbewerking en bevat geavanceerde functies zoals alpha‑channel‑verwerking en uitgebreide formatondersteuning, waardoor het geschikt is voor zowel eenvoudige bewerkingen als grootschalige batchverwerking.
+Aspose.Drawing fungeert als een drop‑in‑vervanging voor System.Drawing door volledige cross‑platform compatibiliteit te bieden, waardoor native GDI+‑bibliotheken overbodig worden. Het ondersteunt een breed scala aan pixel‑formaten, levert hoge‑prestaties bij beeldbewerking, en bevat geavanceerde functies zoals alfacanaal‑verwerking en uitgebreide formatondersteuning, waardoor het geschikt is voor zowel eenvoudige bewerkingen als grootschalige batchverwerking.
 
-## Voorvereisten
+## Vereisten
 
 Voordat we beginnen, zorg ervoor dat je het volgende hebt:
 
-- **Aspose.Drawing library** geïntegreerd in je .NET‑project. Je kunt het downloaden van de [Aspose.Drawing download page](https://releases.aspose.com/drawing/net/).  
-- Een map die de bronafbeeldingen bevat die je wilt bijsnijden. Vervang `"Your Document Directory"` in de code‑fragmenten door het daadwerkelijke pad op je machine.
+- **Aspose.Drawing‑bibliotheek** geïntegreerd in je .NET‑project. Je kunt deze downloaden van de [Aspose.Drawing downloadpagina](https://releases.aspose.com/drawing/net/).  
+- Een map die de bronafbeeldingen bevat die je wilt bijsnijden. Vervang `"Your Document Directory"` in de code‑fragmenten door het daadwerkelijke pad op jouw machine.
 
 ## Namespaces importeren
 
-De `System.Drawing` namespace geeft ons toegang tot `Bitmap`, `Graphics` en gerelateerde types die Aspose.Drawing uitbreidt.
+De `System.Drawing`‑namespace geeft ons toegang tot `Bitmap`, `Graphics` en gerelateerde types die Aspose.Drawing uitbreidt.
 
 ```csharp
 using System.Drawing;
@@ -133,107 +135,100 @@ using System.Drawing;
 
 ## Stapsgewijze handleiding
 
-### Stap 1: Maak een bitmap‑canvas
+### Stap 1: maak een bitmap‑canvas
 
-`Bitmap` is de in‑memory weergave van een afbeelding in Aspose.Drawing, die pixel‑niveau toegang en format‑controle biedt.  
-
+`Bitmap` vertegenwoordigt een afbeelding die in het geheugen is opgeslagen, waardoor pixel‑niveau manipulatie mogelijk is.  
 ```csharp
 Bitmap bitmap = new Bitmap(1000, 800, System.Drawing.Imaging.PixelFormat.Format32bppPArgb);
 ```
 
-We beginnen met een leeg canvas met de afmetingen die nodig zijn voor het bijgesneden resultaat. Pas de breedte en hoogte aan zodat ze overeenkomen met de afmetingen van het gebied dat je wilt extraheren.
+We beginnen met een leeg canvas met een grootte die het bijgesneden resultaat kan bevatten. Pas de breedte en hoogte aan zodat ze overeenkomen met de afmetingen van het gebied dat je wilt extraheren.
 
-### Stap 2: Maak een graphics‑object
+### Stap 2: maak een graphics‑object
 
-`Graphics` is het tekenoppervlak waarmee je vormen, tekst of andere afbeeldingen op een Bitmap kunt renderen.  
-
+`Graphics` biedt een tekenoppervlak voor het renderen van vormen, tekst of andere afbeeldingen op een bitmap.  
 ```csharp
 Graphics graphics = Graphics.FromImage(bitmap);
 graphics.InterpolationMode = InterpolationMode.NearestNeighbor;
 ```
 
-Een `Graphics`‑object laat ons op het canvas tekenen. De `InterpolationMode` bepaalt hoe pixelwaarden worden berekend tijdens schalen of transformaties — `NearestNeighbor` werkt goed voor scherpe randen.
+Een `Graphics`‑object stelt ons in staat om op het canvas te tekenen. De `InterpolationMode` bepaalt hoe pixelwaarden worden berekend tijdens schalen of transformaties — `NearestNeighbor` werkt goed voor scherpe randen.
 
-### Stap 3: Laad de afbeelding om bij te snijden
+### Stap 3: laad de afbeelding om bij te snijden
 
 `Image` (of `Bitmap`) laadt het bronbestand in het geheugen, klaar voor manipulatie.  
-
 ```csharp
 Bitmap image = new Bitmap("Your Document Directory" + @"Images\aspose_logo.png");
 ```
 
 Laad de bronafbeelding. Zorg ervoor dat het pad naar een bestaand bestand wijst; anders wordt er een uitzondering gegooid.
 
-### Stap 4: Definieer bron‑ en bestemmingsrechthoeken
+### Stap 4: definieer bron‑ en doel‑rechthoeken
 
-`Rectangle`‑objecten beschrijven het gebied van de bronafbeelding dat behouden moet blijven en waar het op het bestemmingscanvas geplaatst moet worden.  
-
+`Rectangle` definieert een rechthoekig gebied met X-, Y‑, breedte‑ en hoogte‑waarden.  
 ```csharp
 Rectangle sourceRectangle = new Rectangle(0, 0, 50, 40);
 Rectangle destinationRectangle = sourceRectangle;
 ```
 
-De `sourceRectangle` vertelt de API welk deel van de originele afbeelding behouden moet blijven. Hier kiezen we het boven‑linker gebied van 50 × 40 pixel. Door dezelfde rechthoek toe te wijzen aan `destinationRectangle`, behouden we het bijgesneden gebied in de oorspronkelijke grootte.
+De `sourceRectangle` vertelt de API welk deel van de originele afbeelding moet worden behouden. Hier kiezen we het gebied van 50 × 40 pixel links‑boven. Door dezelfde rechthoek toe te wijzen aan `destinationRect`, behouden we het bijgesneden gebied in de oorspronkelijke grootte.
 
-### Stap 5: Voer de bijsnijd‑operatie uit
+### Stap 5: voer de bijsnijd‑operatie uit
 
-`Graphics.DrawImage` kopieert het gedefinieerde gedeelte van `image` naar ons lege `bitmap`.  
-
+`Graphics.DrawImage` kopieert een deel van de ene afbeelding naar de andere met behulp van de opgegeven bron‑ en doel‑rechthoeken.  
 ```csharp
 graphics.DrawImage(image, destinationRectangle, sourceRectangle, GraphicsUnit.Pixel);
 ```
 
-Dit is de kern **crop image to PNG**‑operatie. De methode respecteert de bron‑rechthoek en schrijft alleen de geselecteerde pixels naar de bestemmings‑bitmap.
+Dit is de kern **crop image to PNG**‑operatie. De methode respecteert de bron‑rechthoek en schrijft alleen de geselecteerde pixels naar de doel‑bitmap.
 
-### Stap 6: Sla de bijgesneden afbeelding op (crop image to PNG)
+### Stap 6: sla de bijgesneden afbeelding op (crop image to PNG)
 
-`Bitmap.Save` schrijft de in‑memory bitmap naar een bestand met het opgegeven formaat.  
-
+`Bitmap.Save` schrijft de bitmap in het geheugen naar een bestand met het opgegeven formaat.  
 ```csharp
 bitmap.Save("Your Document Directory" + @"Images\Cropping_out.png");
 ```
 
-Schrijf tenslotte het canvas naar schijf als een PNG‑bestand. PNG behoudt elk alpha‑kanaal en biedt verliesloze kwaliteit — ideaal voor UI‑assets.
+Tot slot schrijf je het canvas naar schijf als een PNG‑bestand. PNG behoudt elk alfacanaal en biedt verliesloze kwaliteit — ideaal voor UI‑assets.
 
 ## Hoe afbeeldingen in batch bijsnijden in een lus?
 
-Itereer over elk bestandspad met `foreach (var file in Directory.GetFiles(sourceFolder, "*.png"))`, herhaal Stappen 1‑6 binnen de lus, en sla elk resultaat op in een doelmap. Dit patroon schaalt lineair, kan worden gep paralleliseerd met `Parallel.ForEach` voor nog snellere doorvoer, en verwerkt afbeeldingen efficiënt en snel.
+Itereer over elk bestandspad met `foreach (var file in Directory.GetFiles(sourceFolder, "*.*"))`, herhaal Stappen 1‑6 binnen de lus, en sla elk resultaat op in een doelmap. Dit patroon schaalt lineair, kan worden geparalleliseerd met `Parallel.ForEach` voor nog snellere doorvoer, en verwerkt afbeeldingen efficiënt en snel.
 
 ## Veelvoorkomende valkuilen & tips
 
-- **Pixel format mismatches** – zorg ervoor dat de bronafbeelding en de canvas‑bitmap een compatibel pixel‑formaat delen om kleurverschuivingen te voorkomen.  
-- **Disposal of GDI objects** – wikkel `Bitmap` en `Graphics` in `using`‑statements of roep handmatig `Dispose()` aan; anders kun je onbeheerste resources lekken.  
-- **Coordinate errors** – rechthoekcoördinaten zijn nul‑gebaseerd. Het selecteren van een rechthoek die buiten de grenzen van de bronafbeelding valt, zal een uitzondering veroorzaken.  
+- **Pixel‑formaat mismatches** – zorg ervoor dat de bronafbeelding en de canvas‑bitmap een compatibel pixel‑formaat delen om kleurverschuivingen te voorkomen.  
+- **Afvoer van GDI‑objecten** – wikkel `Bitmap` en `Graphics` in `using`‑statements of roep handmatig `Dispose()` aan; anders kun je onbeheerste bronnen lekken.  
+- **Coördinatiefouten** – rechthoekcoördinaten zijn nul‑gebaseerd. Het selecteren van een rechthoek die buiten de grenzen van de bronafbeelding valt, zal een uitzondering veroorzaken.  
 
 ## Veelgestelde vragen
 
 **Q: Kan ik afbeeldingen van elk formaat bijsnijden met Aspose.Drawing?**  
-A: Ja, Aspose.Drawing ondersteunt een breed scala aan formaten (PNG, JPEG, BMP, GIF, TIFF, enz.), dus je kunt praktisch elk type afbeelding bijsnijden.
+A: Ja, Aspose.Drawing ondersteunt een breed scala aan formaten (PNG, JPEG, BMP, GIF, TIFF, enz.), zodat je praktisch elk type afbeelding kunt bijsnijden.
 
 **Q: Zijn er geavanceerde bijsnijdopties beschikbaar?**  
 A: Absoluut. Je kunt `GraphicsPath`, `Matrix`‑transformaties combineren, of de `ImageProcessor`‑klasse gebruiken voor complexere selecties zoals cirkelvormige bijsnijdingen.
 
-**Q: Kan ik meerdere bijsnijdoperaties op één afbeelding toepassen?**  
+**Q: Kan ik meerdere bijsnijd‑operaties toepassen op één afbeelding?**  
 A: Ja. Na de eerste bijsnijding kun je de resulterende bitmap hergebruiken als nieuwe bron en het proces herhalen om meerdere bijsnijdingen te ketenen.
 
-**Q: Is Aspose.Drawing geschikt voor batch‑beeldverwerking?**  
+**Q: Is Aspose.Drawing geschikt voor batch‑afbeeldingsverwerking?**  
 A: Zeker. De lichte API en het ontbreken van native afhankelijkheden maken het perfect voor het verwerken van grote afbeeldingscollecties op servers.
 
-**Q: Hoe kan ik ondersteuning krijgen voor Aspose.Drawing‑gerelateerde vragen?**  
+**Q: Hoe kan ik ondersteuning krijgen voor vragen over Aspose.Drawing?**  
 A: Ga naar het [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) om hulp te zoeken en contact te maken met de community.
-
----
-
-**Laatst bijgewerkt:** 2026-10-13  
-**Getest met:** Aspose.Drawing 24.11 for .NET  
-**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Laad, converteer BMP naar PNG en andere formaten met Aspose.Drawing](/drawing/net/image-editing/load-save/)
-- [Hoe Aspose.Drawing voor .NET licentiëren – hoe aspose.drawing licentiëren](/drawing/net/licensing/)
-- [Hoe een rechthoek tekenen – coördinatensysteemtransformatie (pagina‑transformatie) met de Aspose.Drawing API voor .NET](/drawing/net/coordinate-transformations/page-transformation/)
+- [Hoe Aspose.Drawing licentiëren voor .NET – hoe aspose.drawing licentiëren](/drawing/net/licensing/)
+- [Hoe een rechthoek tekenen – coördinatensysteemtransformatie (pagina‑transformatie) met Aspose.Drawing API voor .NET](/drawing/net/coordinate-transformations/page-transformation/)
 
+---
+
+**Laatst bijgewerkt:** 2026-12-12  
+**Getest met:** Aspose.Drawing 24.11 for .NET  
+**Auteur:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

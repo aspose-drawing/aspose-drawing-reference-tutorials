@@ -1,24 +1,26 @@
 ---
-date: 2026-10-13
-description: تعرف على كيفية قص الصور دفعيًا إلى PNG باستخدام Aspose.Drawing API، البديل
+date: 2026-12-12
+description: تعلم كيفية قص الصور دفعيًا إلى PNG باستخدام Aspose.Drawing API، البديل
   متعدد المنصات لـ System.Drawing لمطوري .NET.
+images:
+- /net/image-editing/cropping/og-image.png
 keywords:
 - how to batch crop
 - crop images to png
 - batch image cropping
-- convert images to png
-- batch crop images
-lastmod: 2026-10-13
+- crop multiple images
+- create image canvas
+lastmod: 2026-12-12
 linktitle: دليل قص الصور – Aspose.Drawing
-og_description: تعرف على كيفية قص الصور دفعيًا إلى PNG بسرعة باستخدام Aspose.Drawing،
-  البديل متعدد المنصات لـ System.Drawing لمطوري .NET. اتبع إرشادات خطوة بخطوة لمعالجة
+og_description: تعلم كيفية قص الصور دفعيًا إلى PNG بسرعة باستخدام Aspose.Drawing،
+  البديل متعدد المنصات لـ System.Drawing لمطوري .NET. اتبع التعليمات خطوة بخطوة لمعالجة
   ملفات متعددة بكفاءة.
 og_image_alt: 'Developer guide: batch crop images to PNG using Aspose.Drawing .NET
   API'
 og_title: كيفية قص الصور دفعيًا إلى PNG مع Aspose.Drawing لـ .NET
 schemas:
 - author: Aspose
-  dateModified: '2026-10-13'
+  dateModified: '2026-12-12'
   description: Learn how to batch crop images to PNG using the Aspose.Drawing API,
     the cross‑platform alternative to System.Drawing for .NET developers.
   headline: How to batch crop images to PNG using Aspose.Drawing for .NET
@@ -45,7 +47,7 @@ schemas:
     text: '`Rectangle` objects describe the region of the source image to keep and
       where it should be placed on the destination canvas. The `sourceRectangle` tells
       the API which part of the original image to keep. Here we pick the top‑left
-      50 × 40 pixel area. By assigning the same rectangle to `destinationRect'
+      50 × 40 pixel area. By assigning the same rectangle to `destinationRect`'
   - name: Perform the crop operation
     text: '`Graphics.DrawImage` copies the defined portion of `image` onto our blank
       `bitmap`. This is the core **crop image to PNG** operation. The method respects
@@ -55,7 +57,7 @@ schemas:
     text: '`Bitmap.Save` writes the in‑memory bitmap to a file using the specified
       format. Finally, write the canvas to disk as a PNG file. PNG preserves any alpha
       channel and provides lossless quality—ideal for UI assets.'
-  type: HowTo
+    type: HowTo
 - questions:
   - answer: Yes, Aspose.Drawing supports a wide range of formats (PNG, JPEG, BMP,
       GIF, TIFF, etc.), so you can crop virtually any image type.
@@ -89,43 +91,39 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# كيفية قص الصور دفعيًا إلى PNG باستخدام Aspose.Drawing لـ .NET
+# كيفية قص الصور دفعةً إلى PNG باستخدام Aspose.Drawing لـ .NET
 
-إذا كنت بحاجة إلى **قص الصورة إلى PNG** بسرعة، وبشكل موثوق، وعلى نطاق واسع في بيئة .NET، فأنت في المكان الصحيح. في هذا الدرس سنستعرض الخطوات الدقيقة لتحميل صورة، تعريف منطقة القص، وحفظ النتيجة كملف PNG—كل ذلك باستخدام Aspose.Drawing، **بديل حديث لـ System.Drawing** يعمل عبر المنصات. ستشاهد أيضًا كيف يمكن توسيع تدفق الصورة الواحدة إلى خط أنابيب **قص دفعي** كامل.
+في هذا الدليل ستتعلم **كيفية قص الصور دفعةً** إلى PNG باستخدام Aspose.Drawing، بديل حديث متعدد المنصات لـ System.Drawing. إذا كنت بحاجة إلى **قص الصورة إلى PNG** بسرعة، وبشكل موثوق، وعلى نطاق واسع في بيئة .NET، فأنت في المكان المناسب. سنستعرض الخطوات الدقيقة لتحميل صورة، وتحديد منطقة القص، وحفظ النتيجة كملف PNG — كل ذلك باستخدام Aspose.Drawing. سترى أيضًا كيف يمكنك توسيع تدفق الصورة الفردية إلى خط أنابيب **قص دفعي** كامل يمكنه **معالجة صور متعددة** في ثوانٍ.
 
 ## إجابات سريعة
-- **ما المكتبة التي يجب أن أستخدمها؟** Aspose.Drawing لـ .NET (بديل كامل المميزات لـ System.Drawing.Common)  
-- **كم يستغرق القص الأساسي؟** عادةً أقل من ثانية لصورة واحدة على معالج حديث  
+- **ما المكتبة التي يجب أن أستخدمها؟** Aspose.Drawing for .NET (بديل كامل الميزات لـ System.Drawing.Common)  
+- **كم يستغرق القص الأساسي؟** عادةً أقل من ثانية واحدة لصورة واحدة على معالج حديث  
 - **هل يمكنني القص إلى PNG؟** نعم – احفظ الـ bitmap المقصوص كملف PNG (انظر الخطوة 6)  
-- **هل أحتاج إلى ترخيص؟** نسخة تجريبية مجانية تكفي للتطوير؛ الترخيص التجاري مطلوب للإنتاج  
+- **هل أحتاج إلى ترخيص؟** النسخة التجريبية المجانية تكفي للتطوير؛ يلزم ترخيص تجاري للإنتاج  
 - **هل المعالجة الدفعية ممكنة؟** بالتأكيد – ضع نفس الخطوات داخل حلقة لمعالجة ملفات متعددة في ثوانٍ  
 
-## كيفية قص الصور دفعيًا إلى PNG؟
-
-حمّل كل ملف مصدر باستخدام `new Bitmap(path)`، أنشئ `Bitmap` فارغًا مطابقًا لمنطقة القص، ارسم المستطيل المحدد باستخدام `Graphics.DrawImage`، وأخيرًا استدعِ `Save("output.png", ImageFormat.Png)`. ضع هذه الأسطر الستة داخل حلقة `foreach` تتنقل عبر دليل، وستحصل على حل قص دفعي كامل يعالج عشرات الصور في ثوانٍ.
+## كيفية قص الصور دفعةً إلى PNG؟
+حمّل كل ملف مصدر باستخدام `new Bitmap(path)`، أنشئ `Bitmap` فارغًا مطابقًا لمنطقة القص، وارسم المستطيل المحدد باستخدام `Graphics.DrawImage`، وأخيرًا استدعِ `Save("output.png", ImageFormat.Png)`. ضع هذه الأسطر الستة داخل حلقة `foreach` التي تتنقل عبر دليل وستحصل على حل قص دفعي كامل يعالج عشرات الصور في ثوانٍ.
 
 ## لماذا نستخدم Aspose.Drawing للقص الدفعي؟
+يعمل Aspose.Drawing على **Windows وLinux وmacOS**، يعالج **صورًا بأكثر من 500 بكسل في أقل من 0.5 ثانية** على معالج خادم عادي، ويدعم **أكثر من 50 تنسيق صورة** مع الحفاظ الكامل على قناة ألفا. لأنه يلغي الاعتماد على مكتبات GDI+ الأصلية، يمكنك نشر نفس الشيفرة إلى الحاويات، أو Azure App Service، أو AWS Lambda دون مكتبات إضافية، مما يجعله مثاليًا لأنابيب الصور على نطاق واسع. لمزيد من الدعم، زر [منتدى Aspose.Drawing](https://forum.aspose.com/c/drawing/44).
 
-Aspose.Drawing يعمل على **Windows وLinux وmacOS**، يعالج **صورًا بأكثر من 500 بكسل في أقل من 0.5 ثانية** على معالج خادم نموذجي، ويدعم **أكثر من 50 تنسيق صورة** مع الحفاظ الكامل لقناة ألفا. وبما أنه يلغي الاعتماد على مكتبات GDI+ الأصلية، يمكنك نشر نفس الكود إلى حاويات، Azure App Service، أو AWS Lambda دون مكتبات إضافية، مما يجعله مثاليًا لأنابيب الصور على نطاق واسع.
+## ما هو “crop image to PNG”؟
+عملية `crop image to PNG` تستخرج منطقة مستطيلة من bitmap المصدر وتكتب تلك المنطقة إلى ملف PNG. يحافظ PNG على أي قناة ألفا، موفرًا ضغطًا بدون فقد، مما يجعل الصورة الناتجة مثالية للصور المصغرة، والأيقونات، وأصول واجهة المستخدم، أو أي حالة تتطلب جودة وشفافية.
 
-## ما هو “قص الصورة إلى PNG”؟
-
-عملية `crop image to PNG` تستخرج منطقة مستطيلة من bitmap المصدر وتكتب تلك المنطقة إلى ملف PNG. يحافظ PNG على أي قناة ألفا، ويقدم ضغطًا بدون فقد، مما يجعل الصورة الناتجة مثالية للصور المصغرة، الأيقونات، أصول واجهة المستخدم، أو أي حالة تتطلب جودة وشفافية.
-
-## لماذا Aspose.Drawing بديل لـ System.Drawing؟
-
-Aspose.Drawing يُعد بديلاً فوريًا لـ System.Drawing من خلال توفير توافق كامل عبر المنصات، وإلغاء الحاجة إلى مكتبات GDI+ الأصلية. يدعم مجموعة واسعة من صيغ البكسل، يقدم معالجة صور عالية الأداء، ويتضمن ميزات متقدمة مثل معالجة قناة ألفا ودعم صيغ واسع، مما يجعله مناسبًا لكل من التعديلات البسيطة والمعالجة الدفعية على نطاق كبير.
+## لماذا Aspose.Drawing هو بديل لـ System.Drawing؟
+يعمل Aspose.Drawing كبديل جاهز للدمج بدلاً من System.Drawing من خلال تقديم توافق كامل متعدد المنصات، وإلغاء الحاجة إلى مكتبات GDI+ الأصلية. يدعم مجموعة واسعة من تنسيقات البكسل، ويوفر معالجة صور عالية الأداء، ويتضمن ميزات متقدمة مثل معالجة قناة ألفا ودعم تنسيقات واسع، مما يجعله مناسبًا لكل من التعديلات البسيطة والمعالجة الدفعية على نطاق واسع.
 
 ## المتطلبات المسبقة
 
-قبل أن نبدأ، تأكد من وجود ما يلي:
+قبل أن نبدأ، تأكد من أن لديك:
 
-- **مكتبة Aspose.Drawing** مدمجة في مشروع .NET الخاص بك. يمكنك تنزيلها من [صفحة تحميل Aspose.Drawing](https://releases.aspose.com/drawing/net/).  
-- مجلد يحتوي على الصور المصدرية التي تريد قصها. استبدل `"Your Document Directory"` في مقتطفات الشيفرة بالمسار الفعلي على جهازك.
+- **مكتبة Aspose.Drawing** مدمجة في مشروع .NET الخاص بك. يمكنك تنزيلها من [صفحة تنزيل Aspose.Drawing](https://releases.aspose.com/drawing/net/).  
+- مجلد يحتوي على الصور المصدر التي تريد قصها. استبدل `"Your Document Directory"` في مقتطفات الشيفرة بالمسار الفعلي على جهازك.
 
-## استيراد المساحات الاسمية
+## استيراد مساحات الأسماء
 
-مساحة الاسم `System.Drawing` تُتيح لنا الوصول إلى `Bitmap` و`Graphics` والأنواع المرتبطة التي يوسعها Aspose.Drawing.
+توفر مساحة الأسماء `System.Drawing` إمكانية الوصول إلى `Bitmap` و `Graphics` والأنواع ذات الصلة التي يوسعها Aspose.Drawing.
 
 ```csharp
 using System.Drawing;
@@ -135,98 +133,86 @@ using System.Drawing;
 
 ### الخطوة 1: إنشاء لوحة bitmap
 
-`Bitmap` هو تمثيل Aspose.Drawing للصور في الذاكرة، يوفر وصولًا على مستوى البكسل وتحكمًا في الصيغة.  
-
+`Bitmap` تمثل صورة مخزنة في الذاكرة، مما يسمح بالتلاعب على مستوى البكسل.  
 ```csharp
 Bitmap bitmap = new Bitmap(1000, 800, System.Drawing.Imaging.PixelFormat.Format32bppPArgb);
 ```
 
-نبدأ بلوحة فارغة بحجم يكفي لاستيعاب النتيجة المقصوصة. اضبط العرض والارتفاع لتطابق أبعاد المنطقة التي تخطط لاستخراجها.
+نبدأ بلوحة فارغة بحجم يكفي لاستيعاب النتيجة المقصوصة. اضبط العرض والارتفاع لتطابق أبعاد المنطقة التي تنوي استخراجها.
 
-### الخطوة 2: إنشاء كائن graphics
+### الخطوة 2: إنشاء كائن Graphics
 
-`Graphics` هو سطح الرسم الذي يتيح لك رسم أشكال أو نصوص أو صور أخرى على الـ Bitmap.  
-
+`Graphics` توفر سطح رسم لتصوير الأشكال أو النصوص أو الصور الأخرى على bitmap.  
 ```csharp
 Graphics graphics = Graphics.FromImage(bitmap);
 graphics.InterpolationMode = InterpolationMode.NearestNeighbor;
 ```
 
-كائن `Graphics` يسمح لنا بالرسم على اللوحة. يتحكم `InterpolationMode` في كيفية حساب قيم البكسل أثناء التحجيم أو التحويل—`NearestNeighbor` يعمل جيدًا للحواف الحادة.
+كائن `Graphics` يتيح لنا الرسم على اللوحة. يتحكم `InterpolationMode` في كيفية حساب قيم البكسل أثناء التحجيم أو التحويل — `NearestNeighbor` يعمل جيدًا للحواف الحادة.
 
 ### الخطوة 3: تحميل الصورة للقص
 
-`Image` (أو `Bitmap`) يحمل الملف المصدر في الذاكرة، جاهزًا للتعديل.  
-
+`Image` (أو `Bitmap`) يحمل ملف المصدر إلى الذاكرة، جاهزًا للتلاعب.  
 ```csharp
 Bitmap image = new Bitmap("Your Document Directory" + @"Images\aspose_logo.png");
 ```
 
 حمّل الصورة المصدر. تأكد من أن المسار يشير إلى ملف موجود؛ وإلا سيتم رمي استثناء.
 
-### الخطوة 4: تعريف مستطيلات المصدر والوجهة
+### الخطوة 4: تعريف المستطيلات المصدر والوجهة
 
-كائنات `Rectangle` تصف المنطقة من الصورة المصدر التي سيتم الاحتفاظ بها ومكان وضعها على لوحة الوجهة.  
-
+`Rectangle` يحدد منطقة مستطيلة باستخدام قيم X وY والعرض والارتفاع.  
 ```csharp
 Rectangle sourceRectangle = new Rectangle(0, 0, 50, 40);
 Rectangle destinationRectangle = sourceRectangle;
 ```
 
-`sourceRectangle` يخبر الـ API أي جزء من الصورة الأصلية يجب الاحتفاظ به. هنا نختار المنطقة العلوية اليسرى بحجم 50 × 40 بكسل. بتعيين نفس المستطيل إلى `destinationRectangle`، نحافظ على المنطقة المقصوصة بحجمها الأصلي.
+`sourceRectangle` يخبر الـ API أي جزء من الصورة الأصلية يجب الاحتفاظ به. هنا نختار المنطقة العلوية اليسرى بحجم 50 × 40 بكسل. من خلال تعيين نفس المستطيل إلى `destinationRect`، نحافظ على المنطقة المقصوصة بحجمها الأصلي.
 
 ### الخطوة 5: تنفيذ عملية القص
 
-`Graphics.DrawImage` ينسخ الجزء المحدد من `image` إلى الـ `bitmap` الفارغ الخاص بنا.  
-
+`Graphics.DrawImage` ينسخ جزءًا من صورة إلى أخرى باستخدام المستطيلات المصدر والوجهة المحددة.  
 ```csharp
 graphics.DrawImage(image, destinationRectangle, sourceRectangle, GraphicsUnit.Pixel);
 ```
 
-هذه هي العملية الأساسية لـ **crop image to PNG**. الطريقة تحترم مستطيل المصدر وتكتب البكسلات المحددة فقط إلى الـ bitmap الوجهة.
+هذه هي عملية **crop image to PNG** الأساسية. تحترم الطريقة المستطيل المصدر وتكتب فقط البكسلات المحددة إلى bitmap الوجهة.
 
 ### الخطوة 6: حفظ الصورة المقصوصة (crop image to PNG)
 
-`Bitmap.Save` يكتب الـ bitmap الموجود في الذاكرة إلى ملف باستخدام الصيغة المحددة.  
-
+`Bitmap.Save` يكتب الـ bitmap الموجود في الذاكرة إلى ملف باستخدام التنسيق المحدد.  
 ```csharp
 bitmap.Save("Your Document Directory" + @"Images\Cropping_out.png");
 ```
 
-أخيرًا، احفظ اللوحة على القرص كملف PNG. يحافظ PNG على أي قناة ألفا ويقدم جودة بدون فقد—مثالي لأصول واجهة المستخدم.
+أخيرًا، احفظ اللوحة على القرص كملف PNG. يحافظ PNG على أي قناة ألفا ويوفر جودة بدون فقد — مثالي لأصول واجهة المستخدم.
 
-## كيفية قص الصور دفعيًا داخل حلقة؟
+## كيفية قص الصور دفعةً في حلقة؟
 
-تكرّر كل مسار ملف باستخدام `foreach (var file in Directory.GetFiles(sourceFolder, "*.png"))`، أعد تنفيذ الخطوات 1‑6 داخل الحلقة، واحفظ كل نتيجة في مجلد الهدف. هذا النمط يتوسع خطيًا، ويمكن موازاته باستخدام `Parallel.ForEach` للحصول على إنتاجية أسرع، ويعالج الصور بكفاءة وسرعة.
+تكرّر عبر كل مسار ملف باستخدام `foreach (var file in Directory.GetFiles(sourceFolder, "*.*"))`، أعد تنفيذ الخطوات 1‑6 داخل الحلقة، واحفظ كل نتيجة في مجلد الهدف. هذا النمط يتوسع خطيًا، ويمكن موازاته باستخدام `Parallel.ForEach` للحصول على سرعة أعلى، ويعالج الصور بكفاءة وسرعة.
 
-## الأخطاء الشائعة والنصائح
+## المشكلات الشائعة والنصائح
 
-- **تعارض صيغ البكسل** – تأكد من أن الصورة المصدرية والـ bitmap المتطابقة تشتركان في صيغة بكسل متوافقة لتجنب تغير الألوان.  
-- **إفلات كائنات GDI** – ضع `Bitmap` و`Graphics` داخل عبارات `using` أو استدعِ `Dispose()` يدويًا؛ وإلا قد تتسرب موارد غير مُدارة.  
-- **أخطاء الإحداثيات** – إحداثيات المستطيل تبدأ من الصفر. اختيار مستطيل يتجاوز حدود الصورة المصدر سيؤدي إلى استثناء.
+- **تعارض تنسيقات البكسل** – تأكد من أن صورة المصدر وbitmap اللوحة يشتركان في تنسيق بكسل متوافق لتجنب تغير الألوان.  
+- **إلغاء تخصيص كائنات GDI** – ضع `Bitmap` و`Graphics` داخل عبارات `using` أو استدعِ `Dispose()` يدويًا؛ وإلا قد تتسرب موارد غير مُدارة.  
+- **أخطاء الإحداثيات** – إحداثيات المستطيل تبدأ من الصفر. اختيار مستطيل يتجاوز حدود صورة المصدر سيؤدي إلى استثناء.  
 
 ## الأسئلة المتكررة
 
 **س: هل يمكنني قص صور بأي تنسيق باستخدام Aspose.Drawing؟**  
-ج: نعم، يدعم Aspose.Drawing مجموعة واسعة من الصيغ (PNG, JPEG, BMP, GIF, TIFF, إلخ)، لذا يمكنك قص أي نوع صورة تقريبًا.
+ج: نعم، يدعم Aspose.Drawing مجموعة واسعة من التنسيقات (PNG، JPEG، BMP، GIF، TIFF، إلخ)، لذا يمكنك قص أي نوع صورة تقريبًا.
 
-**س: هل توجد خيارات قص متقدمة؟**  
-ج: بالتأكيد. يمكنك دمج `GraphicsPath`، وتحويلات `Matrix`، أو استخدام فئة `ImageProcessor` لعمليات قص أكثر تعقيدًا مثل القص الدائري.
+**س: هل تتوفر خيارات قص متقدمة؟**  
+ج: بالتأكيد. يمكنك دمج `GraphicsPath`، وتحويلات `Matrix`، أو استخدام فئة `ImageProcessor` لتحديدات أكثر تعقيدًا مثل القص الدائري.
 
 **س: هل يمكنني تطبيق عمليات قص متعددة على صورة واحدة؟**  
-ج: نعم. بعد أول قص، يمكنك إعادة استخدام الـ bitmap الناتج كمصدر جديد وتكرار العملية لسلسلة من القصات.
+ج: نعم. بعد القص الأول، يمكنك إعادة استخدام الـ bitmap الناتج كمصدر جديد وتكرار العملية لسلسلة من القصات المتعددة.
 
-**س: هل Aspose.Drawing مناسب للمعالجة الدفعية للصور؟**  
-ج: بالتأكيد. واجهته الخفيفة وخلوه من الاعتمادات الأصلية يجعله مثاليًا لمعالجة مجموعات صور كبيرة على الخوادم.
+**س: هل Aspose.Drawing مناسب لمعالجة الصور دفعةً؟**  
+ج: بالتأكيد. API الخفيف الوزن وعدم وجود تبعيات أصلية يجعله مثاليًا لمعالجة مجموعات صور كبيرة على الخوادم.
 
 **س: كيف يمكنني الحصول على دعم للاستفسارات المتعلقة بـ Aspose.Drawing؟**  
 ج: توجه إلى [منتدى Aspose.Drawing](https://forum.aspose.com/c/drawing/44) للحصول على المساعدة والتواصل مع المجتمع.
-
----
-
-**آخر تحديث:** 2026-10-13  
-**تم الاختبار مع:** Aspose.Drawing 24.11 لـ .NET  
-**المؤلف:** Aspose
 
 ## دروس ذات صلة
 
@@ -234,6 +220,11 @@ bitmap.Save("Your Document Directory" + @"Images\Cropping_out.png");
 - [كيفية ترخيص Aspose.Drawing لـ .NET – كيفية ترخيص aspose.drawing](/drawing/net/licensing/)
 - [كيفية رسم مستطيل – تحويل نظام الإحداثيات (تحويل الصفحة) باستخدام Aspose.Drawing API لـ .NET](/drawing/net/coordinate-transformations/page-transformation/)
 
+---
+
+**آخر تحديث:** 2026-12-12  
+**تم الاختبار مع:** Aspose.Drawing 24.11 لـ .NET  
+**المؤلف:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
