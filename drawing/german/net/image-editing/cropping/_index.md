@@ -1,24 +1,28 @@
 ---
-date: 2026-10-13
-description: Erfahren Sie, wie Sie Bilder batch‑weise zu PNG zuschneiden mit der Aspose.Drawing
-  API, der cross‑platform Alternative zu System.Drawing für .NET‑Entwickler.
+date: 2026-12-12
+description: Erfahren Sie, wie Sie Bilder stapelweise zu PNG zuschneiden können, indem
+  Sie die Aspose.Drawing‑API verwenden, die plattformübergreifende Alternative zu
+  System.Drawing für .NET‑Entwickler.
+images:
+- /net/image-editing/cropping/og-image.png
 keywords:
 - how to batch crop
 - crop images to png
 - batch image cropping
-- convert images to png
-- batch crop images
-lastmod: 2026-10-13
+- crop multiple images
+- create image canvas
+lastmod: 2026-12-12
 linktitle: Tutorial zum Bildzuschnitt – Aspose.Drawing
-og_description: Erfahren Sie, wie Sie Bilder batch‑weise zu PNG schnell zuschneiden
-  mit Aspose.Drawing, der cross‑platform Alternative zu System.Drawing für .NET‑Entwickler.
-  Folgen Sie step‑by‑step Anleitungen, um mehrere Dateien effizient zu verarbeiten.
+og_description: Erfahren Sie, wie Sie Bilder schnell stapelweise zu PNG zuschneiden
+  können, indem Sie Aspose.Drawing, die plattformübergreifende Alternative zu System.Drawing
+  für .NET‑Entwickler, nutzen. Folgen Sie Schritt‑für‑Schritt‑Anleitungen, um mehrere
+  Dateien effizient zu verarbeiten.
 og_image_alt: 'Developer guide: batch crop images to PNG using Aspose.Drawing .NET
   API'
-og_title: Wie man Bilder batch‑weise zu PNG zuschneidet mit Aspose.Drawing für .NET
+og_title: Stapelweise Bilder zu PNG zuschneiden mit Aspose.Drawing für .NET
 schemas:
 - author: Aspose
-  dateModified: '2026-10-13'
+  dateModified: '2026-12-12'
   description: Learn how to batch crop images to PNG using the Aspose.Drawing API,
     the cross‑platform alternative to System.Drawing for .NET developers.
   headline: How to batch crop images to PNG using Aspose.Drawing for .NET
@@ -45,7 +49,7 @@ schemas:
     text: '`Rectangle` objects describe the region of the source image to keep and
       where it should be placed on the destination canvas. The `sourceRectangle` tells
       the API which part of the original image to keep. Here we pick the top‑left
-      50 × 40 pixel area. By assigning the same rectangle to `destinationRect'
+      50 × 40 pixel area. By assigning the same rectangle to `destinationRect`'
   - name: Perform the crop operation
     text: '`Graphics.DrawImage` copies the defined portion of `image` onto our blank
       `bitmap`. This is the core **crop image to PNG** operation. The method respects
@@ -55,7 +59,7 @@ schemas:
     text: '`Bitmap.Save` writes the in‑memory bitmap to a file using the specified
       format. Finally, write the canvas to disk as a PNG file. PNG preserves any alpha
       channel and provides lossless quality—ideal for UI assets.'
-  type: HowTo
+    type: HowTo
 - questions:
   - answer: Yes, Aspose.Drawing supports a wide range of formats (PNG, JPEG, BMP,
       GIF, TIFF, etc.), so you can crop virtually any image type.
@@ -80,7 +84,7 @@ tags:
 - Aspose.Drawing
 - .NET image processing
 - PNG conversion
-title: Wie man Bilder batch‑weise zu PNG zuschneidet mit Aspose.Drawing für .NET
+title: Stapelweise Bilder zu PNG zuschneiden mit Aspose.Drawing für .NET
 url: /de/net/image-editing/cropping/
 weight: 10
 ---
@@ -91,36 +95,36 @@ weight: 10
 
 # Wie man Bilder stapelweise zu PNG zuschneidet mit Aspose.Drawing für .NET
 
-Wenn Sie schnell, zuverlässig und skalierbar ein **crop image to PNG** in einer .NET-Umgebung benötigen, sind Sie hier richtig. In diesem Tutorial führen wir Sie durch die genauen Schritte, ein Bild zu laden, den Zuschnittbereich zu definieren und das Ergebnis als PNG-Datei zu speichern – alles mit Aspose.Drawing, einer modernen **alternative to System.Drawing**, die plattformübergreifend funktioniert. Sie sehen außerdem, wie Sie den Ein‑Bild‑Ablauf zu einer vollständigen **batch crop**‑Pipeline erweitern können.
+In diesem Leitfaden lernen Sie **wie man Bilder stapelweise zuschneidet** zu PNG mit Aspose.Drawing, einer modernen plattformübergreifenden Alternative zu System.Drawing. Wenn Sie **Bild zu PNG zuschneiden** schnell, zuverlässig und skalierbar in einer .NET‑Umgebung benötigen, sind Sie hier genau richtig. Wir gehen die genauen Schritte durch, um ein Bild zu laden, den Zuschnittbereich zu definieren und das Ergebnis als PNG‑Datei zu speichern – alles mit Aspose.Drawing. Sie sehen außerdem, wie Sie den Ein‑Bild‑Ablauf zu einer vollständigen **Batch‑Crop**‑Pipeline erweitern können, die **mehrere Bilder** in Sekunden **verarbeiten** kann.
 
 ## Schnelle Antworten
-- **Welche Bibliothek sollte ich verwenden?** Aspose.Drawing for .NET (a full‑featured alternative to System.Drawing.Common)  
-- **Wie lange dauert der grundlegende Zuschnitt?** Usually under a second for a single image on a modern CPU  
-- **Kann ich zu PNG zuschneiden?** Yes – save the cropped bitmap as a PNG file (see Step 6)  
-- **Brauche ich eine Lizenz?** A free trial works for development; a commercial license is required for production  
-- **Ist die Stapelverarbeitung möglich?** Absolutely – wrap the same steps in a loop to process multiple files in seconds  
+- **Welche Bibliothek sollte ich verwenden?** Aspose.Drawing für .NET (eine vollwertige Alternative zu System.Drawing.Common)  
+- **Wie lange dauert das einfache Zuschneiden?** In der Regel unter einer Sekunde für ein einzelnes Bild auf einer modernen CPU  
+- **Kann ich zu PNG zuschneiden?** Ja – speichern Sie das zugeschnittene Bitmap als PNG‑Datei (siehe Schritt 6)  
+- **Brauche ich eine Lizenz?** Eine kostenlose Testversion funktioniert für die Entwicklung; für die Produktion ist eine kommerzielle Lizenz erforderlich  
+- **Ist Stapelverarbeitung möglich?** Absolut – wickeln Sie dieselben Schritte in einer Schleife ein, um mehrere Dateien in Sekunden zu verarbeiten  
 
 ## Wie man Bilder stapelweise zu PNG zuschneidet?
 
-Laden Sie jede Quelldatei mit `new Bitmap(path)`, erstellen Sie ein passendes leeres `Bitmap` für den Zuschnittbereich, zeichnen Sie das ausgewählte Rechteck mit `Graphics.DrawImage` und rufen Sie schließlich `Save("output.png", ImageFormat.Png)` auf. Packen Sie diese sechs Zeilen in eine `foreach`‑Schleife, die ein Verzeichnis durchläuft, und Sie haben eine vollständige Batch‑Crop‑Lösung, die Dutzende von Bildern in Sekunden verarbeitet.
+Laden Sie jede Quelldatei mit `new Bitmap(path)`, erstellen Sie ein passendes leeres `Bitmap` für den Zuschnittbereich, zeichnen Sie das ausgewählte Rechteck mit `Graphics.DrawImage` und rufen Sie schließlich `Save("output.png", ImageFormat.Png)` auf. Packen Sie diese sechs Zeilen in eine `foreach`‑Schleife, die ein Verzeichnis durchläuft, und Sie erhalten eine komplette Batch‑Crop‑Lösung, die Dutzende von Bildern in Sekunden verarbeitet.
 
-## Warum Aspose.Drawing für das Stapel‑Zuschneiden verwenden?
+## Warum Aspose.Drawing für das stapelweise Zuschneiden verwenden?
 
-Aspose.Drawing läuft auf **Windows, Linux und macOS**, verarbeitet **500‑plus‑Pixel‑Bilder in unter 0,5 Sekunden** auf einer typischen Server‑CPU und unterstützt **50+ Bildformate** mit vollständiger Alpha‑Kanal‑Erhaltung. Da es native GDI+‑Abhängigkeiten eliminiert, können Sie denselben Code in Containern, Azure App Service oder AWS Lambda ohne zusätzliche Bibliotheken bereitstellen, was es ideal für großskalige Bild‑Pipelines macht.
+Aspose.Drawing läuft auf **Windows, Linux und macOS**, verarbeitet **500‑plus‑Pixel‑Bilder in unter 0,5 Sekunden** auf einer typischen Server‑CPU und unterstützt **50+ Bildformate** mit vollständiger Alpha‑Kanal‑Erhaltung. Da es native GDI+‑Abhängigkeiten eliminiert, können Sie denselben Code in Containern, Azure App Service oder AWS Lambda ohne zusätzliche Bibliotheken bereitstellen, was es ideal für großskalige Bild‑Pipelines macht. Für weitere Unterstützung besuchen Sie das [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44).
 
-## Was ist „crop image to PNG“?
+## Was bedeutet „Bild zu PNG zuschneiden“?
 
 Der Vorgang `crop image to PNG` extrahiert einen rechteckigen Bereich aus einem Quell‑Bitmap und schreibt diesen Bereich in eine PNG‑Datei. PNG bewahrt jeden Alpha‑Kanal und liefert verlustfreie Kompression, wodurch das resultierende Bild ideal für Thumbnails, Icons, UI‑Assets oder jede Situation ist, in der Qualität und Transparenz erforderlich sind.
 
-## Warum Aspose.Drawing eine Alternative zu System.Drawing ist?
+## Warum Aspose.Drawing eine Alternative zu System.Drawing ist
 
-Aspose.Drawing dient als sofortiger Ersatz für System.Drawing, indem es vollständige plattformübergreifende Kompatibilität bietet und die Notwendigkeit nativer GDI+‑Bibliotheken eliminiert. Es unterstützt eine breite Palette von Pixelformaten, liefert hochperformante Bildmanipulation und enthält erweiterte Funktionen wie Alpha‑Kanal‑Verarbeitung und umfangreiche Formatunterstützung, wodurch es sowohl für einfache Bearbeitungen als auch für großskalige Stapelverarbeitung geeignet ist.
+Aspose.Drawing dient als sofortiger Ersatz für System.Drawing, indem es vollständige plattformübergreifende Kompatibilität bietet und die Notwendigkeit nativer GDI+‑Bibliotheken eliminiert. Es unterstützt eine breite Palette von Pixelformaten, liefert leistungsstarke Bildmanipulation und enthält erweiterte Funktionen wie Alpha‑Kanal‑Verarbeitung und umfangreiche Formatunterstützung, wodurch es sowohl für einfache Bearbeitungen als auch für großskalige Stapelverarbeitung geeignet ist.
 
 ## Voraussetzungen
 
-Bevor wir beginnen, stellen Sie sicher, dass Sie:
+Bevor wir beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 
-- **Aspose.Drawing library** in Ihr .NET‑Projekt integriert haben. Sie können sie von der [Aspose.Drawing download page](https://releases.aspose.com/drawing/net/) herunterladen.  
+- **Aspose.Drawing‑Bibliothek** in Ihr .NET‑Projekt integriert. Sie können sie von der [Aspose.Drawing‑Download‑Seite](https://releases.aspose.com/drawing/net/) herunterladen.  
 - Einen Ordner, der die Quellbilder enthält, die Sie zuschneiden möchten. Ersetzen Sie `"Your Document Directory"` in den Code‑Snippets durch den tatsächlichen Pfad auf Ihrem Rechner.
 
 ## Namespaces importieren
@@ -133,62 +137,56 @@ using System.Drawing;
 
 ## Schritt‑für‑Schritt‑Anleitung
 
-### Schritt 1: Erstellen einer Bitmap‑Leinwand
+### Schritt 1: Bitmap‑Leinwand erstellen
 
-`Bitmap` ist die In‑Memory‑Darstellung eines Bildes in Aspose.Drawing und bietet Pixel‑genauen Zugriff sowie Formatkontrolle.  
-
+`Bitmap` stellt ein im Speicher gespeichertes Bild dar und ermöglicht Pixel‑genaue Manipulation.  
 ```csharp
 Bitmap bitmap = new Bitmap(1000, 800, System.Drawing.Imaging.PixelFormat.Format32bppPArgb);
 ```
 
 Wir beginnen mit einer leeren Leinwand, die groß genug ist, um das zugeschnittene Ergebnis zu halten. Passen Sie Breite und Höhe an die Abmessungen des Bereichs an, den Sie extrahieren möchten.
 
-### Schritt 2: Erstellen eines Graphics‑Objekts
+### Schritt 2: Graphics‑Objekt erstellen
 
-`Graphics` ist die Zeichenfläche, die es Ihnen ermöglicht, Formen, Text oder andere Bilder auf ein Bitmap zu rendern.  
-
+`Graphics` bietet eine Zeichenfläche zum Rendern von Formen, Text oder anderen Bildern auf ein Bitmap.  
 ```csharp
 Graphics graphics = Graphics.FromImage(bitmap);
 graphics.InterpolationMode = InterpolationMode.NearestNeighbor;
 ```
 
-Ein `Graphics`‑Objekt ermöglicht das Zeichnen auf die Leinwand. Der `InterpolationMode` steuert, wie Pixelwerte bei Skalierung oder Transformation berechnet werden – `NearestNeighbor` funktioniert gut für scharfe Kanten.
+Ein `Graphics`‑Objekt ermöglicht das Zeichnen auf die Leinwand. Der `InterpolationMode` steuert, wie Pixelwerte beim Skalieren oder Transformieren berechnet werden – `NearestNeighbor` funktioniert gut für scharfe Kanten.
 
-### Schritt 3: Laden des zu zuschneidenden Bildes
+### Schritt 3: Bild zum Zuschneiden laden
 
 `Image` (oder `Bitmap`) lädt die Quelldatei in den Speicher, bereit für die Manipulation.  
-
 ```csharp
 Bitmap image = new Bitmap("Your Document Directory" + @"Images\aspose_logo.png");
 ```
 
-Laden Sie das Quellbild. Stellen Sie sicher, dass der Pfad auf eine vorhandene Datei zeigt; andernfalls wird eine Ausnahme ausgelöst.
+Laden Sie das Quellbild. Stellen Sie sicher, dass der Pfad auf eine vorhandene Datei verweist; andernfalls wird eine Ausnahme ausgelöst.
 
-### Schritt 4: Definieren von Quell‑ und Ziel‑Rechtecken
+### Schritt 4: Quell‑ und Ziel‑Rechtecke definieren
 
-`Rectangle`‑Objekte beschreiben den Bereich des Quellbildes, der behalten werden soll, und wo er auf der Ziel‑Leinwand platziert wird.  
-
+`Rectangle` definiert einen rechteckigen Bereich anhand von X-, Y‑, Breiten‑ und Höhenwerten.  
 ```csharp
 Rectangle sourceRectangle = new Rectangle(0, 0, 50, 40);
 Rectangle destinationRectangle = sourceRectangle;
 ```
 
-Das `sourceRectangle` gibt der API an, welchen Teil des Originalbildes Sie behalten möchten. Hier wählen wir den oberen linken Bereich von 50 × 40 Pixel. Durch Zuweisung desselben Rechtecks zu `destinationRectangle` behalten wir das zugeschnittene Gebiet in seiner Originalgröße bei.
+Das `sourceRectangle` gibt der API an, welchen Teil des Originalbildes beibehalten werden soll. Hier wählen wir den oberen linken Bereich von 50 × 40 Pixel. Durch Zuweisung desselben Rechtecks an `destinationRect` behalten wir das zugeschnittene Gebiet in seiner Originalgröße bei.
 
-### Schritt 5: Ausführen des Zuschnitts
+### Schritt 5: Zuschneide‑Operation ausführen
 
-`Graphics.DrawImage` kopiert den definierten Teil von `image` auf unser leeres `bitmap`.  
-
+`Graphics.DrawImage` kopiert einen Teil eines Bildes auf ein anderes unter Verwendung der angegebenen Quell‑ und Ziel‑Rechtecke.  
 ```csharp
 graphics.DrawImage(image, destinationRectangle, sourceRectangle, GraphicsUnit.Pixel);
 ```
 
-Dies ist die Kernoperation **crop image to PNG**. Die Methode respektiert das Quell‑Rechteck und schreibt nur die ausgewählten Pixel in das Ziel‑Bitmap.
+Dies ist die Kern‑**crop image to PNG**‑Operation. Die Methode respektiert das Quell‑Rechteck und schreibt nur die ausgewählten Pixel in das Ziel‑Bitmap.
 
-### Schritt 6: Speichern des zugeschnittenen Bildes (crop image to PNG)
+### Schritt 6: Das zugeschnittene Bild speichern (Bild zu PNG zuschneiden)
 
 `Bitmap.Save` schreibt das im Speicher befindliche Bitmap in eine Datei im angegebenen Format.  
-
 ```csharp
 bitmap.Save("Your Document Directory" + @"Images\Cropping_out.png");
 ```
@@ -197,43 +195,42 @@ Abschließend schreiben Sie die Leinwand als PNG‑Datei auf die Festplatte. PNG
 
 ## Wie man Bilder stapelweise in einer Schleife zuschneidet?
 
-Iterieren Sie über jeden Dateipfad mit `foreach (var file in Directory.GetFiles(sourceFolder, "*.png"))`, wiederholen Sie die Schritte 1‑6 innerhalb der Schleife und speichern Sie jedes Ergebnis in einem Zielordner. Dieses Muster skaliert linear, kann mit `Parallel.ForEach` parallelisiert werden für noch schnellere Durchsatzrate und verarbeitet Bilder effizient und zügig.
+Iterieren Sie über jeden Dateipfad mit `foreach (var file in Directory.GetFiles(sourceFolder, "*.*"))`, wiederholen Sie die Schritte 1‑6 innerhalb der Schleife und speichern Sie jedes Ergebnis in einem Zielordner. Dieses Muster skaliert linear, kann mit `Parallel.ForEach` für noch schnellere Durchsatzraten parallelisiert werden und verarbeitet Bilder effizient und zügig.
 
 ## Häufige Fallstricke & Tipps
 
-- **Pixel format mismatches** – stellen Sie sicher, dass das Quellbild und das Canvas‑Bitmap ein kompatibles Pixelformat teilen, um Farbverschiebungen zu vermeiden.  
-- **Disposal of GDI objects** – wickeln Sie `Bitmap` und `Graphics` in `using`‑Anweisungen ein oder rufen Sie `Dispose()` manuell auf; andernfalls können Sie nicht verwaltete Ressourcen verlieren.  
-- **Coordinate errors** – Rechteckkoordinaten sind nullbasiert. Das Auswählen eines Rechtecks, das die Grenzen des Quellbildes überschreitet, löst eine Ausnahme aus.  
+- **Pixel‑Format‑Unstimmigkeiten** – stellen Sie sicher, dass das Quellbild und das Leinwand‑Bitmap ein kompatibles Pixel‑Format teilen, um Farbverschiebungen zu vermeiden.  
+- **Freigabe von GDI‑Objekten** – wickeln Sie `Bitmap` und `Graphics` in `using`‑Anweisungen ein oder rufen Sie `Dispose()` manuell auf; andernfalls können nicht verwaltete Ressourcen lecken.  
+- **Koordinaten‑Fehler** – Rechteckkoordinaten beginnen bei Null. Die Auswahl eines Rechtecks, das die Grenzen des Quellbildes überschreitet, löst eine Ausnahme aus.  
 
 ## Häufig gestellte Fragen
 
-**Q: Kann ich Bilder beliebigen Formats mit Aspose.Drawing zuschneiden?**  
-A: Yes, Aspose.Drawing supports a wide range of formats (PNG, JPEG, BMP, GIF, TIFF, etc.), so you can crop virtually any image type.
+**F: Kann ich Bilder jedes Formats mit Aspose.Drawing zuschneiden?**  
+A: Ja, Aspose.Drawing unterstützt eine breite Palette von Formaten (PNG, JPEG, BMP, GIF, TIFF usw.), sodass Sie praktisch jedes Bildformat zuschneiden können.
 
-**Q: Gibt es erweiterte Zuschneideoptionen?**  
-A: Absolutely. You can combine `GraphicsPath`, `Matrix` transformations, or use the `ImageProcessor` class for more complex selections like circular crops.
+**F: Gibt es erweiterte Zuschneide‑Optionen?**  
+A: Absolut. Sie können `GraphicsPath`, `Matrix`‑Transformationen kombinieren oder die `ImageProcessor`‑Klasse für komplexere Auswahlen wie kreisförmige Zuschnitte verwenden.
 
-**Q: Kann ich mehrere Zuschneidevorgänge auf ein einzelnes Bild anwenden?**  
-A: Yes. After the first crop, you can reuse the resulting bitmap as the new source and repeat the process to chain multiple crops.
+**F: Kann ich mehrere Zuschneide‑Operationen auf ein einzelnes Bild anwenden?**  
+A: Ja. Nach dem ersten Zuschnitt können Sie das resultierende Bitmap als neue Quelle wiederverwenden und den Vorgang wiederholen, um mehrere Zuschnitte zu verketten.
 
-**Q: Ist Aspose.Drawing für die Stapel‑Bildverarbeitung geeignet?**  
-A: Indeed. Its lightweight API and lack of native dependencies make it perfect for processing large image collections on servers.
+**F: Ist Aspose.Drawing für die Stapel‑Bildverarbeitung geeignet?**  
+A: In der Tat. Seine leichte API und das Fehlen nativer Abhängigkeiten machen es perfekt für die Verarbeitung großer Bildsammlungen auf Servern.
 
-**Q: Wie kann ich Unterstützung für Aspose.Drawing‑bezogene Anfragen erhalten?**  
-A: Head over to the [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) to seek assistance and connect with the community.
-
----
-
-**Zuletzt aktualisiert:** 2026-10-13  
-**Getestet mit:** Aspose.Drawing 24.11 for .NET  
-**Autor:** Aspose
+**F: Wie kann ich Unterstützung für Aspose.Drawing‑bezogene Fragen erhalten?**  
+A: Besuchen Sie das [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44), um Hilfe zu erhalten und sich mit der Community zu vernetzen.
 
 ## Verwandte Tutorials
 
-- [Laden, BMP in PNG und andere Formate mit Aspose.Drawing konvertieren](/drawing/net/image-editing/load-save/)
-- [Wie man Aspose.Drawing für .NET lizenziert – Lizenzierung von aspose.drawing](/drawing/net/licensing/)
-- [Wie man ein Rechteck zeichnet – Koordinatensystem-Transformation (Seiten-Transformation) mit Aspose.Drawing API für .NET](/drawing/net/coordinate-transformations/page-transformation/)
+- [Laden, BMP in PNG und andere Formate konvertieren mit Aspose.Drawing](/drawing/net/image-editing/load-save/)
+- [Wie man Aspose.Drawing für .NET lizenziert – wie man aspose.drawing lizenziert](/drawing/net/licensing/)
+- [Wie man ein Rechteck zeichnet – Koordinatensystem-Transformation (Seiten‑Transformation) mit Aspose.Drawing API für .NET](/drawing/net/coordinate-transformations/page-transformation/)
 
+---
+
+**Zuletzt aktualisiert:** 2026-12-12  
+**Getestet mit:** Aspose.Drawing 24.11 für .NET  
+**Autor:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

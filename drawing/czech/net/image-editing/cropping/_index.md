@@ -1,24 +1,26 @@
 ---
-date: 2026-10-13
-description: Naučte se, jak hromadně oříznout obrázky do PNG pomocí Aspose.Drawing
-  API, multiplatformní alternativy k System.Drawing pro vývojáře .NET.
+date: 2026-12-12
+description: Naučte se, jak hromadně oříznout obrázky do PNG pomocí API Aspose.Drawing,
+  multiplatformní alternativy k System.Drawing pro vývojáře .NET.
+images:
+- /net/image-editing/cropping/og-image.png
 keywords:
 - how to batch crop
 - crop images to png
 - batch image cropping
-- convert images to png
-- batch crop images
-lastmod: 2026-10-13
-linktitle: Tutoriál o ořezávání obrázků – Aspose.Drawing
-og_description: Naučte se, jak rychle hromadně oříznout obrázky do PNG pomocí Aspose.Drawing,
+- crop multiple images
+- create image canvas
+lastmod: 2026-12-12
+linktitle: Návod na ořezávání obrázků – Aspose.Drawing
+og_description: Naučte se rychle hromadně oříznout obrázky do PNG pomocí Aspose.Drawing,
   multiplatformní alternativy k System.Drawing pro vývojáře .NET. Postupujte podle
-  krok‑za‑krokem návodu a efektivně zpracovávejte více souborů.
+  krok‑za‑krokem instrukcí pro efektivní zpracování více souborů.
 og_image_alt: 'Developer guide: batch crop images to PNG using Aspose.Drawing .NET
   API'
 og_title: Jak hromadně oříznout obrázky do PNG s Aspose.Drawing pro .NET
 schemas:
 - author: Aspose
-  dateModified: '2026-10-13'
+  dateModified: '2026-12-12'
   description: Learn how to batch crop images to PNG using the Aspose.Drawing API,
     the cross‑platform alternative to System.Drawing for .NET developers.
   headline: How to batch crop images to PNG using Aspose.Drawing for .NET
@@ -45,7 +47,7 @@ schemas:
     text: '`Rectangle` objects describe the region of the source image to keep and
       where it should be placed on the destination canvas. The `sourceRectangle` tells
       the API which part of the original image to keep. Here we pick the top‑left
-      50 × 40 pixel area. By assigning the same rectangle to `destinationRect'
+      50 × 40 pixel area. By assigning the same rectangle to `destinationRect`'
   - name: Perform the crop operation
     text: '`Graphics.DrawImage` copies the defined portion of `image` onto our blank
       `bitmap`. This is the core **crop image to PNG** operation. The method respects
@@ -55,7 +57,7 @@ schemas:
     text: '`Bitmap.Save` writes the in‑memory bitmap to a file using the specified
       format. Finally, write the canvas to disk as a PNG file. PNG preserves any alpha
       channel and provides lossless quality—ideal for UI assets.'
-  type: HowTo
+    type: HowTo
 - questions:
   - answer: Yes, Aspose.Drawing supports a wide range of formats (PNG, JPEG, BMP,
       GIF, TIFF, etc.), so you can crop virtually any image type.
@@ -91,39 +93,39 @@ weight: 10
 
 # Jak hromadně oříznout obrázky do PNG pomocí Aspose.Drawing pro .NET
 
-Pokud potřebujete **crop image to PNG** rychle, spolehlivě a ve velkém měřítku v .NET prostředí, jste na správném místě. V tomto tutoriálu projdeme přesné kroky načtení obrázku, definování oblasti ořezu a uložení výsledku jako soubor PNG – vše pomocí Aspose.Drawing, moderní **alternative to System.Drawing**, která funguje napříč platformami. Také uvidíte, jak rozšířit tok pro jeden obrázek do kompletní **batch crop** pipeline.
+V tomto průvodci se naučíte **jak hromadně oříznout** obrázky do PNG pomocí Aspose.Drawing, moderní multiplatformní alternativy k System.Drawing. Pokud potřebujete **oříznout obrázek do PNG** rychle, spolehlivě a ve velkém měřítku v .NET prostředí, jste na správném místě. Provedeme vás přesné kroky načtení obrázku, definování oblasti ořezu a uložení výsledku jako PNG soubor – vše pomocí Aspose.Drawing. Také uvidíte, jak rozšířit tok pro jeden obrázek na kompletní **hromadný ořez** pipeline, která dokáže **zpracovat více obrázků** během několika sekund.
 
 ## Rychlé odpovědi
-- **What library should I use?** Aspose.Drawing pro .NET (a full‑featured alternative to System.Drawing.Common)  
-- **How long does the basic crop take?** Obvykle méně než sekunda pro jeden obrázek na moderním CPU  
-- **Can I crop to PNG?** Ano – uložte oříznutý bitmap jako soubor PNG (viz Step 6)  
-- **Do I need a license?** Bezplatná zkušební verze funguje pro vývoj; pro produkci je vyžadována komerční licence  
-- **Is batch processing possible?** Rozhodně – zabalte stejné kroky do smyčky a zpracujte více souborů během několika sekund  
+- **Jakou knihovnu mám použít?** Aspose.Drawing pro .NET (plnohodnotná alternativa k System.Drawing.Common)  
+- **Jak dlouho trvá základní oříznutí?** Obvykle méně než sekunda pro jeden obrázek na moderním procesoru  
+- **Mohu oříznout do PNG?** Ano – uložte oříznutý bitmap jako PNG soubor (viz Krok 6)  
+- **Potřebuji licenci?** Bezplatná zkušební verze stačí pro vývoj; pro produkci je vyžadována komerční licence  
+- **Je hromadné zpracování možné?** Rozhodně – zabalte stejné kroky do smyčky a zpracujte více souborů během několika sekund  
 
 ## Jak hromadně oříznout obrázky do PNG?
 
-Načtěte každý zdrojový soubor pomocí `new Bitmap(path)`, vytvořte odpovídající prázdný `Bitmap` pro oblast ořezu, nakreslete vybraný obdélník pomocí `Graphics.DrawImage` a nakonec zavolejte `Save("output.png", ImageFormat.Png)`. Zabalte těchto šest řádků do `foreach` smyčky, která prochází adresář, a získáte kompletní řešení pro hromadný ořez, které během několika sekund zpracuje desítky obrázků.
+Načtěte každý zdrojový soubor pomocí `new Bitmap(path)`, vytvořte odpovídající prázdný `Bitmap` pro oblast ořezu, vykreslete vybraný obdélník pomocí `Graphics.DrawImage` a nakonec zavolejte `Save("output.png", ImageFormat.Png)`. Zabalte těchto šest řádků do `foreach` smyčky, která prochází adresář, a získáte kompletní řešení hromadného ořezu, které během několika sekund zpracuje desítky obrázků.
 
-## Proč použít Aspose.Drawing pro hromadný ořez?
+## Proč použít Aspose.Drawing pro hromadné ořezávání?
 
-Aspose.Drawing běží na **Windows, Linux a macOS**, zpracovává **obrázky s více než 500 pixely za méně než 0,5 sekundy** na typickém serverovém CPU a podporuje **více než 50 formátů obrázků** s úplnou zachováním alfa kanálu. Protože eliminuje nativní závislosti na GDI+, můžete nasadit stejný kód do kontejnerů, Azure App Service nebo AWS Lambda bez dalších knihoven, což jej činí ideálním pro velkorozměrné obrazové pipeline.
+Aspose.Drawing běží na **Windows, Linuxu i macOS**, zpracovává **obrázky nad 500 pixelů za méně než 0,5 sekundy** na typickém serverovém procesoru a podporuje **více než 50 formátů** s plnou zachováním alfa kanálu. Díky odstranění nativních závislostí na GDI+ můžete nasadit stejný kód do kontejnerů, Azure App Service nebo AWS Lambda bez dalších knihoven, což jej činí ideálním pro velké image pipeline. Další podporu najdete na [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44).
 
 ## Co je „crop image to PNG“?
 
-Operace `crop image to PNG` extrahuje obdélníkovou oblast ze zdrojového bitmapu a zapíše tuto oblast do souboru PNG. PNG zachovává jakýkoli alfa kanál a poskytuje bezztrátovou kompresi, což dělá výsledný obrázek ideálním pro miniatury, ikony, UI assety nebo jakoukoli situaci, kde je vyžadována kvalita a průhlednost.
+Operace `crop image to PNG` extrahuje obdélníkovou oblast ze zdrojového bitmapu a zapíše tuto oblast do PNG souboru. PNG zachovává alfa kanál a poskytuje bezztrátovou kompresi, což dělá výsledný obrázek ideální pro náhledy, ikony, UI assety nebo jakoukoli situaci, kde je vyžadována kvalita a průhlednost.
 
 ## Proč je Aspose.Drawing alternativou k System.Drawing?
 
-Aspose.Drawing slouží jako drop‑in náhrada za System.Drawing tím, že nabízí plnou multiplatformní kompatibilitu a eliminuje potřebu nativních knihoven GDI+. Podporuje širokou škálu pixelových formátů, poskytuje vysoce výkonnou manipulaci s obrázky a zahrnuje pokročilé funkce, jako je zpracování alfa kanálu a rozsáhlá podpora formátů, což jej činí vhodným jak pro jednoduché úpravy, tak pro velkorozměrné hromadné zpracování.
+Aspose.Drawing funguje jako drop‑in náhrada za System.Drawing a nabízí plnou multiplatformní kompatibilitu, čímž eliminuje potřebu nativních GDI+ knihoven. Podporuje širokou škálu pixelových formátů, poskytuje vysoce výkonné manipulace s obrázky a zahrnuje pokročilé funkce jako zpracování alfa kanálu a rozsáhlou podporu formátů, což jej činí vhodným jak pro jednoduché úpravy, tak pro velké hromadné zpracování.
 
-## Požadavky
+## Předpoklady
 
-Předtím, než se pustíme do detailů, ujistěte se, že máte:
+Než začneme, ujistěte se, že máte:
 
-- **Aspose.Drawing library** integrovaná do vašeho .NET projektu. Můžete si ji stáhnout ze [Aspose.Drawing download page](https://releases.aspose.com/drawing/net/).  
-- Složka, která obsahuje zdrojové obrázky, které chcete oříznout. Nahraďte `"Your Document Directory"` v ukázkách kódu skutečnou cestou na vašem počítači.
+- **Aspose.Drawing knihovnu** integrovánu do vašeho .NET projektu. Můžete ji stáhnout ze [Aspose.Drawing download page](https://releases.aspose.com/drawing/net/).  
+- Složku, která obsahuje zdrojové obrázky, jež chcete oříznout. Nahraďte `"Your Document Directory"` v ukázkovém kódu skutečnou cestou na vašem počítači.
 
-## Importovat jmenné prostory
+## Importujte jmenné prostory
 
 Jmenný prostor `System.Drawing` nám poskytuje přístup k `Bitmap`, `Graphics` a souvisejícím typům, které Aspose.Drawing rozšiřuje.
 
@@ -133,100 +135,88 @@ using System.Drawing;
 
 ## Průvodce krok za krokem
 
-### Krok 1: Vytvořit bitmapové plátno
+### Krok 1: vytvořit bitmapové plátno
 
-`Bitmap` je v‑paměti reprezentace obrázku v Aspose.Drawing, poskytující přístup na úrovni pixelů a kontrolu formátu.
-
+`Bitmap` představuje obrázek uložený v paměti, umožňující manipulaci na úrovni pixelů.  
 ```csharp
 Bitmap bitmap = new Bitmap(1000, 800, System.Drawing.Imaging.PixelFormat.Format32bppPArgb);
 ```
 
-Začínáme s prázdným plátnem o rozměrech, které pojmou oříznutý výsledek. Upravit šířku a výšku tak, aby odpovídaly rozměrům oblasti, kterou chcete extrahovat.
+Začínáme s prázdným plátnem, jehož velikost odpovídá očekávanému oříznutému výsledku. Upravit šířku a výšku tak, aby odpovídaly rozměrům oblasti, kterou plánujete extrahovat.
 
-### Krok 2: Vytvořit objekt Graphics
+### Krok 2: vytvořit grafický objekt
 
-`Graphics` je kreslicí plocha, která vám umožňuje vykreslovat tvary, text nebo jiné obrázky na Bitmapu.
-
+`Graphics` poskytuje kreslicí plochu pro vykreslování tvarů, textu nebo jiných obrázků na bitmapu.  
 ```csharp
 Graphics graphics = Graphics.FromImage(bitmap);
 graphics.InterpolationMode = InterpolationMode.NearestNeighbor;
 ```
 
-Objekt `Graphics` nám umožňuje kreslit na plátno. `InterpolationMode` řídí, jak jsou během škálování nebo transformace počítány hodnoty pixelů – `NearestNeighbor` funguje dobře pro ostré hrany.
+Objekt `Graphics` nám umožňuje kreslit na plátno. `InterpolationMode` určuje, jak jsou počítány hodnoty pixelů během škálování nebo transformace – `NearestNeighbor` funguje dobře pro ostré hrany.
 
-### Krok 3: Načíst obrázek k ořezu
+### Krok 3: načíst obrázek k oříznutí
 
-`Image` (nebo `Bitmap`) načte zdrojový soubor do paměti, připravený k manipulaci.
-
+`Image` (nebo `Bitmap`) načte zdrojový soubor do paměti, připravený k manipulaci.  
 ```csharp
 Bitmap image = new Bitmap("Your Document Directory" + @"Images\aspose_logo.png");
 ```
 
-Načtěte zdrojový obrázek. Ujistěte se, že cesta ukazuje na existující soubor; jinak bude vyhozena výjimka.
+Načtěte zdrojový obrázek. Ujistěte se, že cesta ukazuje na existující soubor; jinak bude vyvolána výjimka.
 
-### Krok 4: Definovat zdrojové a cílové obdélníky
+### Krok 4: definovat zdrojové a cílové obdélníky
 
-Objekty `Rectangle` popisují oblast zdrojového obrázku, která se má zachovat, a kam má být umístěna na cílovém plátně.
-
+`Rectangle` definuje obdélníkovou oblast pomocí hodnot X, Y, šířka a výška.  
 ```csharp
 Rectangle sourceRectangle = new Rectangle(0, 0, 50, 40);
 Rectangle destinationRectangle = sourceRectangle;
 ```
 
-`sourceRectangle` říká API, kterou část původního obrázku zachovat. Zde vybíráme oblast 50 × 40 pixelů v levém horním rohu. Přiřazením stejného obdélníku do `destinationRectangle` zachováme oříznutou oblast v její původní velikosti.
+`sourceRectangle` říká API, kterou část původního obrázku si chcete ponechat. Zde vybíráme oblast 50 × 40 pixelů v levém horním rohu. Přiřazením stejného obdélníku k `destinationRect` zachováme oříznutou oblast v její původní velikosti.
 
-### Krok 5: Provedení operace ořezu
+### Krok 5: provést operaci oříznutí
 
-`Graphics.DrawImage` kopíruje definovanou část `image` na naše prázdné `bitmap`.
-
+`Graphics.DrawImage` kopíruje část jednoho obrázku na druhý pomocí určených zdrojových a cílových obdélníků.  
 ```csharp
 graphics.DrawImage(image, destinationRectangle, sourceRectangle, GraphicsUnit.Pixel);
 ```
 
 Toto je jádro operace **crop image to PNG**. Metoda respektuje zdrojový obdélník a zapíše pouze vybrané pixely do cílového bitmapu.
 
-### Krok 6: Uložit oříznutý obrázek (crop image to PNG)
+### Krok 6: uložit oříznutý obrázek (crop image to PNG)
 
-`Bitmap.Save` zapíše bitmap v paměti do souboru pomocí zadaného formátu.
-
+`Bitmap.Save` zapíše bitmap v paměti do souboru pomocí zvoleného formátu.  
 ```csharp
 bitmap.Save("Your Document Directory" + @"Images\Cropping_out.png");
 ```
 
-Nakonec zapíšete plátno na disk jako soubor PNG. PNG zachovává jakýkoli alfa kanál a poskytuje bezztrátovou kvalitu – ideální pro UI assety.
+Nakonec zapíšeme plátno na disk jako PNG soubor. PNG zachovává alfa kanál a poskytuje bezztrátovou kvalitu – ideální pro UI assety.
 
 ## Jak hromadně oříznout obrázky ve smyčce?
 
-Iterujte přes každou cestu k souboru pomocí `foreach (var file in Directory.GetFiles(sourceFolder, "*.png"))`, opakujte Kroky 1‑6 uvnitř smyčky a uložte každý výsledek do cílové složky. Tento vzor škáluje lineárně, lze jej paralelizovat pomocí `Parallel.ForEach` pro ještě vyšší propustnost a zpracovává obrázky efektivně a rychle.
+Iterujte přes každou cestu souboru pomocí `foreach (var file in Directory.GetFiles(sourceFolder, "*.*"))`, opakujte Kroky 1‑6 uvnitř smyčky a uložte každý výsledek do cílové složky. Tento vzor škáluje lineárně, může být paralelizován pomocí `Parallel.ForEach` pro ještě rychlejší propustnost a efektivně zpracovává obrázky.
 
 ## Časté úskalí a tipy
 
-- **Pixel format mismatches** – ujistěte se, že zdrojový obrázek a bitmap plátna mají kompatibilní pixelový formát, aby nedošlo k posunu barev.  
-- **Disposal of GDI objects** – zabalte `Bitmap` a `Graphics` do `using` bloků nebo zavolejte `Dispose()` ručně; jinak můžete uniknout neřízené prostředky.  
-- **Coordinate errors** – souřadnice obdélníku jsou nulové. Výběr obdélníku, který přesahuje hranice zdrojového obrázku, vyvolá výjimku.  
+- **Neshody pixelových formátů** – zajistěte, aby zdrojový obrázek a bitmap plátna měly kompatibilní pixelový formát, aby nedošlo k posunu barev.  
+- **Uvolňování GDI objektů** – obalte `Bitmap` a `Graphics` do `using` bloků nebo zavolejte `Dispose()` ručně; jinak můžete uniknout neřízeným prostředkům.  
+- **Chyby v souřadnicích** – souřadnice obdélníku jsou nulové. Výběr obdélníku, který přesahuje hranice zdrojového obrázku, vyvolá výjimku.  
 
 ## Často kladené otázky
 
-**Q: Can I crop images of any format using Aspose.Drawing?**  
+**Q: Mohu oříznout obrázky libovolného formátu pomocí Aspose.Drawing?**  
 A: Ano, Aspose.Drawing podporuje širokou škálu formátů (PNG, JPEG, BMP, GIF, TIFF atd.), takže můžete oříznout prakticky jakýkoli typ obrázku.
 
-**Q: Are there advanced cropping options available?**  
+**Q: Existují pokročilé možnosti ořezávání?**  
 A: Rozhodně. Můžete kombinovat `GraphicsPath`, transformace `Matrix` nebo použít třídu `ImageProcessor` pro složitější výběry, jako jsou kruhové ořezy.
 
-**Q: Can I apply multiple crop operations to a single image?**  
-A: Ano. Po prvním ořezu můžete výsledek bitmapy použít jako nový zdroj a opakovat proces pro řetězení více ořezů.
+**Q: Mohu na jednom obrázku provést více ořezů?**  
+A: Ano. Po prvním ořezu můžete použít výsledný bitmap jako nový zdroj a proces opakovat, čímž vytvoříte řetězec více ořezů.
 
-**Q: Is Aspose.Drawing suitable for batch image processing?**  
-A: Ano. Jeho lehké API a absence nativních závislostí jej činí ideálním pro zpracování velkých kolekcí obrázků na serverech.
+**Q: Je Aspose.Drawing vhodný pro hromadné zpracování obrázků?**  
+A: Ano. Jeho lehké API a absence nativních závislostí jej činí perfektním pro zpracování velkých kolekcí obrázků na serverech.
 
-**Q: How can I get support for Aspose.Drawing‑related queries?**  
+**Q: Jak získám podporu pro dotazy související s Aspose.Drawing?**  
 A: Navštivte [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44), kde můžete požádat o pomoc a spojit se s komunitou.
-
----
-
-**Poslední aktualizace:** 2026-10-13  
-**Testováno s:** Aspose.Drawing 24.11 for .NET  
-**Autor:** Aspose
 
 ## Související tutoriály
 
@@ -234,6 +224,11 @@ A: Navštivte [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44), kde
 - [Jak licencovat Aspose.Drawing pro .NET – jak licencovat aspose.drawing](/drawing/net/licensing/)
 - [Jak nakreslit obdélník – Transformace souřadnicového systému (transformace stránky) pomocí Aspose.Drawing API pro .NET](/drawing/net/coordinate-transformations/page-transformation/)
 
+---
+
+**Poslední aktualizace:** 2026-12-12  
+**Testováno s:** Aspose.Drawing 24.11 pro .NET  
+**Autor:** Aspose
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
