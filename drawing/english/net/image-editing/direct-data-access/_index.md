@@ -45,15 +45,14 @@ schemas:
 - questions:
   - answer: Yes, Aspose.Drawing works with .NET Framework, .NET Core, and .NET 5/6+.
     question: Can I use Aspose.Drawing for .NET with other .NET frameworks?
-  - answer: Absolutely—download a trial version [here](https://releases.aspose.com/).
+  - answer: Absolutely—download a trial version [Aspose.Drawing trial download page](https://releases.aspose.com/).
     question: Is there a free trial available for Aspose.Drawing?
   - answer: Visit the [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44)
       for community help and official support.
     question: How can I get support for Aspose.Drawing?
-  - answer: The full API reference is available at the [Aspose.Drawing documentation
-      site](https://reference.aspose.com/drawing/net/).
+  - answer: The full API reference is available at the [Aspose.Drawing documentation site](https://reference.aspose.com/drawing/net/).
     question: Where can I find the documentation for Aspose.Drawing?
-  - answer: You can buy a license directly from the Aspose store [here](https://purchase.aspose.com/buy).
+  - answer: You can buy a license directly from the Aspose store [Aspose.Drawing license purchase page](https://purchase.aspose.com/buy).
     question: How do I purchase a license for Aspose.Drawing?
   type: FAQPage
 second_title: Aspose.Drawing .NET API – Direct Data Access for Image Pixel Manipulation
@@ -99,7 +98,7 @@ It lets you load an image into a managed integer array, process millions of pixe
 
 ## What are the main benefits of Aspose.Drawing for pixel manipulation?
 
-Aspose.Drawing supports **30+ image formats** (including PNG, JPEG, BMP, TIFF, and GIF) and can handle **multi‑hundred‑page documents** without loading the whole file into memory. Its direct‑access APIs process large bitmaps up to **200 MB** on a typical workstation while keeping CPU usage under 30 %.
+Aspose.Drawing supports **30+ image formats** (including PNG, JPEG, BMP, TIFF, and GIF) and can handle **multi‑hundred-page documents** without loading the whole file into memory. Its direct‑access APIs process large bitmaps up to **200 MB** on a typical workstation while keeping CPU usage under 30 %.
 
 ## Common use cases
 
@@ -113,7 +112,7 @@ Aspose.Drawing supports **30+ image formats** (including PNG, JPEG, BMP, TIFF, a
 - **Aspose.Drawing Library:** Download and reference the latest Aspose.Drawing for .NET from the official site.  
 - **Development environment:** Any .NET IDE (Visual Studio, Rider, VS Code) with the Aspose.Drawing NuGet package installed.  
 
-You can download the library [here](https://releases.aspose.com/drawing/net/). You can also visit the main Aspose releases page [here](https://releases.aspose.com/).  
+You can download the library [Aspose.Drawing .NET library download page](https://releases.aspose.com/drawing/net/). You can also visit the main Aspose releases page [Aspose releases homepage](https://releases.aspose.com/).  
 
 ## Import namespaces
 
@@ -127,7 +126,7 @@ using System.Drawing;
 
 ### Step 1: load the source image  
 
-The `Bitmap` class represents an in‑memory image whose pixel data can be read or written directly. We start by loading the image you want to analyze. Replace the placeholder path with the actual location of your image file.
+The `Bitmap` class represents an in‑memory image whose pixel data can be read or written directly. We start by loading the image you want to analyze. Replace the placeholder path with the actual location of your image file.
 
 ```csharp
 Bitmap sourceBitmap = new Bitmap("Your Document Directory" + @"Images\aspose_logo.png");
@@ -180,7 +179,7 @@ targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png"
 A: Yes, Aspose.Drawing works with .NET Framework, .NET Core, and .NET 5/6+.
 
 **Q: Is there a free trial available for Aspose.Drawing?**  
-A: Absolutely—download a trial version [here](https://releases.aspose.com/).
+A: Absolutely—download a trial version [Aspose.Drawing trial download page](https://releases.aspose.com/).
 
 **Q: How can I get support for Aspose.Drawing?**  
 A: Visit the [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) for community help and official support.
@@ -189,7 +188,7 @@ A: Visit the [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) for c
 A: The full API reference is available at the [Aspose.Drawing documentation site](https://reference.aspose.com/drawing/net/).
 
 **Q: How do I purchase a license for Aspose.Drawing?**  
-A: You can buy a license directly from the Aspose store [here](https://purchase.aspose.com/buy).
+A: You can buy a license directly from the Aspose store [Aspose.Drawing license purchase page](https://purchase.aspose.com/buy).
 
 **Q: Can I manipulate pixel data in a multithreaded environment?**  
 A: Yes, as long as each thread works on its own bitmap instance or you synchronize access to shared resources.
@@ -198,7 +197,7 @@ A: Yes, as long as each thread works on its own bitmap instance or you synchroni
 
 You’ve now learned **how to read pixels** from a bitmap, manipulate the ARGB32 array, and **write pixel data** back using Aspose.Drawing’s direct data access. This approach enables **high performance image processing** for custom filters, pixel‑level analysis, and bulk transformations in your .NET applications. Next, explore parallel processing patterns or integrate the workflow into an image‑processing pipeline to handle thousands of files automatically.
 
-Explore additional resources on the Aspose releases site [here](https://releases.aspose.com/).
+Explore additional resources on the Aspose releases site [Aspose releases website](https://releases.aspose.com/).
 
 ---
 
