@@ -116,10 +116,11 @@ You can download the library [Aspose.Drawing .NET library download page](https:/
 
 ## Import namespaces
 
-The `System.Drawing` namespace provides the `Bitmap` class, which encapsulates pixel data for in‑memory images. Import it so the bitmap classes are available.
+The `Aspose.Drawing` namespace provides the `Bitmap` class, which encapsulates pixel data for in‑memory images. Import it so the bitmap classes are available.
 
 ```csharp
-using System.Drawing;
+using Aspose.Drawing;
+using Aspose.Drawing.Imaging;
 ```
 
 ## Step‑by‑step guide
@@ -137,7 +138,7 @@ Bitmap sourceBitmap = new Bitmap("Your Document Directory" + @"Images\aspose_log
 Create a new bitmap that matches the source dimensions and uses a 32‑bit pixel format suitable for direct access. The `PixelFormat.Format32bppPArgb` format stores each pixel as a 32‑bit integer with premultiplied alpha, which is optimal for bulk operations.
 
 ```csharp
-Bitmap targetBitmap = new Bitmap(sourceBitmap.Width, sourceBitmap.Height, System.Drawing.Imaging.PixelFormat.Format32bppPArgb);
+Bitmap targetBitmap = new Bitmap(sourceBitmap.Width, sourceBitmap.Height, PixelFormat.Format32bppPArgb);
 ```
 
 ### Step 3: read pixel data  
