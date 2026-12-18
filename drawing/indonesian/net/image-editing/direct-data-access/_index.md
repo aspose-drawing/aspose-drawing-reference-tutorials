@@ -1,30 +1,31 @@
 ---
-date: 2026-10-18
-description: Pelajari cara membaca piksel secara efisien menggunakan akses data langsung
-  Aspose.Drawing untuk pemrosesan gambar berperforma tinggi di .NET.
+date: 2026-12-18
+description: Pelajari cara membaca piksel secara efisien menggunakan direct data access
+  Aspose.Drawing untuk high‑performance image processing di .NET.
 images:
 - /net/image-editing/direct-data-access/og-image.png
 keywords:
 - how to read pixels
 - high performance image processing
-- direct data access
-- Aspose.Drawing pixel manipulation
-lastmod: 2026-10-18
-linktitle: Cara Membaca Piksel dengan Akses Data Langsung di Aspose.Drawing
-og_description: Pelajari cara membaca piksel dengan cepat menggunakan akses data langsung
-  Aspose.Drawing. Panduan ini menunjukkan teknik pemrosesan gambar berperforma tinggi
-  untuk pengembang .NET.
+- save bitmap file
+- fast image processing .net
+lastmod: 2026-12-18
+linktitle: Cara Membaca Piksel dengan Direct Data Access di Aspose.Drawing
+og_description: Pelajari cara membaca piksel dengan cepat menggunakan direct data
+  access Aspose.Drawing. Panduan langkah demi langkah ini menunjukkan teknik high‑performance
+  image processing untuk pengembang .NET, mencakup pemuatan, manipulasi, dan penyimpanan
+  data bitmap secara efisien.
 og_image_alt: 'Developer guide: Direct pixel access with Aspose.Drawing in .NET'
-og_title: Cara membaca piksel – pemrosesan gambar berperforma tinggi dengan Aspose.Drawing
+og_title: Cara membaca piksel dengan cepat menggunakan Aspose.Drawing di .NET
 schemas:
 - author: Aspose
   dateModified: '2026-07-22'
   description: Learn how to read pixels efficiently using Aspose.Drawing's direct
-    data access for high performance image processing in .NET.
+    data access for high‑performance image processing in .NET.
   headline: How to Read Pixels with Direct Data Access in Aspose.Drawing
   type: TechArticle
 - description: Learn how to read pixels efficiently using Aspose.Drawing's direct
-    data access for high performance image processing in .NET.
+    data access for high‑performance image processing in .NET.
   name: How to Read Pixels with Direct Data Access in Aspose.Drawing
   steps:
   - name: Load the Source Image
@@ -43,7 +44,7 @@ schemas:
     text: Persist the modified bitmap to disk. Adjust the output path as needed.
   type: HowTo
 - questions:
-  - answer: Yes, Aspose.Drawing works with .NET Framework, .NET Core, and .NET 5/6+.
+  - answer: Yes, Aspose.Drawing works with .NET Framework, .NET Core, and .NET 5/6+.
     question: Can I use Aspose.Drawing for .NET with other .NET frameworks?
   - answer: Absolutely—download a trial version [here](https://releases.aspose.com/).
     question: Is there a free trial available for Aspose.Drawing?
@@ -62,7 +63,7 @@ tags:
 - Aspose.Drawing
 - pixel manipulation
 - .NET image editing
-title: Cara Membaca Piksel dengan Akses Data Langsung di Aspose.Drawing
+title: Cara Membaca Piksel dengan Direct Data Access di Aspose.Drawing
 url: /id/net/image-editing/direct-data-access/
 weight: 11
 ---
@@ -75,47 +76,49 @@ weight: 11
 
 ## Pendahuluan
 
-Dalam tutorial ini Anda akan menemukan **cara membaca piksel** dari sebuah gambar dan menulis kembali data piksel menggunakan fitur **akses data langsung** Aspose.Drawing. Memanfaatkan **pemrosesan gambar berperforma tinggi** dengan akses data langsung memberi Anda kontrol tingkat rendah atas buffer piksel, membuat manipulasi gambar menjadi cepat dan efisien memori—sempurna untuk filter khusus, analisis gambar, atau transformasi piksel massal dalam aplikasi .NET.
+Dalam tutorial ini Anda akan menemukan **cara membaca piksel** dari sebuah gambar dan menulis kembali data piksel menggunakan fitur **akses data langsung** Aspose.Drawing. Memanfaatkan **pemrosesan gambar berperforma tinggi** dengan akses data langsung memberi Anda kontrol tingkat rendah atas buffer piksel, membuat manipulasi gambar cepat dan efisien memori—sempurna untuk filter khusus, analisis gambar, atau transformasi piksel massal dalam aplikasi .NET.
 
 ## Jawaban Cepat
-
-`ReadArgb32Pixels` adalah metode dari `Bitmap` yang mengekstrak buffer piksel ARGB32 lengkap. `PixelFormat.Format32bppPArgb` adalah format piksel 32‑bit dengan alpha yang telah dikalikan sebelumnya. `Bitmap` mewakili gambar dalam memori yang data pikelnya dapat dibaca atau ditulis secara langsung.
 
 - **Apa metode utama untuk membaca piksel?** Gunakan `ReadArgb32Pixels` pada instance `Bitmap`.  
 - **Format piksel mana yang paling cocok untuk akses langsung?** `PixelFormat.Format32bppPArgb` menyediakan nilai ARGB 32‑bit dengan alpha yang telah dikalikan sebelumnya.  
 - **Apakah saya memerlukan lisensi untuk Aspose.Drawing?** Versi percobaan gratis tersedia; lisensi diperlukan untuk penggunaan produksi.  
 - **Bisakah saya menjalankan kode ini pada .NET 6+?** Ya, Aspose.Drawing mendukung .NET 5, .NET 6, dan versi selanjutnya.  
-- **Apakah operasi ini aman untuk thread?** Membaca/menulis pada instance bitmap terpisah aman; hindari berbagi bitmap yang sama antar thread tanpa sinkronisasi.
+- **Apakah operasi ini thread‑safe?** Membaca/menulis pada instance bitmap terpisah aman; hindari berbagi bitmap yang sama antar thread tanpa sinkronisasi.
 
-`ReadArgb32Pixels` membaca seluruh buffer piksel ARGB32 dari sebuah bitmap ke dalam array integer.  
-`PixelFormat.Format32bppPArgb` adalah format piksel 32‑bit dengan alpha yang telah dikalikan sebelumnya.  
-`Bitmap` mewakili gambar yang didefinisikan oleh data piksel.
+## Cara membaca piksel menggunakan Aspose.Drawing?
+
+Muatan bitmap sumber, ekstrak buffer ARGB32-nya dengan `ReadArgb32Pixels`, manipulasi array integer sesuai kebutuhan, lalu tulis kembali buffer yang dimodifikasi dengan `WriteArgb32Pixels`. Pola dua langkah ini menghilangkan panggilan per‑piksel dan memberikan kecepatan yang diperlukan untuk memproses jutaan piksel secara real‑time.
 
 ## Apa itu akses data langsung di Aspose.Drawing?
 
-Akses data langsung memungkinkan Anda mengambil atau mengganti seluruh buffer piksel dari sebuah bitmap dalam satu panggilan, menghilangkan beban metode getter/setter per‑piksel. Pendekatan ini membaca array integer ARGB32 (`0xAARRGGBB`) yang dapat Anda manipulasi dengan logika .NET apa pun, kemudian menulis kembali array yang telah dimodifikasi dalam satu operasi.
+Akses data langsung memungkinkan Anda mengambil atau mengganti seluruh buffer piksel bitmap dalam satu panggilan, menghilangkan overhead metode getter/setter per‑piksel. Pendekatan ini membaca array integer ARGB32 (`0xAARRGGBB`) yang dapat Anda manipulasi dengan logika .NET apa pun, kemudian menulis kembali array yang dimodifikasi dalam satu operasi.
 
 ## Mengapa menggunakan akses data langsung untuk pemrosesan gambar berperforma tinggi?
 
-Ini memungkinkan Anda memuat gambar ke dalam array integer yang dikelola, memproses jutaan piksel dengan kode vektorisasi atau paralel, dan menulis kembali hasilnya hanya dalam dua panggilan API. Hal ini mengurangi transisi interop hingga **90 %** dan memungkinkan pemrosesan gambar **10.000 × 10.000‑piksel** tanpa mengalokasikan buffer sementara tambahan, memberikan pemrosesan gambar berperforma tinggi yang sesungguhnya.
+It memungkinkan Anda memuat gambar ke dalam array integer yang dikelola, memproses jutaan piksel dengan kode vektorisasi atau paralel, dan menulis kembali hasilnya hanya dalam dua panggilan API. Ini mengurangi transisi interop hingga **90 %** dan memungkinkan pemrosesan gambar **10.000 × 10.000‑piksel** tanpa mengalokasikan buffer sementara tambahan, memberikan pemrosesan gambar berperforma tinggi yang sesungguhnya.
+
+## Apa saja manfaat utama Aspose.Drawing untuk manipulasi piksel?
+
+Aspose.Drawing mendukung **lebih dari 30 format gambar** (termasuk PNG, JPEG, BMP, TIFF, dan GIF) dan dapat menangani **dokumen ratusan halaman** tanpa memuat seluruh file ke memori. API akses‑langsungnya memproses bitmap besar hingga **200 MB** pada workstation tipikal sambil menjaga penggunaan CPU di bawah 30 %.
 
 ## Kasus penggunaan umum
 
-- Membuat filter gambar khusus (sepia, deteksi tepi, **terapkan filter sepia**)  
-- Melakukan analisis statistik tingkat piksel untuk tugas computer‑vision  
+- Membuat filter gambar khusus (sepia, deteksi tepi, **apply sepia filter**)  
+- Melakukan analisis statistik tingkat‑piksel untuk tugas computer‑vision  
 - Mengonversi ruang warna gambar atau menerapkan koreksi warna massal  
-- Menghasilkan thumbnail atau **penandaan air gambar massal** untuk kumpulan gambar besar  
+- Menghasilkan thumbnail atau **bulk image watermarking** untuk batch gambar besar  
 
 ## Prasyarat
 
-- **Pustaka Aspose.Drawing:** Unduh dan referensikan Aspose.Drawing terbaru untuk .NET dari situs resmi.  
-- **Lingkungan pengembangan:** IDE .NET apa pun (Visual Studio, Rider, VS Code) dengan paket NuGet Aspose.Drawing terpasang.  
+- **Aspose.Drawing Library:** Unduh dan referensikan Aspose.Drawing terbaru untuk .NET dari situs resmi.  
+- **Development environment:** IDE .NET apa pun (Visual Studio, Rider, VS Code) dengan paket NuGet Aspose.Drawing terpasang.  
 
-Anda dapat mengunduh pustaka tersebut [di sini](https://releases.aspose.com/drawing/net/). Anda juga dapat mengunjungi halaman rilis utama Aspose [di sini](https://releases.aspose.com/).
+Anda dapat mengunduh perpustakaan [di sini](https://releases.aspose.com/drawing/net/). Anda juga dapat mengunjungi halaman rilis utama Aspose [di sini](https://releases.aspose.com/).  
 
 ## Impor namespace
 
-Pertama, bawa namespace yang diperlukan ke dalam ruang lingkup sehingga kelas bitmap tersedia.
+Namespace `System.Drawing` menyediakan kelas `Bitmap`, yang mengenkapsulasi data piksel untuk gambar dalam memori. Impor namespace ini agar kelas bitmap tersedia.
 
 ```csharp
 using System.Drawing;
@@ -123,42 +126,42 @@ using System.Drawing;
 
 ## Panduan langkah demi langkah
 
-### Langkah 1: muat gambar sumber  
+### Langkah 1: memuat gambar sumber  
 
-Kami mulai dengan memuat gambar yang **ingin Anda analisis**. Ganti jalur placeholder dengan lokasi sebenarnya **berkas gambar Anda**.
+Kelas `Bitmap` mewakili gambar dalam memori yang data pikselnya dapat dibaca atau ditulis secara langsung. Kita mulai dengan memuat gambar yang ingin Anda analisis. Ganti jalur placeholder dengan lokasi sebenarnya dari file gambar Anda.
 
 ```csharp
 Bitmap sourceBitmap = new Bitmap("Your Document Directory" + @"Images\aspose_logo.png");
 ```
 
-### Langkah 2: buat bitmap target  
+### Langkah 2: membuat bitmap target  
 
-Buat bitmap baru yang sesuai dengan dimensi sumber dan menggunakan format piksel 32‑bit yang cocok untuk akses langsung.
+Buat bitmap baru yang sesuai dengan dimensi sumber dan menggunakan format piksel 32‑bit yang cocok untuk akses langsung. Format `PixelFormat.Format32bppPArgb` menyimpan setiap piksel sebagai integer 32‑bit dengan alpha yang telah dikalikan sebelumnya, yang optimal untuk operasi massal.
 
 ```csharp
 Bitmap targetBitmap = new Bitmap(sourceBitmap.Width, sourceBitmap.Height, System.Drawing.Imaging.PixelFormat.Format32bppPArgb);
 ```
 
-### Langkah 3: baca data piksel  
+### Langkah 3: membaca data piksel  
 
-Baca seluruh buffer piksel ARGB32 dari bitmap sumber ke dalam array integer. Ini adalah langkah **cara membaca piksel**.
+`ReadArgb32Pixels` mengekstrak buffer piksel ARGB32 lengkap dari bitmap ke dalam array integer. Panggilan tunggal ini mengembalikan `int[]` dimana setiap elemen mengkodekan kanal alpha, merah, hijau, dan biru (`0xAARRGGBB`). Sekarang Anda dapat memanipulasi array tersebut dengan algoritma .NET apa pun.
 
 ```csharp
 int[] pixels = new int[sourceBitmap.Width * sourceBitmap.Height];
 sourceBitmap.ReadArgb32Pixels(pixels);
 ```
 
-### Langkah 4: tulis data piksel  
+### Langkah 4: menulis data piksel  
 
-Setelah manipulasi opsional apa pun (mis., menerapkan filter), tulis kembali array piksel ke bitmap target. Ini menunjukkan **cara menulis piksel** secara efisien.
+`WriteArgb32Pixels` menggantikan buffer internal bitmap dengan isi array integer Anda. Setelah Anda menerapkan filter atau transformasi, panggil metode ini untuk mengirim kembali piksel yang dimodifikasi ke bitmap target dalam satu operasi.
 
 ```csharp
 targetBitmap.WriteArgb32Pixels(pixels);
 ```
 
-### Langkah 5: simpan hasil  
+### Langkah 5: menyimpan hasil  
 
-Simpan bitmap yang telah dimodifikasi ke disk. Sesuaikan jalur output sesuai kebutuhan.
+Simpan bitmap yang telah dimodifikasi ke disk menggunakan metode `Save`. Sesuaikan jalur output sesuai kebutuhan; API secara otomatis memilih encoder yang tepat berdasarkan ekstensi file yang Anda berikan.
 
 ```csharp
 targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png");
@@ -169,36 +172,36 @@ targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png"
 | Masalah | Solusi |
 |-------|----------|
 | **`ArgumentException` on `ReadArgb32Pixels`** | Pastikan bitmap sumber menggunakan format piksel 32‑bit; jika tidak, konversi terlebih dahulu dengan `sourceBitmap.Clone(..., PixelFormat.Format32bppPArgb)`. |
-| **Incorrect colors after write** | Verifikasi bahwa Anda tidak secara tidak sengaja memodifikasi kanal alpha; pertahankan nilai `0xFF` (opaque) jika Anda tidak memerlukan transparansi. |
-| **Performance lag on very large images** | Proses array piksel dalam potongan atau gunakan `Parallel.For` untuk memanfaatkan banyak inti. `Parallel.For` mengeksekusi loop secara paralel di beberapa thread. |
+| **Warna tidak tepat setelah penulisan** | Verifikasi bahwa Anda tidak secara tidak sengaja memodifikasi kanal alpha; pertahankan nilai `0xFF` (opaque) jika Anda tidak memerlukan transparansi. |
+| **Keterlambatan kinerja pada gambar sangat besar** | Proses array piksel dalam potongan atau gunakan `Parallel.For` untuk memanfaatkan banyak core. `Parallel.For` mengeksekusi loop secara paralel di beberapa thread. |
 
 ## Pertanyaan yang sering diajukan
 
-**Q: Bisakah saya menggunakan Aspose.Drawing untuk .NET dengan kerangka .NET lainnya?**  
-A: Ya, Aspose.Drawing bekerja dengan .NET Framework, .NET Core, dan .NET 5/6+.  
+**Q: Apakah saya dapat menggunakan Aspose.Drawing untuk .NET dengan kerangka kerja .NET lainnya?**  
+A: Ya, Aspose.Drawing bekerja dengan .NET Framework, .NET Core, dan .NET 5/6+.
 
 **Q: Apakah tersedia versi percobaan gratis untuk Aspose.Drawing?**  
-A: Tentu—unduh versi percobaan [di sini](https://releases.aspose.com/).  
+A: Tentu—unduh versi percobaan [di sini](https://releases.aspose.com/).
 
 **Q: Bagaimana saya dapat mendapatkan dukungan untuk Aspose.Drawing?**  
-A: Kunjungi [Forum Aspose.Drawing](https://forum.aspose.com/c/drawing/44) untuk bantuan komunitas dan dukungan resmi.  
+A: Kunjungi [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) untuk bantuan komunitas dan dukungan resmi.
 
 **Q: Di mana saya dapat menemukan dokumentasi untuk Aspose.Drawing?**  
-A: Referensi API lengkap tersedia di [situs dokumentasi Aspose.Drawing](https://reference.aspose.com/drawing/net/).  
+A: Referensi API lengkap tersedia di [situs dokumentasi Aspose.Drawing](https://reference.aspose.com/drawing/net/).
 
 **Q: Bagaimana cara membeli lisensi untuk Aspose.Drawing?**  
-A: Anda dapat membeli lisensi langsung dari toko Aspose [di sini](https://purchase.aspose.com/buy).  
+A: Anda dapat membeli lisensi langsung dari toko Aspose [di sini](https://purchase.aspose.com/buy).
 
-**Q: Bisakah saya memanipulasi data piksel dalam lingkungan multithread?**  
+**Q: Dapatkah saya memanipulasi data piksel dalam lingkungan multithread?**  
 A: Ya, selama setiap thread bekerja pada instance bitmap masing‑masing atau Anda menyinkronkan akses ke sumber daya bersama.
 
 ## Kesimpulan
 
-Anda kini telah mempelajari **cara membaca piksel** dari bitmap, memanipulasi array ARGB32, dan **menulis data piksel** kembali menggunakan akses data langsung Aspose.Drawing. Pendekatan ini memungkinkan **pemrosesan gambar berperforma tinggi** untuk filter khusus, analisis tingkat piksel, dan transformasi massal dalam aplikasi .NET Anda.
+Anda kini telah mempelajari **cara membaca piksel** dari bitmap, memanipulasi array ARGB32, dan **menulis data piksel** kembali menggunakan akses data langsung Aspose.Drawing. Pendekatan ini memungkinkan **pemrosesan gambar berperforma tinggi** untuk filter khusus, analisis tingkat‑piksel, dan transformasi massal dalam aplikasi .NET Anda. Selanjutnya, jelajahi pola pemrosesan paralel atau integrasikan alur kerja ke dalam pipeline pemrosesan gambar untuk menangani ribuan file secara otomatis.
 
----
+Jelajahi sumber daya tambahan di situs rilis Aspose [di sini](https://releases.aspose.com/).
 
-**Terakhir Diperbarui:** 2026-10-18  
+**Terakhir Diperbarui:** 2026-12-18  
 **Diuji dengan:** Aspose.Drawing 24.12 untuk .NET (terbaru)  
 **Penulis:** Aspose  
 

@@ -1,5 +1,5 @@
 ---
-date: 2026-10-18
+date: 2026-12-18
 description: Scopri come leggere i pixel in modo efficiente utilizzando Direct Data
   Access di Aspose.Drawing per l'elaborazione di immagini ad alte prestazioni in .NET.
 images:
@@ -7,25 +7,25 @@ images:
 keywords:
 - how to read pixels
 - high performance image processing
-- direct data access
-- Aspose.Drawing pixel manipulation
-lastmod: 2026-10-18
+- save bitmap file
+- fast image processing .net
+lastmod: 2026-12-18
 linktitle: Come leggere i pixel con Direct Data Access in Aspose.Drawing
 og_description: Scopri come leggere i pixel rapidamente utilizzando Direct Data Access
-  di Aspose.Drawing. Questa guida mostra tecniche di elaborazione di immagini ad alte
-  prestazioni per gli sviluppatori .NET.
+  di Aspose.Drawing. Questa guida passo‑passo mostra tecniche di elaborazione di immagini
+  ad alte prestazioni per gli sviluppatori .NET, coprendo il caricamento, la manipolazione
+  e il salvataggio dei dati bitmap in modo efficiente.
 og_image_alt: 'Developer guide: Direct pixel access with Aspose.Drawing in .NET'
-og_title: Come leggere i pixel – elaborazione di immagini ad alte prestazioni con
-  Aspose.Drawing
+og_title: Come leggere i pixel rapidamente con Aspose.Drawing in .NET
 schemas:
 - author: Aspose
   dateModified: '2026-07-22'
   description: Learn how to read pixels efficiently using Aspose.Drawing's direct
-    data access for high performance image processing in .NET.
+    data access for high‑performance image processing in .NET.
   headline: How to Read Pixels with Direct Data Access in Aspose.Drawing
   type: TechArticle
 - description: Learn how to read pixels efficiently using Aspose.Drawing's direct
-    data access for high performance image processing in .NET.
+    data access for high‑performance image processing in .NET.
   name: How to Read Pixels with Direct Data Access in Aspose.Drawing
   steps:
   - name: Load the Source Image
@@ -44,7 +44,7 @@ schemas:
     text: Persist the modified bitmap to disk. Adjust the output path as needed.
   type: HowTo
 - questions:
-  - answer: Yes, Aspose.Drawing works with .NET Framework, .NET Core, and .NET 5/6+.
+  - answer: Yes, Aspose.Drawing works with .NET Framework, .NET Core, and .NET 5/6+.
     question: Can I use Aspose.Drawing for .NET with other .NET frameworks?
   - answer: Absolutely—download a trial version [here](https://releases.aspose.com/).
     question: Is there a free trial available for Aspose.Drawing?
@@ -76,47 +76,49 @@ weight: 11
 
 ## Introduzione
 
-In questo tutorial scoprirai **come leggere i pixel** da un'immagine e scrivere nuovamente i dati dei pixel utilizzando le funzionalità di **accesso diretto ai dati** di Aspose.Drawing. Sfruttare l'**elaborazione di immagini ad alte prestazioni** con accesso diretto ai dati ti offre un controllo a basso livello sui buffer dei pixel, rendendo la manipolazione delle immagini veloce ed efficiente in termini di memoria—perfetta per filtri personalizzati, analisi delle immagini o trasformazioni di pixel in blocco nelle applicazioni .NET.
+In questo tutorial scoprirai **come leggere i pixel** da un'immagine e scrivere i dati dei pixel indietro usando le funzionalità di **accesso diretto ai dati** di Aspose.Drawing. Sfruttare **l'elaborazione di immagini ad alte prestazioni** con accesso diretto ai dati ti offre un controllo a basso livello sui buffer dei pixel, rendendo la manipolazione delle immagini veloce ed efficiente in termini di memoria—perfetta per filtri personalizzati, analisi di immagini o trasformazioni di massa dei pixel in applicazioni .NET.
 
 ## Risposte rapide
 
-`ReadArgb32Pixels` è un metodo di `Bitmap` che estrae l'intero buffer di pixel ARGB32. `PixelFormat.Format32bppPArgb` è un formato pixel a 32 bit con alfa premoltiplicata. `Bitmap` rappresenta un'immagine in memoria i cui dati pixel possono essere letti o scritti direttamente.
-
-- **Qual è il metodo principale per leggere i pixel?** Usa `ReadArgb32Pixels` su un'istanza di `Bitmap`.  
-- **Quale formato pixel è più adatto per l'accesso diretto?** `PixelFormat.Format32bppPArgb` fornisce valori ARGB a 32 bit con alfa premoltiplicata.  
-- **È necessaria una licenza per Aspose.Drawing?** È disponibile una versione di prova gratuita; è necessaria una licenza per l'uso in produzione.  
+- **Qual è il metodo principale per leggere i pixel?** Usa `ReadArgb32Pixels` su un'istanza `Bitmap`.  
+- **Quale formato pixel funziona meglio per l'accesso diretto?** `PixelFormat.Format32bppPArgb` fornisce valori ARGB a 32 bit con alfa premoltiplicata.  
+- **È necessaria una licenza per Aspose.Drawing?** È disponibile una versione di prova gratuita; è richiesta una licenza per l'uso in produzione.  
 - **Posso eseguire questo codice su .NET 6+?** Sì, Aspose.Drawing supporta .NET 5, .NET 6 e versioni successive.  
-- **L'operazione è thread‑safe?** Lettura/scrittura su istanze di bitmap separate è sicura; evita di condividere la stessa bitmap tra thread senza sincronizzazione.
+- **L'operazione è thread‑safe?** Lettura/scrittura su istanze bitmap separate è sicura; evita di condividere lo stesso bitmap tra thread senza sincronizzazione.
 
-`ReadArgb32Pixels` legge l'intero buffer di pixel ARGB32 da una bitmap in un array di interi.  
-`PixelFormat.Format32bppPArgb` è un formato pixel a 32 bit con alfa premoltiplicata.  
-`Bitmap` rappresenta un'immagine definita dai dati dei pixel.
+## Come leggere i pixel usando Aspose.Drawing?
+
+Carica il bitmap di origine, estrai il suo buffer ARGB32 con `ReadArgb32Pixels`, manipola l'array di interi secondo necessità, quindi scrivi il buffer modificato indietro con `WriteArgb32Pixels`. Questo modello a due passaggi elimina le chiamate per pixel e fornisce la velocità necessaria per elaborare milioni di pixel in tempo reale.
 
 ## Cos'è l'accesso diretto ai dati in Aspose.Drawing?
 
-L'accesso diretto ai dati ti consente di recuperare o sostituire l'intero buffer di pixel di una bitmap con una singola chiamata, eliminando l'overhead dei metodi getter/setter per pixel. Questo approccio legge un array di interi ARGB32 (`0xAARRGGBB`) che puoi manipolare con qualsiasi logica .NET, quindi scrive l'array modificato in un'unica operazione.
+L'accesso diretto ai dati ti consente di recuperare o sostituire l'intero buffer dei pixel di un bitmap in una singola chiamata, eliminando l'overhead dei metodi getter/setter per pixel. Questo approccio legge un array di interi ARGB32 (`0xAARRGGBB`) che puoi manipolare con qualsiasi logica .NET, quindi scrive l'array modificato indietro in un'unica operazione.
 
-## Perché utilizzare l'accesso diretto ai dati per l'elaborazione di immagini ad alte prestazioni?
+## Perché usare l'accesso diretto ai dati per l'elaborazione di immagini ad alte prestazioni?
 
-Ti consente di caricare un'immagine in un array di interi gestito, elaborare milioni di pixel con codice vettorizzato o parallelo, e scrivere il risultato indietro con sole due chiamate API. Questo riduce le transizioni interop fino al **90 %** e permette l'elaborazione di immagini **10.000 × 10.000 pixel** senza allocare buffer temporanei aggiuntivi, offrendo una vera elaborazione di immagini ad alte prestazioni.
+Ti permette di caricare un'immagine in un array di interi gestito, elaborare milioni di pixel con codice vettorizzato o parallelo e scrivere il risultato indietro in sole due chiamate API. Questo riduce le transizioni interop fino al **90 %** e consente l'elaborazione di immagini **10.000 × 10.000 pixel** senza allocare buffer temporanei aggiuntivi, offrendo una vera elaborazione di immagini ad alte prestazioni.
+
+## Quali sono i principali vantaggi di Aspose.Drawing per la manipolazione dei pixel?
+
+Aspose.Drawing supporta **oltre 30 formati di immagine** (inclusi PNG, JPEG, BMP, TIFF e GIF) e può gestire **documenti con centinaia di pagine** senza caricare l'intero file in memoria. Le sue API di accesso diretto elaborano bitmap di grandi dimensioni fino a **200 MB** su una workstation tipica mantenendo l'utilizzo della CPU sotto il 30 %.
 
 ## Casi d'uso comuni
 
-- Creare filtri immagine personalizzati (sepia, rilevamento dei bordi, **applicare filtro sepia**)  
-- Eseguire analisi statistica a livello di pixel per compiti di computer vision  
-- Convertire spazi colore delle immagini o applicare correzioni di colore in blocco  
-- Generare miniature o **filigranatura di immagini in blocco** per grandi lotti di immagini  
+- Creazione di filtri immagine personalizzati (sepia, rilevamento bordi, **applica filtro sepia**)  
+- Esecuzione di analisi statistica a livello di pixel per compiti di computer vision  
+- Conversione di spazi colore dell'immagine o applicazione di correzioni di colore di massa  
+- Generazione di miniature o **filigranatura di immagini in blocco** per grandi lotti di immagini  
 
 ## Prerequisiti
 
-- **Libreria Aspose.Drawing:** Scarica e riferisci l'ultima versione di Aspose.Drawing per .NET dal sito ufficiale.  
+- **Libreria Aspose.Drawing:** Scarica e aggiungi riferimento all'ultima versione di Aspose.Drawing per .NET dal sito ufficiale.  
 - **Ambiente di sviluppo:** Qualsiasi IDE .NET (Visual Studio, Rider, VS Code) con il pacchetto NuGet Aspose.Drawing installato.  
 
-Puoi scaricare la libreria [qui](https://releases.aspose.com/drawing/net/). Puoi anche visitare la pagina principale dei rilasci Aspose [qui](https://releases.aspose.com/).
+Puoi scaricare la libreria [qui](https://releases.aspose.com/drawing/net/). Puoi anche visitare la pagina principale dei rilasci Aspose [qui](https://releases.aspose.com/).  
 
-## Importare gli spazi dei nomi
+## Importa spazi dei nomi
 
-Per prima cosa, importa lo spazio dei nomi necessario affinché le classi bitmap siano disponibili.
+Lo spazio dei nomi `System.Drawing` fornisce la classe `Bitmap`, che incapsula i dati dei pixel per le immagini in memoria. Importalo affinché le classi bitmap siano disponibili.
 
 ```csharp
 using System.Drawing;
@@ -124,42 +126,42 @@ using System.Drawing;
 
 ## Guida passo‑passo
 
-### Passo 1: caricare l'immagine di origine  
+### Passo 1: carica l'immagine di origine  
 
-Iniziamo caricando l'immagine che desideri analizzare. Sostituisci il percorso segnaposto con la posizione reale del tuo file immagine.
+La classe `Bitmap` rappresenta un'immagine in memoria i cui dati dei pixel possono essere letti o scritti direttamente. Iniziamo caricando l'immagine che desideri analizzare. Sostituisci il percorso segnaposto con la posizione reale del tuo file immagine.
 
 ```csharp
 Bitmap sourceBitmap = new Bitmap("Your Document Directory" + @"Images\aspose_logo.png");
 ```
 
-### Passo 2: creare una bitmap di destinazione  
+### Passo 2: crea un bitmap di destinazione  
 
-Crea una nuova bitmap che corrisponda alle dimensioni dell'immagine di origine e utilizzi un formato pixel a 32 bit adatto per l'accesso diretto.
+Crea un nuovo bitmap che corrisponda alle dimensioni dell'origine e utilizzi un formato pixel a 32 bit adatto all'accesso diretto. Il formato `PixelFormat.Format32bppPArgb` memorizza ogni pixel come intero a 32 bit con alfa premoltiplicata, ottimale per operazioni di massa.
 
 ```csharp
 Bitmap targetBitmap = new Bitmap(sourceBitmap.Width, sourceBitmap.Height, System.Drawing.Imaging.PixelFormat.Format32bppPArgb);
 ```
 
-### Passo 3: leggere i dati dei pixel  
+### Passo 3: leggi i dati dei pixel  
 
-Leggi l'intero buffer di pixel ARGB32 dalla bitmap di origine in un array di interi. Questo è il passo **come leggere i pixel**.
+`ReadArgb32Pixels` estrae l'intero buffer dei pixel ARGB32 da un bitmap in un array di interi. Questa singola chiamata restituisce un `int[]` dove ogni elemento codifica i canali alfa, rosso, verde e blu (`0xAARRGGBB`). Ora puoi manipolare l'array con qualsiasi algoritmo .NET.
 
 ```csharp
 int[] pixels = new int[sourceBitmap.Width * sourceBitmap.Height];
 sourceBitmap.ReadArgb32Pixels(pixels);
 ```
 
-### Passo 4: scrivere i dati dei pixel  
+### Passo 4: scrivi i dati dei pixel  
 
-Dopo eventuali manipolazioni opzionali (ad esempio, applicare un filtro), scrivi l'array di pixel nella bitmap di destinazione. Questo dimostra **come scrivere i pixel** in modo efficiente.
+`WriteArgb32Pixels` sostituisce il buffer interno del bitmap con il contenuto del tuo array di interi. Dopo aver applicato il filtro o la trasformazione, chiama questo metodo per trasferire i pixel modificati al bitmap di destinazione in un'unica operazione.
 
 ```csharp
 targetBitmap.WriteArgb32Pixels(pixels);
 ```
 
-### Passo 5: salvare il risultato  
+### Passo 5: salva il risultato  
 
-Salva la bitmap modificata su disco. Regola il percorso di output secondo necessità.
+Persisti il bitmap modificato su disco usando il metodo `Save`. Regola il percorso di output secondo necessità; l'API seleziona automaticamente l'encoder appropriato in base all'estensione del file fornita.
 
 ```csharp
 targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png");
@@ -169,9 +171,9 @@ targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png"
 
 | Problema | Soluzione |
 |----------|-----------|
-| **`ArgumentException` su `ReadArgb32Pixels`** | Assicurati che la bitmap di origine utilizzi un formato pixel a 32 bit; altrimenti, convertila prima con `sourceBitmap.Clone(..., PixelFormat.Format32bppPArgb)`. |
+| **`ArgumentException` on `ReadArgb32Pixels`** | Assicurati che il bitmap di origine utilizzi un formato a 32 bit; altrimenti, convertilo prima con `sourceBitmap.Clone(..., PixelFormat.Format32bppPArgb)`. |
 | **Colori errati dopo la scrittura** | Verifica di non modificare involontariamente il canale alfa; mantieni il valore `0xFF` (opaco) se non ti serve la trasparenza. |
-| **Ritardo di prestazioni su immagini molto grandi** | Elabora l'array di pixel a blocchi o usa `Parallel.For` per sfruttare più core. `Parallel.For` esegue un ciclo in parallelo su più thread. |
+| **Ritardo di prestazioni su immagini molto grandi** | Elabora l'array dei pixel in blocchi o usa `Parallel.For` per sfruttare più core. `Parallel.For` esegue un ciclo in parallelo su più thread. |
 
 ## Domande frequenti
 
@@ -179,35 +181,37 @@ targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png"
 R: Sì, Aspose.Drawing funziona con .NET Framework, .NET Core e .NET 5/6+.  
 
 **D: È disponibile una versione di prova gratuita per Aspose.Drawing?**  
-R: Assolutamente sì—scarica una versione di prova [qui](https://releases.aspose.com/).  
+R: Assolutamente—scarica una versione di prova [qui](https://releases.aspose.com/).  
 
 **D: Come posso ottenere supporto per Aspose.Drawing?**  
 R: Visita il [Forum Aspose.Drawing](https://forum.aspose.com/c/drawing/44) per aiuto della community e supporto ufficiale.  
 
 **D: Dove posso trovare la documentazione per Aspose.Drawing?**  
-R: Il riferimento completo dell'API è disponibile sul [sito di documentazione Aspose.Drawing](https://reference.aspose.com/drawing/net/).  
+R: Il riferimento completo dell'API è disponibile sul sito della [documentazione Aspose.Drawing](https://reference.aspose.com/drawing/net/).  
 
-**D: Come posso acquistare una licenza per Aspose.Drawing?**  
+**D: Come acquisto una licenza per Aspose.Drawing?**  
 R: Puoi acquistare una licenza direttamente dallo store Aspose [qui](https://purchase.aspose.com/buy).  
 
 **D: Posso manipolare i dati dei pixel in un ambiente multithread?**  
-R: Sì, purché ogni thread lavori su una propria istanza di bitmap o sincronizzi l'accesso alle risorse condivise.
+R: Sì, purché ogni thread lavori su una propria istanza bitmap o tu sincronizzi l'accesso alle risorse condivise.  
 
 ## Conclusione
 
-Ora hai imparato **come leggere i pixel** da una bitmap, manipolare l'array ARGB32 e **scrivere i dati dei pixel** indietro usando l'accesso diretto ai dati di Aspose.Drawing. Questo approccio consente **l'elaborazione di immagini ad alte prestazioni** per filtri personalizzati, analisi a livello di pixel e trasformazioni in blocco nelle tue applicazioni .NET.
+Ora hai imparato **come leggere i pixel** da un bitmap, manipolare l'array ARGB32 e **scrivere i dati dei pixel** indietro usando l'accesso diretto ai dati di Aspose.Drawing. Questo approccio consente **l'elaborazione di immagini ad alte prestazioni** per filtri personalizzati, analisi a livello di pixel e trasformazioni di massa nelle tue applicazioni .NET. Successivamente, esplora i pattern di elaborazione parallela o integra il flusso di lavoro in una pipeline di elaborazione immagini per gestire migliaia di file automaticamente.
+
+Esplora risorse aggiuntive sul sito dei rilasci Aspose [qui](https://releases.aspose.com/).
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested with:** Aspose.Drawing 24.12 for .NET (latest)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-12-18  
+**Testato con:** Aspose.Drawing 24.12 per .NET (latest)  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 
-- [Come ridimensionare l'immagine senza perdita – Modifica immagini con Aspose.Drawing](/drawing/net/image-editing/)
-- [Come ridimensionare le immagini con Aspose.Drawing per .NET](/drawing/net/image-editing/scale/)
-- [Come ritagliare l'immagine in PNG con Aspose.Drawing per .NET](/drawing/net/image-editing/cropping/)
+- [How to Scale Image Without Loss – Image Editing with Aspose.Drawing](/drawing/net/image-editing/)
+- [How to Scale Images with Aspose.Drawing for .NET](/drawing/net/image-editing/scale/)
+- [How to Crop Image to PNG with Aspose.Drawing for .NET](/drawing/net/image-editing/cropping/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
