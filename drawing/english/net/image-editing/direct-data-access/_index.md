@@ -1,7 +1,6 @@
 ---
 date: 2026-12-18
-description: Learn how to read pixels efficiently using Aspose.Drawing's direct data
-  access for high‑performance image processing in .NET.
+description: Discover how to read pixels efficiently using Aspose.Drawing's direct data access for high‑performance image processing in .NET.
 images:
 - /net/image-editing/direct-data-access/og-image.png
 keywords:
@@ -10,10 +9,8 @@ keywords:
 - save bitmap file
 - fast image processing .net
 lastmod: 2026-12-18
-linktitle: How to Read Pixels with Direct Data Access in Aspose.Drawing
-og_description: Learn how to read pixels quickly using Aspose.Drawing's direct data
-  access. This step‑by‑step guide shows high‑performance image processing techniques
-  for .NET developers, covering loading, manipulating, and saving bitmap data efficiently.
+linktitle: Learn to Read Pixels with Direct Data Access in Aspose.Drawing
+og_description: Master reading pixels quickly using Aspose.Drawing's direct data access. This step‑by‑step guide shows high‑performance image processing techniques for .NET developers, covering loading, manipulating, and saving bitmap data efficiently.
 og_image_alt: 'Developer guide: Direct pixel access with Aspose.Drawing in .NET'
 og_title: How to read pixels quickly with Aspose.Drawing in .NET
 schemas:
@@ -61,7 +58,7 @@ tags:
 - Aspose.Drawing
 - pixel manipulation
 - .NET image editing
-title: How to Read Pixels with Direct Data Access in Aspose.Drawing
+title: Learn to Read Pixels with Direct Data Access in Aspose.Drawing
 url: /net/image-editing/direct-data-access/
 weight: 11
 ---
