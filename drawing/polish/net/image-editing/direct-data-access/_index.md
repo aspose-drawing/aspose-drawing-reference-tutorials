@@ -98,10 +98,6 @@ Bezpośredni dostęp do danych pozwala pobrać lub zamienić cały bufor pikseli
 
 Pozwala wczytać obraz do zarządzanej tablicy liczb całkowitych, przetworzyć miliony pikseli przy użyciu kodu wektoryzowanego lub równoległego oraz zapisać wynik z powrotem w zaledwie dwóch wywołaniach API. Dzięki temu zmniejsza liczbę przejść interop nawet o **90 %** i umożliwia przetwarzanie obrazów **10 000 × 10 000‑pikselowych** bez alokacji dodatkowych tymczasowych buforów, zapewniając prawdziwie wysoką wydajność przetwarzania obrazów.
 
-## Jakie są główne korzyści Aspose.Drawing przy manipulacji pikselami?
-
-Aspose.Drawing obsługuje **ponad 30 formatów obrazów** (w tym PNG, JPEG, BMP, TIFF i GIF) i może radzić sobie z **wielostronicowymi dokumentami** bez ładowania całego pliku do pamięci. Jego API z bezpośrednim dostępem przetwarza duże bitmapy do **200 MB** na typowej stacji roboczej, utrzymując zużycie CPU poniżej 30 %.
-
 ## Typowe przypadki użycia
 
 - Tworzenie własnych filtrów obrazu (sepia, wykrywanie krawędzi, **zastosuj filtr sepia**)  

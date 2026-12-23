@@ -98,10 +98,6 @@ L'accès direct aux données vous permet de récupérer ou de remplacer l'intég
 
 Il vous permet de charger une image dans un tableau d'entiers géré, de traiter des millions de pixels avec du code vectorisé ou parallèle, et d'écrire le résultat en seulement deux appels d'API. Cela réduit les transitions d'interopérabilité jusqu'à **90 %** et permet le traitement d'images **10 000 × 10 000 pixels** sans allouer de tampons temporaires supplémentaires, offrant un véritable traitement d'images haute performance.
 
-## Quels sont les principaux avantages d'Aspose.Drawing pour la manipulation de pixels ?
-
-Aspose.Drawing prend en charge **plus de 30 formats d'image** (y compris PNG, JPEG, BMP, TIFF et GIF) et peut gérer des **documents de plusieurs centaines de pages** sans charger le fichier complet en mémoire. Ses API d'accès direct traitent de grands bitmaps jusqu'à **200 Mo** sur une station de travail typique tout en maintenant l'utilisation du CPU en dessous de 30 %.
-
 ## Cas d'utilisation courants
 
 - Construire des filtres d'image personnalisés (sépia, détection de contours, **appliquer le filtre sépia**)  

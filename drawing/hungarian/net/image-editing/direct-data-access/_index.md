@@ -98,10 +98,6 @@ A közvetlen adat-hozzáférés lehetővé teszi, hogy egy bitmap teljes pixel p
 
 Lehetővé teszi, hogy egy képet egy kezelt egész szám tömbbe töltse, milliók számú pixelt vektoros vagy párhuzamos kóddal dolgozzon fel, és az eredményt csak két API hívással írja vissza. Ez akár **90 %**-kal csökkenti az interop átmeneteket, és lehetővé teszi **10 000 × 10 000‑pixel** képek feldolgozását további ideiglenes pufferek lefoglalása nélkül, valódi nagy teljesítményű képfeldolgozást biztosítva.
 
-## Mik a fő előnyei az Aspose.Drawing-nak a pixel manipulációhoz?
-
-Az Aspose.Drawing **30+ képfájlt** támogat (köztük PNG, JPEG, BMP, TIFF és GIF), és képes **több száz oldalas dokumentumok** kezelésére anélkül, hogy a teljes fájlt a memóriába töltené. A közvetlen hozzáférésű API-k nagy bitmapeket is képesek feldolgozni akár **200 MB**-ig egy tipikus munkaállomáson, miközben a CPU használatot 30 % alatt tartják.
-
 ## Gyakori felhasználási esetek
 
 - Egyedi képszűrők építése (szépia, élkiemelés, **szépia szűrő alkalmazása**)  

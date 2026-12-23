@@ -98,10 +98,6 @@ Doğrudan veri erişimi, bir bitmap'in tüm piksel tamponunu tek bir çağrıda 
 
 Bu, bir görüntüyü yönetilen bir tamsayı dizisine yüklemenizi, milyonlarca pikseli vektörleştirilmiş veya paralel kodla işlemenizi ve sonucu yalnızca iki API çağrısıyla geri yazmanızı sağlar. Bu, interop geçişlerini **%90**'a kadar azaltır ve ek geçici tamponlar tahsis etmeden **10.000 × 10.000‑piksel** görüntülerin işlenmesini mümkün kılar, gerçek yüksek‑performanslı görüntü işleme sunar.
 
-## Pixel manipülasyonu için Aspose.Drawing'in temel faydaları nelerdir?
-
-Aspose.Drawing **30+ görüntü formatını** (PNG, JPEG, BMP, TIFF ve GIF dahil) destekler ve **yüzlerce sayfalı belgeleri** tüm dosyayı belleğe yüklemeden işleyebilir. Doğrudan erişim API'leri, tipik bir iş istasyonunda **200 MB**'a kadar büyük bitmap'leri işlerken CPU kullanımını %30'un altında tutar.
-
 ## Ortak kullanım senaryoları
 
 - Özel görüntü filtreleri oluşturma (sepia, kenar algılama, **apply sepia filter**)  

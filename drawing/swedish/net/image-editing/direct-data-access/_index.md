@@ -98,10 +98,6 @@ Direkt dataåtkomst låter dig hämta eller ersätta hela pixelbufferten för en
 
 Det låter dig ladda en bild i en hanterad heltalsarray, bearbeta miljontals pixlar med vektoriserad eller parallell kod, och skriva tillbaka resultatet i endast två API‑anrop. Detta minskar interop‑övergångar med upp till **90 %** och möjliggör bearbetning av **10 000 × 10 000‑pixel**‑bilder utan att allokera extra temporära buffertar, vilket levererar sann högpresterande bildbehandling.
 
-## Vilka är de viktigaste fördelarna med Aspose.Drawing för pixelmanipulation?
-
-Aspose.Drawing stöder **30+ image formats** (inklusive PNG, JPEG, BMP, TIFF och GIF) och kan hantera **multi‑hundred‑page documents** utan att ladda hela filen i minnet. Dess direkt‑åtkomst‑API:er bearbetar stora bitmapar upp till **200 MB** på en typisk arbetsstation samtidigt som CPU‑användningen hålls under 30 %.
-
 ## Vanliga användningsområden
 
 - Bygga anpassade bildfilter (sepia, kantdetektering, **apply sepia filter**)  

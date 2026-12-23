@@ -96,10 +96,6 @@ Direct data access lets you retrieve or replace the entire pixel buffer of a bit
 
 It lets you load an image into a managed integer array, process millions of pixels with vectorized or parallel code, and write the result back in only two API calls. This reduces interop transitions by up to **90 %** and enables processing of **10,000 × 10,000‑pixel** images without allocating extra temporary buffers, delivering true high‑performance image processing.
 
-## 픽셀 조작을 위한 Aspose.Drawing의 주요 이점은 무엇입니까?
-
-Aspose.Drawing supports **30+ image formats** (including PNG, JPEG, BMP, TIFF, and GIF) and can handle **multi‑hundred‑page documents** without loading the whole file into memory. Its direct‑access APIs process large bitmaps up to **200 MB** on a typical workstation while keeping CPU usage under 30 %.
-
 ## 일반적인 사용 사례
 
 - 맞춤 이미지 필터 구축 (세피아, 에지 감지, **세피아 필터 적용**)  

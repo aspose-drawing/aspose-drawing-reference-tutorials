@@ -98,10 +98,6 @@ Direkter Datenzugriff ermöglicht es Ihnen, den gesamten Pixelpuffer eines Bitma
 
 Damit können Sie ein Bild in ein verwaltetes Integer‑Array laden, Millionen von Pixeln mit vektorisiertem oder parallelem Code verarbeiten und das Ergebnis mit nur zwei API‑Aufrufen zurückschreiben. Dies reduziert Interop‑Übergänge um bis zu **90 %** und ermöglicht die Verarbeitung von **10.000 × 10.000‑Pixel**‑Bildern, ohne zusätzliche temporäre Puffer zu allokieren, und liefert echte Hochleistungs‑Bildverarbeitung.
 
-## Was sind die Hauptvorteile von Aspose.Drawing für die Pixelmanipulation?
-
-Aspose.Drawing unterstützt **über 30 Bildformate** (einschließlich PNG, JPEG, BMP, TIFF und GIF) und kann **mehrseitige Dokumente** ohne Laden der gesamten Datei in den Speicher verarbeiten. Seine Direkt‑Zugriffs‑APIs verarbeiten große Bitmaps von bis zu **200 MB** auf einem typischen Arbeitsplatzrechner, während die CPU‑Auslastung unter 30 % bleibt.
-
 ## Häufige Anwendungsfälle
 
 - Erstellung benutzerdefinierter Bildfilter (Sepia, Kantenerkennung, **Sepia‑Filter anwenden**)  

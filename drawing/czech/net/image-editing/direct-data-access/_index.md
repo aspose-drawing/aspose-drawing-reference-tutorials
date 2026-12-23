@@ -97,10 +97,6 @@ Přímý přístup k datům vám umožňuje získat nebo nahradit celý pixelov�
 
 Umožňuje vám načíst obrázek do spravovaného pole celých čísel, zpracovat miliony pixelů pomocí vektorového nebo paralelního kódu a výsledek zapsat zpět pouze dvěma voláními API. Tím se sníží počet přechodů mezi interopem až o **90 %** a umožní zpracování **10 000 × 10 000‑pixelových** obrázků bez alokace dalších dočasných bufferů, což poskytuje skutečné vysoce výkonné zpracování obrazu.
 
-## Jaké jsou hlavní výhody Aspose.Drawing pro manipulaci s pixely?
-
-Aspose.Drawing podporuje **více než 30 formátů obrázků** (včetně PNG, JPEG, BMP, TIFF a GIF) a dokáže zpracovat **více‑stovkové dokumenty** bez načítání celého souboru do paměti. Jeho API pro přímý přístup zpracovávají velké bitmapy až do **200 MB** na typické pracovní stanici při využití CPU pod 30 %.
-
 ## Běžné případy použití
 
 - Vytváření vlastních filtrů obrazu (sepia, detekce hran, **aplikovat filtr sepia**)  

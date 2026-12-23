@@ -99,10 +99,6 @@ El acceso directo a datos le permite recuperar o reemplazar todo el búfer de p�
 
 Le permite cargar una imagen en una matriz de enteros gestionada, procesar millones de píxeles con código vectorizado o paralelo y escribir el resultado de nuevo en solo dos llamadas a la API. Esto reduce las transiciones de interoperabilidad en hasta **90 %** y permite procesar imágenes de **10,000 × 10,000‑pixel** sin asignar búferes temporales adicionales, ofreciendo un verdadero procesamiento de imágenes de alto rendimiento.
 
-## ¿Cuáles son los principales beneficios de Aspose.Drawing para la manipulación de píxeles?
-
-Aspose.Drawing soporta **más de 30 formatos de imagen** (incluidos PNG, JPEG, BMP, TIFF y GIF) y puede manejar **documentos de cientos de páginas** sin cargar todo el archivo en memoria. Sus API de acceso directo procesan bitmaps grandes de hasta **200 MB** en una estación de trabajo típica manteniendo el uso de CPU por debajo del 30 %.
-
 ## Casos de uso comunes
 
 - Crear filtros de imagen personalizados (sepia, detección de bordes, **aplicar filtro sepia**)  

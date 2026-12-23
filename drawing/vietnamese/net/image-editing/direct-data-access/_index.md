@@ -96,10 +96,6 @@ Truy cập dữ liệu trực tiếp cho phép bạn lấy hoặc thay thế to�
 
 Nó cho phép bạn tải ảnh vào một mảng số nguyên được quản lý, xử lý hàng triệu pixel bằng mã vector hoá hoặc song song, và ghi lại kết quả chỉ bằng hai lời gọi API. Điều này giảm các chuyển đổi interop tới **90 %** và cho phép xử lý ảnh **10.000 × 10.000‑pixel** mà không cần cấp phát bộ đệm tạm thời thêm, mang lại xử lý ảnh thực sự hiệu năng cao.
 
-## Những lợi ích chính của Aspose.Drawing cho việc thao tác pixel là gì?
-
-Aspose.Drawing hỗ trợ **hơn 30 định dạng ảnh** (bao gồm PNG, JPEG, BMP, TIFF và GIF) và có thể xử lý **tài liệu hàng trăm trang** mà không cần tải toàn bộ tệp vào bộ nhớ. Các API truy cập trực tiếp của nó xử lý các bitmap lớn lên tới **200 MB** trên một máy trạm thông thường trong khi giữ mức sử dụng CPU dưới 30 %.
-
 ## Các trường hợp sử dụng phổ biến
 
 - Xây dựng bộ lọc ảnh tùy chỉnh (sepia, phát hiện cạnh, **áp dụng bộ lọc sepia**)  

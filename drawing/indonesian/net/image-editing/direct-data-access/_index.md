@@ -98,10 +98,6 @@ Akses data langsung memungkinkan Anda mengambil atau mengganti seluruh buffer pi
 
 It memungkinkan Anda memuat gambar ke dalam array integer yang dikelola, memproses jutaan piksel dengan kode vektorisasi atau paralel, dan menulis kembali hasilnya hanya dalam dua panggilan API. Ini mengurangi transisi interop hingga **90 %** dan memungkinkan pemrosesan gambar **10.000 × 10.000‑piksel** tanpa mengalokasikan buffer sementara tambahan, memberikan pemrosesan gambar berperforma tinggi yang sesungguhnya.
 
-## Apa saja manfaat utama Aspose.Drawing untuk manipulasi piksel?
-
-Aspose.Drawing mendukung **lebih dari 30 format gambar** (termasuk PNG, JPEG, BMP, TIFF, dan GIF) dan dapat menangani **dokumen ratusan halaman** tanpa memuat seluruh file ke memori. API akses‑langsungnya memproses bitmap besar hingga **200 MB** pada workstation tipikal sambil menjaga penggunaan CPU di bawah 30 %.
-
 ## Kasus penggunaan umum
 
 - Membuat filter gambar khusus (sepia, deteksi tepi, **apply sepia filter**)  
