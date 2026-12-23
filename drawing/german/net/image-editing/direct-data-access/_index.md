@@ -1,30 +1,31 @@
 ---
-date: 2026-10-18
-description: Erfahren Sie, wie Sie Pixel effizient mit dem direkten Datenzugriff von
-  Aspose.Drawing für hochleistungsfähige Bildverarbeitung in .NET lesen.
+date: 2026-12-18
+description: Erfahren Sie, wie Sie Pixel effizient mit dem Direct Data Access von
+  Aspose.Drawing für leistungsstarke Bildverarbeitung in .NET lesen.
 images:
 - /net/image-editing/direct-data-access/og-image.png
 keywords:
 - how to read pixels
 - high performance image processing
-- direct data access
-- Aspose.Drawing pixel manipulation
-lastmod: 2026-10-18
-linktitle: Wie man Pixel mit direktem Datenzugriff in Aspose.Drawing liest
-og_description: Erfahren Sie, wie Sie Pixel schnell mit dem direkten Datenzugriff
-  von Aspose.Drawing lesen. Dieser Leitfaden zeigt hochleistungsfähige Bildverarbeitungstechniken
-  für .NET-Entwickler.
+- save bitmap file
+- fast image processing .net
+lastmod: 2026-12-18
+linktitle: Wie man Pixel mit Direct Data Access in Aspose.Drawing liest
+og_description: Erfahren Sie, wie Sie Pixel schnell mit dem Direct Data Access von
+  Aspose.Drawing lesen. Dieser Schritt‑für‑Schritt‑Leitfaden zeigt .NET‑Entwicklern
+  Techniken zur Hochleistungs‑Bildverarbeitung, einschließlich Laden, Bearbeiten und
+  effizientes Speichern von Bitmap‑Daten.
 og_image_alt: 'Developer guide: Direct pixel access with Aspose.Drawing in .NET'
-og_title: Wie man Pixel liest – hochleistungsfähige Bildverarbeitung mit Aspose.Drawing
+og_title: Wie man Pixel schnell mit Aspose.Drawing in .NET liest
 schemas:
 - author: Aspose
   dateModified: '2026-07-22'
   description: Learn how to read pixels efficiently using Aspose.Drawing's direct
-    data access for high performance image processing in .NET.
+    data access for high‑performance image processing in .NET.
   headline: How to Read Pixels with Direct Data Access in Aspose.Drawing
   type: TechArticle
 - description: Learn how to read pixels efficiently using Aspose.Drawing's direct
-    data access for high performance image processing in .NET.
+    data access for high‑performance image processing in .NET.
   name: How to Read Pixels with Direct Data Access in Aspose.Drawing
   steps:
   - name: Load the Source Image
@@ -43,7 +44,7 @@ schemas:
     text: Persist the modified bitmap to disk. Adjust the output path as needed.
   type: HowTo
 - questions:
-  - answer: Yes, Aspose.Drawing works with .NET Framework, .NET Core, and .NET 5/6+.
+  - answer: Yes, Aspose.Drawing works with .NET Framework, .NET Core, and .NET 5/6+.
     question: Can I use Aspose.Drawing for .NET with other .NET frameworks?
   - answer: Absolutely—download a trial version [here](https://releases.aspose.com/).
     question: Is there a free trial available for Aspose.Drawing?
@@ -62,7 +63,7 @@ tags:
 - Aspose.Drawing
 - pixel manipulation
 - .NET image editing
-title: Wie man Pixel mit direktem Datenzugriff in Aspose.Drawing liest
+title: Wie man Pixel mit Direct Data Access in Aspose.Drawing liest
 url: /de/net/image-editing/direct-data-access/
 weight: 11
 ---
@@ -73,49 +74,47 @@ weight: 11
 
 # Wie man Pixel mit direktem Datenzugriff in Aspose.Drawing liest
 
-## Einführung
+## Einleitung
 
-In diesem Tutorial erfahren Sie **wie man Pixel** aus einem Bild liest und Pixeldaten wieder zurückschreibt, indem Sie die **direkten Datenzugriffs**‑Funktionen von Aspose.Drawing nutzen. Die Nutzung von **hochleistungsfähiger Bildverarbeitung** mit direktem Datenzugriff gibt Ihnen eine Low‑Level‑Kontrolle über Pixelpuffer, wodurch Bildmanipulation schnell und speichereffizient wird – ideal für benutzerdefinierte Filter, Bildanalyse oder massenhafte Pixel‑Transformationen in .NET‑Anwendungen.
+In diesem Tutorial erfahren Sie **wie man Pixel** aus einem Bild liest und Pixeldaten wieder zurückschreibt, indem Sie die **direkten Datenzugriff**‑Funktionen von Aspose.Drawing nutzen. Die Nutzung von **hochperformanter Bildverarbeitung** mit direktem Datenzugriff gibt Ihnen die Low‑Level‑Kontrolle über Pixelpuffer, wodurch Bildmanipulation schnell und speichereffizient wird – ideal für benutzerdefinierte Filter, Bildanalyse oder massenhafte Pixel‑Transformationen in .NET‑Anwendungen.
 
 ## Schnelle Antworten
 
-`ReadArgb32Pixels` ist eine Methode von `Bitmap`, die den vollständigen ARGB32‑Pixelpuffer extrahiert. `PixelFormat.Format32bppPArgb` ist ein 32‑Bit‑Pixel‑Format mit vor‑multipliziertem Alpha. `Bitmap` repräsentiert ein im Speicher befindliches Bild, dessen Pixeldaten direkt gelesen oder geschrieben werden können.
-
 - **Was ist die primäre Methode, um Pixel zu lesen?** Verwenden Sie `ReadArgb32Pixels` auf einer `Bitmap`‑Instanz.  
-- **Welches Pixel‑Format eignet sich am besten für direkten Zugriff?** `PixelFormat.Format32bppPArgb` liefert 32‑Bit‑ARGB‑Werte mit vor‑multipliziertem Alpha.  
+- **Welches Pixelformat eignet sich am besten für direkten Zugriff?** `PixelFormat.Format32bppPArgb` liefert 32‑Bit‑ARGB‑Werte mit vormultipliziertem Alpha.  
 - **Benötige ich eine Lizenz für Aspose.Drawing?** Eine kostenlose Testversion ist verfügbar; für den Produktionseinsatz ist eine Lizenz erforderlich.  
 - **Kann ich diesen Code auf .NET 6+ ausführen?** Ja, Aspose.Drawing unterstützt .NET 5, .NET 6 und neuere Versionen.  
 - **Ist die Operation thread‑sicher?** Lesen/Schreiben auf separaten Bitmap‑Instanzen ist sicher; vermeiden Sie das Teilen derselben Bitmap über Threads hinweg ohne Synchronisation.
 
-`ReadArgb32Pixels` liest den gesamten ARGB32‑Pixelpuffer eines Bitmaps in ein Integer‑Array.  
-`PixelFormat.Format32bppPArgb` ist ein 32‑Bit‑Pixel‑Format mit vor‑multipliziertem Alpha.  
-`Bitmap` stellt ein Bild dar, das durch Pixeldaten definiert ist.
+## Wie liest man Pixel mit Aspose.Drawing?
+
+Laden Sie das Quell‑Bitmap, extrahieren Sie dessen ARGB32‑Puffer mit `ReadArgb32Pixels`, manipulieren Sie das Integer‑Array nach Bedarf und schreiben Sie den modifizierten Puffer anschließend mit `WriteArgb32Pixels` zurück. Dieses Zwei‑Schritt‑Muster eliminiert Aufrufe pro Pixel und liefert die Geschwindigkeit, die für die Echtzeit‑Verarbeitung von Millionen von Pixeln erforderlich ist.
 
 ## Was ist direkter Datenzugriff in Aspose.Drawing?
 
-Direkter Datenzugriff ermöglicht es Ihnen, den gesamten Pixelpuffer eines Bitmaps in einem einzigen Aufruf abzurufen oder zu ersetzen, wodurch der Overhead von Getter/Setter‑Methoden pro Pixel entfällt. Dieser Ansatz liest ein ARGB32‑Integer‑Array (`0xAARRGGBB`), das Sie mit beliebiger .NET‑Logik manipulieren können, und schreibt das modifizierte Array in einem Vorgang zurück.
+Direkter Datenzugriff ermöglicht es Ihnen, den gesamten Pixelpuffer eines Bitmaps in einem einzigen Aufruf abzurufen oder zu ersetzen, wodurch der Overhead von Getter/Setter‑Methoden pro Pixel entfällt. Dieser Ansatz liest ein ARGB32‑Integer‑Array (`0xAARRGGBB`), das Sie mit beliebiger .NET‑Logik manipulieren können, und schreibt das modifizierte Array anschließend in einem Vorgang zurück.
 
-## Warum direkten Datenzugriff für hochleistungsfähige Bildverarbeitung verwenden?
+## Warum direkten Datenzugriff für hochperformante Bildverarbeitung verwenden?
 
-Er ermöglicht das Laden eines Bildes in ein verwaltetes Integer‑Array, die Verarbeitung von Millionen von Pixeln mit vektorisiertem oder parallelem Code und das Zurückschreiben des Ergebnisses in nur zwei API‑Aufrufen. Das reduziert Interop‑Übergänge um bis zu **90 %** und erlaubt die Verarbeitung von **10.000 × 10.000‑Pixel**‑Bildern, ohne zusätzliche temporäre Puffer zu allokieren, und liefert echte Hochleistungs‑Bildverarbeitung.
+Damit können Sie ein Bild in ein verwaltetes Integer‑Array laden, Millionen von Pixeln mit vektorisiertem oder parallelem Code verarbeiten und das Ergebnis mit nur zwei API‑Aufrufen zurückschreiben. Dies reduziert Interop‑Übergänge um bis zu **90 %** und ermöglicht die Verarbeitung von **10.000 × 10.000‑Pixel**‑Bildern, ohne zusätzliche temporäre Puffer zu allokieren, und liefert echte Hochleistungs‑Bildverarbeitung.
 
 ## Häufige Anwendungsfälle
 
 - Erstellung benutzerdefinierter Bildfilter (Sepia, Kantenerkennung, **Sepia‑Filter anwenden**)  
-- Durchführung pixel‑basierter statistischer Analysen für Computer‑Vision‑Aufgaben  
-- Konvertierung von Farbräumen oder Anwendung massenhafter Farbkorrekturen  
-- Generierung von Thumbnails oder **massives Bild‑Wasserzeichen** für sehr große Bildmengen  
+- Durchführung pixelbasierter statistischer Analysen für Computer‑Vision‑Aufgaben  
+- Umwandlung von Bildfarbräumen oder Anwendung massenhafter Farbkorrekturen  
+- Erstellung von Thumbnails oder **massiver Bildwasserzeichen** für große Bildchargen  
 
 ## Voraussetzungen
 
 - **Aspose.Drawing‑Bibliothek:** Laden Sie die neueste Aspose.Drawing‑Version für .NET von der offiziellen Website herunter und binden Sie sie ein.  
-- **Entwicklungsumgebung:** Jede .NET‑IDE (Visual Studio, Rider, VS Code) mit dem installierten Aspose.Drawing‑NuGet‑Paket.  
+- **Entwicklungsumgebung:** Jede .NET‑IDE (Visual Studio, Rider, VS Code) mit installiertem Aspose.Drawing‑NuGet‑Paket.  
 
-Sie können die Bibliothek [hier](https://releases.aspose.com/drawing/net/) herunterladen. Sie können auch die Haupt‑Aspose‑Release‑Seite [hier](https://releases.aspose.com/) besuchen.
+Sie können die Bibliothek [hier](https://releases.aspose.com/drawing/net/) herunterladen. Sie können auch die Haupt‑Aspose‑Release‑Seite [hier](https://releases.aspose.com/) besuchen.  
 
-## Namespaces importieren
+## Namensräume importieren
 
-Zuerst bringen Sie den benötigten Namespace in den Gültigkeitsbereich, damit die Bitmap‑Klassen verfügbar sind.
+Der Namensraum `System.Drawing` stellt die Klasse `Bitmap` bereit, die Pixeldaten für im Speicher befindliche Bilder kapselt. Importieren Sie ihn, damit die Bitmap‑Klassen verfügbar sind.
 
 ```csharp
 using System.Drawing;
@@ -125,7 +124,7 @@ using System.Drawing;
 
 ### Schritt 1: Quellbild laden  
 
-Wir beginnen damit, das Bild zu laden, das Sie analysieren möchten. Ersetzen Sie den Platzhalter‑Pfad durch den tatsächlichen Speicherort Ihrer Bilddatei.
+Die Klasse `Bitmap` repräsentiert ein im Speicher befindliches Bild, dessen Pixeldaten direkt gelesen oder geschrieben werden können. Wir beginnen damit, das Bild zu laden, das Sie analysieren möchten. Ersetzen Sie den Platzhalterpfad durch den tatsächlichen Speicherort Ihrer Bilddatei.
 
 ```csharp
 Bitmap sourceBitmap = new Bitmap("Your Document Directory" + @"Images\aspose_logo.png");
@@ -133,7 +132,7 @@ Bitmap sourceBitmap = new Bitmap("Your Document Directory" + @"Images\aspose_log
 
 ### Schritt 2: Ziel‑Bitmap erstellen  
 
-Erstellen Sie ein neues Bitmap, das den Abmessungen der Quelle entspricht und ein 32‑Bit‑Pixel‑Format verwendet, das für direkten Zugriff geeignet ist.
+Erstellen Sie ein neues Bitmap, das den Quellabmessungen entspricht und ein 32‑Bit‑Pixelformat verwendet, das für direkten Zugriff geeignet ist. Das Format `PixelFormat.Format32bppPArgb` speichert jedes Pixel als 32‑Bit‑Integer mit vormultipliziertem Alpha, was für Massenoperationen optimal ist.
 
 ```csharp
 Bitmap targetBitmap = new Bitmap(sourceBitmap.Width, sourceBitmap.Height, System.Drawing.Imaging.PixelFormat.Format32bppPArgb);
@@ -141,7 +140,7 @@ Bitmap targetBitmap = new Bitmap(sourceBitmap.Width, sourceBitmap.Height, System
 
 ### Schritt 3: Pixeldaten lesen  
 
-Lesen Sie den gesamten ARGB32‑Pixelpuffer des Quell‑Bitmaps in ein Integer‑Array. Dies ist der **Wie‑man‑Pixel‑liest**‑Schritt.
+`ReadArgb32Pixels` extrahiert den vollständigen ARGB32‑Pixelpuffer eines Bitmaps in ein Integer‑Array. Dieser einzelne Aufruf liefert ein `int[]`, wobei jedes Element die Alpha-, Rot-, Grün- und Blau‑Kanäle (`0xAARRGGBB`) kodiert. Sie können das Array nun mit jedem .NET‑Algorithmus manipulieren.
 
 ```csharp
 int[] pixels = new int[sourceBitmap.Width * sourceBitmap.Height];
@@ -150,7 +149,7 @@ sourceBitmap.ReadArgb32Pixels(pixels);
 
 ### Schritt 4: Pixeldaten schreiben  
 
-Nach optionalen Manipulationen (z. B. Anwendung eines Filters) schreiben Sie das Pixel‑Array zurück in das Ziel‑Bitmap. Dies demonstriert **wie man Pixel effizient schreibt**.
+`WriteArgb32Pixels` ersetzt den internen Puffer des Bitmaps durch den Inhalt Ihres Integer‑Arrays. Nachdem Sie Ihren Filter oder Ihre Transformation angewendet haben, rufen Sie diese Methode auf, um die modifizierten Pixel in einem Vorgang zurück zum Ziel‑Bitmap zu übertragen.
 
 ```csharp
 targetBitmap.WriteArgb32Pixels(pixels);
@@ -158,7 +157,7 @@ targetBitmap.WriteArgb32Pixels(pixels);
 
 ### Schritt 5: Ergebnis speichern  
 
-Speichern Sie das modifizierte Bitmap auf der Festplatte. Passen Sie den Ausgabepfad nach Bedarf an.
+Speichern Sie das modifizierte Bitmap mit der Methode `Save` auf dem Datenträger. Passen Sie den Ausgabepfad nach Bedarf an; die API wählt automatisch den passenden Encoder basierend auf der von Ihnen angegebenen Dateierweiterung.
 
 ```csharp
 targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png");
@@ -166,47 +165,49 @@ targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png"
 
 ## Häufige Probleme und Lösungen
 
-| Problem | Lösung |
+| Issue | Solution |
 |-------|----------|
-| **`ArgumentException` bei `ReadArgb32Pixels`** | Stellen Sie sicher, dass das Quell‑Bitmap ein 32‑Bit‑Pixel‑Format verwendet; andernfalls konvertieren Sie es zuerst mit `sourceBitmap.Clone(..., PixelFormat.Format32bppPArgb)`. |
-| **Falsche Farben nach dem Schreiben** | Vergewissern Sie sich, dass Sie den Alpha‑Kanal nicht unbeabsichtigt verändern; behalten Sie den `0xFF` (undurchsichtig) Wert, wenn Sie keine Transparenz benötigen. |
-| **Leistungsabfall bei sehr großen Bildern** | Verarbeiten Sie das Pixel‑Array in Teilen oder nutzen Sie `Parallel.For`, um mehrere Kerne zu verwenden. `Parallel.For` führt eine Schleife parallel über mehrere Threads aus. |
+| **`ArgumentException` bei `ReadArgb32Pixels`** | Stellen Sie sicher, dass das Quell‑Bitmap ein 32‑Bit‑Pixelformat verwendet; andernfalls konvertieren Sie es zuerst mit `sourceBitmap.Clone(..., PixelFormat.Format32bppPArgb)`. |
+| **Falsche Farben nach dem Schreiben** | Stellen Sie sicher, dass Sie den Alpha‑Kanal nicht unbeabsichtigt verändern; behalten Sie den Wert `0xFF` (undurchsichtig) bei, wenn Sie keine Transparenz benötigen. |
+| **Leistungsabfall bei sehr großen Bildern** | Verarbeiten Sie das Pixel‑Array in Teilen oder verwenden Sie `Parallel.For`, um mehrere Kerne zu nutzen. `Parallel.For` führt eine Schleife parallel über mehrere Threads aus. |
 
 ## Häufig gestellte Fragen
 
-**Q: Kann ich Aspose.Drawing für .NET mit anderen .NET‑Frameworks verwenden?**  
-A: Ja, Aspose.Drawing funktioniert mit .NET Framework, .NET Core und .NET 5/6+.  
+**F: Kann ich Aspose.Drawing für .NET mit anderen .NET‑Frameworks verwenden?**  
+A: Ja, Aspose.Drawing funktioniert mit .NET Framework, .NET Core und .NET 5/6+.
 
-**Q: Gibt es eine kostenlose Testversion von Aspose.Drawing?**  
-A: Absolut – laden Sie eine Testversion [hier](https://releases.aspose.com/) herunter.  
+**F: Gibt es eine kostenlose Testversion für Aspose.Drawing?**  
+A: Auf jeden Fall – laden Sie eine Testversion [hier](https://releases.aspose.com/) herunter.
 
-**Q: Wie erhalte ich Support für Aspose.Drawing?**  
-A: Besuchen Sie das [Aspose.Drawing‑Forum](https://forum.aspose.com/c/drawing/44) für Community‑Hilfe und offiziellen Support.  
+**F: Wie kann ich Support für Aspose.Drawing erhalten?**  
+A: Besuchen Sie das [Aspose.Drawing‑Forum](https://forum.aspose.com/c/drawing/44) für Community‑Hilfe und offiziellen Support.
 
-**Q: Wo finde ich die Dokumentation für Aspose.Drawing?**  
-A: Die vollständige API‑Referenz ist auf der [Aspose.Drawing‑Dokumentationsseite](https://reference.aspose.com/drawing/net/) verfügbar.  
+**F: Wo finde ich die Dokumentation für Aspose.Drawing?**  
+A: Die vollständige API‑Referenz ist auf der [Aspose.Drawing‑Dokumentationsseite](https://reference.aspose.com/drawing/net/) verfügbar.
 
-**Q: Wie kaufe ich eine Lizenz für Aspose.Drawing?**  
-A: Sie können eine Lizenz direkt im Aspose‑Store [hier](https://purchase.aspose.com/buy) erwerben.  
+**F: Wie kaufe ich eine Lizenz für Aspose.Drawing?**  
+A: Sie können eine Lizenz direkt im Aspose‑Store [hier](https://purchase.aspose.com/buy) erwerben.
 
-**Q: Kann ich Pixeldaten in einer multithreaded Umgebung manipulieren?**  
+**F: Kann ich Pixeldaten in einer multithreaded Umgebung manipulieren?**  
 A: Ja, solange jeder Thread mit seiner eigenen Bitmap‑Instanz arbeitet oder Sie den Zugriff auf gemeinsam genutzte Ressourcen synchronisieren.
 
 ## Fazit
 
-Sie haben nun gelernt **wie man Pixel** aus einem Bitmap liest, das ARGB32‑Array manipuliert und **Pixeldaten** mit Aspose.Drawing‑direktem Datenzugriff zurückschreibt. Dieser Ansatz ermöglicht **hochleistungsfähige Bildverarbeitung** für benutzerdefinierte Filter, pixel‑basierte Analysen und massenhafte Transformationen in Ihren .NET‑Anwendungen.
+Sie haben nun gelernt **wie man Pixel** aus einem Bitmap liest, das ARGB32‑Array manipuliert und **Pixeldaten** mithilfe des direkten Datenzugriffs von Aspose.Drawing zurückschreibt. Dieser Ansatz ermöglicht **hochperformante Bildverarbeitung** für benutzerdefinierte Filter, pixelbasierte Analysen und massenhafte Transformationen in Ihren .NET‑Anwendungen. Als Nächstes können Sie Parallelverarbeitungs‑Muster erkunden oder den Workflow in eine Bildverarbeitungs‑Pipeline integrieren, um Tausende von Dateien automatisch zu verarbeiten.
+
+Weitere Ressourcen finden Sie auf der Aspose‑Release‑Seite [hier](https://releases.aspose.com/).
 
 ---
 
-**Last Updated:** 2026-10-18  
-**Tested with:** Aspose.Drawing 24.12 für .NET (neueste)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-12-18  
+**Getestet mit:** Aspose.Drawing 24.12 for .NET (latest)  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 
-- [Wie man Bilder ohne Qualitätsverlust skaliert – Bildbearbeitung mit Aspose.Drawing](/drawing/net/image-editing/)
+- [Wie man ein Bild ohne Qualitätsverlust skaliert – Bildbearbeitung mit Aspose.Drawing](/drawing/net/image-editing/)
 - [Wie man Bilder mit Aspose.Drawing für .NET skaliert](/drawing/net/image-editing/scale/)
-- [Wie man ein Bild zu PNG mit Aspose.Drawing für .NET zuschneidet](/drawing/net/image-editing/cropping/)
+- [Wie man ein Bild zu PNG zuschneidet mit Aspose.Drawing für .NET](/drawing/net/image-editing/cropping/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
