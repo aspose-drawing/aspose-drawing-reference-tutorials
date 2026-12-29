@@ -1,8 +1,6 @@
 ---
 date: 2026-12-29
-description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in .NET.
-  This tutorial shows drawing a rotated rectangle, applying matrix rotation, translation
-  and scaling in C#.
+description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in .NET. This tutorial shows drawing a rotated rectangle, applying matrix rotation, translation and scaling in C#.
 images:
 - /net/coordinate-transformations/matrix-transformations/og-image.png
 keywords:
@@ -13,49 +11,30 @@ keywords:
 - matrix transformation tutorial
 lastmod: 2026-12-29
 linktitle: Matrix Transformations in Aspose.Drawing
-og_description: Learn how to rotate rectangle using Aspose.Drawing matrix API. The
-  guide covers drawing rotated rectangles, applying matrix rotation, translation and
-  scaling in C#.
-og_image_alt: Screenshot of a rotated rectangle created with Aspose.Drawing using
-  matrix transformations
+og_description: Learn how to rotate rectangle using Aspose.Drawing matrix API. The guide covers drawing rotated rectangles, applying matrix rotation, translation and scaling in C#.
+og_image_alt: Screenshot of a rotated rectangle created with Aspose.Drawing using matrix transformations
 og_title: How to rotate rectangle with Aspose.Drawing matrix API
 schemas:
 - author: Aspose
   dateModified: '2026-12-29'
-  description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
-    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
-    and scaling in C#.
+  description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in .NET, covering drawing rotated rectangle, applying matrix rotation, translation and scaling in C#.
   headline: How to rotate rectangle with Aspose.Drawing matrix API
   type: TechArticle
-- description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
-    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
-    and scaling in C#.
+- description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in .NET, covering drawing rotated rectangle, applying matrix rotation, translation and scaling in C#.
   name: How to rotate rectangle with Aspose.Drawing matrix API
   steps:
   - name: set up the canvas
-    text: Create a bitmap that will serve as the drawing surface. We also clear it
-      with a neutral gray background so the transformed shapes stand out. > **Pro
-      tip:** Using `Format32bppPArgb` ensures correct alpha handling when you later
-      apply anti‑aliasing.
+    text: Create a bitmap that will serve as the drawing surface. We also clear it with a neutral gray background so the transformed shapes stand out. > **Pro tip:** Using `Format32bppPArgb` ensures correct alpha handling when you later apply anti‑aliasing.
   - name: define the original rectangle
-    text: This rectangle is the base shape we’ll transform. Its coordinates are chosen
-      to keep it well within the canvas bounds.
+    text: This rectangle is the base shape we’ll transform. Its coordinates are chosen to keep it well within the canvas bounds.
   - name: rotate the rectangle (draw rotated rectangle)
-    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
-      transformation matrix used for rotation, scaling and translation. We now **apply
-      matrix rotation** of 15 degrees around the origin. The helper method `TransformPath`
-      (shown later) takes a lambda that receives a `Matrix` instance
+    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine transformation matrix used for rotation, scaling and translation. We now **apply matrix rotation** of 15 degrees around the origin. The helper method `TransformPath` (shown later) takes a lambda that receives a `Matrix` instance
   - name: translate the rectangle
-    text: Translation moves the shape without altering its size or orientation. Here
-      we shift it left‑up by 250 pixels.
+    text: Translation moves the shape without altering its size or orientation. Here we shift it left‑up by 250 pixels.
   - name: scale the rectangle (matrix scaling C#)
-    text: Scaling changes the rectangle’s dimensions. A factor of `0.3f` reduces both
-      width and height to 30 % of the original size.
+    text: Scaling changes the rectangle’s dimensions. A factor of `0.3f` reduces both width and height to 30 % of the original size.
   - name: save the result
-    text: Finally, write the transformed image to disk. Adjust the path to point to
-      a folder that exists on your machine. > **Note:** The `TransformPath` method
-      (used in the steps above) creates a `GraphicsPath` from the rectangle, applies
-      the supplied matrix, and draws the transformed shape. It’s a compact w
+    text: Finally, write the transformed image to disk. Adjust the path to point to a folder that exists on your machine. > **Note:** The `TransformPath` method (used in the steps above) creates a `GraphicsPath` from the rectangle, applies the supplied matrix, and draws the transformed shape. It’s a compact w
   type: HowTo
 - questions:
   - answer: The documentation is available **[Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/)**.
@@ -118,9 +97,7 @@ Aspose.Drawing runs on **three major operating systems** (Windows, Linux, macOS)
 
 ## Import namespaces
 
-The `Bitmap` class represents an in‑memory image that you can draw onto.  
-`Graphics` provides drawing methods for that bitmap.  
-`Matrix` defines the affine transformations applied to graphics objects.
+> **Note:** Aspose.Drawing provides its own namespaces (e.g., `Aspose.Drawing`, `Aspose.Drawing.Drawing2D`, `Aspose.Drawing.Imaging`). The example below uses `System.Drawing` for illustration, but when working with Aspose.Drawing replace these with the corresponding Aspose.Drawing classes.
 
 ```csharp
 using System;

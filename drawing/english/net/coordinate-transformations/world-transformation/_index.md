@@ -72,7 +72,7 @@ tags:
 - .NET graphics
 - PNG export
 - world transformation
-title: How to rotate image in C# and convert drawing to PNG
+title: Learn to rotate image in C# and convert drawing to PNG with Aspose.Drawing
 url: /net/coordinate-transformations/world-transformation/
 weight: 15
 ---
@@ -125,7 +125,7 @@ Now, let’s dive into the code!
 ## Import namespaces
 
 The `Bitmap`, `Graphics`, and Aspose drawing utilities live in these namespaces.  
-**Definition:** `System.Drawing` provides core GDI+ types, while `Aspose.Drawing` extends them with cross‑platform capabilities, allowing you to run the same code on Windows, Linux and macOS without additional dependencies.
+**Definition:** `Aspose.Drawing` provides the core types for image creation and manipulation, while extending functionality for cross‑platform use.
 
 ## Step‑by‑step guide
 
