@@ -154,12 +154,10 @@ A4: Nhận hỗ trợ từ cộng đồng Aspose.Drawing tại [Aspose Forum](ht
 
 A5: Bạn có thể mua nó [tại đây](https://purchase.aspose.com/buy).
 
-**Câu hỏi bổ sung**
-
-**Q: Tôi có thể sử dụng đoạn mã này trong một ứng dụng web ASP.NET không?**  
+### Q6: Tôi có thể sử dụng đoạn mã này trong một ứng dụng web ASP.NET không?
 A: Có – logic `LoadAndSave` giống nhau hoạt động trong ASP.NET, MVC hoặc Razor Pages; chỉ cần đảm bảo quy trình web có quyền đọc/ghi vào các thư mục đích.
 
-**Q: Có thể xử lý ảnh song song để tăng tốc chuyển đổi hàng loạt không?**  
+### Q7: Có thể xử lý ảnh song song để tăng tốc chuyển đổi hàng loạt không?
 A: Chắc chắn. Bao các lời gọi `LoadAndSave` trong một vòng `Parallel.ForEach`, nhưng phải xử lý việc giải phóng `Bitmap` một cách an toàn với đa luồng.
 
 ## Kết luận

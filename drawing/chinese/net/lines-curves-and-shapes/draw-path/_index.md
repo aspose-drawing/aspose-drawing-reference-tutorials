@@ -156,12 +156,10 @@ A4：在 [此处](https://purchase.aspose.com/temporary-license/) 获取临时�
 
 A5：是的，您可以在 [此处](https://purchase.aspose.com/buy) 购买 Aspose.Drawing。
 
-**附加问答**
-
-**Q: 我可以使用 GraphicsPath 绘制自定义贝塞尔曲线吗？**  
+### Q6: 我可以使用 GraphicsPath 绘制自定义贝塞尔曲线吗？
 A: 当然可以 – 使用 `path.AddBezier(...)` 定义平滑曲线。
 
-**Q: 在重新使用之前，我如何清除 GraphicsPath？**  
+### Q7: 在重新使用之前，我如何清除 GraphicsPath？
 A: 调用 `path.Reset()` 可移除所有图形并重新开始。
 
 ## 结论

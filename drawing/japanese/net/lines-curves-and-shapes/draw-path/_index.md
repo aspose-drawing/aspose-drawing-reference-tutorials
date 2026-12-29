@@ -158,12 +158,10 @@ A4: 一時ライセンスは [here](https://purchase.aspose.com/temporary-licens
 
 A5: はい、Aspose.Drawing は [here](https://purchase.aspose.com/buy) で購入できます。
 
-**追加の Q&A**
-
-**Q: GraphicsPath でカスタムベジエ曲線を描画できますか？**  
+### Q6: GraphicsPath でカスタムベジエ曲線を描画できますか？
 A: もちろんです – `path.AddBezier(...)` を使用して滑らかな曲線を定義します。
 
-**Q: 再利用する前に GraphicsPath をクリアするにはどうすればよいですか？**  
+### Q7: 再利用する前に GraphicsPath をクリアするにはどうすればよいですか？
 A: `path.Reset()` を呼び出してすべての図形を削除し、リセットします。
 
 ## 結論

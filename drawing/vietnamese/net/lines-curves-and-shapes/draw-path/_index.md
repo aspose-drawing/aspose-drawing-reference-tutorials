@@ -156,12 +156,10 @@ A4: Lấy giấy phép tạm thời [here](https://purchase.aspose.com/temporary
 
 A5: Có, bạn có thể mua Aspose.Drawing [here](https://purchase.aspose.com/buy).
 
-**Additional Q&A**
-
-**Q: Tôi có thể vẽ các đường cong Bezier tùy chỉnh với GraphicsPath không?**  
+### Q6: Tôi có thể vẽ các đường cong Bezier tùy chỉnh với GraphicsPath không?
 **A:** Chắc chắn – sử dụng `path.AddBezier(...)` để định nghĩa các đường cong mượt mà.
 
-**Q: Làm sao để xóa một GraphicsPath trước khi tái sử dụng?**  
+### Q7: Làm sao để xóa một GraphicsPath trước khi tái sử dụng?
 **A:** Gọi `path.Reset()` để loại bỏ tất cả các figure và bắt đầu lại.
 
 ## Kết luận

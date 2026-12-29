@@ -152,10 +152,10 @@ A4: Ideiglenes licencet szerezhet [itt](https://purchase.aspose.com/temporary-li
 ### Q5: Megvásárolhatom az Aspose.Drawing‑ot?
 A5: Igen, az Aspose.Drawing‑ot megvásárolhatja [itt](https://purchase.aspose.com/buy).
 
-**K: Rajzolhatok egyedi Bézier-görbéket a GraphicsPath‑szel?**  
+### Q6: Rajzolhatok egyedi Bézier-görbéket a GraphicsPath‑szel?
 A: Teljesen – használja a `path.AddBezier(...)`‑t a sima görbék definiálásához.
 
-**K: Hogyan törölhetem a GraphicsPath‑t újrahasználat előtt?**  
+### Q7: Hogyan törölhetem a GraphicsPath‑t újrahasználat előtt?
 A: Hívja a `path.Reset()`‑t az összes ábra eltávolításához és az újrakezdéshez.
 
 ## Összegzés

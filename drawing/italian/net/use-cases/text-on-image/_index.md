@@ -181,16 +181,14 @@ Partecipa alla community e ottieni supporto sul [forum Aspose.Drawing](https://f
 ### Come iniziare con Aspose.Drawing?
 Inizia scaricando la libreria dalla [pagina di download di Aspose.Drawing](https://releases.aspose.com/drawing/net/) ed esplora la completa [documentazione](https://reference.aspose.com/drawing/net/).
 
-**Domande aggiuntive**
+### Come centrare orizzontalmente il testo sull'immagine?
+Misura la larghezza della stringa con `Graphics.MeasureString`, sottraila dalla larghezza dell'immagine, dividi per due e usa quella coordinata X quando chiami `DrawString`.
 
-**D: Come centrare orizzontalmente il testo sull'immagine?**  
-R: Misura la larghezza della stringa con `Graphics.MeasureString`, sottraila dalla larghezza dell'immagine, dividi per due e usa quella coordinata X quando chiami `DrawString`.
+### Posso aggiungere testo multilinea con interruzioni di riga?
+Sì — usa `StringFormat` con `FormatFlags.LineLimit` e passa una stringa contenente `\n` a `DrawString`.
 
-**D: Posso aggiungere testo multilinea con interruzioni di riga?**  
-R: Sì — usa `StringFormat` con `FormatFlags.LineLimit` e passa una stringa contenente `\n` a `DrawString`.
-
-**D: Aspose.Drawing supporta testo trasparente?**  
-R: Assolutamente. Imposta il colore del pennello usando `Color.FromArgb(alpha, r, g, b)` dove `alpha` controlla l'opacità.
+### Aspose.Drawing supporta testo trasparente?
+Assolutamente. Imposta il colore del pennello usando `Color.FromArgb(alpha, r, g, b)` dove `alpha` controlla l'opacità.
 
 ## Conclusione
 Aspose.Drawing semplifica le attività di manipolazione delle immagini in .NET, offrendo un toolkit robusto che può **elaborare oltre 30 formati immagine** e **gestire file superiori a 500 MB** senza caricare l'intera immagine in memoria. Aggiungere una sovrapposizione di testo è solo un esempio della sua versatilità, consentendoti di creare filigrane, didascalie e grafiche personalizzate in modo efficiente.

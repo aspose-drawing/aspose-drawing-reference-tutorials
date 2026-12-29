@@ -157,12 +157,10 @@ A4: Verkrijg een tijdelijke licentie [hier](https://purchase.aspose.com/temporar
 
 A5: Ja, je kunt Aspose.Drawing [hier](https://purchase.aspose.com/buy) kopen.
 
-**Aanvullende Q&A**
-
-**Q: Kan ik aangepaste Bezier‑krommen tekenen met GraphicsPath?**  
+### Q6: Kan ik aangepaste Bezier‑krommen tekenen met GraphicsPath?
 A: Absoluut – gebruik `path.AddBezier(...)` om vloeiende krommen te definiëren.
 
-**Q: Hoe maak ik een GraphicsPath leeg voordat ik deze opnieuw gebruik?**  
+### Q7: Hoe maak ik een GraphicsPath leeg voordat ik deze opnieuw gebruik?
 A: Roep `path.Reset()` aan om alle figuren te verwijderen en opnieuw te beginnen.
 
 ## Conclusie

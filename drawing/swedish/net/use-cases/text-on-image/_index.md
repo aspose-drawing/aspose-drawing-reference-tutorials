@@ -178,16 +178,14 @@ Engage with the community and get support on the [Aspose.Drawing forum](https://
 ### Hur kommer jag igång med Aspose.Drawing?
 Begin by downloading the library from the [Aspose.Drawing download page](https://releases.aspose.com/drawing/net/) and explore the comprehensive [documentation](https://reference.aspose.com/drawing/net/).
 
-**Additional Q&A**
+### How do I center text horizontally on the image?
+Measure the string width with `Graphics.MeasureString`, subtract it from the image width, divide by two, and use that X coordinate when calling `DrawString`.
 
-**Q: How do I center text horizontally on the image?**  
-A: Measure the string width with `Graphics.MeasureString`, subtract it from the image width, divide by two, and use that X coordinate when calling `DrawString`.
+### Can I add multi‑line text with line breaks?
+Yes—use `StringFormat` with `FormatFlags.LineLimit` and pass a string containing `\n` to `DrawString`.
 
-**Q: Can I add multi‑line text with line breaks?**  
-A: Yes—use `StringFormat` with `FormatFlags.LineLimit` and pass a string containing `\n` to `DrawString`.
-
-**Q: Does Aspose.Drawing support transparent text?**  
-A: Absolutely. Set the brush color using `Color.FromArgb(alpha, r, g, b)` where `alpha` controls opacity.
+### Does Aspose.Drawing support transparent text?
+Absolutely. Set the brush color using `Color.FromArgb(alpha, r, g, b)` where `alpha` controls opacity.
 
 ## Slutsats
 Aspose.Drawing simplifies image manipulation tasks in .NET, offering a robust toolkit that can **process over 30 image formats** and **handle files larger than 500 MB** without full memory loading. Adding a text overlay is just one example of its versatility, enabling you to create watermarks, captions, and custom graphics efficiently.

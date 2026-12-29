@@ -181,17 +181,15 @@ Csatlakozzon a közösséghez és kérjen támogatást az [Aspose.Drawing fórum
 ### Hogyan kezdjek hozzá az Aspose.Drawing-hez?
 Töltse le a könyvtárat a [Aspose.Drawing letöltési oldalról](https://releases.aspose.com/drawing/net/) és fedezze fel a részletes [dokumentációt](https://reference.aspose.com/drawing/net/).
 
-**További kérdések és válaszok**
-
-**K: Hogyan helyezhetem középre a szöveget vízszintesen a képen?**  
+### Hogyan helyezhetem középre a szöveget vízszintesen a képen?
 **V:**  
 Mérje meg a karakterlánc szélességét a `Graphics.MeasureString`‑vel, vonja le a kép szélességéből, ossza el kettővel, és ezt az X koordinátát használja a `DrawString` hívásakor.
 
-**K: Hozzáadhatok több soros szöveget sortörésekkel?**  
+### Hozzáadhatok több soros szöveget sortörésekkel?
 **V:**  
 Igen – használja a `StringFormat`‑ot a `FormatFlags.LineLimit` beállítással, és adjon át egy `\n` karaktert tartalmazó karakterláncot a `DrawString`‑nek.
 
-**K: Támogatja-e az Aspose.Drawing az átlátszó szöveget?**  
+### Támogatja-e az Aspose.Drawing az átlátszó szöveget?
 **V:**  
 Teljesen. Állítsa be az ecset színét a `Color.FromArgb(alpha, r, g, b)` használatával, ahol az `alpha` az átlátszóságot szabályozza.
 

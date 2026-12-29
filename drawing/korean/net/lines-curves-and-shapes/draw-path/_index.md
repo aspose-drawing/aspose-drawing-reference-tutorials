@@ -152,12 +152,10 @@ A4: 임시 라이선스는 [here](https://purchase.aspose.com/temporary-license/
 ### Q5: Aspose.Drawing를 구매할 수 있나요?
 A5: 예, Aspose.Drawing는 [here](https://purchase.aspose.com/buy)에서 구매할 수 있습니다.
 
-**추가 Q&A**
-
-**Q: GraphicsPath로 사용자 정의 베지어 곡선을 그릴 수 있나요?**  
+### Q6: GraphicsPath로 사용자 정의 베지어 곡선을 그릴 수 있나요?
 A: 물론입니다 – 부드러운 곡선을 정의하려면 `path.AddBezier(...)`를 사용하십시오.
 
-**Q: 재사용하기 전에 GraphicsPath를 어떻게 초기화합니까?**  
+### Q7: 재사용하기 전에 GraphicsPath를 어떻게 초기화합니까?
 A: 모든 도형을 제거하고 새로 시작하려면 `path.Reset()`을 호출하십시오.
 
 ## 결론

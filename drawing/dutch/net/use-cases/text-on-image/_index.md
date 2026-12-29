@@ -180,16 +180,14 @@ Ga in gesprek met de community en krijg ondersteuning op het [Aspose.Drawing for
 ### Hoe begin ik met Aspose.Drawing?
 Begin met het downloaden van de bibliotheek vanaf de [Aspose.Drawing downloadpagina](https://releases.aspose.com/drawing/net/) en verken de uitgebreide [documentatie](https://reference.aspose.com/drawing/net/).
 
-**Aanvullende Vragen & Antwoorden**
+### Hoe centreer ik tekst horizontaal op de afbeelding?
+Meet de tekenreeksbreedte met `Graphics.MeasureString`, trek deze af van de afbeeldingsbreedte, deel door twee, en gebruik die X‑coördinaat bij het aanroepen van `DrawString`.
 
-**Q: Hoe centreer ik tekst horizontaal op de afbeelding?**  
-A: Meet de tekenreeksbreedte met `Graphics.MeasureString`, trek deze af van de afbeeldingsbreedte, deel door twee, en gebruik die X‑coördinaat bij het aanroepen van `DrawString`.
+### Kan ik meerregelige tekst met regeleinden toevoegen?
+Ja — gebruik `StringFormat` met `FormatFlags.LineLimit` en geef een tekenreeks met `\n` door aan `DrawString`.
 
-**Q: Kan ik meerregelige tekst met regeleinden toevoegen?**  
-A: Ja — gebruik `StringFormat` met `FormatFlags.LineLimit` en geef een tekenreeks met `\n` door aan `DrawString`.
-
-**Q: Ondersteunt Aspose.Drawing transparante tekst?**  
-A: Absoluut. Stel de penseelkleur in met `Color.FromArgb(alpha, r, g, b)` waarbij `alpha` de doorzichtigheid regelt.
+### Ondersteunt Aspose.Drawing transparante tekst?
+Absoluut. Stel de penseelkleur in met `Color.FromArgb(alpha, r, g, b)` waarbij `alpha` de doorzichtigheid regelt.
 
 ## Conclusie
 Aspose.Drawing vereenvoudigt beeldbewerkings‑taken in .NET en biedt een robuuste toolkit die **meer dan 30 beeldformaten** kan **verwerken en bestanden groter dan 500 MB** aankan zonder volledige geheugenlading. Het toevoegen van een tekstoverlay is slechts één voorbeeld van de veelzijdigheid, waardoor je efficiënt watermerken, bijschriften en aangepaste graphics kunt maken.

@@ -159,12 +159,10 @@ A4: Dapatkan lisensi sementara [di sini](https://purchase.aspose.com/temporary-l
 
 A5: Ya, Anda dapat membeli Aspose.Drawing [di sini](https://purchase.aspose.com/buy).
 
-**Additional Q&A**
-
-**Q: Bisakah saya menggambar kurva Bezier khusus dengan GraphicsPath?**  
+### Q6: Bisakah saya menggambar kurva Bezier khusus dengan GraphicsPath?
 A: Tentu – gunakan `path.AddBezier(...)` untuk mendefinisikan kurva halus.
 
-**Q: Bagaimana cara menghapus GraphicsPath sebelum menggunakannya kembali?**  
+### Q7: Bagaimana cara menghapus GraphicsPath sebelum menggunakannya kembali?
 A: Panggil `path.Reset()` untuk menghapus semua gambar dan memulai kembali.
 
 ## Kesimpulan

@@ -179,16 +179,14 @@ Tham gia cộng đồng và nhận hỗ trợ tại [diễn đàn Aspose.Drawing
 ### Làm thế nào để bắt đầu với Aspose.Drawing?
 Bắt đầu bằng cách tải thư viện từ [trang tải xuống Aspose.Drawing](https://releases.aspose.com/drawing/net/) và khám phá [tài liệu toàn diện](https://reference.aspose.com/drawing/net/).
 
-**Additional Q&A**
+### Làm thế nào để căn giữa văn bản theo chiều ngang trên hình ảnh?
+Đo chiều rộng chuỗi bằng `Graphics.MeasureString`, trừ nó khỏi chiều rộng hình ảnh, chia cho hai, và sử dụng tọa độ X đó khi gọi `DrawString`.
 
-**Q: Làm thế nào để căn giữa văn bản theo chiều ngang trên hình ảnh?**  
-A: Đo chiều rộng chuỗi bằng `Graphics.MeasureString`, trừ nó khỏi chiều rộng hình ảnh, chia cho hai, và sử dụng tọa độ X đó khi gọi `DrawString`.
+### Tôi có thể thêm văn bản đa dòng với dấu ngắt dòng không?
+Có — sử dụng `StringFormat` với `FormatFlags.LineLimit` và truyền một chuỗi chứa `\n` cho `DrawString`.
 
-**Q: Tôi có thể thêm văn bản đa dòng với dấu ngắt dòng không?**  
-A: Có — sử dụng `StringFormat` với `FormatFlags.LineLimit` và truyền một chuỗi chứa `\n` cho `DrawString`.
-
-**Q: Aspose.Drawing có hỗ trợ văn bản trong suốt không?**  
-A: Hoàn toàn. Đặt màu brush bằng `Color.FromArgb(alpha, r, g, b)` trong đó `alpha` điều khiển độ trong suốt.
+### Aspose.Drawing có hỗ trợ văn bản trong suốt không?
+Hoàn toàn. Đặt màu brush bằng `Color.FromArgb(alpha, r, g, b)` trong đó `alpha` điều khiển độ trong suốt.
 
 ## Kết luận
 Aspose.Drawing đơn giản hoá các tác vụ thao tác ảnh trong .NET, cung cấp một bộ công cụ mạnh mẽ có thể **xử lý hơn 30 định dạng ảnh** và **xử lý các tệp lớn hơn 500 MB** mà không cần tải toàn bộ vào bộ nhớ. Thêm lớp phủ văn bản chỉ là một ví dụ về tính linh hoạt của nó, cho phép bạn tạo dấu bản quyền, chú thích và đồ họa tùy chỉnh một cách hiệu quả.

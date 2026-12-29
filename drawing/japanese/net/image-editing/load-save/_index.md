@@ -152,12 +152,10 @@ A4: Aspose.Drawing コミュニティの [Aspose Forum](https://forum.aspose.com
 
 A5: こちらから購入できます [here](https://purchase.aspose.com/buy)。
 
-**追加の Q&A**
-
-**Q: このコードを ASP.NET Web アプリケーションで使用できますか？**  
+### Q6: このコードを ASP.NET Web アプリケーションで使用できますか？
 A: はい – 同じ `LoadAndSave` ロジックは ASP.NET、MVC、または Razor Pages でも動作します。対象フォルダーへの読み書き権限があることを確認してください。
 
-**Q: バッチ変換を高速化するために画像を並列処理できますか？**  
+### Q7: バッチ変換を高速化するために画像を並列処理できますか？
 A: もちろんです。`LoadAndSave` 呼び出しを `Parallel.ForEach` ループでラップしますが、`Bitmap` オブジェクトのスレッドセーフな破棄を行ってください。
 
 ## 結論

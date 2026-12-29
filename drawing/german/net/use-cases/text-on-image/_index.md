@@ -181,16 +181,14 @@ Beteiligen Sie sich an der Community und erhalten Sie Unterstützung im [Aspose.
 ### Wie beginne ich mit Aspose.Drawing?
 Beginnen Sie mit dem Herunterladen der Bibliothek von der [Aspose.Drawing‑Download‑Seite](https://releases.aspose.com/drawing/net/) und erkunden Sie die umfassende [Dokumentation](https://reference.aspose.com/drawing/net/).
 
-**Zusätzliche Fragen & Antworten**
+### Wie zentriere ich Text horizontal auf dem Bild?
+Messen Sie die Zeichenkettenbreite mit `Graphics.MeasureString`, ziehen Sie sie von der Bildbreite ab, teilen Sie durch zwei und verwenden Sie diese X‑Koordinate beim Aufruf von `DrawString`.
 
-**Q: Wie zentriere ich Text horizontal auf dem Bild?**  
-A: Messen Sie die Zeichenkettenbreite mit `Graphics.MeasureString`, ziehen Sie sie von der Bildbreite ab, teilen Sie durch zwei und verwenden Sie diese X‑Koordinate beim Aufruf von `DrawString`.
+### Kann ich mehrzeiligen Text mit Zeilenumbrüchen hinzufügen?
+Ja – verwenden Sie `StringFormat` mit `FormatFlags.LineLimit` und übergeben Sie eine Zeichenkette, die `\n` enthält, an `DrawString`.
 
-**Q: Kann ich mehrzeiligen Text mit Zeilenumbrüchen hinzufügen?**  
-A: Ja – verwenden Sie `StringFormat` mit `FormatFlags.LineLimit` und übergeben Sie eine Zeichenkette, die `\n` enthält, an `DrawString`.
-
-**Q: Unterstützt Aspose.Drawing transparenten Text?**  
-A: Absolut. Setzen Sie die Pinsel‑Farbe mit `Color.FromArgb(alpha, r, g, b)`, wobei `alpha` die Transparenz steuert.
+### Unterstützt Aspose.Drawing transparenten Text?
+Absolut. Setzen Sie die Pinsel‑Farbe mit `Color.FromArgb(alpha, r, g, b)`, wobei `alpha` die Transparenz steuert.
 
 ## Fazit
 Aspose.Drawing vereinfacht Bildbearbeitungsaufgaben in .NET und bietet ein robustes Toolkit, das **über 30 Bildformate verarbeiten** und **Dateien größer als 500 MB handhaben** kann, ohne das gesamte Bild in den Speicher zu laden. Das Hinzufügen einer Textüberlagerung ist nur ein Beispiel für seine Vielseitigkeit und ermöglicht es Ihnen, Wasserzeichen, Bildunterschriften und benutzerdefinierte Grafiken effizient zu erstellen.

@@ -179,16 +179,14 @@ Dołącz do społeczności i uzyskaj wsparcie na [forum Aspose.Drawing](https://
 ### Jak rozpocząć pracę z Aspose.Drawing?
 Rozpocznij od pobrania biblioteki ze [strony pobierania Aspose.Drawing](https://releases.aspose.com/drawing/net/) i zapoznaj się z obszerną [dokumentacją](https://reference.aspose.com/drawing/net/).
 
-**Additional Q&A**
+### Jak wyśrodkować tekst poziomo na obrazie?
+Zmierzyć szerokość ciągu za pomocą `Graphics.MeasureString`, odjąć ją od szerokości obrazu, podzielić przez dwa i użyć tej współrzędnej X przy wywoływaniu `DrawString`.
 
-**P: Jak wyśrodkować tekst poziomo na obrazie?**  
-O: Zmierzyć szerokość ciągu za pomocą `Graphics.MeasureString`, odjąć ją od szerokości obrazu, podzielić przez dwa i użyć tej współrzędnej X przy wywoływaniu `DrawString`.
+### Czy mogę dodać tekst wieloliniowy z podziałami wierszy?
+Tak — użyj `StringFormat` z `FormatFlags.LineLimit` i przekaż ciąg zawierający `\n` do `DrawString`.
 
-**P: Czy mogę dodać tekst wieloliniowy z podziałami wierszy?**  
-O: Tak — użyj `StringFormat` z `FormatFlags.LineLimit` i przekaż ciąg zawierający `\n` do `DrawString`.
-
-**P: Czy Aspose.Drawing obsługuje przezroczysty tekst?**  
-O: Zdecydowanie. Ustaw kolor pędzla za pomocą `Color.FromArgb(alpha, r, g, b)`, gdzie `alpha` kontroluje przezroczystość.
+### Czy Aspose.Drawing obsługuje przezroczysty tekst?
+Zdecydowanie. Ustaw kolor pędzla za pomocą `Color.FromArgb(alpha, r, g, b)`, gdzie `alpha` kontroluje przezroczystość.
 
 ## Zakończenie
 Aspose.Drawing upraszcza zadania manipulacji obrazami w .NET, oferując solidny zestaw narzędzi, który może **przetwarzać ponad 30 formatów obrazów** i **obsługiwać pliki większe niż 500 MB** bez pełnego wczytywania do pamięci. Dodanie nakładki tekstowej to tylko jeden przykład jego wszechstronności, umożliwiając efektywne tworzenie znaków wodnych, podpisów i własnych grafik.

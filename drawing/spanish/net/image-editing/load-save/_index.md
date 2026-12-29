@@ -154,12 +154,10 @@ A4: Busque asistencia en la comunidad de Aspose.Drawing en [Aspose Forum](https:
 
 A5: Puede comprarla [aquí](https://purchase.aspose.com/buy).
 
-**Preguntas adicionales**
-
-**Q: ¿Puedo usar este código en una aplicación web ASP.NET?**  
+### Q6: ¿Puedo usar este código en una aplicación web ASP.NET?
 A: Sí – la misma lógica `LoadAndSave` funciona en ASP.NET, MVC o Razor Pages; solo asegúrese de que el proceso web tenga acceso de lectura/escritura a las carpetas de destino.
 
-**Q: ¿Es posible procesar imágenes en paralelo para una conversión por lotes más rápida?**  
+### Q7: ¿Es posible procesar imágenes en paralelo para una conversión por lotes más rápida?
 A: Absolutamente. Envuelva las llamadas `LoadAndSave` en un bucle `Parallel.ForEach`, pero maneje la liberación segura de hilos de los objetos `Bitmap`.
 
 ## Conclusión

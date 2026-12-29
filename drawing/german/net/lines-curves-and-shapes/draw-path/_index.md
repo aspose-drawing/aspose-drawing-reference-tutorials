@@ -152,12 +152,10 @@ A4: Erhalten Sie eine temporäre Lizenz [here](https://purchase.aspose.com/tempo
 ### Q5: Kann ich Aspose.Drawing kaufen?
 A5: Ja, Sie können Aspose.Drawing [here](https://purchase.aspose.com/buy) erwerben.
 
-**Zusätzliche Fragen & Antworten**
-
-**F: Kann ich benutzerdefinierte Bézier‑Kurven mit GraphicsPath zeichnen?**  
+### Q6: Kann ich benutzerdefinierte Bézier‑Kurven mit GraphicsPath zeichnen?
 A: Absolut – verwenden Sie `path.AddBezier(...)`, um glatte Kurven zu definieren.
 
-**F: Wie kann ich ein GraphicsPath löschen, bevor ich es erneut verwende?**  
+### Q7: Wie kann ich ein GraphicsPath löschen, bevor ich es erneut verwende?
 A: Rufen Sie `path.Reset()` auf, um alle Figuren zu entfernen und neu zu beginnen.
 
 ## Fazit

@@ -174,16 +174,14 @@ Engage with the community and get support on the [Aspose.Drawing forum](https://
 ### Aspose.Drawing の開始方法は？
 Begin by downloading the library from the [Aspose.Drawing download page](https://releases.aspose.com/drawing/net/) and explore the comprehensive [documentation](https://reference.aspose.com/drawing/net/).
 
-**追加の Q&A**
+### 画像上でテキストを水平に中央揃えするにはどうすればよいですか？
+Measure the string width with `Graphics.MeasureString`, subtract it from the image width, divide by two, and use that X coordinate when calling `DrawString`.
 
-**Q: 画像上でテキストを水平に中央揃えするにはどうすればよいですか？**  
-A: Measure the string width with `Graphics.MeasureString`, subtract it from the image width, divide by two, and use that X coordinate when calling `DrawString`.
+### 改行を含む複数行テキストを追加できますか？
+Yes—use `StringFormat` with `FormatFlags.LineLimit` and pass a string containing `\n` to `DrawString`.
 
-**Q: 改行を含む複数行テキストを追加できますか？**  
-A: Yes—use `StringFormat` with `FormatFlags.LineLimit` and pass a string containing `\n` to `DrawString`.
-
-**Q: Aspose.Drawing は透明テキストをサポートしていますか？**  
-A: Absolutely. Set the brush color using `Color.FromArgb(alpha, r, g, b)` where `alpha` controls opacity.
+### Aspose.Drawing は透明テキストをサポートしていますか？
+Absolutely. Set the brush color using `Color.FromArgb(alpha, r, g, b)` where `alpha` controls opacity.
 
 ## 結論
 Aspose.Drawing は .NET における画像操作タスクを簡素化し、**30 以上の画像フォーマットを処理**し、**500 MB を超えるファイルをフルメモリ読み込みなしで扱える**堅牢なツールキットを提供します。テキストオーバーレイの追加はその汎用性の一例に過ぎず、透かし、キャプション、カスタムグラフィックを効率的に作成できます。

@@ -179,16 +179,14 @@ Participa con la comunidad y obtén soporte en el [foro de Aspose.Drawing](https
 ### ¿Cómo comenzar con Aspose.Drawing?
 Comienza descargando la biblioteca desde la [página de descarga de Aspose.Drawing](https://releases.aspose.com/drawing/net/) y explora la completa [documentación](https://reference.aspose.com/drawing/net/).
 
-**Preguntas y respuestas adicionales**
+### ¿Cómo centro el texto horizontalmente en la imagen?
+Mide el ancho de la cadena con `Graphics.MeasureString`, réstalo del ancho de la imagen, divide por dos y usa esa coordenada X al llamar a `DrawString`.
 
-**P: ¿Cómo centro el texto horizontalmente en la imagen?**  
-R: Mide el ancho de la cadena con `Graphics.MeasureString`, réstalo del ancho de la imagen, divide por dos y usa esa coordenada X al llamar a `DrawString`.
+### ¿Puedo añadir texto multilínea con saltos de línea?
+Sí—usa `StringFormat` con `FormatFlags.LineLimit` y pasa una cadena que contenga `\n` a `DrawString`.
 
-**P: ¿Puedo añadir texto multilínea con saltos de línea?**  
-R: Sí—usa `StringFormat` con `FormatFlags.LineLimit` y pasa una cadena que contenga `\n` a `DrawString`.
-
-**P: ¿Aspose.Drawing admite texto transparente?**  
-R: Absolutamente. Establece el color del pincel usando `Color.FromArgb(alpha, r, g, b)` donde `alpha` controla la opacidad.
+### ¿Aspose.Drawing admite texto transparente?
+Absolutamente. Establece el color del pincel usando `Color.FromArgb(alpha, r, g, b)` donde `alpha` controla la opacidad.
 
 ## Conclusión
 Aspose.Drawing simplifica las tareas de manipulación de imágenes en .NET, ofreciendo un conjunto de herramientas robusto que puede **procesar más de 30 formatos de imagen** y **manejar archivos de más de 500 MB** sin cargar toda la memoria. Añadir una superposición de texto es solo un ejemplo de su versatilidad, permitiéndote crear marcas de agua, subtítulos y gráficos personalizados de manera eficiente.

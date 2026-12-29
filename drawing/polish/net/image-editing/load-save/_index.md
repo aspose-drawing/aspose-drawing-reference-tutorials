@@ -154,13 +154,11 @@ O4: Szukaj pomocy w społeczności Aspose.Drawing na [Aspose Forum](https://foru
 
 O5: Możesz ją kupić [tutaj](https://purchase.aspose.com/buy).
 
-**Dodatkowe pytania i odpowiedzi**
+### Q6: Czy mogę używać tego kodu w aplikacji webowej ASP.NET?
+### Q7: Tak – ta sama logika `LoadAndSave` działa w ASP.NET, MVC lub Razor Pages; wystarczy zapewnić, że proces webowy ma dostęp do odczytu/zapisu w docelowych folderach.
 
-**P: Czy mogę używać tego kodu w aplikacji webowej ASP.NET?**  
-**O: Tak – ta sama logika `LoadAndSave` działa w ASP.NET, MVC lub Razor Pages; wystarczy zapewnić, że proces webowy ma dostęp do odczytu/zapisu w docelowych folderach.**
-
-**P: Czy możliwe jest przetwarzanie obrazów równolegle w celu szybszej konwersji wsadowej?**  
-**O: Zdecydowanie. Owiń wywołania `LoadAndSave` w pętlę `Parallel.ForEach`, ale zadbaj o bezpieczne wątkowo zwalnianie obiektów `Bitmap`.**
+### Q8: Czy możliwe jest przetwarzanie obrazów równolegle w celu szybszej konwersji wsadowej?
+### Q9: Zdecydowanie. Owiń wywołania `LoadAndSave` w pętlę `Parallel.ForEach`, ale zadbaj o bezpieczne wątkowo zwalnianie obiektów `Bitmap`.
 
 ## Podsumowanie
 

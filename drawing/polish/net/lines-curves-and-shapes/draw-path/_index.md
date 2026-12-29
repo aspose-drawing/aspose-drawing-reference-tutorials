@@ -152,12 +152,10 @@ A4: Uzyskaj tymczasową licencję [tutaj](https://purchase.aspose.com/temporary-
 ### Q5: Czy mogę kupić Aspose.Drawing?
 A5: Tak, możesz kupić Aspose.Drawing [tutaj](https://purchase.aspose.com/buy).
 
-**Dodatkowe pytania i odpowiedzi**
-
-**Q: Czy mogę rysować własne krzywe Beziera za pomocą GraphicsPath?**  
+### Q6: Czy mogę rysować własne krzywe Beziera za pomocą GraphicsPath?
 A: Oczywiście – użyj `path.AddBezier(...)`, aby zdefiniować płynne krzywe.
 
-**Q: Jak wyczyścić GraphicsPath przed ponownym użyciem?**  
+### Q7: Jak wyczyścić GraphicsPath przed ponownym użyciem?
 A: Wywołaj `path.Reset()`, aby usunąć wszystkie figury i rozpocząć od nowa.
 
 ## Zakończenie

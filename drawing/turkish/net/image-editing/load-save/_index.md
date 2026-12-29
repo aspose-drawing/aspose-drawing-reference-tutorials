@@ -154,12 +154,10 @@ A4: Aspose.Drawing topluluğundan [Aspose Forum](https://forum.aspose.com/c/draw
 
 A5: Bunu [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.
 
-**Ekstra Soru & Cevap**
-
-**S: Bu kodu bir ASP.NET web uygulamasında kullanabilir miyim?**  
+### Q6: Bu kodu bir ASP.NET web uygulamasında kullanabilir miyim?
 C: Evet – aynı `LoadAndSave` mantığı ASP.NET, MVC veya Razor Pages'te çalışır; sadece web sürecinin hedef klasörlere okuma/yazma erişimi olduğundan emin olun.
 
-**S: Daha hızlı toplu dönüşüm için görüntüleri paralel işlemek mümkün mü?**  
+### Q7: Daha hızlı toplu dönüşüm için görüntüleri paralel işlemek mümkün mü?
 C: Kesinlikle. `LoadAndSave` çağrılarını bir `Parallel.ForEach` döngüsü içinde sarın, ancak `Bitmap` nesnelerinin iş parçacığı‑güvenli şekilde serbest bırakılmasını sağlayın.
 
 ## Sonuç

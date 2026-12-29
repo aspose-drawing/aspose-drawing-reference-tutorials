@@ -153,12 +153,10 @@ A4: Aspose.Drawing 커뮤니티인 [Aspose Forum](https://forum.aspose.com/c/dra
 
 A5: [여기](https://purchase.aspose.com/buy)에서 구매할 수 있습니다.
 
-**추가 Q&A**
-
-**Q: 이 코드를 ASP.NET 웹 애플리케이션에서 사용할 수 있나요?**  
+### Q6: 이 코드를 ASP.NET 웹 애플리케이션에서 사용할 수 있나요?
 A: 예 – 동일한 `LoadAndSave` 로직이 ASP.NET, MVC, Razor Pages에서도 작동합니다; 웹 프로세스가 대상 폴더에 대한 읽기/쓰기 권한을 가지고 있는지 확인하십시오.
 
-**Q: 더 빠른 배치 변환을 위해 이미지를 병렬로 처리할 수 있나요?**  
+### Q7: 더 빠른 배치 변환을 위해 이미지를 병렬로 처리할 수 있나요?
 A: 물론 가능합니다. `LoadAndSave` 호출을 `Parallel.ForEach` 루프에 감싸면 되지만, `Bitmap` 객체의 스레드 안전한 해제를 처리해야 합니다.
 
 ## 결론

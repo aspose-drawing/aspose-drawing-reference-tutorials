@@ -145,12 +145,10 @@ A4: Dapatkan bantuan dari komunitas Aspose.Drawing di [Aspose Forum](https://for
 ### Q5: Di mana saya dapat membeli perpustakaan Aspose.Drawing?
 A5: Anda dapat membelinya [di sini](https://purchase.aspose.com/buy).
 
-**Tanya Jawab Tambahan**
-
-**Q: Bisakah saya menggunakan kode ini dalam aplikasi web ASP.NET?**  
+### Q6: Bisakah saya menggunakan kode ini dalam aplikasi web ASP.NET?
 A: Ya – logika `LoadAndSave` yang sama berfungsi di ASP.NET, MVC, atau Razor Pages; pastikan proses web memiliki akses baca/tulis ke folder target.
 
-**Q: Apakah memungkinkan memproses gambar secara paralel untuk konversi batch yang lebih cepat?**  
+### Q7: Apakah memungkinkan memproses gambar secara paralel untuk konversi batch yang lebih cepat?
 A: Tentu saja. Bungkus panggilan `LoadAndSave` dalam loop `Parallel.ForEach`, tetapi tangani pembuangan `Bitmap` secara thread‑safe.
 
 ## Kesimpulan

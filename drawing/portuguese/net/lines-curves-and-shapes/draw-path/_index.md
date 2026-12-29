@@ -156,12 +156,10 @@ A4: Obtenha uma licença temporária [here](https://purchase.aspose.com/temporar
 
 A5: Sim, você pode comprar Aspose.Drawing [here](https://purchase.aspose.com/buy).
 
-**Additional Q&A**
-
-**Q: Posso desenhar curvas Bézier personalizadas com GraphicsPath?**  
+### Q6: Posso desenhar curvas Bézier personalizadas com GraphicsPath?
 A: Absolutamente – use `path.AddBezier(...)` para definir curvas suaves.
 
-**Q: Como limpo um GraphicsPath antes de reutilizá‑lo?**  
+### Q7: Como limpo um GraphicsPath antes de reutilizá‑lo?
 A: Chame `path.Reset()` para remover todas as figuras e começar do zero.
 
 ## Conclusão

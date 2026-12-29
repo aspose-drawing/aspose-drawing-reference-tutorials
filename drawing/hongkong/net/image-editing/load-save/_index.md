@@ -152,12 +152,10 @@ A4：可於 [Aspose Forum](https://forum.aspose.com/c/drawing/44) 向 Aspose.Dra
 
 A5：請於[此處](https://purchase.aspose.com/buy)購買。
 
-**其他問答**
-
-**Q：我可以在 ASP.NET 網頁應用程式中使用此程式碼嗎？**  
+### Q6: 我可以在 ASP.NET 網頁應用程式中使用此程式碼嗎？
 A：可以 – 相同的 `LoadAndSave` 邏輯可在 ASP.NET、MVC 或 Razor Pages 中使用；只需確保 Web 程序對目標資料夾具有讀寫權限。
 
-**Q：是否可以平行處理圖像以加速批次轉換？**  
+### Q7: 是否可以平行處理圖像以加速批次轉換？
 A：絕對可以。將 `LoadAndSave` 呼叫包在 `Parallel.ForEach` 迴圈中，但需妥善處理 `Bitmap` 物件的執行緒安全釋放。
 
 ## 結論

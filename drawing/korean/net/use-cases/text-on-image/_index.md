@@ -177,14 +177,14 @@ Aspose.Drawing은 JPEG, PNG, GIF 등 널리 사용되는 형식을 포함한 다
 ### Aspose.Drawing을 시작하려면 어떻게 해야 하나요?
 먼저 [Aspose.Drawing download page](https://releases.aspose.com/drawing/net/) 에서 라이브러리를 다운로드하고 포괄적인 [documentation](https://reference.aspose.com/drawing/net/) 을 살펴보세요.
 
-**Q: 이미지에서 텍스트를 수평으로 가운데 정렬하려면 어떻게 하나요?**  
-A: `Graphics.MeasureString` 로 문자열 너비를 측정하고 이미지 너비에서 빼어 2로 나눈 값을 X 좌표로 사용하여 `DrawString` 을 호출하면 됩니다.
+### 이미지에서 텍스트를 수평으로 가운데 정렬하려면 어떻게 하나요?
+`Graphics.MeasureString` 로 문자열 너비를 측정하고 이미지 너비에서 빼어 2로 나눈 값을 X 좌표로 사용하여 `DrawString` 을 호출하면 됩니다.
 
-**Q: 줄 바꿈이 있는 다중 라인 텍스트를 추가할 수 있나요?**  
-A: 예—`StringFormat` 에 `FormatFlags.LineLimit` 를 사용하고 `\n` 이 포함된 문자열을 `DrawString` 에 전달하세요.
+### 줄 바꿈이 있는 다중 라인 텍스트를 추가할 수 있나요?
+예—`StringFormat` 에 `FormatFlags.LineLimit` 를 사용하고 `\n` 이 포함된 문자열을 `DrawString` 에 전달하세요.
 
-**Q: Aspose.Drawing이 투명 텍스트를 지원하나요?**  
-A: 네. `alpha` 로 투명도를 제어하는 `Color.FromArgb(alpha, r, g, b)` 로 브러시 색상을 설정하면 됩니다.
+### Aspose.Drawing이 투명 텍스트를 지원하나요?
+네. `alpha` 로 투명도를 제어하는 `Color.FromArgb(alpha, r, g, b)` 로 브러시 색상을 설정하면 됩니다.
 
 ## 결론
 Aspose.Drawing은 .NET에서 이미지 조작 작업을 단순화하며, **30개 이상의 이미지 형식을 처리**하고 **전체 메모리 로드 없이 500 MB 이상의 파일을 처리**할 수 있는 강력한 툴킷을 제공합니다. 텍스트 오버레이 추가는 그 다재다능함의 한 예로, 워터마크, 캡션 및 맞춤형 그래픽을 효율적으로 만들 수 있게 해줍니다.

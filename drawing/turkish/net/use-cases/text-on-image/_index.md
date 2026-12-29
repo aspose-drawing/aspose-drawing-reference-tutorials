@@ -179,15 +179,13 @@ Evet, [Temporary License](https://purchase.aspose.com/temporary-license/) sayfas
 ### Aspose.Drawing ile nasıl başlayabilirim?
 [Aspose.Drawing download page](https://releases.aspose.com/drawing/net/) adresinden kütüphaneyi indirin ve kapsamlı [documentation](https://reference.aspose.com/drawing/net/) inceleyin.
 
-**Ekstra Soru & Cevap**
-
-**S: Görüntüde metni yatay olarak nasıl ortalarım?**  
+### Görüntüde metni yatay olarak nasıl ortalarım?
 **C:** `Graphics.MeasureString` ile metin genişliğini ölçün, görüntü genişliğinden çıkarın, ikiye bölün ve `DrawString` çağrısında bu X koordinatını kullanın.
 
-**S: Satır sonlarıyla çok satırlı metin ekleyebilir miyim?**  
+### Satır sonlarıyla çok satırlı metin ekleyebilir miyim?
 **C:** Evet—`StringFormat` ile `FormatFlags.LineLimit` kullanın ve `DrawString`'e `\n` içeren bir dize geçirin.
 
-**S: Aspose.Drawing şeffaf metni destekliyor mu?**  
+### Aspose.Drawing şeffaf metni destekliyor mu?
 **C:** Kesinlikle. `Color.FromArgb(alpha, r, g, b)` ile fırça rengini ayarlayın; `alpha` opaklığı kontrol eder.
 
 ## Sonuç

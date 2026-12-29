@@ -177,16 +177,14 @@ Aspose.Drawing 支持广泛的图像格式，包括 JPEG、PNG、GIF 等常用�
 ### 如何开始使用 Aspose.Drawing？
 首先从 [Aspose.Drawing 下载页面](https://releases.aspose.com/drawing/net/) 下载库，并浏览完整的 [文档](https://reference.aspose.com/drawing/net/)。
 
-**附加问答**
+### 如何在图像上水平居中文本？
+使用 `Graphics.MeasureString` 测量字符串宽度，从图像宽度中减去该宽度，除以二，然后在调用 `DrawString` 时使用该 X 坐标。
 
-**Q: 如何在图像上水平居中文本？**  
-A: 使用 `Graphics.MeasureString` 测量字符串宽度，从图像宽度中减去该宽度，除以二，然后在调用 `DrawString` 时使用该 X 坐标。
+### 我可以使用换行符添加多行文本吗？
+可以——使用带有 `FormatFlags.LineLimit` 的 `StringFormat`，并将包含 `\n` 的字符串传递给 `DrawString`。
 
-**Q: 我可以使用换行符添加多行文本吗？**  
-A: 可以——使用带有 `FormatFlags.LineLimit` 的 `StringFormat`，并将包含 `\n` 的字符串传递给 `DrawString`。
-
-**Q: Aspose.Drawing 支持透明文字吗？**  
-A: 当然。使用 `Color.FromArgb(alpha, r, g, b)` 设置画刷颜色，其中 `alpha` 控制不透明度。
+### Aspose.Drawing 支持透明文字吗？
+当然。使用 `Color.FromArgb(alpha, r, g, b)` 设置画刷颜色，其中 `alpha` 控制不透明度。
 
 ## 结论
 Aspose.Drawing 简化了 .NET 中的图像处理任务，提供了强大的工具包，能够 **处理超过 30 种图像格式** 并 **在不完整加载内存的情况下处理大于 500 MB 的文件**。添加文字覆盖只是其多功能性的一个示例，使您能够高效创建水印、字幕和自定义图形。

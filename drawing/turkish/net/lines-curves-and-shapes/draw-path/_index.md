@@ -153,12 +153,10 @@ A4: Geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-license
 ### Q5: Aspose.Drawing'i satın alabilir miyim?
 A5: Evet, Aspose.Drawing'i [buradan](https://purchase.aspose.com/buy) satın alabilirsiniz.
 
-**Ekstra Soru & Cevap**
-
-**Q: GraphicsPath ile özel Bezier eğrileri çizebilir miyim?**  
+### Q6: GraphicsPath ile özel Bezier eğrileri çizebilir miyim?
 A: Kesinlikle – pürüzsüz eğrileri tanımlamak için `path.AddBezier(...)` kullanın.
 
-**Q: Bir GraphicsPath'i yeniden kullanmadan önce nasıl temizlerim?**  
+### Q7: Bir GraphicsPath'i yeniden kullanmadan önce nasıl temizlerim?
 A: Tüm şekilleri kaldırıp yeniden başlamak için `path.Reset()` çağırın.
 
 ## Sonuç

@@ -153,12 +153,10 @@ A4：在 [Aspose 论坛](https://forum.aspose.com/c/drawing/44) 寻求帮助。
 
 A5：您可以在 [此处](https://purchase.aspose.com/buy) 购买。
 
-**附加问答**
-
-**Q：我可以在 ASP.NET Web 应用程序中使用此代码吗？**  
+### Q6: 我可以在 ASP.NET Web 应用程序中使用此代码吗？
 A：可以 – 相同的 `LoadAndSave` 逻辑在 ASP.NET、MVC 或 Razor Pages 中均可使用；只需确保 Web 进程对目标文件夹具有读写权限。
 
-**Q：是否可以并行处理图像以加快批量转换？**  
+### Q7: 是否可以并行处理图像以加快批量转换？
 A：完全可以。将 `LoadAndSave` 调用包装在 `Parallel.ForEach` 循环中，但要处理 `Bitmap` 对象的线程安全释放。
 
 ## 结论

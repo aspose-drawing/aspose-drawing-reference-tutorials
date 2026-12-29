@@ -181,16 +181,14 @@ Rejoignez la communauté et obtenez du support sur le [forum Aspose.Drawing](htt
 ### Comment démarrer avec Aspose.Drawing ?
 Commencez par télécharger la bibliothèque depuis la [page de téléchargement Aspose.Drawing](https://releases.aspose.com/drawing/net/) et explorez la [documentation complète](https://reference.aspose.com/drawing/net/).
 
-**Questions supplémentaires**
+### Comment centrer le texte horizontalement sur l'image ?
+Mesurez la largeur de la chaîne avec `Graphics.MeasureString`, soustrayez‑la de la largeur de l'image, divisez par deux, et utilisez cette coordonnée X lors de l'appel à `DrawString`.
 
-**Q : Comment centrer le texte horizontalement sur l'image ?**  
-R : Mesurez la largeur de la chaîne avec `Graphics.MeasureString`, soustrayez‑la de la largeur de l'image, divisez par deux, et utilisez cette coordonnée X lors de l'appel à `DrawString`.
+### Puis‑je ajouter du texte multi‑lignes avec des sauts de ligne ?
+Oui — utilisez `StringFormat` avec `FormatFlags.LineLimit` et passez une chaîne contenant `\n` à `DrawString`.
 
-**Q : Puis‑je ajouter du texte multi‑lignes avec des sauts de ligne ?**  
-R : Oui — utilisez `StringFormat` avec `FormatFlags.LineLimit` et passez une chaîne contenant `\n` à `DrawString`.
-
-**Q : Aspose.Drawing prend‑il en charge le texte transparent ?**  
-R : Absolument. Définissez la couleur du pinceau avec `Color.FromArgb(alpha, r, g, b)` où `alpha` contrôle l'opacité.
+### Aspose.Drawing prend‑il en charge le texte transparent ?
+Absolument. Définissez la couleur du pinceau avec `Color.FromArgb(alpha, r, g, b)` où `alpha` contrôle l'opacité.
 
 ## Conclusion
 Aspose.Drawing simplifie les tâches de manipulation d'images sous .NET, offrant une boîte à outils robuste qui peut **traiter plus de 30 formats d'image** et **gérer des fichiers de plus de 500 Mo** sans chargement complet en mémoire. Ajouter une superposition de texte n'est qu'un exemple de sa polyvalence, vous permettant de créer des filigranes, des légendes et des graphiques personnalisés efficacement.

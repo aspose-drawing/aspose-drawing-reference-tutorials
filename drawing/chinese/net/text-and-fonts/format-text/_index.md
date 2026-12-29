@@ -195,14 +195,14 @@ A5：访问 Aspose.Drawing 论坛 [here](https://forum.aspose.com/c/drawing/44) 
 
 ### 附加问答
 
-**问：如何在没有矩形的情况下绘制字符串？**  
-答：省略 `DrawRectangle` 调用，直接将期望的 `PointF` 位置传递给 `Graphics.DrawString`。
+### 如何在没有矩形的情况下绘制字符串？
+省略 `DrawRectangle` 调用，直接将期望的 `PointF` 位置传递给 `Graphics.DrawString`。
 
-**问：在保持对齐的情况下，我可以旋转文本吗？**  
-答：可以——在绘制前对 `Graphics` 对象应用 `Matrix` 变换，绘制后再重置即可。
+### 在保持对齐的情况下，我可以旋转文本吗？
+可以——在绘制前对 `Graphics` 对象应用 `Matrix` 变换，绘制后再重置即可。
 
-**问：是否可以将图像导出为 JPEG 而不是 PNG？**  
-答：只需在 `bitmap.Save` 中更改文件扩展名为 `.jpeg`，并可选地指定 `ImageFormat.Jpeg`。
+### 是否可以将图像导出为 JPEG 而不是 PNG？
+只需在 `bitmap.Save` 中更改文件扩展名为 `.jpeg`，并可选地指定 `ImageFormat.Jpeg`。
 
 ****最后更新:** 2026-07-17  
 **已测试于:** Aspose.Drawing 24.11 for .NET  

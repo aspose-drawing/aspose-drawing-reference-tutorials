@@ -179,16 +179,14 @@ Berinteraksi dengan komunitas dan dapatkan dukungan di [forum Aspose.Drawing](ht
 ### Bagaimana cara memulai dengan Aspose.Drawing?
 Mulailah dengan mengunduh pustaka dari [halaman unduhan Aspose.Drawing](https://releases.aspose.com/drawing/net/) dan jelajahi [dokumentasi](https://reference.aspose.com/drawing/net/) yang komprehensif.
 
-**Additional Q&A**
+### Bagaimana cara memusatkan teks secara horizontal pada gambar?
+Ukur lebar string dengan `Graphics.MeasureString`, kurangi dari lebar gambar, bagi dua, dan gunakan koordinat X tersebut saat memanggil `DrawString`.
 
-**Q: Bagaimana cara memusatkan teks secara horizontal pada gambar?**  
-A: Ukur lebar string dengan `Graphics.MeasureString`, kurangi dari lebar gambar, bagi dua, dan gunakan koordinat X tersebut saat memanggil `DrawString`.
+### Bisakah saya menambahkan teks multi‑baris dengan pemisah baris?
+Ya—gunakan `StringFormat` dengan `FormatFlags.LineLimit` dan berikan string yang berisi `\n` ke `DrawString`.
 
-**Q: Bisakah saya menambahkan teks multi‑baris dengan pemisah baris?**  
-A: Ya—gunakan `StringFormat` dengan `FormatFlags.LineLimit` dan berikan string yang berisi `\n` ke `DrawString`.
-
-**Q: Apakah Aspose.Drawing mendukung teks transparan?**  
-A: Tentu saja. Atur warna brush menggunakan `Color.FromArgb(alpha, r, g, b)` di mana `alpha` mengontrol opasitas.
+### Apakah Aspose.Drawing mendukung teks transparan?
+Tentu saja. Atur warna brush menggunakan `Color.FromArgb(alpha, r, g, b)` di mana `alpha` mengontrol opasitas.
 
 ## Kesimpulan
 Aspose.Drawing menyederhanakan tugas manipulasi gambar di .NET, menawarkan toolkit yang kuat yang dapat **memproses lebih dari 30 format gambar** dan **menangani file berukuran lebih dari 500 MB** tanpa memuat seluruhnya ke memori. Menambahkan overlay teks hanyalah satu contoh dari fleksibilitasnya, memungkinkan Anda membuat watermark, keterangan, dan grafik khusus secara efisien.

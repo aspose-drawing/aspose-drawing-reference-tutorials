@@ -157,12 +157,10 @@ A4: Skaffa en tillfällig licens [here](https://purchase.aspose.com/temporary-li
 
 A5: Ja, du kan köpa Aspose.Drawing [here](https://purchase.aspose.com/buy).
 
-**Additional Q&A**
-
-**Q: Kan jag rita anpassade Bezier‑kurvor med GraphicsPath?**  
+### Q6: Kan jag rita anpassade Bezier‑kurvor med GraphicsPath?
 A: Absolut – använd `path.AddBezier(...)` för att definiera släta kurvor.
 
-**Q: Hur rensar jag en GraphicsPath innan jag återanvänder den?**  
+### Q7: Hur rensar jag en GraphicsPath innan jag återanvänder den?
 A: Anropa `path.Reset()` för att ta bort alla figurer och börja om.
 
 ## Slutsats
