@@ -152,22 +152,25 @@ A4: Yes, you can obtain temporary licenses [here](https://purchase.aspose.com/te
 
 A5: The documentation is available [here](https://reference.aspose.com/drawing/net/).
 
-## คำถามที่พบบ่อย (เพิ่มเติม)
+### Q6: ทำไมต้องเลือก PNG แทนฟอร์แมตอื่นสำหรับภาพที่โปร่งใส?
 
-**Q: ทำไมต้องเลือก PNG แทนฟอร์แมตอื่นสำหรับภาพที่โปร่งใส?**  
-A: PNG supports lossless compression and an 8‑bit alpha channel, making it ideal for preserving transparency without quality loss.
+A6: PNG supports lossless compression and an 8‑bit alpha channel, making it ideal for preserving transparency without quality loss.
 
-**Q: ฉันสามารถใช้โค้ดนี้ใน .NET Core / .NET 6+ ได้หรือไม่?**  
-A: Absolutely. Aspose.Drawing is fully compatible with modern .NET runtimes.
+### Q7: ฉันสามารถใช้โค้ดนี้ใน .NET Core / .NET 6+ ได้หรือไม่?
 
-**Q: Aspose.Drawing จัดการกับภาพขนาดใหญ่อย่างไร?**  
-A: The library processes images in a streaming fashion, allowing it to work with files up to 2 GB and dimensions of 10 k × 10 k pixels without exhausting memory.
+A7: Absolutely. Aspose.Drawing is fully compatible with modern .NET runtimes.
 
-**Q: การทำ anti‑alias มีความสำคัญต่อการผสมสี Alpha หรือไม่?**  
-A: Enabling `SmoothingMode.AntiAlias` smooths edge pixels, reducing jaggedness and improving the visual quality of semi‑transparent shapes.
+### Q8: Aspose.Drawing จัดการกับภาพขนาดใหญ่อย่างไร?
 
-**Q: ฉันสามารถเปลี่ยนความทึบของ Bitmap ที่มีอยู่แล้วได้หรือไม่?**  
-A: Yes, you can draw the bitmap onto a new `Graphics` surface with a semi‑transparent brush or manipulate pixel data directly using `LockBits`.
+A8: The library processes images in a streaming fashion, allowing it to work with files up to 2 GB and dimensions of 10 k × 10 k pixels without exhausting memory.
+
+### Q9: การทำ anti‑alias มีความสำคัญต่อการผสมสี Alpha หรือไม่?
+
+A9: Enabling `SmoothingMode.AntiAlias` smooths edge pixels, reducing jaggedness and improving the visual quality of semi‑transparent shapes.
+
+### Q10: ฉันสามารถเปลี่ยนความทึบของ Bitmap ที่มีอยู่แล้วได้หรือไม่?
+
+A10: Yes, you can draw the bitmap onto a new `Graphics` surface with a semi‑transparent brush or manipulate pixel data directly using `LockBits`.
 
 ---
 

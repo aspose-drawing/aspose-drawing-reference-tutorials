@@ -136,22 +136,20 @@ A: Tentu saja. Set `StringFormat.FormatFlags = StringFormatFlags.DirectionRightT
 **Q: Apakah Aspose.Drawing mendukung karakter Unicode?**  
 A: Dukungan Unicode penuh sudah terintegrasi. Pastikan font yang dipilih berisi glyph yang diperlukan, atau gunakan font cadangan yang memilikinya.
 
-## Pertanyaan yang sering diajukan
-
 **Q: Apakah Aspose.Drawing bekerja di kontainer Linux?**  
-A: Ya, pustaka ini sepenuhnya lintas‑platform dan berjalan di Linux, macOS, dan Windows tanpa dependensi tambahan.
+Ya, pustaka ini sepenuhnya lintas‑platform dan berjalan di Linux, macOS, dan Windows tanpa dependensi tambahan.
 
 **Q: Bagaimana cara menyimpan gambar akhir sebagai PNG dengan kualitas lossless?**  
-A: Panggil `bitmap.Save("output.png", ImageFormat.Png)`; PNG mempertahankan semua data piksel dan mendukung transparansi alfa.
+Panggil `bitmap.Save("output.png", ImageFormat.Png)`; PNG mempertahankan semua data piksel dan mendukung transparansi alfa.
 
 **Q: Bisakah saya memuat file font yang tidak terpasang di server?**  
-A: Tentu saja. Gunakan `PrivateFontCollection` untuk memuat font dari file atau aliran, lalu buat objek `Font` dari koleksi tersebut.
+Tentu saja. Gunakan `PrivateFontCollection` untuk memuat font dari file atau aliran, lalu buat objek `Font` dari koleksi tersebut.
 
 **Q: Berapa ukuran gambar maksimum yang dapat ditangani Aspose.Drawing?**  
-A: Pustaka ini dapat memproses gambar hingga **10.000 × 10.000 piksel** pada perangkat keras server tipikal sambil menjaga penggunaan memori di bawah 200 MB.
+Pustaka ini dapat memproses gambar hingga **10.000 × 10.000 piksel** pada perangkat keras server tipikal sambil menjaga penggunaan memori di bawah 200 MB.
 
 **Q: Apakah ada cara untuk memproses batch banyak gambar dengan overlay teks yang berbeda?**  
-A: Ya, iterasikan daftar gambar Anda, terapkan logika menggambar yang sama di dalam loop, dan simpan setiap hasil secara terpisah.
+Ya, iterasikan daftar gambar Anda, terapkan logika menggambar yang sama di dalam loop, dan simpan setiap hasil secara terpisah.
 
 ---
 

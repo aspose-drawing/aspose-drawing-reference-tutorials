@@ -153,22 +153,25 @@ A4: Ja, du kan skaffa tillfälliga licenser [here](https://purchase.aspose.com/t
 
 A5: Dokumentationen finns tillgänglig [here](https://reference.aspose.com/drawing/net/).
 
-## Vanliga frågor (tillägg)
+### Q6: Varför välja PNG framför andra format för transparenta bilder?
 
-**Q: Varför välja PNG framför andra format för transparenta bilder?**  
-A: PNG stödjer förlustfri komprimering och en 8‑bitars alfa‑kanal, vilket gör det idealiskt för att bevara transparens utan kvalitetsförlust.
+A6: PNG stödjer förlustfri komprimering och en 8‑bitars alfa‑kanal, vilket gör det idealiskt för att bevara transparens utan kvalitetsförlust.
 
-**Q: Kan jag använda den här koden i .NET Core / .NET 6+?**  
-A: Absolut. Aspose.Drawing är fullt kompatibelt med moderna .NET‑runtime‑miljöer.
+### Q7: Kan jag använda den här koden i .NET Core / .NET 6+?
 
-**Q: Hur hanterar Aspose.Drawing mycket stora bilder?**  
-A: Biblioteket bearbetar bilder i ett streaming‑sätt, vilket gör att det kan arbeta med filer upp till 2 GB och dimensioner på 10 k × 10 k pixlar utan att tömma minnet.
+A7: Absolut. Aspose.Drawing är fullt kompatibelt med moderna .NET‑runtime‑miljöer.
 
-**Q: Är anti‑aliasing viktigt för alfablandning?**  
-A: Att aktivera `SmoothingMode.AntiAlias` jämnar ut kantpixlar, minskar hackighet och förbättrar den visuella kvaliteten på halvtransparenta former.
+### Q8: Hur hanterar Aspose.Drawing mycket stora bilder?
 
-**Q: Kan jag ändra opaciteten på en befintlig bitmap?**  
-A: Ja, du kan rita bitmapen på en ny `Graphics`‑yta med en halvtransparent pensel eller manipulera pixeldata direkt med `LockBits`.
+A8: Biblioteket bearbetar bilder i ett streaming‑sätt, vilket gör att det kan arbeta med filer upp till 2 GB och dimensioner på 10 k × 10 k pixlar utan att tömma minnet.
+
+### Q9: Är anti‑aliasing viktigt för alfablandning?
+
+A9: Att aktivera `SmoothingMode.AntiAlias` jämnar ut kantpixlar, minskar hackighet och förbättrar den visuella kvaliteten på halvtransparenta former.
+
+### Q10: Kan jag ändra opaciteten på en befintlig bitmap?
+
+A10: Ja, du kan rita bitmapen på en ny `Graphics`‑yta med en halvtransparent pensel eller manipulera pixeldata direkt med `LockBits`.
 
 ---
 

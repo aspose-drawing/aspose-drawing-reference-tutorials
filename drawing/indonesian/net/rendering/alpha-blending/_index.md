@@ -154,22 +154,25 @@ A4: Ya, Anda dapat memperoleh lisensi sementara [here](https://purchase.aspose.c
 
 A5: Dokumentasi tersedia [here](https://reference.aspose.com/drawing/net/).
 
-## Pertanyaan yang Sering Diajukan (Tambahan)
+### Q6: Mengapa memilih PNG dibandingkan format lain untuk gambar transparan?
 
-**Q: Mengapa memilih PNG dibandingkan format lain untuk gambar transparan?**  
-A: PNG mendukung kompresi lossless dan saluran alpha 8‑bit, menjadikannya ideal untuk mempertahankan transparansi tanpa kehilangan kualitas.
+A6: PNG mendukung kompresi lossless dan saluran alpha 8‑bit, menjadikannya ideal untuk mempertahankan transparansi tanpa kehilangan kualitas.
 
-**Q: Bisakah saya menggunakan kode ini di .NET Core / .NET 6+?**  
-A: Tentu saja. Aspose.Drawing sepenuhnya kompatibel dengan runtime .NET modern.
+### Q7: Bisakah saya menggunakan kode ini di .NET Core / .NET 6+?
 
-**Q: Bagaimana Aspose.Drawing menangani gambar sangat besar?**  
-A: Library memproses gambar secara streaming, memungkinkan bekerja dengan file hingga 2 GB dan dimensi 10 k × 10 k piksel tanpa menghabiskan memori.
+A7: Tentu saja. Aspose.Drawing sepenuhnya kompatibel dengan runtime .NET modern.
 
-**Q: Apakah anti‑aliasing penting untuk alpha blending?**  
-A: Mengaktifkan `SmoothingMode.AntiAlias` memperhalus piksel tepi, mengurangi jaggedness dan meningkatkan kualitas visual bentuk semi‑transparan.
+### Q8: Bagaimana Aspose.Drawing menangani gambar sangat besar?
 
-**Q: Bisakah saya mengubah opasitas bitmap yang sudah ada?**  
-A: Ya, Anda dapat menggambar bitmap ke permukaan `Graphics` baru dengan kuas semi‑transparan atau memanipulasi data piksel secara langsung menggunakan `LockBits`.
+A8: Library memproses gambar secara streaming, memungkinkan bekerja dengan file hingga 2 GB dan dimensi 10 k × 10 k piksel tanpa menghabiskan memori.
+
+### Q9: Apakah anti‑aliasing penting untuk alpha blending?
+
+A9: Mengaktifkan `SmoothingMode.AntiAlias` memperhalus piksel tepi, mengurangi jaggedness dan meningkatkan kualitas visual bentuk semi‑transparan.
+
+### Q10: Bisakah saya mengubah opasitas bitmap yang sudah ada?
+
+A10: Ya, Anda dapat menggambar bitmap ke permukaan `Graphics` baru dengan kuas semi‑transparan atau memanipulasi data piksel secara langsung menggunakan `LockBits`.
 
 ---
 

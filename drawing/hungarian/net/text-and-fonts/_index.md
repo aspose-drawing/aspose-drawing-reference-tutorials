@@ -135,21 +135,20 @@ A: Teljesen. Állítsd be a `StringFormat.FormatFlags = StringFormatFlags.Direct
 **Q: Támogatja az Aspose.Drawing a Unicode karaktereket?**  
 A: Teljes Unicode támogatás beépített. Csak győződj meg róla, hogy a kiválasztott betűtípus tartalmazza a szükséges glifeket, vagy térj vissza egy olyan betűtípusra, amely igen.
 
-## Gyakran ismételt kérdések
 **Q: Működik az Aspose.Drawing Linux konténerekben?**  
-A: Igen, a könyvtár teljesen platformfüggetlen, és Linuxon, macOS‑on és Windows‑on fut további függőségek nélkül.
+Igen, a könyvtár teljesen platformfüggetlen, és Linuxon, macOS‑on és Windows‑on fut további függőségek nélkül.
 
 **Q: Hogyan mentsem el a végleges képet PNG‑ként veszteségmentes minőségben?**  
-A: Hívd a `bitmap.Save("output.png", ImageFormat.Png)`‑t; a PNG megőrzi az összes pixel adatot, és támogatja az alfa átlátszóságot.
+Hívd a `bitmap.Save("output.png", ImageFormat.Png)`‑t; a PNG megőrzi az összes pixel adatot, és támogatja az alfa átlátszóságot.
 
 **Q: Betölthetek egy betűtípusfájlt, amely nincs telepítve a szerveren?**  
-A: Teljesen. Használd a `PrivateFontCollection`‑t a betűtípus fájlból vagy stream‑ből történő betöltéséhez, majd hozz létre egy `Font` objektumot a gyűjteményből.
+Teljesen. Használd a `PrivateFontCollection`‑t a betűtípus fájlból vagy stream‑ből történő betöltéséhez, majd hozz létre egy `Font` objektumot a gyűjteményből.
 
 **Q: Mi a maximális képméret, amelyet az Aspose.Drawing kezelni tud?**  
-A: A könyvtár biztonságosan képes feldolgozni **10 000 × 10 000 pixel** méretű képeket tipikus szerverhardveren, miközben a memóriahasználat 200 MB alatt marad.
+A könyvtár biztonságosan képes feldolgozni **10 000 × 10 000 pixel** méretű képeket tipikus szerverhardveren, miközben a memóriahasználat 200 MB alatt marad.
 
 **Q: Van mód több képet kötegelt feldolgozásra különböző szöveg‑átfedésekkel?**  
-A: Igen, iterálj a képlistádon, alkalmazd ugyanazt a rajzolási logikát egy ciklusban, és mentsd el minden eredményt külön-külön.
+Igen, iterálj a képlistádon, alkalmazd ugyanazt a rajzolási logikát egy ciklusban, és mentsd el minden eredményt külön-külön.
 
 ---
 

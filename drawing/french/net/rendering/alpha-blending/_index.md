@@ -135,42 +135,45 @@ Dans ce guide, nous avons appris à **créer des fichiers bitmap transparents**,
 
 ## FAQ
 
-### Q1 : Puis‑je utiliser Aspose.Drawing pour .NET dans des projets commerciaux ?
+### Q1: Puis‑je utiliser Aspose.Drawing pour .NET dans des projets commerciaux ?
 
-R1 : Oui, Aspose.Drawing est une bibliothèque commerciale, et vous pouvez l’utiliser dans vos projets commerciaux. Pour les détails de licence, consultez [ici](https://purchase.aspose.com/buy).
+R1: Oui, Aspose.Drawing est une bibliothèque commerciale, et vous pouvez l’utiliser dans vos projets commerciaux. Pour les détails de licence, consultez [ici](https://purchase.aspose.com/buy).
 
-### Q2 : Une version d’essai gratuite est‑elle disponible pour Aspose.Drawing ?
+### Q2: Une version d’essai gratuite est‑elle disponible pour Aspose.Drawing ?
 
-R2 : Oui, vous pouvez accéder à l’essai gratuit [ici](https://releases.aspose.com/).
+R2: Oui, vous pouvez accéder à l’essai gratuit [ici](https://releases.aspose.com/).
 
-### Q3 : Comment obtenir du support pour Aspose.Drawing ?
+### Q3: Comment obtenir du support pour Aspose.Drawing ?
 
-R3 : Visitez le forum Aspose.Drawing [ici](https://forum.aspose.com/c/drawing/44) pour le support communautaire.
+R3: Visitez le forum Aspose.Drawing [ici](https://forum.aspose.com/c/drawing/44) pour le support communautaire.
 
-### Q4 : Des licences temporaires sont‑elles disponibles pour Aspose.Drawing ?
+### Q4: Des licences temporaires sont‑elles disponibles pour Aspose.Drawing ?
 
-R4 : Oui, vous pouvez obtenir des licences temporaires [ici](https://purchase.aspose.com/temporary-license/).
+R4: Oui, vous pouvez obtenir des licences temporaires [ici](https://purchase.aspose.com/temporary-license/).
 
-### Q5 : Où trouver la documentation d’Aspose.Drawing ?
+### Q5: Où trouver la documentation d’Aspose.Drawing ?
 
-R5 : La documentation est disponible [ici](https://reference.aspose.com/drawing/net/).
+R5: La documentation est disponible [ici](https://reference.aspose.com/drawing/net/).
 
-## Questions fréquemment posées (supplémentaires)
+### Q6: Pourquoi choisir le PNG plutôt que d’autres formats pour les images transparentes ?
 
-**Q : Pourquoi choisir le PNG plutôt que d’autres formats pour les images transparentes ?**  
-R : Le PNG prend en charge la compression sans perte et un canal alpha de 8 bits, ce qui le rend idéal pour préserver la transparence sans perte de qualité.
+R6: Le PNG prend en charge la compression sans perte et un canal alpha de 8 bits, ce qui le rend idéal pour préserver la transparence sans perte de qualité.
 
-**Q : Puis‑je utiliser ce code dans .NET Core / .NET 6+ ?**  
-R : Absolument. Aspose.Drawing est entièrement compatible avec les runtimes .NET modernes.
+### Q7: Puis‑je utiliser ce code dans .NET Core / .NET 6+ ?
 
-**Q : Comment Aspose.Drawing gère‑t‑il les images très volumineuses ?**  
-R : La bibliothèque traite les images de façon streaming, ce qui lui permet de travailler avec des fichiers jusqu’à 2 Go et des dimensions de 10 k × 10 k pixels sans épuiser la mémoire.
+R7: Absolument. Aspose.Drawing est entièrement compatible avec les runtimes .NET modernes.
 
-**Q : L’anti‑aliasing est‑il important pour le mélange alpha ?**  
-R : Activer `SmoothingMode.AntiAlias` lisse les pixels des bords, réduisant les effets d’escalier et améliorant la qualité visuelle des formes semi‑transparentes.
+### Q8: Comment Aspose.Drawing gère‑t‑il les images très volumineuses ?
 
-**Q : Puis‑je modifier l’opacité d’un bitmap existant ?**  
-R : Oui, vous pouvez dessiner le bitmap sur une nouvelle surface `Graphics` avec un pinceau semi‑transparent ou manipuler directement les données des pixels à l’aide de `LockBits`.
+R8: La bibliothèque traite les images de façon streaming, ce qui lui permet de travailler avec des fichiers jusqu’à 2 Go et des dimensions de 10 k × 10 k pixels sans épuiser la mémoire.
+
+### Q9: L’anti‑aliasing est‑il important pour le mélange alpha ?
+
+R9: Activer `SmoothingMode.AntiAlias` lisse les pixels des bords, réduisant les effets d’escalier et améliorant la qualité visuelle des formes semi‑transparentes.
+
+### Q10: Puis‑je modifier l’opacité d’un bitmap existant ?
+
+R10: Oui, vous pouvez dessiner le bitmap sur une nouvelle surface `Graphics` avec un pinceau semi‑transparent ou manipuler directement les données des pixels à l’aide de `LockBits`.
 
 ---
 

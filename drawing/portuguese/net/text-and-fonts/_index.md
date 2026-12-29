@@ -136,22 +136,20 @@ A: Absolutamente. Defina `StringFormat.FormatFlags = StringFormatFlags.Direction
 **Q: O Aspose.Drawing suporta caracteres Unicode?**  
 A: O suporte total a Unicode está incorporado. Basta garantir que a fonte selecionada contenha os glifos necessários, ou recorrer a uma fonte que os possua.
 
-## Perguntas frequentes
-
 **Q: O Aspose.Drawing funciona em contêineres Linux?**  
-A: Sim, a biblioteca é totalmente multiplataforma e roda em Linux, macOS e Windows sem dependências adicionais.
+Sim, a biblioteca é totalmente multiplataforma e roda em Linux, macOS e Windows sem dependências adicionais.
 
 **Q: Como salvo a imagem final como PNG com qualidade sem perdas?**  
-A: Chame `bitmap.Save("output.png", ImageFormat.Png)`; PNG preserva todos os dados de pixel e suporta transparência alfa.
+Chame `bitmap.Save("output.png", ImageFormat.Png)`; PNG preserva todos os dados de pixel e suporta transparência alfa.
 
 **Q: Posso carregar um arquivo de fonte que não está instalado no servidor?**  
-A: Absolutamente. Use `PrivateFontCollection` para carregar a fonte de um arquivo ou stream, depois crie um objeto `Font` a partir dessa coleção.
+Absolutamente. Use `PrivateFontCollection` para carregar a fonte de um arquivo ou stream, depois crie um objeto `Font` a partir dessa coleção.
 
 **Q: Qual é o tamanho máximo de imagem que o Aspose.Drawing pode manipular?**  
-A: A biblioteca pode processar com segurança imagens de até **10.000 × 10.000 pixels** em hardware de servidor típico, mantendo o uso de memória abaixo de 200 MB.
+A biblioteca pode processar com segurança imagens de até **10.000 × 10.000 pixels** em hardware de servidor típico, mantendo o uso de memória abaixo de 200 MB.
 
 **Q: Existe uma maneira de processar em lote várias imagens com diferentes sobreposições de texto?**  
-A: Sim, itere sobre sua lista de imagens, aplique a mesma lógica de desenho dentro de um loop e salve cada resultado individualmente.
+Sim, itere sobre sua lista de imagens, aplique a mesma lógica de desenho dentro de um loop e salve cada resultado individualmente.
 
 ---
 

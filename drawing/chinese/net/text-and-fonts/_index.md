@@ -134,22 +134,20 @@ A: 完全支持。设置 `StringFormat.FormatFlags = StringFormatFlags.Direction
 **Q: Aspose.Drawing 是否支持 Unicode 字符？**  
 A: 完全支持 Unicode。只需确保所选字体包含所需字形，或回退到包含这些字形的字体即可。
 
-## 常见问题
-
 **Q: Aspose.Drawing 能在 Linux 容器中运行吗？**  
-A: 能，库完全跨平台，可在 Linux、macOS 和 Windows 上运行，无需额外依赖。
+能，库完全跨平台，可在 Linux、macOS 和 Windows 上运行，无需额外依赖。
 
 **Q: 如何以无损质量将最终图像保存为 PNG？**  
-A: 调用 `bitmap.Save("output.png", ImageFormat.Png)`；PNG 保留所有像素数据并支持透明通道。
+调用 `bitmap.Save("output.png", ImageFormat.Png)`；PNG 保留所有像素数据并支持透明通道。
 
 **Q: 我可以加载服务器上未安装的字体文件吗？**  
-A: 当然。使用 `PrivateFontCollection` 从文件或流加载字体，然后从该集合创建 `Font` 对象。
+当然。使用 `PrivateFontCollection` 从文件或流加载字体，然后从该集合创建 `Font` 对象。
 
 **Q: Aspose.Drawing 能处理的最大图像尺寸是多少？**  
-A: 在典型服务器硬件上，库可以安全处理最高 **10,000 × 10,000 像素** 的图像，同时将内存使用保持在 200 MB 以下。
+在典型服务器硬件上，库可以安全处理最高 **10,000 × 10,000 像素** 的图像，同时将内存使用保持在 200 MB 以下。
 
 **Q: 是否有办法批量处理多个图像并添加不同的文本覆盖层？**  
-A: 有，遍历图像列表，在循环中应用相同的绘制逻辑，然后分别保存每个结果。
+有，遍历图像列表，在循环中应用相同的绘制逻辑，然后分别保存每个结果。
 
 ---
 

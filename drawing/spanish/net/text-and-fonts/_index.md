@@ -136,22 +136,20 @@ A: Absolutamente. Establece `StringFormat.FormatFlags = StringFormatFlags.Direct
 **Q: ¿Aspose.Drawing admite caracteres Unicode?**  
 A: Soporte completo de Unicode está incorporado. Solo asegúrate de que la fuente seleccionada contenga los glifos requeridos, o recurre a una fuente que los incluya.
 
-## Preguntas frecuentes
-
 **Q: ¿Aspose.Drawing funciona en contenedores Linux?**  
-A: Sí, la biblioteca es totalmente multiplataforma y se ejecuta en Linux, macOS y Windows sin dependencias adicionales.
+Sí, la biblioteca es totalmente multiplataforma y se ejecuta en Linux, macOS y Windows sin dependencias adicionales.
 
 **Q: ¿Cómo guardo la imagen final como PNG con calidad sin pérdida?**  
-A: Llame a `bitmap.Save("output.png", ImageFormat.Png)`; PNG conserva todos los datos de píxeles y admite transparencia alfa.
+Llame a `bitmap.Save("output.png", ImageFormat.Png)`; PNG conserva todos los datos de píxeles y admite transparencia alfa.
 
 **Q: ¿Puedo cargar un archivo de fuente que no está instalado en el servidor?**  
-A: Absolutamente. Use `PrivateFontCollection` para cargar la fuente desde un archivo o flujo, y luego cree un objeto `Font` a partir de esa colección.
+Absolutamente. Use `PrivateFontCollection` para cargar la fuente desde un archivo o flujo, y luego cree un objeto `Font` a partir de esa colección.
 
 **Q: ¿Cuál es el tamaño máximo de imagen que Aspose.Drawing puede manejar?**  
-A: La biblioteca puede procesar de forma segura imágenes de hasta **10,000 × 10,000 píxeles** en hardware de servidor típico, manteniendo el uso de memoria por debajo de 200 MB.
+La biblioteca puede procesar de forma segura imágenes de hasta **10,000 × 10,000 píxeles** en hardware de servidor típico, manteniendo el uso de memoria por debajo de 200 MB.
 
 **Q: ¿Existe una forma de procesar por lotes múltiples imágenes con diferentes superposiciones de texto?**  
-A: Sí, itere sobre su lista de imágenes, aplique la misma lógica de dibujo dentro de un bucle y guarde cada resultado individualmente.
+Sí, itere sobre su lista de imágenes, aplique la misma lógica de dibujo dentro de un bucle y guarde cada resultado individualmente.
 
 ---
 

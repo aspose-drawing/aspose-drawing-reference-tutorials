@@ -150,22 +150,20 @@ R4: Sí, puede obtener licencias temporales [aquí](https://purchase.aspose.com/
 ### P5: ¿Dónde puedo encontrar la documentación de Aspose.Drawing?
 R5: La documentación está disponible [aquí](https://reference.aspose.com/drawing/net/).
 
-## Preguntas frecuentes (Adicional)
+### P6: ¿Por qué elegir PNG sobre otros formatos para imágenes transparentes?
+R6: PNG soporta compresión sin pérdida y un canal alfa de 8 bits, lo que lo hace ideal para preservar la transparencia sin pérdida de calidad.
 
-**P: ¿Por qué elegir PNG sobre otros formatos para imágenes transparentes?**  
-R: PNG soporta compresión sin pérdida y un canal alfa de 8 bits, lo que lo hace ideal para preservar la transparencia sin pérdida de calidad.
+### P7: ¿Puedo usar este código en .NET Core / .NET 6+?
+R7: Absolutamente. Aspose.Drawing es totalmente compatible con los runtimes .NET modernos.
 
-**P: ¿Puedo usar este código en .NET Core / .NET 6+?**  
-R: Absolutamente. Aspose.Drawing es totalmente compatible con los runtimes .NET modernos.
+### P8: ¿Cómo maneja Aspose.Drawing imágenes muy grandes?
+R8: La biblioteca procesa imágenes de forma streaming, lo que le permite trabajar con archivos de hasta 2 GB y dimensiones de 10 k × 10 k píxeles sin agotar la memoria.
 
-**P: ¿Cómo maneja Aspose.Drawing imágenes muy grandes?**  
-R: La biblioteca procesa imágenes de forma streaming, lo que le permite trabajar con archivos de hasta 2 GB y dimensiones de 10 k × 10 k píxeles sin agotar la memoria.
+### P9: ¿Es importante el anti‑aliasing para la mezcla alfa?
+R9: Habilitar `SmoothingMode.AntiAlias` suaviza los píxeles de los bordes, reduciendo el aspecto dentado y mejorando la calidad visual de las formas semitransparentes.
 
-**P: ¿Es importante el anti‑aliasing para la mezcla alfa?**  
-R: Habilitar `SmoothingMode.AntiAlias` suaviza los píxeles de los bordes, reduciendo el aspecto dentado y mejorando la calidad visual de las formas semitransparentes.
-
-**P: ¿Puedo cambiar la opacidad de un bitmap existente?**  
-R: Sí, puede dibujar el bitmap sobre una nueva superficie `Graphics` con un pincel semitransparente o manipular los datos de píxeles directamente usando `LockBits`.
+### P10: ¿Puedo cambiar la opacidad de un bitmap existente?
+R10: Sí, puede dibujar el bitmap sobre una nueva superficie `Graphics` con un pincel semitransparente o manipular los datos de píxeles directamente usando `LockBits`.
 
 ---
 

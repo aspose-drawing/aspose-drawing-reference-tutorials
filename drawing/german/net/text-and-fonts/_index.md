@@ -136,22 +136,20 @@ A: Absolut. Setzen Sie `StringFormat.FormatFlags = StringFormatFlags.DirectionRi
 **Q: Unterstützt Aspose.Drawing Unicode‑Zeichen?**  
 A: Vollständige Unicode‑Unterstützung ist integriert. Stellen Sie lediglich sicher, dass die ausgewählte Schrift die erforderlichen Glyphen enthält, oder greifen Sie auf eine Schrift zurück, die dies tut.
 
-## Häufig gestellte Fragen
-
 **Q: Funktioniert Aspose.Drawing in Linux‑Containern?**  
-A: Ja, die Bibliothek ist vollständig plattformübergreifend und läuft unter Linux, macOS und Windows ohne zusätzliche Abhängigkeiten.
+Ja, die Bibliothek ist vollständig plattformübergreifend und läuft unter Linux, macOS und Windows ohne zusätzliche Abhängigkeiten.
 
 **Q: Wie speichere ich das endgültige Bild als PNG mit verlustfreier Qualität?**  
-A: Rufen Sie `bitmap.Save("output.png", ImageFormat.Png)` auf; PNG bewahrt alle Pixeldaten und unterstützt Alpha‑Transparenz.
+Rufen Sie `bitmap.Save("output.png", ImageFormat.Png)` auf; PNG bewahrt alle Pixeldaten und unterstützt Alpha‑Transparenz.
 
 **Q: Kann ich eine Schriftdatei laden, die nicht auf dem Server installiert ist?**  
-A: Absolut. Verwenden Sie `PrivateFontCollection`, um die Schrift aus einer Datei oder einem Stream zu laden, und erstellen Sie anschließend ein `Font`‑Objekt aus dieser Sammlung.
+Absolut. Verwenden Sie `PrivateFontCollection`, um die Schrift aus einer Datei oder einem Stream zu laden, und erstellen Sie anschließend ein `Font`‑Objekt aus dieser Sammlung.
 
 **Q: Wie groß ist die maximale Bildgröße, die Aspose.Drawing verarbeiten kann?**  
-A: Die Bibliothek kann sicher Bilder bis zu **10.000 × 10.000 Pixel** auf typischer Server‑Hardware verarbeiten, wobei der Speicherverbrauch unter 200 MB bleibt.
+Die Bibliothek kann sicher Bilder bis zu **10.000 × 10.000 Pixel** auf typischer Server‑Hardware verarbeiten, wobei der Speicherverbrauch unter 200 MB bleibt.
 
 **Q: Gibt es eine Möglichkeit, mehrere Bilder mit unterschiedlichen Text‑Overlays stapelweise zu verarbeiten?**  
-A: Ja, iterieren Sie über Ihre Bildliste, wenden Sie die gleiche Zeichenlogik in einer Schleife an und speichern Sie jedes Ergebnis einzeln.
+Ja, iterieren Sie über Ihre Bildliste, wenden Sie die gleiche Zeichenlogik in einer Schleife an und speichern Sie jedes Ergebnis einzeln.
 
 **Last Updated:** 2026-09-28  
 **Tested With:** Aspose.Drawing 24.11 for .NET  

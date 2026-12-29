@@ -136,22 +136,20 @@ A: Absoluut. Stel `StringFormat.FormatFlags = StringFormatFlags.DirectionRightTo
 **Q: Ondersteunt Aspose.Drawing Unicode‑tekens?**  
 A: Volledige Unicode‑ondersteuning is ingebouwd. Zorg er alleen voor dat het gekozen lettertype de benodigde glyphs bevat, of val terug op een lettertype dat dat wel doet.
 
-## Veelgestelde vragen
-
 **Q: Werkt Aspose.Drawing op Linux‑containers?**  
-A: Ja, de bibliotheek is volledig cross‑platform en draait op Linux, macOS en Windows zonder extra afhankelijkheden.
+Ja, de bibliotheek is volledig cross‑platform en draait op Linux, macOS en Windows zonder extra afhankelijkheden.
 
 **Q: Hoe sla ik de uiteindelijke afbeelding op als PNG met verliesvrije kwaliteit?**  
-A: Roep `bitmap.Save("output.png", ImageFormat.Png)` aan; PNG behoudt alle pixelgegevens en ondersteunt alfatransparantie.
+Roep `bitmap.Save("output.png", ImageFormat.Png)` aan; PNG behoudt alle pixelgegevens en ondersteunt alfatransparantie.
 
 **Q: Kan ik een lettertype‑bestand laden dat niet op de server is geïnstalleerd?**  
-A: Absoluut. Gebruik `PrivateFontCollection` om het lettertype vanuit een bestand of stream te laden, en maak vervolgens een `Font`‑object uit die collectie.
+Absoluut. Gebruik `PrivateFontCollection` om het lettertype vanuit een bestand of stream te laden, en maak vervolgens een `Font`‑object uit die collectie.
 
 **Q: Wat is de maximale afbeeldingsgrootte die Aspose.Drawing aankan?**  
-A: De bibliotheek kan veilig afbeeldingen verwerken tot **10.000 × 10.000 pixels** op typische serverhardware, terwijl het geheugenverbruik onder de 200 MB blijft.
+De bibliotheek kan veilig afbeeldingen verwerken tot **10.000 × 10.000 pixels** op typische serverhardware, terwijl het geheugenverbruik onder de 200 MB blijft.
 
 **Q: Is er een manier om meerdere afbeeldingen in batch te verwerken met verschillende tekst‑overlays?**  
-A: Ja, itereer over je afbeeldingslijst, pas dezelfde tekenlogica toe binnen een lus, en sla elk resultaat afzonderlijk op.
+Ja, itereer over je afbeeldingslijst, pas dezelfde tekenlogica toe binnen een lus, en sla elk resultaat afzonderlijk op.
 
 ---
 

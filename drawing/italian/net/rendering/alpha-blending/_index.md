@@ -154,22 +154,25 @@ A4: Sì, puoi ottenere licenze temporanee [qui](https://purchase.aspose.com/temp
 
 A5: La documentazione è disponibile [qui](https://reference.aspose.com/drawing/net/).
 
-## Domande Frequenti (Aggiuntive)
+### Q6: Perché scegliere PNG rispetto ad altri formati per immagini trasparenti?
 
-**Q: Perché scegliere PNG rispetto ad altri formati per immagini trasparenti?**  
-A: PNG supporta compressione lossless e un canale alpha a 8 bit, rendendolo ideale per preservare la trasparenza senza perdita di qualità.
+A6: PNG supporta compressione lossless e un canale alpha a 8 bit, rendendolo ideale per preservare la trasparenza senza perdita di qualità.
 
-**Q: Posso usare questo codice in .NET Core / .NET 6+?**  
-A: Assolutamente. Aspose.Drawing è pienamente compatibile con i runtime .NET moderni.
+### Q7: Posso usare questo codice in .NET Core / .NET 6+?
 
-**Q: Come gestisce Aspose.Drawing immagini molto grandi?**  
-A: La libreria elabora le immagini in modalità streaming, consentendo di lavorare con file fino a 2 GB e dimensioni di 10 k × 10 k pixel senza esaurire la memoria.
+A7: Assolutamente. Aspose.Drawing è pienamente compatibile con i runtime .NET moderni.
 
-**Q: L’anti‑aliasing è importante per il blending alpha?**  
-A: Abilitare `SmoothingMode.AntiAlias` leviga i pixel dei bordi, riducendo l’aspetto frastagliato e migliorando la qualità visiva delle forme semitrasparenti.
+### Q8: Come gestisce Aspose.Drawing immagini molto grandi?
 
-**Q: Posso modificare l’opacità di un bitmap esistente?**  
-A: Sì, puoi disegnare il bitmap su una nuova superficie `Graphics` con un pennello semitrasparente o manipolare direttamente i dati dei pixel usando `LockBits`.
+A8: La libreria elabora le immagini in modalità streaming, consentendo di lavorare con file fino a 2 GB e dimensioni di 10 k × 10 k pixel senza esaurire la memoria.
+
+### Q9: L’anti‑aliasing è importante per il blending alpha?
+
+A9: Abilitare `SmoothingMode.AntiAlias` leviga i pixel dei bordi, riducendo l’aspetto frastagliato e migliorando la qualità visiva delle forme semitrasparenti.
+
+### Q10: Posso modificare l’opacità di un bitmap esistente?
+
+A10: Sì, puoi disegnare il bitmap su una nuova superficie `Graphics` con un pennello semitrasparente o manipolare direttamente i dati dei pixel usando `LockBits`.
 
 ---
 

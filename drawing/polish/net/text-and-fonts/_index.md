@@ -136,22 +136,20 @@ A: Zdecydowanie. Ustaw `StringFormat.FormatFlags = StringFormatFlags.DirectionRi
 **Q: Czy Aspose.Drawing obsługuje znaki Unicode?**  
 A: Pełna obsługa Unicode jest wbudowana. Upewnij się, że wybrana czcionka zawiera wymagane glify lub przejdź do czcionki, która je posiada.
 
-## Najczęściej zadawane pytania
-
 **Q: Czy Aspose.Drawing działa w kontenerach Linux?**  
-A: Tak, biblioteka jest w pełni wieloplatformowa i działa na Linux, macOS i Windows bez dodatkowych zależności.
+Tak, biblioteka jest w pełni wieloplatformowa i działa na Linux, macOS i Windows bez dodatkowych zależności.
 
 **Q: Jak zapisać końcowy obraz jako PNG z bezstratną jakością?**  
-A: Wywołaj `bitmap.Save("output.png", ImageFormat.Png)`; PNG zachowuje wszystkie dane pikseli i obsługuje przezroczystość alfa.
+Wywołaj `bitmap.Save("output.png", ImageFormat.Png)`; PNG zachowuje wszystkie dane pikseli i obsługuje przezroczystość alfa.
 
 **Q: Czy mogę załadować plik czcionki, który nie jest zainstalowany na serwerze?**  
-A: Zdecydowanie. Użyj `PrivateFontCollection` do załadowania czcionki z pliku lub strumienia, a następnie utwórz obiekt `Font` z tej kolekcji.
+Zdecydowanie. Użyj `PrivateFontCollection` do załadowania czcionki z pliku lub strumienia, a następnie utwórz obiekt `Font` z tej kolekcji.
 
 **Q: Jaki jest maksymalny rozmiar obrazu, który Aspose.Drawing może obsłużyć?**  
-A: Biblioteka może bezpiecznie przetwarzać obrazy do **10 000 × 10 000 pikseli** na typowym sprzęcie serwerowym, przy zużyciu pamięci poniżej 200 MB.
+Biblioteka może bezpiecznie przetwarzać obrazy do **10 000 × 10 000 pikseli** na typowym sprzęcie serwerowym, przy zużyciu pamięci poniżej 200 MB.
 
 **Q: Czy istnieje sposób na przetwarzanie wsadowe wielu obrazów z różnymi nakładkami tekstowymi?**  
-A: Tak, iteruj po liście obrazów, zastosuj tę samą logikę rysowania w pętli i zapisz każdy wynik osobno.
+Tak, iteruj po liście obrazów, zastosuj tę samą logikę rysowania w pętli i zapisz każdy wynik osobno.
 
 **Last Updated:** 2026-09-28  
 **Tested With:** Aspose.Drawing 24.11 for .NET  

@@ -154,22 +154,25 @@ A4: Ja, temporäre Lizenzen können Sie [hier](https://purchase.aspose.com/tempo
 
 A5: Die Dokumentation ist [hier](https://reference.aspose.com/drawing/net/) verfügbar.
 
-## Häufig gestellte Fragen (Zusätzlich)
+### Q6: Warum PNG gegenüber anderen Formaten für transparente Bilder wählen?
 
-**F: Warum PNG gegenüber anderen Formaten für transparente Bilder wählen?**  
-A: PNG unterstützt verlustfreie Kompression und einen 8‑Bit‑Alpha‑Kanal, wodurch Transparenz ohne Qualitätsverlust erhalten bleibt.
+A6: PNG unterstützt verlustfreie Kompression und einen 8‑Bit‑Alpha‑Kanal, wodurch Transparenz ohne Qualitätsverlust erhalten bleibt.
 
-**F: Kann ich diesen Code in .NET Core / .NET 6+ verwenden?**  
-A: Absolut. Aspose.Drawing ist vollständig kompatibel mit modernen .NET‑Laufzeiten.
+### Q7: Kann ich diesen Code in .NET Core / .NET 6+ verwenden?
 
-**F: Wie geht Aspose.Drawing mit sehr großen Bildern um?**  
-A: Die Bibliothek verarbeitet Bilder in einem Streaming‑Modus, sodass sie mit Dateien bis zu 2 GB und Abmessungen von 10 k × 10 k Pixel arbeiten kann, ohne den Speicher zu überlasten.
+A7: Absolut. Aspose.Drawing ist vollständig kompatibel mit modernen .NET‑Laufzeiten.
 
-**F: Ist Anti‑Aliasing wichtig für Alpha‑Blending?**  
-A: Das Aktivieren von `SmoothingMode.AntiAlias` glättet Randpixel, reduziert Treppeneffekte und verbessert die visuelle Qualität halbtransparenter Formen.
+### Q8: Wie geht Aspose.Drawing mit sehr großen Bildern um?
 
-**F: Kann ich die Opazität eines bestehenden Bitmaps ändern?**  
-A: Ja, Sie können das Bitmap auf eine neue `Graphics`‑Oberfläche mit einem halbtransparenten Pinsel zeichnen oder die Pixeldaten direkt mittels `LockBits` manipulieren.
+A8: Die Bibliothek verarbeitet Bilder in einem Streaming‑Modus, sodass sie mit Dateien bis zu 2 GB und Abmessungen von 10 k × 10 k Pixel arbeiten kann, ohne den Speicher zu überlasten.
+
+### Q9: Ist Anti‑Aliasing wichtig für Alpha‑Blending?
+
+A9: Das Aktivieren von `SmoothingMode.AntiAlias` glättet Randpixel, reduziert Treppeneffekte und verbessert die visuelle Qualität halbtransparenter Formen.
+
+### Q10: Kann ich die Opazität eines bestehenden Bitmaps ändern?
+
+A10: Ja, Sie können das Bitmap auf eine neue `Graphics`‑Oberfläche mit einem halbtransparenten Pinsel zeichnen oder die Pixeldaten direkt mittels `LockBits` manipulieren.
 
 ---
 

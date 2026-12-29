@@ -148,22 +148,20 @@ A4: Evet, geçici lisansları [buradan](https://purchase.aspose.com/temporary-li
 ### Q5: Aspose.Drawing dokümantasyonunu nereden bulabilirim?
 A5: Dokümantasyon [burada](https://reference.aspose.com/drawing/net/) mevcuttur.
 
-## Sıkça Sorulan Sorular (Ek)
+### Q6: Şeffaf görüntüler için diğer formatlar yerine PNG neden tercih edilmeli?
+A6: PNG kayıpsız sıkıştırma ve 8‑bit alfa kanalı destekler, bu da şeffaflığı kalite kaybı olmadan korumak için idealdir.
 
-**Q: Şeffaf görüntüler için diğer formatlar yerine PNG neden tercih edilmeli?**  
-A: PNG kayıpsız sıkıştırma ve 8‑bit alfa kanalı destekler, bu da şeffaflığı kalite kaybı olmadan korumak için idealdir.
+### Q7: Bu kodu .NET Core / .NET 6+ içinde kullanabilir miyim?
+A7: Kesinlikle. Aspose.Drawing modern .NET çalışma zamanlarıyla tam uyumludur.
 
-**Q: Bu kodu .NET Core / .NET 6+ içinde kullanabilir miyim?**  
-A: Kesinlikle. Aspose.Drawing modern .NET çalışma zamanlarıyla tam uyumludur.
+### Q8: Aspose.Drawing çok büyük görüntüleri nasıl yönetir?
+A8: Kütüphane, görüntüleri akış biçiminde işler, böylece 2 GB'a kadar dosyalar ve 10 k × 10 k piksel boyutundaki görüntülerle belleği tüketmeden çalışabilir.
 
-**Q: Aspose.Drawing çok büyük görüntüleri nasıl yönetir?**  
-A: Kütüphane, görüntüleri akış biçiminde işler, böylece 2 GB'a kadar dosyalar ve 10 k × 10 k piksel boyutundaki görüntülerle belleği tüketmeden çalışabilir.
+### Q9: Alfa karıştırma için anti‑aliasing önemli mi?
+A9: `SmoothingMode.AntiAlias` etkinleştirildiğinde kenar pikselleri yumuşar, tırtıklılık azalır ve yarı saydam şekillerin görsel kalitesi artar.
 
-**Q: Alfa karıştırma için anti‑aliasing önemli mi?**  
-A: `SmoothingMode.AntiAlias` etkinleştirildiğinde kenar pikselleri yumuşar, tırtıklılık azalır ve yarı saydam şekillerin görsel kalitesi artar.
-
-**Q: Mevcut bir bitmap'in opaklığını değiştirebilir miyim?**  
-A: Evet, bitmap'i yarı saydam bir fırça ile yeni bir `Graphics` yüzeyine çizebilir veya `LockBits` kullanarak piksel verilerini doğrudan manipüle edebilirsiniz.
+### Q10: Mevcut bir bitmap'in opaklığını değiştirebilir miyim?
+A10: Evet, bitmap'i yarı saydam bir fırça ile yeni bir `Graphics` yüzeyine çizebilir veya `LockBits` kullanarak piksel verilerini doğrudan manipüle edebilirsiniz.
 
 **Son Güncelleme:** 2026-07-17  
 **Test Edilen Versiyon:** Aspose.Drawing 24.12 for .NET  

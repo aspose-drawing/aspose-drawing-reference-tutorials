@@ -134,22 +134,20 @@ A: 完全支援。設定 `StringFormat.FormatFlags = StringFormatFlags.Direction
 **Q: Aspose.Drawing 是否支援 Unicode 字元？**  
 A: 完全支援 Unicode。只要所選字型包含所需字形，或回退至支援該字形的字型，即可正確顯示。
 
-## 常見問題
-
 **Q: Aspose.Drawing 能在 Linux 容器上執行嗎？**  
-A: 能，函式庫完全跨平台，可在 Linux、macOS 與 Windows 上執行，且不需額外相依性。
+能，函式庫完全跨平台，可在 Linux、macOS 與 Windows 上執行，且不需額外相依性。
 
 **Q: 如何以無損品質將最終影像儲存為 PNG？**  
-A: 呼叫 `bitmap.Save("output.png", ImageFormat.Png)`；PNG 會保留所有像素資料並支援透明度。
+呼叫 `bitmap.Save("output.png", ImageFormat.Png)`；PNG 會保留所有像素資料並支援透明度。
 
 **Q: 能否載入未安裝在伺服器上的字型檔案？**  
-A: 能。使用 `PrivateFontCollection` 從檔案或串流載入字型，然後建立 `Font` 物件。
+能。使用 `PrivateFontCollection` 從檔案或串流載入字型，然後建立 `Font` 物件。
 
 **Q: Aspose.Drawing 能處理的最大影像尺寸是多少？**  
-A: 函式庫在一般伺服器硬體上可安全處理最高 **10,000 × 10,000 像素** 的影像，且記憶體使用量仍低於 200 MB。
+函式庫在一般伺服器硬體上可安全處理最高 **10,000 × 10,000 像素** 的影像，且記憶體使用量仍低於 200 MB。
 
 **Q: 是否有方式批次處理多張影像並套用不同文字覆蓋？**  
-A: 能，於迴圈中遍歷影像清單，套用相同的繪製邏輯，然後分別儲存每個結果。
+能，於迴圈中遍歷影像清單，套用相同的繪製邏輯，然後分別儲存每個結果。
 
 ---
 

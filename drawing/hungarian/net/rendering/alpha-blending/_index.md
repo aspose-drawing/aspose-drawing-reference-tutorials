@@ -149,22 +149,20 @@ A4: Igen, ideiglenes licenceket szerezhet [ide](https://purchase.aspose.com/temp
 ### Q5: Hol találom az Aspose.Drawing dokumentációját?
 A5: A dokumentáció [ide](https://reference.aspose.com/drawing/net/) érhető el.
 
-## Gyakran Ismételt Kérdések (További)
+### Q6: Miért válasszuk a PNG-t más formátumok helyett átlátszó képekhez?
+A6: A PNG veszteségmentes tömörítést és 8‑bit alfa csatornát támogat, így ideális az átlátszóság minőségvesztés nélküli megőrzésére.
 
-**K: Miért válasszuk a PNG-t más formátumok helyett átlátszó képekhez?**  
-V: A PNG veszteségmentes tömörítést és 8‑bit alfa csatornát támogat, így ideális az átlátszóság minőségvesztés nélküli megőrzésére.
+### Q7: Használhatom ezt a kódot .NET Core / .NET 6+ környezetben?
+A7: Teljesen. Az Aspose.Drawing teljes mértékben kompatibilis a modern .NET futtatókörnyezetekkel.
 
-**K: Használhatom ezt a kódot .NET Core / .NET 6+ környezetben?**  
-V: Teljesen. Az Aspose.Drawing teljes mértékben kompatibilis a modern .NET futtatókörnyezetekkel.
+### Q8: Hogyan kezeli az Aspose.Drawing a nagyon nagy képeket?
+A8: A könyvtár streaming módon dolgozza fel a képeket, lehetővé téve, hogy 2 GB-ig és 10 k × 10 k pixel méretig terjedő fájlokkal dolgozzon a memória kimerülése nélkül.
 
-**K: Hogyan kezeli az Aspose.Drawing a nagyon nagy képeket?**  
-V: A könyvtár streaming módon dolgozza fel a képeket, lehetővé téve, hogy 2 GB-ig és 10 k × 10 k pixel méretig terjedő fájlokkal dolgozzon a memória kimerülése nélkül.
+### Q9: Fontos az anti‑aliasing az alfa keveréshez?
+A9: A `SmoothingMode.AntiAlias` engedélyezése simítja a szegélypixeleket, csökkentve a lépcsőzetességet és javítva a félig átlátszó formák vizuális minőségét.
 
-**K: Fontos az anti‑aliasing az alfa keveréshez?**  
-V: A `SmoothingMode.AntiAlias` engedélyezése simítja a szegélypixeleket, csökkentve a lépcsőzetességet és javítva a félig átlátszó formák vizuális minőségét.
-
-**K: Megváltoztathatom egy meglévő bitmap átlátszóságát?**  
-V: Igen, a bitmapet egy új `Graphics` felületre rajzolhatja félig átlátszó ecsettel, vagy közvetlenül a pixel adatokat manipulálhatja a `LockBits` használatával.
+### Q10: Megváltoztathatom egy meglévő bitmap átlátszóságát?
+A10: Igen, a bitmapet egy új `Graphics` felületre rajzolhatja félig átlátszó ecsettel, vagy közvetlenül a pixel adatokat manipulálhatja a `LockBits` használatával.
 
 ---
 

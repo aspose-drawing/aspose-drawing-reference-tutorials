@@ -136,22 +136,20 @@ A: Hoàn toàn có. Đặt `StringFormat.FormatFlags = StringFormatFlags.Directi
 **Q: Aspose.Drawing có hỗ trợ ký tự Unicode không?**  
 A: Hỗ trợ Unicode đầy đủ đã được tích hợp. Chỉ cần đảm bảo phông chữ đã chọn chứa các glyph cần thiết, hoặc dự phòng bằng một phông chữ khác.
 
-## Câu hỏi thường gặp
-
 **Q: Aspose.Drawing có hoạt động trên container Linux không?**  
-A: Có, thư viện hoàn toàn đa nền tảng và chạy trên Linux, macOS và Windows mà không cần phụ thuộc bổ sung.
+Có, thư viện hoàn toàn đa nền tảng và chạy trên Linux, macOS và Windows mà không cần phụ thuộc bổ sung.
 
 **Q: Làm thế nào tôi lưu hình ảnh cuối cùng dưới dạng PNG với chất lượng không mất dữ liệu?**  
-A: Gọi `bitmap.Save("output.png", ImageFormat.Png)`; PNG giữ toàn bộ dữ liệu pixel và hỗ trợ độ trong suốt alpha.
+Gọi `bitmap.Save("output.png", ImageFormat.Png)`; PNG giữ toàn bộ dữ liệu pixel và hỗ trợ độ trong suốt alpha.
 
 **Q: Tôi có thể tải một tệp phông chữ mà không được cài đặt trên máy chủ không?**  
-A: Chắc chắn. Sử dụng `PrivateFontCollection` để tải phông chữ từ tệp hoặc stream, sau đó tạo một đối tượng `Font` từ bộ sưu tập đó.
+Chắc chắn. Sử dụng `PrivateFontCollection` để tải phông chữ từ tệp hoặc stream, sau đó tạo một đối tượng `Font` từ bộ sưu tập đó.
 
 **Q: Kích thước hình ảnh tối đa mà Aspose.Drawing có thể xử lý là bao nhiêu?**  
-A: Thư viện có thể an toàn xử lý các hình ảnh lên tới **10.000 × 10.000 pixels** trên phần cứng máy chủ tiêu chuẩn trong khi giữ mức sử dụng bộ nhớ dưới 200 MB.
+Thư viện có thể an toàn xử lý các hình ảnh lên tới **10.000 × 10.000 pixels** trên phần cứng máy chủ tiêu chuẩn trong khi giữ mức sử dụng bộ nhớ dưới 200 MB.
 
 **Q: Có cách nào để xử lý hàng loạt nhiều hình ảnh với các lớp phủ văn bản khác nhau không?**  
-A: Có, lặp qua danh sách hình ảnh của bạn, áp dụng cùng một logic vẽ trong vòng lặp, và lưu từng kết quả riêng biệt.
+Có, lặp qua danh sách hình ảnh của bạn, áp dụng cùng một logic vẽ trong vòng lặp, và lưu từng kết quả riêng biệt.
 
 **Last Updated:** 2026-09-28  
 **Tested With:** Aspose.Drawing 24.11 for .NET  

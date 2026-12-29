@@ -136,22 +136,20 @@ A: Assolutamente. Imposta `StringFormat.FormatFlags = StringFormatFlags.Directio
 **Q: Aspose.Drawing supporta i caratteri Unicode?**  
 A: Il supporto Unicode completo è integrato. Basta assicurarsi che il font selezionato contenga i glifi richiesti, oppure ricorrere a un font che li contenga.
 
-## Domande frequenti
-
 **Q: Aspose.Drawing funziona su container Linux?**  
-A: Sì, la libreria è completamente cross‑platform e funziona su Linux, macOS e Windows senza dipendenze aggiuntive.
+Sì, la libreria è completamente cross‑platform e funziona su Linux, macOS e Windows senza dipendenze aggiuntive.
 
 **Q: Come salvo l'immagine finale come PNG con qualità lossless?**  
-A: Chiama `bitmap.Save("output.png", ImageFormat.Png)`; PNG conserva tutti i dati dei pixel e supporta la trasparenza alfa.
+Chiama `bitmap.Save("output.png", ImageFormat.Png)`; PNG conserva tutti i dati dei pixel e supporta la trasparenza alfa.
 
 **Q: Posso caricare un file di font non installato sul server?**  
-A: Assolutamente. Usa `PrivateFontCollection` per caricare il font da un file o stream, quindi crea un oggetto `Font` da quella collezione.
+Assolutamente. Usa `PrivateFontCollection` per caricare il font da un file o stream, quindi crea un oggetto `Font` da quella collezione.
 
 **Q: Qual è la dimensione massima dell'immagine che Aspose.Drawing può gestire?**  
-A: La libreria può elaborare in sicurezza immagini fino a **10.000 × 10.000 pixel** su hardware server tipico mantenendo l'uso di memoria sotto i 200 MB.
+La libreria può elaborare in sicurezza immagini fino a **10.000 × 10.000 pixel** su hardware server tipico mantenendo l'uso di memoria sotto i 200 MB.
 
 **Q: Esiste un modo per elaborare in batch più immagini con diverse sovrapposizioni di testo?**  
-A: Sì, itera sulla tua lista di immagini, applica la stessa logica di disegno all'interno di un ciclo e salva ogni risultato singolarmente.
+Sì, itera sulla tua lista di immagini, applica la stessa logica di disegno all'interno di un ciclo e salva ogni risultato singolarmente.
 
 ---
 

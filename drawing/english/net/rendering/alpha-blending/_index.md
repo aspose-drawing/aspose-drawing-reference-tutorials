@@ -145,22 +145,25 @@ A4: Yes, you can obtain a **temporary license request page**([https://purchase.a
 
 A5: The documentation is available in the **Aspose.Drawing .NET API reference**([https://reference.aspose.com/drawing/net/](https://reference.aspose.com/drawing/net/)).
 
-## Frequently Asked Questions (Additional)
+### Q6: Why choose PNG over other formats for transparent images?
 
-**Q: Why choose PNG over other formats for transparent images?**  
-A: PNG supports lossless compression and an 8‑bit alpha channel, making it ideal for preserving transparency without quality loss.
+A6: PNG supports lossless compression and an 8‑bit alpha channel, making it ideal for preserving transparency without quality loss.
 
-**Q: Can I use this code in .NET Core / .NET 6+?**  
-A: Absolutely. Aspose.Drawing is fully compatible with modern .NET runtimes.
+### Q7: Can I use this code in .NET Core / .NET 6+?
 
-**Q: How does Aspose.Drawing handle very large images?**  
-A: The library processes images in a streaming fashion, allowing it to work with files up to 2 GB and dimensions of 10 k × 10 k pixels without exhausting memory.
+A7: Absolutely. Aspose.Drawing is fully compatible with modern .NET runtimes.
 
-**Q: Is anti‑aliasing important for alpha blending?**  
-A: Enabling `SmoothingMode.AntiAlias` smooths edge pixels, reducing jaggedness and improving the visual quality of semi‑transparent shapes.
+### Q8: How does Aspose.Drawing handle very large images?
 
-**Q: Can I change the opacity of an existing bitmap?**  
-A: Yes, you can draw the bitmap onto a new `Graphics` surface with a semi‑transparent brush or manipulate pixel data directly using `LockBits`.
+A8: The library processes images in a streaming fashion, allowing it to work with files up to 2 GB and dimensions of 10 k × 10 k pixels without exhausting memory.
+
+### Q9: Is anti‑aliasing important for alpha blending?
+
+A9: Enabling `SmoothingMode.AntiAlias` smooths edge pixels, reducing jaggedness and improving the visual quality of semi‑transparent shapes.
+
+### Q10: Can I change the opacity of an existing bitmap?
+
+A10: Yes, you can draw the bitmap onto a new `Graphics` surface with a semi‑transparent brush or manipulate pixel data directly using `LockBits`.
 
 ---
 

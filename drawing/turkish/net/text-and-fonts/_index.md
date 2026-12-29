@@ -136,22 +136,20 @@ A: Kesinlikle. `StringFormat.FormatFlags = StringFormatFlags.DirectionRightToLef
 **Q: Aspose.Drawing Unicode karakterleri destekliyor mu?**  
 A: Tam Unicode desteği yerleşiktir. Seçilen yazı tipinin gerekli glifleri içerdiğinden emin olun, ya da bunu sağlayan bir yazı tipine geri dönün.
 
-## Sıkça Sorulan Sorular
-
 **Q: Aspose.Drawing Linux konteynerlerinde çalışıyor mu?**  
-A: Evet, kütüphane tamamen çapraz platformdur ve ek bağımlılıklar olmadan Linux, macOS ve Windows üzerinde çalışır.
+Evet, kütüphane tamamen çapraz platformdur ve ek bağımlılıklar olmadan Linux, macOS ve Windows üzerinde çalışır.
 
 **Q: Son görüntüyü kayıpsız kaliteyle PNG olarak nasıl kaydederim?**  
-A: `bitmap.Save("output.png", ImageFormat.Png)` metodunu çağırın; PNG tüm piksel verilerini korur ve alfa şeffaflığını destekler.
+`bitmap.Save("output.png", ImageFormat.Png)` metodunu çağırın; PNG tüm piksel verilerini korur ve alfa şeffaflığını destekler.
 
 **Q: Sunucuda yüklü olmayan bir yazı tipi dosyasını yükleyebilir miyim?**  
-A: Kesinlikle. `PrivateFontCollection` kullanarak yazı tipini bir dosyadan veya akıştan yükleyin, ardından o koleksiyondan bir `Font` nesnesi oluşturun.
+Kesinlikle. `PrivateFontCollection` kullanarak yazı tipini bir dosyadan veya akıştan yükleyin, ardından o koleksiyondan bir `Font` nesnesi oluşturun.
 
 **Q: Aspose.Drawing'in işleyebileceği maksimum görüntü boyutu nedir?**  
-A: Kütüphane, tipik sunucu donanımında bellek kullanımını 200 MB'nin altında tutarak **10.000 × 10.000 piksel** boyutuna kadar görüntüleri güvenle işleyebilir.
+Kütüphane, tipik sunucu donanımında bellek kullanımını 200 MB'nin altında tutarak **10.000 × 10.000 piksel** boyutuna kadar görüntüleri güvenle işleyebilir.
 
 **Q: Farklı metin katmanlarıyla birden çok görüntüyü toplu işleme yöntemi var mı?**  
-A: Evet, görüntü listeniz üzerinde döngü kurarak aynı çizim mantığını uygulayın ve her sonucu ayrı ayrı kaydedin.
+Evet, görüntü listeniz üzerinde döngü kurarak aynı çizim mantığını uygulayın ve her sonucu ayrı ayrı kaydedin.
 
 ---
 

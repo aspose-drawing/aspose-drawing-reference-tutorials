@@ -153,22 +153,25 @@ A4: Ja, je kunt tijdelijke licenties [hier](https://purchase.aspose.com/temporar
 
 A5: De documentatie is beschikbaar [hier](https://reference.aspose.com/drawing/net/).
 
-## Veelgestelde vragen (extra)
+### Q6: Waarom PNG kiezen boven andere formaten voor transparante afbeeldingen?
 
-**Q: Waarom PNG kiezen boven andere formaten voor transparante afbeeldingen?**  
-A: PNG ondersteunt lossless compressie en een 8‑bit alpha‑kanaal, waardoor het ideaal is om transparantie te behouden zonder kwaliteitsverlies.
+A6: PNG ondersteunt lossless compressie en een 8‑bit alpha‑kanaal, waardoor het ideaal is om transparantie te behouden zonder kwaliteitsverlies.
 
-**Q: Kan ik deze code gebruiken in .NET Core / .NET 6+?**  
-A: Absoluut. Aspose.Drawing is volledig compatibel met moderne .NET‑runtime‑omgevingen.
+### Q7: Kan ik deze code gebruiken in .NET Core / .NET 6+?
 
-**Q: Hoe gaat Aspose.Drawing om met zeer grote afbeeldingen?**  
-A: De bibliotheek verwerkt afbeeldingen in een streaming‑modus, waardoor het kan werken met bestanden tot 2 GB en afmetingen van 10 k × 10 k pixels zonder het geheugen uit te putten.
+A7: Absoluut. Aspose.Drawing is volledig compatibel met moderne .NET‑runtime‑omgevingen.
 
-**Q: Is anti‑aliasing belangrijk voor alpha-blending?**  
-A: Het inschakelen van `SmoothingMode.AntiAlias` maakt randpixels gladder, vermindert gekartelde randen en verbetert de visuele kwaliteit van semi‑transparante vormen.
+### Q8: Hoe gaat Aspose.Drawing om met zeer grote afbeeldingen?
 
-**Q: Kan ik de opacity van een bestaande bitmap wijzigen?**  
-A: Ja, je kunt de bitmap tekenen op een nieuw `Graphics`‑oppervlak met een semi‑transparante brush of pixelgegevens direct manipuleren met `LockBits`.
+A8: De bibliotheek verwerkt afbeeldingen in een streaming‑modus, waardoor het kan werken met bestanden tot 2 GB en afmetingen van 10 k × 10 k pixels zonder het geheugen uit te putten.
+
+### Q9: Is anti‑aliasing belangrijk voor alpha-blending?
+
+A9: Het inschakelen van `SmoothingMode.AntiAlias` maakt randpixels gladder, vermindert gekartelde randen en verbetert de visuele kwaliteit van semi‑transparante vormen.
+
+### Q10: Kan ik de opacity van een bestaande bitmap wijzigen?
+
+A10: Ja, je kunt de bitmap tekenen op een nieuw `Graphics`‑oppervlak met een semi‑transparante brush of pixelgegevens direct manipuleren met `LockBits`.
 
 ---
 

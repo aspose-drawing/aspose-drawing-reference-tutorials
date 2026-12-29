@@ -137,22 +137,20 @@ A: Absolutely. Set `StringFormat.FormatFlags = StringFormatFlags.DirectionRightT
 **Q: Does Aspose.Drawing support Unicode characters?**  
 A: Full Unicode support is built‑in. Just ensure the selected font contains the required glyphs, or fall back to a font that does.
 
-## Frequently asked questions
-
 **Q: Does Aspose.Drawing work on Linux containers?**  
-A: Yes, the library is fully cross‑platform and runs on Linux, macOS, and Windows without additional dependencies.
+Yes, the library is fully cross‑platform and runs on Linux, macOS, and Windows without additional dependencies.
 
 **Q: How do I save the final image as PNG with lossless quality?**  
-A: Call `bitmap.Save("output.png", ImageFormat.Png)`; PNG preserves all pixel data and supports alpha transparency.
+Call `bitmap.Save("output.png", ImageFormat.Png)`; PNG preserves all pixel data and supports alpha transparency.
 
 **Q: Can I load a font file that isn’t installed on the server?**  
-A: Absolutely. Use `PrivateFontCollection` to load the font from a file or stream, then create a `Font` object from that collection.
+Absolutely. Use `PrivateFontCollection` to load the font from a file or stream, then create a `Font` object from that collection.
 
 **Q: What is the maximum image size Aspose.Drawing can handle?**  
-A: The library can safely process images up to **10,000 × 10,000 pixels** on typical server hardware while keeping memory usage under 200 MB.
+The library can safely process images up to **10,000 × 10,000 pixels** on typical server hardware while keeping memory usage under 200 MB.
 
 **Q: Is there a way to batch‑process multiple images with different text overlays?**  
-A: Yes, iterate over your image list, apply the same drawing logic inside a loop, and save each result individually.
+Yes, iterate over your image list, apply the same drawing logic inside a loop, and save each result individually.
 
 ---
 

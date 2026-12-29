@@ -138,21 +138,20 @@ R : Absolument. Définissez `StringFormat.FormatFlags = StringFormatFlags.Dire
 **Q : Aspose.Drawing prend‑il en charge les caractères Unicode ?**  
 R : La prise en charge complète d’Unicode est intégrée. Assurez‑vous simplement que la police sélectionnée contient les glyphes requis, ou revenez à une police qui les possède.
 
-## Questions fréquemment posées
-**Q : Aspose.Drawing fonctionne‑t‑il dans des conteneurs Linux ?**  
-R : Oui, la bibliothèque est entièrement multiplateforme et fonctionne sous Linux, macOS et Windows sans dépendances supplémentaires.
+**Q: Aspose.Drawing fonctionne‑t‑il dans des conteneurs Linux ?**  
+Oui, la bibliothèque est entièrement multiplateforme et fonctionne sous Linux, macOS et Windows sans dépendances supplémentaires.
 
-**Q : Comment enregistrer l’image finale au format PNG avec une qualité sans perte ?**  
-R : Appelez `bitmap.Save("output.png", ImageFormat.Png)` ; le PNG préserve toutes les données de pixels et prend en charge la transparence alpha.
+**Q: Comment enregistrer l’image finale au format PNG avec une qualité sans perte ?**  
+Appelez `bitmap.Save("output.png", ImageFormat.Png)` ; le PNG préserve toutes les données de pixels et prend en charge la transparence alpha.
 
-**Q : Puis‑je charger un fichier de police qui n’est pas installé sur le serveur ?**  
-R : Absolument. Utilisez `PrivateFontCollection` pour charger la police depuis un fichier ou un flux, puis créez un objet `Font` à partir de cette collection.
+**Q: Puis‑je charger un fichier de police qui n’est pas installé sur le serveur ?**  
+Absolument. Utilisez `PrivateFontCollection` pour charger la police depuis un fichier ou un flux, puis créez un objet `Font` à partir de cette collection.
 
-**Q : Quelle est la taille maximale d’image qu’Aspose.Drawing peut gérer ?**  
-R : La bibliothèque peut traiter en toute sécurité des images jusqu’à **10 000 × 10 000 pixels** sur un matériel serveur typique tout en maintenant l’utilisation de la mémoire en dessous de 200 Mo.
+**Q: Quelle est la taille maximale d’image qu’Aspose.Drawing peut gérer ?**  
+La bibliothèque peut traiter en toute sécurité des images jusqu’à **10 000 × 10 000 pixels** sur un matériel serveur typique tout en maintenant l’utilisation de la mémoire en dessous de 200 Mo.
 
-**Q : Existe‑t‑il un moyen de traiter par lots plusieurs images avec différents superpositions de texte ?**  
-R : Oui, parcourez votre liste d’images, appliquez la même logique de dessin dans une boucle, et enregistrez chaque résultat individuellement.
+**Q: Existe‑t‑il un moyen de traiter par lots plusieurs images avec différents superpositions de texte ?**  
+Oui, parcourez votre liste d’images, appliquez la même logique de dessin dans une boucle, et enregistrez chaque résultat individuellement.
 
 ---
 

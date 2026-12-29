@@ -155,22 +155,25 @@ A4: Có, bạn có thể nhận giấy phép tạm thời [here](https://purchas
 
 A5: Tài liệu có sẵn [here](https://reference.aspose.com/drawing/net/).
 
-## Câu hỏi thường gặp (Bổ sung)
+### Q6: Tại sao chọn PNG thay vì các định dạng khác cho hình ảnh trong suốt?
 
-**Q: Tại sao chọn PNG thay vì các định dạng khác cho hình ảnh trong suốt?**  
-A: PNG hỗ trợ nén không mất dữ liệu và kênh alpha 8‑bit, làm cho nó lý tưởng để giữ nguyên tính trong suốt mà không giảm chất lượng.
+A6: PNG hỗ trợ nén không mất dữ liệu và kênh alpha 8‑bit, làm cho nó lý tưởng để giữ nguyên tính trong suốt mà không giảm chất lượng.
 
-**Q: Tôi có thể sử dụng đoạn mã này trong .NET Core / .NET 6+ không?**  
-A: Chắc chắn. Aspose.Drawing hoàn toàn tương thích với các runtime .NET hiện đại.
+### Q7: Tôi có thể sử dụng đoạn mã này trong .NET Core / .NET 6+ không?
 
-**Q: Aspose.Drawing xử lý các hình ảnh rất lớn như thế nào?**  
-A: Thư viện xử lý hình ảnh theo kiểu streaming, cho phép làm việc với các tệp lên tới 2 GB và kích thước 10 k × 10 k pixel mà không tiêu tốn hết bộ nhớ.
+A7: Chắc chắn. Aspose.Drawing hoàn toàn tương thích với các runtime .NET hiện đại.
 
-**Q: Anti‑aliasing có quan trọng đối với alpha blending không?**  
-A: Bật `SmoothingMode.AntiAlias` làm mượt các pixel cạnh, giảm hiện tượng răng cưa và cải thiện chất lượng hình ảnh của các hình dạng bán trong suốt.
+### Q8: Aspose.Drawing xử lý các hình ảnh rất lớn như thế nào?
 
-**Q: Tôi có thể thay đổi độ trong suốt của một bitmap hiện có không?**  
-A: Có, bạn có thể vẽ bitmap lên một bề mặt `Graphics` mới với brush bán trong suốt hoặc thao tác trực tiếp dữ liệu pixel bằng `LockBits`.
+A8: Thư viện xử lý hình ảnh theo kiểu streaming, cho phép làm việc với các tệp lên tới 2 GB và kích thước 10 k × 10 k pixel mà không tiêu tốn hết bộ nhớ.
+
+### Q9: Anti‑aliasing có quan trọng đối với alpha blending không?
+
+A9: Bật `SmoothingMode.AntiAlias` làm mượt các pixel cạnh, giảm hiện tượng răng cưa và cải thiện chất lượng hình ảnh của các hình dạng bán trong suốt.
+
+### Q10: Tôi có thể thay đổi độ trong suốt của một bitmap hiện có không?
+
+A10: Có, bạn có thể vẽ bitmap lên một bề mặt `Graphics` mới với brush bán trong suốt hoặc thao tác trực tiếp dữ liệu pixel bằng `LockBits`.
 
 ---
 

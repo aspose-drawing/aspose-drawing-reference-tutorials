@@ -133,42 +133,45 @@ bitmap.Save("Your Document Directory" + @"Rendering\AlphaBlending_out.png");
 
 ## 常見問答
 
-### Q1：我可以在商業專案中使用 Aspose.Drawing for .NET 嗎？
+### Q1: 我可以在商業專案中使用 Aspose.Drawing for .NET 嗎？
 
-A1：可以，Aspose.Drawing 為商業函式庫，您可以在商業專案中使用。授權細節請參閱 [here](https://purchase.aspose.com/buy)。
+A1: 可以，Aspose.Drawing 為商業函式庫，您可以在商業專案中使用。授權細節請參閱 [here](https://purchase.aspose.com/buy)。
 
-### Q2：Aspose.Drawing 有提供免費試用嗎？
+### Q2: Aspose.Drawing 有提供免費試用嗎？
 
-A2：有，您可在 [here](https://releases.aspose.com/) 取得免費試用。
+A2: 有，您可在 [here](https://releases.aspose.com/) 取得免費試用。
 
-### Q3：如何取得 Aspose.Drawing 的支援？
+### Q3: 如何取得 Aspose.Drawing 的支援？
 
-A3：請前往 Aspose.Drawing 論壇 [here](https://forum.aspose.com/c/drawing/44) 獲取社群支援。
+A3: 請前往 Aspose.Drawing 論壇 [here](https://forum.aspose.com/c/drawing/44) 獲取社群支援。
 
-### Q4：Aspose.Drawing 有提供臨時授權嗎？
+### Q4: Aspose.Drawing 有提供臨時授權嗎？
 
-A4：有，您可在 [here](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
+A4: 有，您可在 [here](https://purchase.aspose.com/temporary-license/) 取得臨時授權。
 
-### Q5：在哪裡可以找到 Aspose.Drawing 的文件？
+### Q5: 在哪裡可以找到 Aspose.Drawing 的文件？
 
-A5：文件可在 [here](https://reference.aspose.com/drawing/net/) 取得。
+A5: 文件可在 [here](https://reference.aspose.com/drawing/net/) 取得。
 
-## 常見問答（補充）
+### Q6: 為何選擇 PNG 而非其他格式作為透明影像？
 
-**Q：為何選擇 PNG 而非其他格式作為透明影像？**  
-A：PNG 支援無損壓縮與 8 位元 Alpha 通道，能在不失真情況下保留透明度，十分理想。
+A6: PNG 支援無損壓縮與 8 位元 Alpha 通道，能在不失真情況下保留透明度，十分理想。
 
-**Q：我可以在 .NET Core / .NET 6+ 中使用此程式碼嗎？**  
-A：當然可以。Aspose.Drawing 完全相容於現代 .NET 執行環境。
+### Q7: 我可以在 .NET Core / .NET 6+ 中使用此程式碼嗎？
 
-**Q：Aspose.Drawing 如何處理極大型影像？**  
-A：此函式庫以串流方式處理影像，能支援最高 2 GB 檔案及 10 k × 10 k 像素的尺寸，而不會耗盡記憶體。
+A7: 當然可以。Aspose.Drawing 完全相容於現代 .NET 執行環境。
 
-**Q：對於 Alpha 混合而言，抗鋸齒重要嗎？**  
-A：啟用 `SmoothingMode.AntiAlias` 可平滑邊緣像素，減少鋸齒並提升半透明形狀的視覺品質。
+### Q8: Aspose.Drawing 如何處理極大型影像？
 
-**Q：我可以變更現有位圖的透明度嗎？**  
-A：可以，您可將位圖繪製到新的 `Graphics` 表面並使用半透明筆刷，或直接透過 `LockBits` 操作像素資料。
+A8: 此函式庫以串流方式處理影像，能支援最高 2 GB 檔案及 10 k × 10 k 像素的尺寸，而不會耗盡記憶體。
+
+### Q9: 對於 Alpha 混合而言，抗鋸齒重要嗎？
+
+A9: 啟用 `SmoothingMode.AntiAlias` 可平滑邊緣像素，減少鋸齒並提升半透明形狀的視覺品質。
+
+### Q10: 我可以變更現有位圖的透明度嗎？
+
+A10: 可以，您可將位圖繪製到新的 `Graphics` 表面並使用半透明筆刷，或直接透過 `LockBits` 操作像素資料。
 
 ---
 

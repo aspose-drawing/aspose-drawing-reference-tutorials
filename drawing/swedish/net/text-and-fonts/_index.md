@@ -136,22 +136,20 @@ A: Absolut. Ställ in `StringFormat.FormatFlags = StringFormatFlags.DirectionRig
 **Q: Stöder Aspose.Drawing Unicode‑tecken?**  
 A: Full Unicode‑stöd är inbyggt. Se bara till att det valda typsnittet innehåller de nödvändiga glyferna, eller falla tillbaka på ett typsnitt som gör det.
 
-## Vanliga frågor
-
 **Q: Fungerar Aspose.Drawing i Linux‑behållare?**  
-A: Ja, biblioteket är helt plattformsoberoende och körs på Linux, macOS och Windows utan extra beroenden.
+Ja, biblioteket är helt plattformsoberoende och körs på Linux, macOS och Windows utan extra beroenden.
 
 **Q: Hur sparar jag den slutliga bilden som PNG med förlustfri kvalitet?**  
-A: Anropa `bitmap.Save("output.png", ImageFormat.Png)`; PNG bevarar all pixeldata och stödjer alfatransparens.
+Anropa `bitmap.Save("output.png", ImageFormat.Png)`; PNG bevarar all pixeldata och stödjer alfatransparens.
 
 **Q: Kan jag ladda en typsnittfil som inte är installerad på servern?**  
-A: Absolut. Använd `PrivateFontCollection` för att ladda typsnittet från en fil eller ström, skapa sedan ett `Font`‑objekt från den samlingen.
+Absolut. Använd `PrivateFontCollection` för att ladda typsnittet från en fil eller ström, skapa sedan ett `Font`‑objekt från den samlingen.
 
 **Q: Vad är den maximala bildstorleken som Aspose.Drawing kan hantera?**  
-A: Biblioteket kan säkert bearbeta bilder upp till **10 000 × 10 000 pixlar** på typisk serverhårdvara samtidigt som minnesanvändningen hålls under 200 MB.
+Biblioteket kan säkert bearbeta bilder upp till **10 000 × 10 000 pixlar** på typisk serverhårdvara samtidigt som minnesanvändningen hålls under 200 MB.
 
 **Q: Finns det ett sätt att batch‑processa flera bilder med olika textöverlägg?**  
-A: Ja, iterera över din bildlista, applicera samma ritlogik i en loop och spara varje resultat individuellt.
+Ja, iterera över din bildlista, applicera samma ritlogik i en loop och spara varje resultat individuellt.
 
 ---
 
