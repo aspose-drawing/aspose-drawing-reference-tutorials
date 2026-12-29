@@ -50,10 +50,6 @@ url: /cs/net/licensing/licensing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení licence Aspose.Drawing
 
 ## Úvod
@@ -245,9 +241,3 @@ Ovládnutí **nastavení licence Aspose.Drawing** — ať už ze souboru, ze
 **Poslední aktualizace:** 2026-05-29  
 **Testováno s:** Aspose.Drawing 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

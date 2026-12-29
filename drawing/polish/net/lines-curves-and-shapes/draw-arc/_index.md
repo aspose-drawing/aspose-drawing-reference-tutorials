@@ -65,10 +65,6 @@ url: /pl/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narysować łuk i zapisać obraz PNG przy użyciu Aspose.Drawing
 
 ## Wprowadzenie
@@ -190,11 +186,3 @@ Teraz wiesz **jak narysować łuk i zapisać obraz PNG** przy użyciu Aspose.Dra
 **Ostatnia aktualizacja:** 2026-05-29  
 **Testowano z:** Aspose.Drawing 24.11 for .NET  
 **Autor:** Aspose
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /hu/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre képet szöveggel az Aspose.Drawing for .NET használatával
 
 ## Bevezetés
@@ -165,10 +161,3 @@ A: Igen, iterálj a képlistádon, alkalmazd ugyanazt a rajzolási logikát egy 
 - [Szöveg rajzolása](/drawing/net/text-and-fonts/draw-text/)
 - [Szöveg formázása](/drawing/net/text-and-fonts/format-text/)
 - [Szöveg képen](/drawing/net/use-cases/text-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

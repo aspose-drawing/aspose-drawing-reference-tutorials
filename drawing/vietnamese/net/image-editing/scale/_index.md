@@ -70,10 +70,6 @@ url: /vi/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi kích thước bitmap c# bằng Aspose.Drawing cho .NET
 
 ## Giới thiệu
@@ -211,10 +207,3 @@ Trong hướng dẫn này, chúng ta đã khám phá quy trình từ đầu đ�
 - [Cách cắt ảnh hàng loạt thành PNG với Aspose.Drawing API cho .NET](/drawing/net/image-editing/cropping/)
 - [Tải, chuyển đổi BMP sang PNG và các định dạng khác với Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Cách cấp giấy phép Aspose.Drawing cho .NET – cách cấp giấy phép aspose.drawing](/drawing/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

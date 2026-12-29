@@ -75,10 +75,6 @@ url: /ko/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing에서 영역 채우기
 
 시각적으로 매력적인 그래픽을 만들려면 색상, 패턴 또는 그라디언트로 **how to fill region**을(를) 자주 사용합니다. Aspose.Drawing for .NET은 보고 엔진, 디자인 도구를 구축하거나 실시간으로 동적 이미지를 생성하는 등 이 작업을 처리할 수 있는 깔끔하고 고성능 API를 제공합니다. 이 튜토리얼에서는 비트맵을 설정하고 최종 이미지를 저장하는 단계까지 **how to fill region**을 정확히 단계별로 보여줍니다.
@@ -197,14 +193,8 @@ Aspose.Drawing을 사용한 영역 채우기는 **generate dynamic images**를 �
 **테스트 환경:** Aspose.Drawing 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Drawing에서 클리핑 영역 설정 – .NET 가이드](/drawing/net/rendering/clipping/)
 - [Aspose.Drawing for .NET으로 호와 기타 도형 그리기](/drawing/net/lines-curves-and-shapes/)
 - [Aspose.Drawing API for .NET을 사용한 사각형 그리기 – 좌표계 변환(페이지 변환)](/drawing/net/coordinate-transformations/page-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

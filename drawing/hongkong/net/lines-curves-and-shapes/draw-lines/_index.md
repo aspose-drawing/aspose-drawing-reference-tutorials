@@ -65,10 +65,6 @@ url: /zh-hant/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Drawing 中繪製多條線時將位圖另存為 PNG
 
 ## 介紹
@@ -197,15 +193,8 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawLines_out.png");
 **測試環境：** Aspose.Drawing 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [將位圖另存為 PNG 並使用 Aspose.Drawing 繪製封閉曲線](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Save Bitmap C# – 使用 Aspose.Drawing 繪製貝塞爾樣條](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [將位圖另存為 PNG 並使用實心筆刷於 Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

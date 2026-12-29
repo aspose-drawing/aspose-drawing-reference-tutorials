@@ -82,10 +82,6 @@ url: /tr/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Matrix dönüşüm öğreticisi: Aspose.Drawing için .NET'te matris dönüşümleri
 
 ## Giriş
@@ -229,10 +225,3 @@ Artık Aspose.Drawing for .NET kullanarak tam bir **matrix transformation tutori
 - [How to Draw Rectangle – Coordinate System Transformation (Page Transformation) using Aspose.Drawing API for .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [How to Save PNG with Aspose.Drawing – World Transformation](/drawing/net/coordinate-transformations/world-transformation/)
 - [Step by Step Transformation – Coordinate Transformations](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /el/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Σχεδιάσετε Τόξα και Άλλα Σχήματα με το Aspose.Drawing για .NET
 
 ## Εισαγωγή
@@ -193,14 +189,8 @@ A: Ναι. Ορίστε `Graphics.TextRenderingHint = TextRenderingHint.AntiAlia
 **Δοκιμάστηκε με:** Aspose.Drawing 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Σχεδιάσετε Έλλειψη με Aspose.Drawing για .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Σχεδιάστε πολλαπλές γραμμές με Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Πώς να δημιουργήσετε bitmap aspose.drawing – Σχεδίαση Πολυγώνων σε .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -64,10 +64,6 @@ url: /ar/net/lines-curves-and-shapes/draw-closed-curve/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة نقطية في C# وحفظها كـ PNG باستخدام Aspose.Drawing
 
 ## مقدمة
@@ -190,15 +186,8 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawClosedCurve_out.
 **تم الاختبار مع:** Aspose.Drawing 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية حفظ صورة نقطية كـ PNG باستخدام Aspose.Drawing API لـ .NET](/drawing/net/image-editing/display/)
 - [كيفية حفظ صورة نقطية كـ PNG أثناء رسم خطوط متعددة باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [كيفية إنشاء صورة نقطية باستخدام Aspose.Drawing – رسم مضلعات في .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

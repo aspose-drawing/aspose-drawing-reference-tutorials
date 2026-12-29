@@ -69,10 +69,6 @@ url: /zh/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing 在图像上创建文字覆盖
 
 ## 介绍
@@ -206,10 +202,3 @@ Aspose.Drawing 简化了 .NET 中的图像处理任务，提供了强大的工�
 - [如何使用 Aspose.Drawing for .NET 绘制文字和字体](/drawing/net/text-and-fonts/)
 - [如何使用 Aspose.Drawing for .NET 绘制文字](/drawing/net/text-and-fonts/draw-text/)
 - [如何使用 Aspose.Drawing API for .NET 绘制矩形 – 坐标系转换（页面转换）](/drawing/net/coordinate-transformations/page-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

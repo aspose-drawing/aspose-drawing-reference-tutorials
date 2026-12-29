@@ -77,10 +77,6 @@ url: /ru/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить растровое изображение как PNG со сплошными кистями в Aspose.Drawing
 
 ## Введение
@@ -211,10 +207,3 @@ bitmap.Save("Your Document Directory" + @"Brushes\Solid_out.png");
 - [Сохранить растровое изображение как PNG и нарисовать замкнутые кривые с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Сохранить растровое изображение как PNG с использованием трансформаций в Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [Как обрезать изображение до PNG с Aspose.Drawing для .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

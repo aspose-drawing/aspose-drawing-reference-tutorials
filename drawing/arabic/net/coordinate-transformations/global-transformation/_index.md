@@ -50,10 +50,6 @@ url: /ar/net/coordinate-transformations/global-transformation/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم قطع ناقص مدور باستخدام Aspose.Drawing
 
 ## مقدمة
@@ -198,10 +194,3 @@ graphics.DrawEllipse(pen, 300, 300, 400, 200);
 // Save the transformed image to the specified directory
 bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\GlobalTransformation_out.png");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

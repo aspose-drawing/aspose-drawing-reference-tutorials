@@ -55,10 +55,6 @@ url: /it/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un'immagine con testo usando Aspose.Drawing per .NET
 
 ## Introduzione
@@ -168,11 +164,3 @@ A: Sì, itera sulla tua lista di immagini, applica la stessa logica di disegno a
 - [Disegna testo](/drawing/net/text-and-fonts/draw-text/)
 - [Formattare testo](/drawing/net/text-and-fonts/format-text/)
 - [Testo su immagine](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

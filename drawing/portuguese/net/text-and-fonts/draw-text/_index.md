@@ -52,10 +52,6 @@ url: /pt/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desenhar texto em imagem com Aspose.Drawing para .NET
 
 ## Introdução
@@ -200,11 +196,3 @@ A: Os exemplos foram testados com Aspose.Drawing 24.11 para .NET.
 - [Criar Gráficos Bitmap C# – Salvar Imagem PNG e Trabalhar com Fontes Instaladas no Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
 - [Como salvar um bitmap como PNG usando a API Aspose.Drawing para .NET](/drawing/net/image-editing/display/)
 - [Texto em Imagem](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

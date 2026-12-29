@@ -83,10 +83,6 @@ url: /th/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดสี่เหลี่ยม – การแปลงระบบพิกัด (การแปลงหน้า) ใน Aspose.Drawing สำหรับ .NET
 
 ## บทนำ
@@ -225,10 +221,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\PageT
 - [How to Set Unit in Aspose.Drawing for .NET – Units of Measure](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Global Transformation](/drawing/net/coordinate-transformations/global-transformation/)
 - [Step by Step Transformation – Coordinate Transformations](/drawing/net/coordinate-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

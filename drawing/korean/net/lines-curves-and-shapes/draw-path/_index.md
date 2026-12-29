@@ -37,10 +37,6 @@ url: /ko/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing에서 경로 그리기
 
 ## GraphicsPath 사용 방법 – 소개
@@ -179,11 +175,3 @@ A: 모든 도형을 제거하고 새로 시작하려면 `path.Reset()`을 호출
 - [Aspose.Drawing로 PNG로 비트맵 저장 및 닫힌 곡선 그리기](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [C# 비트맵 저장 – Aspose.Drawing로 베지어 스플라인 그리기](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Aspose.Drawing에서 이미지 저장 및 카디널 스플라인 그리기](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

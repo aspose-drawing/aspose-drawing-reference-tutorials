@@ -74,10 +74,6 @@ url: /sv/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PNG-bild i C# med Aspose.Drawing och installerade typsnitt
 
 ## Introduktion
@@ -219,11 +215,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Hur man ritar text med Aspose.Drawing för .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Förbättra bildkvalitet med kantutjämning i Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Hur man sparar PNG med Aspose.Drawing – Världstransformation](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -85,10 +85,6 @@ url: /hi/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET में आयत कैसे बनाएं – समन्वय प्रणाली परिवर्तन (पेज ट्रांसफ़ॉर्मेशन)
 
 ## परिचय
@@ -227,9 +223,3 @@ A: आप इसे [here](https://purchase.aspose.com/buy) से खरी�
 - [Aspose.Drawing for .NET में यूनिट सेट कैसे करें – माप की इकाइयाँ](/drawing/net/coordinate-transformations/units-of-measure/)
 - [ग्लोबल ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/global-transformation/)
 - [स्टेप बाय स्टेप ट्रांसफ़ॉर्मेशन – कोऑर्डिनेट ट्रांसफ़ॉर्मेशन्स](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

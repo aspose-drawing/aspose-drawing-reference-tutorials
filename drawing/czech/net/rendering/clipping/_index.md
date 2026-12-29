@@ -74,10 +74,6 @@ url: /cs/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit ořezovou cestu pomocí Aspose.Drawing v .NET
 
 ## Úvod
@@ -231,10 +227,3 @@ Nyní ovládáte, jak **vytvořit ořezovou cestu**, **oříznout obsah obrázku
 - [Jak nakreslit obdélník – Transformace souřadnicového systému (Transformace stránky) pomocí Aspose.Drawing API pro .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Jak nakreslit oblouk a uložit obrázek PNG s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Zlepšení kvality obrázku pomocí antialiasingu v Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

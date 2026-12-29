@@ -70,10 +70,6 @@ url: /hu/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bitmap mentése PNG formátumban az Aspose.Drawing használatával
 
 ## Bevezetés
@@ -191,11 +187,3 @@ Most már tudja, **hogyan mentse a PNG‑t** az Aspose.Drawing segítségével, 
 - [BMP betöltése, PNG-re és más formátumokra konvertálása az Aspose.Drawing használatával](/drawing/net/image-editing/load-save/)
 - [Hogyan méretezzen képeket az Aspose.Drawing for .NET használatával](/drawing/net/image-editing/scale/)
 - [Hogyan vágjon képeket kötegelt módon PNG-re az Aspose.Drawing API for .NET használatával](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /th/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเติมพื้นที่ใน Aspose.Drawing
 
 Creating visually appealing graphics often involves **how to fill region** with colors, patterns, or gradients. Aspose.Drawing for .NET gives you a clean, high‑performance API to tackle this task, whether you’re building a reporting engine, a design tool, or generating dynamic images on the fly. In this tutorial you’ll see exactly **how to fill region** step by step, from setting up the bitmap to saving the final picture.
@@ -196,15 +192,8 @@ Filling regions with Aspose.Drawing is a straightforward yet powerful technique 
 **Tested with:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Set Clipping Region in Aspose.Drawing – .NET Guide](/drawing/net/rendering/clipping/)
 - [How to Draw Arcs and Other Shapes with Aspose.Drawing for .NET](/drawing/net/lines-curves-and-shapes/)
 - [How to Draw Rectangle – Coordinate System Transformation (Page Transformation) using Aspose.Drawing API for .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

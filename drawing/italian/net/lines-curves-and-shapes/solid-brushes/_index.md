@@ -77,10 +77,6 @@ url: /it/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Bitmap come PNG con Pennelli Solid in Aspose.Drawing
 
 ## Introduzione
@@ -211,10 +207,3 @@ R: Aspose.Drawing è cross‑platform; lo stesso codice gira su Linux e macOS qu
 - [Salva Bitmap come PNG e Disegna Curve Chiuse con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Salva Bitmap come PNG Usando la Trasformazione in Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [Come Ritagliare un'Immagine in PNG con Aspose.Drawing per .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

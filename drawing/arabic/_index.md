@@ -48,10 +48,6 @@ url: /ar/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعديل الصور باستخدام Aspose.Drawing – إتقان الرسومات
 
 إذا كنت بحاجة إلى **edit images with Aspose.Drawing** في مشروع .NET، فقد وصلت إلى المكان الصحيح. سواء كنت تبني محرك تقارير، أو مكوّن إضافي لأداة تصميم، أو سير عمل تلقائي للعلامة التجارية، يوضح لك هذا الدليل كيفية الحصول على نتائج دقيقة بالبكسل مع الحفاظ على نظافة وقابلية نقل الكود. سنستعرض أكثر السيناريوهات شيوعًا—إنشاء رسومات متجهة، تطبيق تحويلات إحداثية، تضمين نص، تعديل الخطوط، وتشكيل الهندسة—حتى تتمكن من بدء تقديم رسومات عالية الجودة على الفور.
@@ -138,10 +134,3 @@ Aspose.Drawing يعالج **خطوط أنابيب مئات الصفحات** مع
 **آخر تحديث:** 2026-10-29  
 **تم الاختبار مع:** Aspose.Drawing 24.11 for .NET  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

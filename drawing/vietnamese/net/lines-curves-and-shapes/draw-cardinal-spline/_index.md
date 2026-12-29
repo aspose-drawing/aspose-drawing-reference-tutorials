@@ -36,10 +36,6 @@ url: /vi/net/lines-curves-and-shapes/draw-cardinal-spline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu PNG và Vẽ Đường Cong Cardinal với Aspose.Drawing
 
 ## Giới thiệu
@@ -187,9 +183,3 @@ A5: Tham khảo [tài liệu](https://reference.aspose.com/drawing/net/) toàn d
 **Cập nhật lần cuối:** 2026-05-29  
 **Kiểm thử với:** Aspose.Drawing 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

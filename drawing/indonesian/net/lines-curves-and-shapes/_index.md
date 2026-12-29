@@ -58,10 +58,6 @@ url: /id/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggambar Busur dan Bentuk Lain dengan Aspose.Drawing untuk .NET
 
 ## Pendahuluan
@@ -205,15 +201,8 @@ Pelajari cara mengisi regions di Aspose.Drawing untuk .NET dengan tutorial langk
 **Diuji Dengan:** Aspose.Drawing 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menggambar Ellipse dengan Aspose.Drawing untuk .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Gambar banyak garis dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cara membuat bitmap aspose.drawing – Draw Polygons di .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -89,10 +89,6 @@ url: /de/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bilder stapelweise zu PNG zuschneidet mit Aspose.Drawing für .NET
 
 In diesem Leitfaden lernen Sie **wie man Bilder stapelweise zuschneidet** zu PNG mit Aspose.Drawing, einer modernen plattformübergreifenden Alternative zu System.Drawing. Wenn Sie **Bild zu PNG zuschneiden** schnell, zuverlässig und skalierbar in einer .NET‑Umgebung benötigen, sind Sie hier genau richtig. Wir gehen die genauen Schritte durch, um ein Bild zu laden, den Zuschnittbereich zu definieren und das Ergebnis als PNG‑Datei zu speichern – alles mit Aspose.Drawing. Sie sehen außerdem, wie Sie den Ein‑Bild‑Ablauf zu einer vollständigen **Batch‑Crop**‑Pipeline erweitern können, die **mehrere Bilder** in Sekunden **verarbeiten** kann.
@@ -231,10 +227,3 @@ A: Besuchen Sie das [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44
 **Zuletzt aktualisiert:** 2026-12-12  
 **Getestet mit:** Aspose.Drawing 24.11 für .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

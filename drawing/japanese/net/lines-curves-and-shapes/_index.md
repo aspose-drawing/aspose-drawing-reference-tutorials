@@ -56,10 +56,6 @@ url: /ja/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NETで円弧やその他の形状を描く方法
 
 ## はじめに
@@ -204,15 +200,8 @@ Aspose.Drawing を使用して .NET で矩形を描く方法を学びます。�
 **テスト環境:** Aspose.Drawing 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Drawing for .NET で楕円を描く方法](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Aspose.Drawing で複数の線を描く](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [bitmap aspose.drawing を作成する方法 – .NET で多角形を描く](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

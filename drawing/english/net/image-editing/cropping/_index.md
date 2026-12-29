@@ -85,10 +85,6 @@ url: /net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Learn to batch crop images to PNG using Aspose.Drawing for .NET
 
 In this guide you’ll learn **how to batch crop** images to PNG using Aspose.Drawing, a modern cross‑platform alternative to System.Drawing. If you need to **crop image to PNG** quickly, reliably, and at scale in a .NET environment, you’re in the right place. We’ll walk through the exact steps to load an image, define the crop area, and save the result as a PNG file—all using Aspose.Drawing. You’ll also see how to extend the single‑image flow into a full **batch crop** pipeline that can **process multiple images** in seconds.
@@ -227,10 +223,3 @@ A: Head over to the [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44
 **Last Updated:** 2026-12-12  
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

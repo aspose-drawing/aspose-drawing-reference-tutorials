@@ -85,10 +85,6 @@ url: /nl/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een rechthoek te tekenen – coördinatensysteemtransformatie (paginastransformatie) in Aspose.Drawing voor .NET
 
 ## Inleiding
@@ -227,9 +223,3 @@ Je weet nu **how to draw rectangle** grafische afbeeldingen met paginaniveau‑t
 - [Hoe een eenheid instellen in Aspose.Drawing voor .NET – Eenheden van Maat](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Globale transformatie](/drawing/net/coordinate-transformations/global-transformation/)
 - [Stap voor stap transformatie – Coördinatentransformaties](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

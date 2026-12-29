@@ -72,10 +72,6 @@ url: /nl/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstoverlay maken op afbeeldingen met Aspose.Drawing
 
 ## Introductie
@@ -209,10 +205,3 @@ Aspose.Drawing vereenvoudigt beeldbewerkings‑taken in .NET en biedt een robuus
 - [Hoe tekst en lettertypen tekenen met Aspose.Drawing voor .NET](/drawing/net/text-and-fonts/)
 - [Hoe tekst tekenen met Aspose.Drawing voor .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Hoe een rechthoek tekenen – Coördinatensysteemtransformatie (Pagina‑transformatie) met de Aspose.Drawing API voor .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

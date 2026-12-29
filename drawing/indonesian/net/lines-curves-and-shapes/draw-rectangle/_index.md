@@ -50,10 +50,6 @@ url: /id/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggambar Persegi Panjang dengan Aspose.Drawing untuk .NET
 
 ## Pendahuluan
@@ -171,11 +167,3 @@ Selamat! Anda telah berhasil menyelesaikan **cara menggambar persegi panjang** m
 - [Cara Menggambar Elips dengan Aspose.Drawing untuk .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Menggambar beberapa garis dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cara membuat bitmap aspose.drawing – Menggambar Poligon di .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

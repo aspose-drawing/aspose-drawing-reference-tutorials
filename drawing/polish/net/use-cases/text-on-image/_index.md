@@ -71,10 +71,6 @@ url: /pl/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć nakładkę tekstową na obrazach przy użyciu Aspose.Drawing
 
 ## Wprowadzenie
@@ -208,11 +204,3 @@ Aspose.Drawing upraszcza zadania manipulacji obrazami w .NET, oferując solidny 
 - [Jak rysować tekst i czcionki przy użyciu Aspose.Drawing dla .NET](/drawing/net/text-and-fonts/)
 - [Jak rysować tekst przy użyciu Aspose.Drawing dla .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Jak rysować prostokąt – Transformacja układu współrzędnych (transformacja strony) przy użyciu Aspose.Drawing API dla .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ url: /ja/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing .NET でページ変換を適用する方法
 
 ## はじめに
@@ -203,11 +199,3 @@ Aspose.Drawing for .NET のワールド変換を探求し、簡単な手順で�
 - [Global Transformation](/drawing/net/coordinate-transformations/global-transformation/)
 - [Local Transformation](/drawing/net/coordinate-transformations/local-transformation/)
 - [Matrix Transformations](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

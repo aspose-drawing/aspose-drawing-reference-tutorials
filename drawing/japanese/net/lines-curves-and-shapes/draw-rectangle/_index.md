@@ -46,10 +46,6 @@ url: /ja/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET で矩形を描画する方法
 
 ## はじめに
@@ -163,10 +159,3 @@ A: はい、このライブラリは .NET Core、.NET 5、.NET 6 以降の
 - [Aspose.Drawing for .NET で楕円を描く方法](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Aspose.Drawing で複数の線を描く](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing でビットマップを作成 – .NET で多角形を描く](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

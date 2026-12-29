@@ -48,10 +48,6 @@ url: /ar/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الدمج ألفا في Aspose.Drawing
 
 ## مقدمة
@@ -179,14 +175,8 @@ bitmap.Save("Your Document Directory" + @"Rendering\AlphaBlending_out.png");
 **تم الاختبار باستخدام:** Aspose.Drawing 24.12 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية دمج ألفا: تقنيات التصيير مع Aspose.Drawing](/drawing/net/rendering/)
 - [حفظ Bitmap بفرش صلبة في Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [معالجة صور عالية الأداء: الوصول المباشر للبيانات في Aspose.Drawing](/drawing/net/image-editing/direct-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

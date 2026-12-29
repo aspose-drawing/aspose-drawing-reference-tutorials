@@ -43,10 +43,6 @@ url: /ru/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать bitmap aspose.drawing и рисовать многоугольники в .NET
 
 ## Введение
@@ -174,15 +170,8 @@ A: Присоединяйтесь к обсуждению на [форуме Asp
 **Тестировано с:** Aspose.Drawing 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как сохранить bitmap как PNG с помощью API Aspose.Drawing для .NET](/drawing/net/image-editing/display/)
 - [Как нарисовать прямоугольник с помощью Aspose.Drawing для .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Создать Bitmap Graphics C# — сохранить PNG‑изображение и работать с установленными шрифтами в Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

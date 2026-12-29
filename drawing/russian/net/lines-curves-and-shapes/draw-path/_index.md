@@ -39,10 +39,6 @@ url: /ru/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рисование путей в Aspose.Drawing
 
 ## Как использовать GraphicsPath – введение
@@ -184,12 +180,3 @@ A5: Да, вы можете приобрести Aspose.Drawing [здесь](htt
 - [Сохранить Bitmap как PNG и нарисовать замкнутые кривые с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Сохранить Bitmap C# – нарисовать сплайны Безье с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Как сохранить изображение и нарисовать кардинальные сплайны в Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

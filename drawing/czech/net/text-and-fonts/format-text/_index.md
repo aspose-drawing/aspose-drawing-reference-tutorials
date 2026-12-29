@@ -66,10 +66,6 @@ url: /cs/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabránit přetečení textu – Nastavit zarovnání textu pomocí Aspose.Drawing
 
 ## Úvod
@@ -216,14 +212,8 @@ A: Jednoduše změňte příponu souboru v `bitmap.Save` a případně specifiku
 **Testováno s:** Aspose.Drawing 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak nakreslit text pomocí Aspose.Drawing pro .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Přidání textu na obrázky v Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
 - [Jak nakreslit text a písma pomocí Aspose.Drawing pro .NET](/drawing/net/text-and-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

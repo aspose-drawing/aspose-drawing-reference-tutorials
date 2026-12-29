@@ -71,10 +71,6 @@ url: /cs/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit textový překryv na obrázcích pomocí Aspose.Drawing
 
 ## Úvod
@@ -208,11 +204,3 @@ Aspose.Drawing zjednodušuje úlohy manipulace s obrázky v .NET, nabízí robus
 - [Jak kreslit text a písma pomocí Aspose.Drawing pro .NET](/drawing/net/text-and-fonts/)
 - [Jak kreslit text pomocí Aspose.Drawing pro .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Jak kreslit obdélník — Transformace souřadnicového systému (Transformace stránky) pomocí Aspose.Drawing API pro .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

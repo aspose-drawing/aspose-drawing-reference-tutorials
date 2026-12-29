@@ -61,10 +61,6 @@ url: /net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set pen thickness in Aspose.Drawing
 
 ## Introduction
@@ -188,11 +184,3 @@ You now know **how to set pen** thickness, how to **create bitmap graphics**, an
 - [How to set pen color in Aspose.Drawing for .NET](/drawing/net/pens/colors/)
 - [Create Custom Pens with Aspose.Drawing for .NET – Comprehensive Tutorials](/drawing/net/pens/)
 - [Draw multiple lines with Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

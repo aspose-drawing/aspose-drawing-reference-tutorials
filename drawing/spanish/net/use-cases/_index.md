@@ -84,10 +84,6 @@ url: /es/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un marco de foto .NET con Aspose.Drawing
 
 ## Introducción
@@ -194,10 +190,3 @@ R: Aspose ofrece modelos de licencia perpetua, por suscripción y basados en la 
 - [Cómo dibujar un rectángulo con Aspose.Drawing para .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Cómo dibujar texto con Aspose.Drawing para .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Cómo añadir anotaciones con Aspose.Drawing para .NET](/drawing/net/use-cases/make-callout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

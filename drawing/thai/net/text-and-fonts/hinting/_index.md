@@ -69,10 +69,6 @@ url: /th/net/text-and-fonts/hinting/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มประสิทธิภาพการแสดงผลฟอนต์ด้วย Hinting ใน Aspose.Drawing
 
 ## บทนำ
@@ -206,15 +202,8 @@ A: การใช้ `AntiAliasGridFit` ปกติจะลดการใช
 **ทดสอบกับ:** Aspose.Drawing 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีวาดข้อความด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/text-and-fonts/draw-text/)
 - [ตั้งค่าการจัดแนวข้อความด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/text-and-fonts/format-text/)
 - [การเพิ่มข้อความบนภาพใน Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -76,10 +76,6 @@ url: /pt/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como preencher região no Aspose.Drawing
 
 Criar gráficos visualmente atraentes geralmente envolve **como preencher região** com cores, padrões ou gradientes. Aspose.Drawing para .NET fornece uma API limpa e de alto desempenho para lidar com essa tarefa, seja você construindo um mecanismo de relatórios, uma ferramenta de design ou gerando imagens dinâmicas em tempo real. Neste tutorial você verá exatamente **como preencher região** passo a passo, desde a configuração do bitmap até a gravação da imagem final.
@@ -197,15 +193,8 @@ Preencher regiões com Aspose.Drawing é uma técnica direta, porém poderosa, q
 **Testado com:** Aspose.Drawing 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Definir região de recorte no Aspose.Drawing – Guia .NET](/drawing/net/rendering/clipping/)
 - [Como desenhar arcos e outras formas com Aspose.Drawing para .NET](/drawing/net/lines-curves-and-shapes/)
 - [Como desenhar retângulo – Transformação do sistema de coordenadas (Transformação de página) usando a API Aspose.Drawing para .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

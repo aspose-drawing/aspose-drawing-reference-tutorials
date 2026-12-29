@@ -66,10 +66,6 @@ url: /ko/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing에서 직접 데이터 액세스로 픽셀 읽는 방법
 
 ## 소개
@@ -204,10 +200,3 @@ Explore additional resources on the Aspose releases site [here](https://releases
 - [손실 없이 이미지 크기 조정 – Aspose.Drawing을 사용한 이미지 편집](/drawing/net/image-editing/)
 - [.NET용 Aspose.Drawing을 사용한 이미지 스케일링](/drawing/net/image-editing/scale/)
 - [.NET용 Aspose.Drawing을 사용한 PNG 이미지 자르기](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: วิธีทำให้การปรับขนาดภาพแ�
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแก้ไขภาพ
 
 ## บทนำ
@@ -210,10 +206,3 @@ A: Aspose.Drawing รองรับมิติแบบ floating‑point แ�
 - [วิธีปรับขนาดภาพด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/image-editing/scale/)
 - [ปรับปรุงคุณภาพภาพด้วย Antialiasing ใน Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [โหลด, แปลง BMP เป็น PNG และรูปแบบอื่นด้วย Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

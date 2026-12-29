@@ -75,10 +75,6 @@ url: /ko/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET을 사용하여 이미지에 테두리 그리기
 
 ## 소개
@@ -234,10 +230,3 @@ A: 예, 상업적 사용을 위해 라이선스를 구매할 수 있습니다. [
 - [Aspose.Drawing for .NET을 사용하여 사진 프레임 만들기](/drawing/net/use-cases/photo-frame/)
 - [Aspose.Drawing을 사용하여 BMP를 PNG 및 기타 포맷으로 로드 및 변환](/drawing/net/image-editing/load-save/)
 - [Aspose.Drawing API for .NET을 사용하여 사각형 그리기 – 좌표계 변환 (페이지 변환)](/drawing/net/coordinate-transformations/page-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

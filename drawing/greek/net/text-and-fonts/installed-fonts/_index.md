@@ -74,10 +74,6 @@ url: /el/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εικόνας PNG σε C# με Aspose.Drawing και εγκατεστημένες γραμματοσειρές
 
 ## Εισαγωγή
@@ -210,13 +206,6 @@ for (int i = 0; i < 6 && i < fonts.Families.Length; ++i)
 **Δοκιμή με:** Aspose.Drawing 24.11 for .NET  
 **Συγγραφέας:** Aspose
 
-
-
-
-
-
-
-
 ```csharp
 bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 ```
@@ -226,11 +215,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Πώς να σχεδιάσετε κείμενο με Aspose.Drawing για .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Βελτιώστε την ποιότητα εικόνας με Antialiasing στο Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Πώς να αποθηκεύσετε PNG με Aspose.Drawing – Μετασχηματισμός κόσμου](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

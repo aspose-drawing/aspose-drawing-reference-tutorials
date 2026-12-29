@@ -50,10 +50,6 @@ url: /vi/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Hình Elip .NET với Aspose.Drawing
 
 ## Giới thiệu
@@ -170,11 +166,3 @@ Thay `"Your Document Directory"` bằng đường dẫn thư mục thực tế n
 - [Cách vẽ hình chữ nhật với Aspose.Drawing cho .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Cách tạo bitmap aspose.drawing – Vẽ đa giác trong .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [Biến đổi hệ tọa độ – Biến đổi trang trong Aspose.Drawing cho .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

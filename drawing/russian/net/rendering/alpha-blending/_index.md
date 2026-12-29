@@ -51,10 +51,6 @@ url: /ru/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Альфа‑смешивание в Aspose.Drawing
 
 ## Введение
@@ -180,15 +176,8 @@ A5: Документация доступна [здесь](https://reference.asp
 **Тестировано с:** Aspose.Drawing 24.12 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как смешать альфа‑канал: техники рендеринга с Aspose.Drawing](/drawing/net/rendering/)
 - [Сохранить битмап с сплошными кистями в Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [Высокопроизводительная обработка изображений: прямой доступ к данным в Aspose.Drawing](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

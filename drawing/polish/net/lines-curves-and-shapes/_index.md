@@ -58,10 +58,6 @@ url: /pl/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rysować łuki i inne kształty przy użyciu Aspose.Drawing dla .NET
 
 ## Wprowadzenie
@@ -191,15 +187,8 @@ Naucz się wypełniać regiony w Aspose.Drawing dla .NET dzięki temu przewodnik
 **Testowano z:** Aspose.Drawing 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak rysować elipsę z Aspose.Drawing dla .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Rysowanie wielu linii z Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Jak utworzyć bitmapę aspose.drawing – Rysowanie wielokątów w .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

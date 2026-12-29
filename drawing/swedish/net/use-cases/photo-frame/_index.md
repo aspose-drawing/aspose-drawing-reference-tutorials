@@ -77,10 +77,6 @@ url: /sv/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rita ram runt bild med Aspose.Drawing för .NET
 
 ## Introduktion
@@ -235,11 +231,3 @@ A: Ja, du kan köpa en licens [purchase a license](https://purchase.aspose.com/b
 - [Hur man skapar fotoram med Aspose.Drawing för .NET](/drawing/net/use-cases/photo-frame/)
 - [Ladda, konvertera BMP till PNG och andra format med Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Hur man ritar rektangel – koordinatsystemstransformation (sidtransformation) med Aspose.Drawing API för .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

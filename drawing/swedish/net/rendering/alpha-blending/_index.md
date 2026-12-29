@@ -49,10 +49,6 @@ url: /sv/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alfablandning i Aspose.Drawing
 
 ## Introduktion
@@ -180,14 +176,8 @@ A: Ja, du kan rita bitmapen på en ny `Graphics`‑yta med en halvtransparent pe
 **Testad med:** Aspose.Drawing 24.12 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man blandar alfa: Renderingstekniker med Aspose.Drawing](/drawing/net/rendering/)
 - [Spara bitmap med solida penslar i Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [Högpresterande bildbehandling: Direkt dataåtkomst i Aspose.Drawing](/drawing/net/image-editing/direct-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

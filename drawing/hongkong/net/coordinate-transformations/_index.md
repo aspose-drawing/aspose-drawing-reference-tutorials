@@ -70,10 +70,6 @@ url: /zh-hant/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Drawing .NET 中套用頁面轉換
 
 ## 簡介
@@ -199,11 +195,3 @@ Aspose.Drawing 提供一致的跨平台圖形引擎，在 Windows、Linux 與 ma
 - [全域轉換](/drawing/net/coordinate-transformations/global-transformation/)
 - [局部轉換](/drawing/net/coordinate-transformations/local-transformation/)
 - [矩陣轉換](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

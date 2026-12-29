@@ -74,10 +74,6 @@ url: /hu/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG kép mentése C#-ban az Aspose.Drawing és a telepített betűtípusok segítségével
 
 ## Bevezetés
@@ -219,11 +215,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Hogyan rajzoljunk szöveget az Aspose.Drawing for .NET használatával](/drawing/net/text-and-fonts/draw-text/)
 - [Képminőség javítása antialiasinggel az Aspose.Drawing-ben](/drawing/net/rendering/antialiasing/)
 - [Hogyan mentse a PNG-t az Aspose.Drawing használatával – Világtranszformáció](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

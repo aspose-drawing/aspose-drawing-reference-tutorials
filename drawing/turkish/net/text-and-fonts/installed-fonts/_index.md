@@ -74,10 +74,6 @@ url: /tr/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Drawing ve yüklü yazı tipleri kullanarak PNG görüntüsü kaydetme
 
 ## Giriş
@@ -201,13 +197,6 @@ Bu adımları izleyerek **save PNG image in C#** işlemini, dinamik olarak **yü
 **Test Edilen:** Aspose.Drawing 24.11 for .NET  
 **Yazar:** Aspose
 
-
-
-
-
-
-
-
 ```csharp
 bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 ```
@@ -217,11 +206,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Aspose.Drawing for .NET ile Metin Çizme](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing'de Antialiasing ile Görüntü Kalitesini Artırma](/drawing/net/rendering/antialiasing/)
 - [Aspose.Drawing ile PNG Kaydetme – Dünya Dönüşümü](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

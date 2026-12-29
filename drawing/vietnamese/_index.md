@@ -48,10 +48,6 @@ url: /vi/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh sửa hình ảnh với Aspose.Drawing – thành thạo đồ họa
 
 Nếu bạn cần **chỉnh sửa hình ảnh với Aspose.Drawing** trong một dự án .NET, bạn đã đến đúng nơi. Dù bạn đang xây dựng một engine báo cáo, một plugin công cụ thiết kế, hay một quy trình thương hiệu tự động, hướng dẫn này sẽ cho bạn biết cách đạt được kết quả pixel‑perfect đồng thời giữ cho mã nguồn sạch sẽ và di động. Chúng tôi sẽ đi qua các kịch bản phổ biến nhất—tạo đồ họa vector, áp dụng biến đổi tọa độ, nhúng văn bản, tinh chỉnh phông chữ, và tạo hình học—để bạn có thể bắt đầu cung cấp đồ họa chất lượng cao ngay lập tức.
@@ -141,10 +137,3 @@ A: Trên trang sản phẩm Aspose.Drawing dưới mục “Release History” h
 **Cập nhật lần cuối:** 2026-10-29  
 **Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

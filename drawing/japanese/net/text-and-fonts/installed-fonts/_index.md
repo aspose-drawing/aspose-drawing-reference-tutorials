@@ -70,10 +70,6 @@ url: /ja/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PNG 画像を保存し、Aspose.Drawing とインストール済みフォントを使用する
 
 ## はじめに
@@ -213,11 +209,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Aspose.Drawing for .NET でテキストを描画する方法](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing でアンチエイリアスを使用して画像品質を向上させる](/drawing/net/rendering/antialiasing/)
 - [Aspose.Drawing で PNG を保存する方法 – ワールド変換](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

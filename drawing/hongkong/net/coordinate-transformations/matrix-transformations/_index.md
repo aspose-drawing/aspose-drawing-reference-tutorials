@@ -77,10 +77,6 @@ url: /zh-hant/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 矩陣變換教學：在 Aspose.Drawing for .NET 中的矩陣變換
 
 ## 介紹
@@ -224,11 +220,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Matri
 - [如何繪製矩形 – 使用 Aspose.Drawing API for .NET 進行座標系統變換（頁面變換）](/drawing/net/coordinate-transformations/page-transformation/)
 - [如何使用 Aspose.Drawing 儲存 PNG – 世界變換](/drawing/net/coordinate-transformations/world-transformation/)
 - [逐步變換 – 座標變換](/drawing/net/coordinate-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

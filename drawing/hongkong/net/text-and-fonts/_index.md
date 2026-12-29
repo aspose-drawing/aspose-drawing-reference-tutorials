@@ -53,10 +53,6 @@ url: /zh-hant/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing for .NET 建立含文字的影像
 
 ## 介紹
@@ -166,11 +162,3 @@ A: 能，於迴圈中遍歷影像清單，套用相同的繪製邏輯，然後�
 - [Draw Text](/drawing/net/text-and-fonts/draw-text/)
 - [Format Text](/drawing/net/text-and-fonts/format-text/)
 - [Text On Image](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

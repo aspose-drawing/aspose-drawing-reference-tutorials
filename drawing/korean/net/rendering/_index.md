@@ -54,10 +54,6 @@ url: /ko/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 알파 블렌딩 방법: Aspose.Drawing을 사용한 렌더링 기술
 
 ## 소개
@@ -147,15 +143,8 @@ A: 예. 별, 다각형 또는 자유형 곡선과 같은任意 형태를 정의�
 **테스트 환경:** Aspose.Drawing 24.11 for .NET  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Drawing에서 클리핑 영역 설정 – .NET 가이드](/drawing/net/rendering/clipping/)
 - [.NET용 Aspose.Drawing에서 영역 채우기](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [행렬 변환 튜토리얼: .NET용 Aspose.Drawing에서 행렬 변환](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

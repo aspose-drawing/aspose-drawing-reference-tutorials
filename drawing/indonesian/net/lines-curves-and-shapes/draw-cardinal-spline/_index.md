@@ -36,10 +36,6 @@ url: /id/net/lines-curves-and-shapes/draw-cardinal-spline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan PNG dan Menggambar Cardinal Splines dengan Aspose.Drawing
 
 ## Pendahuluan
@@ -184,9 +180,3 @@ A5: Lihat [dokumentasi](https://reference.aspose.com/drawing/net/) yang komprehe
 **Terakhir Diperbarui:** 2026-05-29  
 **Diuji Dengan:** Aspose.Drawing 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

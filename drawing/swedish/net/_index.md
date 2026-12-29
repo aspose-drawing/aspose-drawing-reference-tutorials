@@ -49,10 +49,6 @@ url: /sv/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vektorgrafikhandledning: anpassade pennor och matrisomvandlingar  
 
 ## Introduktion  
@@ -160,10 +156,3 @@ A: A perpetual or subscription license from Aspose ensures full support and upda
 - [Hur man ritar rektangel – koordinatsystemomvandling (sidomvandling) med Aspose.Drawing API för .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Hur man ställer in enhet i Aspose.Drawing för .NET – enheter för mått](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Förbättra bildkvalitet med kantutjämning i Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /ar/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسم المسارات في Aspose.Drawing
 
 ## كيفية استخدام GraphicsPath – المقدمة
@@ -185,12 +181,3 @@ A: استدعِ `path.Reset()` لإزالة جميع الأشكال والبدء
 - [حفظ Bitmap كـ PNG ورسم منحنيات مغلقة باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [حفظ Bitmap C# – رسم منحنيات بيزيير مع Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [كيفية حفظ الصورة ورسم منحنيات كاردينال في Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

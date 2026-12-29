@@ -65,10 +65,6 @@ url: /id/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggambar Busur dan Menyimpan Gambar PNG dengan Aspose.Drawing
 
 ## Pendahuluan
@@ -190,10 +186,3 @@ Anda kini tahu **cara menggambar busur dan menyimpan gambar PNG** menggunakan As
 **Terakhir Diperbarui:** 2026-05-29  
 **Diuji Dengan:** Aspose.Drawing 24.11 for .NET  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

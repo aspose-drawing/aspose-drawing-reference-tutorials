@@ -72,10 +72,6 @@ url: /sv/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man tillämpar sidtransformation med Aspose.Drawing .NET
 
 ## Introduktion
@@ -201,10 +197,3 @@ Att ersätta `System.Drawing.Common` eliminerar plattforms‑specifika GDI+‑be
 - [Global transformation](/drawing/net/coordinate-transformations/global-transformation/)
 - [Lokal transformation](/drawing/net/coordinate-transformations/local-transformation/)
 - [Matrix‑transformationer](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /ja/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing の直接データアクセスでピクセルを読み取る方法
 
 ## はじめに
@@ -205,10 +201,3 @@ A: はい、各スレッドが独自のビットマップインスタンスを�
 - [画像を損失なしでスケールする方法 – Aspose.Drawing を使用した画像編集](/drawing/net/image-editing/)
 - [Aspose.Drawing for .NET で画像をスケールする方法](/drawing/net/image-editing/scale/)
 - [Aspose.Drawing for .NET で PNG に画像をトリミングする方法](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /pl/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć obraz elipsy .NET przy użyciu Aspose.Drawing
 
 ## Wprowadzenie
@@ -170,11 +166,3 @@ Zastąp `"Your Document Directory"` rzeczywistą ścieżką folderu, w którym c
 - [Jak narysować prostokąt przy użyciu Aspose.Drawing dla .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Jak utworzyć bitmapę aspose.drawing – Rysowanie wielokątów w .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [Transformacja układu współrzędnych – Transformacja strony w Aspose.Drawing dla .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

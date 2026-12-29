@@ -87,10 +87,6 @@ url: /cs/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak hromadně oříznout obrázky do PNG pomocí Aspose.Drawing pro .NET
 
 V tomto průvodci se naučíte **jak hromadně oříznout** obrázky do PNG pomocí Aspose.Drawing, moderní multiplatformní alternativy k System.Drawing. Pokud potřebujete **oříznout obrázek do PNG** rychle, spolehlivě a ve velkém měřítku v .NET prostředí, jste na správném místě. Provedeme vás přesné kroky načtení obrázku, definování oblasti ořezu a uložení výsledku jako PNG soubor – vše pomocí Aspose.Drawing. Také uvidíte, jak rozšířit tok pro jeden obrázek na kompletní **hromadný ořez** pipeline, která dokáže **zpracovat více obrázků** během několika sekund.
@@ -229,10 +225,3 @@ A: Navštivte [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44), kde
 **Poslední aktualizace:** 2026-12-12  
 **Testováno s:** Aspose.Drawing 24.11 pro .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

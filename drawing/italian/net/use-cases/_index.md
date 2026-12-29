@@ -84,10 +84,6 @@ url: /it/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cornice fotografica .NET con Aspose.Drawing
 
 ## Introduzione
@@ -196,11 +192,3 @@ A: Aspose offre modelli di licenza perpetua, in abbonamento e basati su cloud. C
 - [Come disegnare un rettangolo con Aspose.Drawing per .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Come disegnare testo con Aspose.Drawing per .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Come aggiungere richiami con Aspose.Drawing per .NET](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

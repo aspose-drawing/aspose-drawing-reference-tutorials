@@ -74,10 +74,6 @@ url: /zh/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Drawing 中填充区域
 
 创建视觉上吸引人的图形通常涉及使用颜色、图案或渐变来**填充区域**。Aspose.Drawing for .NET 为您提供干净、高性能的 API 来处理此任务，无论您是在构建报表引擎、设计工具，还是实时生成动态图像。在本教程中，您将一步步看到**如何填充区域**，从设置位图到保存最终图片。
@@ -197,14 +193,8 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\FillRegion_out.png")
 **测试环境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 Aspose.Drawing 中设置裁剪区域 – .NET 指南](/drawing/net/rendering/clipping/)
 - [如何使用 Aspose.Drawing for .NET 绘制弧线和其他形状](/drawing/net/lines-curves-and-shapes/)
 - [如何使用 Aspose.Drawing API for .NET 绘制矩形 – 坐标系转换（页面转换）](/drawing/net/coordinate-transformations/page-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

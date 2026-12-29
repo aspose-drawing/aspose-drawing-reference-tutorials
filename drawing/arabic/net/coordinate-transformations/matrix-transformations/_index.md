@@ -79,10 +79,6 @@ url: /ar/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تحويل المصفوفة: تحويلات المصفوفة في Aspose.Drawing لـ .NET
 
 ## مقدمة
@@ -226,10 +222,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Matri
 - [كيفية رسم مستطيل – تحويل نظام الإحداثيات (تحويل الصفحة) باستخدام Aspose.Drawing API لـ .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [كيفية حفظ PNG باستخدام Aspose.Drawing – تحويل العالم](/drawing/net/coordinate-transformations/world-transformation/)
 - [تحويل خطوة بخطوة – تحويلات الإحداثيات](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

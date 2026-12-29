@@ -56,10 +56,6 @@ url: /net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create image with text using Aspose.Drawing for .NET
 
 ## Introduction
@@ -169,11 +165,3 @@ A: Yes, iterate over your image list, apply the same drawing logic inside a loop
 - [Draw Text](/drawing/net/text-and-fonts/draw-text/)
 - [Format Text](/drawing/net/text-and-fonts/format-text/)
 - [Text On Image](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

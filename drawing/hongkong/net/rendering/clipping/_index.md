@@ -73,10 +73,6 @@ url: /zh-hant/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing 在 .NET 中建立裁剪路徑
 
 ## 介紹
@@ -231,11 +227,3 @@ bitmap.Save("Your Document Directory" + @"Rendering\Clipping_out.png");
 - [如何使用 Aspose.Drawing API for .NET 繪製矩形 – 座標系統轉換（頁面轉換）](/drawing/net/coordinate-transformations/page-transformation/)
 - [如何使用 Aspose.Drawing 繪製弧線並儲存 PNG 影像](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [使用 Aspose.Drawing 的抗鋸齒提升影像品質](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -88,10 +88,6 @@ url: /hi/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET का उपयोग करके PNG में छवियों को बैच में क्रॉप कैसे करें
 
 इस गाइड में आप Aspose.Drawing का उपयोग करके PNG में छवियों को बैच में क्रॉप करना सीखेंगे, जो System.Drawing का एक आधुनिक क्रॉस‑प्लेटफ़ॉर्म विकल्प है। यदि आपको .NET वातावरण में तेज़, विश्वसनीय और बड़े पैमाने पर **छवि को PNG में क्रॉप करें** की आवश्यकता है, तो आप सही जगह पर हैं। हम आपको छवि लोड करने, क्रॉप क्षेत्र निर्धारित करने, और परिणाम को PNG फ़ाइल के रूप में सहेजने के सटीक चरणों से परिचित कराएंगे—सभी Aspose.Drawing का उपयोग करके। आप यह भी देखेंगे कि कैसे एकल‑छवि प्रवाह को पूर्ण **बैच क्रॉप** पाइपलाइन में विस्तारित किया जा सकता है जो सेकंड में **कई छवियों** को प्रोसेस कर सके।
@@ -230,10 +226,3 @@ bitmap.Save("Your Document Directory" + @"Images\Cropping_out.png");
 **अंतिम अपडेट:** 2026-12-12  
 **परीक्षित संस्करण:** Aspose.Drawing 24.11 for .NET  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /pt/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar bitmap como PNG com Aspose.Drawing
 
 ## Introdução
@@ -190,11 +186,3 @@ Agora você sabe **how to save png** com Aspose.Drawing, como desenhar uma ou v�
 - [Carregar, converter BMP para PNG e outros formatos com Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Como dimensionar imagens com Aspose.Drawing para .NET](/drawing/net/image-editing/scale/)
 - [Como recortar imagens em lote para PNG com Aspose.Drawing API para .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Hur man uppnår förlustfri image scaling med Aspose.Drawing
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildredigering
 
 ## Introduktion
@@ -207,11 +203,3 @@ A: Aspose.Drawing accepterar flyttal‑dimensioner, och omprovningsmotorn beräk
 - [Hur man skalar bilder med Aspose.Drawing för .NET](/drawing/net/image-editing/scale/)
 - [Förbättra bildkvalitet med kantutjämning i Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Ladda, konvertera BMP till PNG och andra format med Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /cs/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte bitmapu jako PNG při kreslení více čar pomocí Aspose.Drawing
 
 ## Úvod
@@ -198,15 +194,8 @@ V tomto průvodci jsme pokryli vše, co potřebujete **uložit bitmapu jako PNG 
 **Testováno s:** Aspose.Drawing 24.12 pro .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Uložit bitmapu jako PNG a kreslit uzavřené křivky s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Uložit bitmapu C# – kreslit Bézierovy spline s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Uložit bitmapu jako PNG s pevnými štětci v Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

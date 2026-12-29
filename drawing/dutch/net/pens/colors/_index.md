@@ -65,10 +65,6 @@ url: /nl/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe stel je penkleur in Aspose.Drawing
 
 ## Introductie
@@ -186,11 +182,3 @@ In deze gids hebben we behandeld hoe je **penkleur instelt**, **gekleurde lijnen
 - [Hoe een bitmap opslaan als PNG tijdens het tekenen van meerdere lijnen met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hoe paden samenvoegen met Pen in Aspose.Drawing .NET](/drawing/net/pens/)
 - [Verbeter de beeldkwaliteit met antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /nl/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een knippad te maken met Aspose.Drawing in .NET
 
 ## Inleiding
@@ -231,11 +227,3 @@ Je hebt nu onder de knie hoe je **een knippad maakt**, **afbeeldingsinhoud knipt
 - [Hoe een rechthoek te tekenen – Coördinatensysteemtransformatie (Pagina-transformatie) met Aspose.Drawing API voor .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Hoe een boog te tekenen en afbeelding PNG op te slaan met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Verbeter de beeldkwaliteit met anti‑aliasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

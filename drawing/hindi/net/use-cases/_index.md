@@ -84,10 +84,6 @@ url: /hi/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के साथ फोटो फ्रेम कैसे बनाएं Aspose.Drawing
 
 ## परिचय
@@ -196,11 +192,3 @@ A: Aspose स्थायी, सब्सक्रिप्शन, और क�
 - [Aspose.Drawing for .NET के साथ रेक्टेंगल कैसे ड्रॉ करें](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Aspose.Drawing for .NET के साथ टेक्स्ट कैसे ड्रॉ करें](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing for .NET के साथ कॉलआउट कैसे जोड़ें](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

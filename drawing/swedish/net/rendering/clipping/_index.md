@@ -74,10 +74,6 @@ url: /sv/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar klippningsväg med Aspose.Drawing i .NET
 
 ## Introduktion
@@ -231,10 +227,3 @@ Du har nu lärt dig hur du **skapar en klippningsväg**, **klipper bild**‑inne
 - [Hur man ritar rektangel – koordinatsystemstransformation (sidtransformation) med Aspose.Drawing API för .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Hur man ritar båge och sparar bild som PNG med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Förbättra bildkvalitet med kantutjämning i Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

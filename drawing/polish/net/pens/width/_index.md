@@ -60,10 +60,6 @@ url: /pl/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić grubość pióra w Aspose.Drawing
 
 ## Wprowadzenie
@@ -185,10 +181,3 @@ Teraz wiesz **jak ustawić pióro** grubość, jak **tworzyć grafiki bitmapowe*
 - [Jak ustawić kolor pióra w Aspose.Drawing dla .NET](/drawing/net/pens/colors/)
 - [Tworzenie własnych piór w Aspose.Drawing dla .NET – Kompleksowe samouczki](/drawing/net/pens/)
 - [Rysowanie wielu linii za pomocą Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

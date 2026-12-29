@@ -66,10 +66,6 @@ title: Wie man lossless image scaling mit Aspose.Drawing erreicht
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildbearbeitung
 
 ## Einführung
@@ -206,11 +202,3 @@ A: Aspose.Drawing akzeptiert Gleitkomma‑Dimensionen, und die Resampling‑Engi
 - [Wie man Bilder mit Aspose.Drawing für .NET skaliert](/drawing/net/image-editing/scale/)
 - [Verbesserung der Bildqualität mit Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Laden, Konvertieren von BMP zu PNG und anderen Formaten mit Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

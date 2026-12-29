@@ -50,10 +50,6 @@ url: /ar/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة إهليلجية .NET باستخدام Aspose.Drawing
 
 ## المقدمة
@@ -170,11 +166,3 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawEllipse_out.png"
 - [كيفية رسم مستطيل باستخدام Aspose.Drawing لـ .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [كيفية إنشاء bitmap Aspose.Drawing – رسم مضلعات في .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [تحويل نظام الإحداثيات – تحويل الصفحة في Aspose.Drawing لـ .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

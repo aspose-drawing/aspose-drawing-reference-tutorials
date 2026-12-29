@@ -76,10 +76,6 @@ url: /vi/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách điền vùng trong Aspose.Drawing
 
 Tạo đồ họa hấp dẫn thường liên quan đến **how to fill region** với các màu sắc, hoa văn hoặc gradient. Aspose.Drawing cho .NET cung cấp cho bạn một API sạch sẽ, hiệu suất cao để giải quyết nhiệm vụ này, dù bạn đang xây dựng một engine báo cáo, một công cụ thiết kế, hoặc tạo hình ảnh động ngay lập tức. Trong hướng dẫn này, bạn sẽ thấy chính xác **how to fill region** từng bước, từ việc thiết lập bitmap đến lưu ảnh cuối cùng.
@@ -197,15 +193,8 @@ Việc điền các region bằng Aspose.Drawing là một kỹ thuật đơn gi
 **Tested with:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Đặt vùng Clip trong Aspose.Drawing – Hướng dẫn .NET](/drawing/net/rendering/clipping/)
 - [Cách vẽ cung và các hình dạng khác với Aspose.Drawing cho .NET](/drawing/net/lines-curves-and-shapes/)
 - [Cách vẽ hình chữ nhật – Biến đổi hệ tọa độ (Biến đổi trang) sử dụng Aspose.Drawing API cho .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

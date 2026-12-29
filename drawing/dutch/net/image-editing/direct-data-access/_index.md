@@ -68,10 +68,6 @@ url: /nl/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe pixels lezen met directe data‑toegang in Aspose.Drawing
 
 ## Inleiding
@@ -208,10 +204,3 @@ Verken extra bronnen op de Aspose‑releases‑site [hier](https://releases.aspo
 - [Hoe afbeelding schalen zonder verlies – Beeldbewerking met Aspose.Drawing](/drawing/net/image-editing/)
 - [Hoe afbeeldingen schalen met Aspose.Drawing voor .NET](/drawing/net/image-editing/scale/)
 - [Hoe afbeelding bijsnijden naar PNG met Aspose.Drawing voor .NET](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

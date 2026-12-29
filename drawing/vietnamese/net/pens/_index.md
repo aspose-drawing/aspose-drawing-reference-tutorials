@@ -53,10 +53,6 @@ url: /vi/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách vẽ đồ họa vector với các nối Pen trong Aspose.Drawing
 
 ## Giới thiệu
@@ -158,11 +154,3 @@ A: Các nối tròn hoặc bevel yêu cầu tính toán nhiều hơn; đối v�
 - [Cách lưu bitmap dưới dạng PNG khi vẽ nhiều đường với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cách vẽ cung và lưu ảnh PNG với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Lưu Bitmap C# – Vẽ Bezier Splines với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

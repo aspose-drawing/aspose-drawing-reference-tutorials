@@ -50,10 +50,6 @@ url: /zh-hant/net/rendering/antialiasing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing 建立具抗鋸齒的點陣圖
 
 ## 介紹
@@ -180,11 +176,3 @@ A: 完整的 API 參考可在[此處](https://reference.aspose.com/drawing/net/)
 - [如何使用 Aspose.Drawing API for .NET 將點陣圖儲存為 PNG](/drawing/net/image-editing/display/)
 - [如何使用 Aspose.Drawing for .NET 縮放影像](/drawing/net/image-editing/scale/)
 - [如何在使用 Aspose.Drawing 繪製多條線時將點陣圖儲存為 PNG](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

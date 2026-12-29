@@ -64,10 +64,6 @@ url: /ko/net/lines-curves-and-shapes/draw-closed-curve/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 비트맵을 생성하고 Aspose.Drawing으로 PNG 저장
 
 ## 소개
@@ -192,15 +188,8 @@ A: 커뮤니티 및 직원 지원을 위해 [Aspose.Drawing Forum](https://forum
 **테스트 환경:** Aspose.Drawing 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Drawing API for .NET를 사용하여 비트맵을 PNG로 저장하는 방법](/drawing/net/image-editing/display/)
 - [Aspose.Drawing으로 여러 선을 그리면서 비트맵을 PNG로 저장하는 방법](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing으로 비트맵 생성 – .NET에서 다각형 그리기](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

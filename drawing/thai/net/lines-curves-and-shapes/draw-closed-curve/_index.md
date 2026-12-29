@@ -64,10 +64,6 @@ url: /th/net/lines-curves-and-shapes/draw-closed-curve/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบิตแมพใน C# และบันทึกเป็น PNG ด้วย Aspose.Drawing
 
 ## บทนำ
@@ -192,15 +188,8 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawClosedCurve_out.
 **ทดสอบกับ:** Aspose.Drawing 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีบันทึกบิตแมพเป็น PNG ด้วย Aspose.Drawing API สำหรับ .NET](/drawing/net/image-editing/display/)
 - [วิธีบันทึกบิตแมพเป็น PNG ขณะวาดหลายเส้นด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [วิธีสร้างบิตแมพ aspose.drawing – วาดหลายเหลี่ยมใน .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -51,10 +51,6 @@ url: /cs/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kreslit cestu, spojovat cesty pomocí tužek a uložit obrázek jako PNG
 
 ## Úvod
@@ -204,11 +200,3 @@ V tomto průvodci jsme pokryli, jak **kreslit cestu** objekty, použít různé 
 - [Jak nakreslit oblouk a uložit obrázek PNG pomocí Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Jak uložit bitmapu jako PNG při kreslení více čar pomocí Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Jak uložit bitmapu jako PNG pomocí Aspose.Drawing API pro .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

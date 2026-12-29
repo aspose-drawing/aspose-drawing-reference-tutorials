@@ -70,10 +70,6 @@ url: /hu/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan méretezzünk át bitmapet C#-ban az Aspose.Drawing for .NET
 
 ## Bevezetés
@@ -211,10 +207,3 @@ Ebben az útmutatóban bemutattuk a teljes munkafolyamatot a **how to resize bit
 - [Hogyan vágjunk le képeket kötegelt módon PNG‑re az Aspose.Drawing API‑val .NET‑hez](/drawing/net/image-editing/cropping/)
 - [BMP betöltése, konvertálása PNG‑re és egyéb formátumokra az Aspose.Drawing segítségével](/drawing/net/image-editing/load-save/)
 - [Hogyan licenceljük az Aspose.Drawing for .NET‑et – hogyan licenceljük az aspose.drawing‑t](/drawing/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

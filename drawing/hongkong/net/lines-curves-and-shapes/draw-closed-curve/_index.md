@@ -62,10 +62,6 @@ url: /zh-hant/net/lines-curves-and-shapes/draw-closed-curve/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing 在 C# 中建立位圖並儲存為 PNG
 
 ## 介紹
@@ -188,15 +184,8 @@ A: 可在 [Aspose.Drawing 論壇](https://forum.aspose.com/c/drawing/44) 發問�
 **測試環境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Drawing API for .NET 將位圖儲存為 PNG](/drawing/net/image-editing/display/)
 - [如何在繪製多條線時使用 Aspose.Drawing 將位圖儲存為 PNG](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [如何使用 Aspose.Drawing 建立位圖 – 在 .NET 中繪製多邊形](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

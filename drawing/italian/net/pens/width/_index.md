@@ -60,10 +60,6 @@ url: /it/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare lo spessore della penna in Aspose.Drawing
 
 ## Introduzione
@@ -187,11 +183,3 @@ Ora sai **come impostare lo spessore della penna**, **come creare grafica bitmap
 - [Come impostare il colore della penna in Aspose.Drawing per .NET](/drawing/net/pens/colors/)
 - [Creare penne personalizzate con Aspose.Drawing per .NET – Tutorial completi](/drawing/net/pens/)
 - [Disegnare più linee con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

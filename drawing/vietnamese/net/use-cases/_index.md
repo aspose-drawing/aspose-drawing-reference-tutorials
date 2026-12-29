@@ -84,10 +84,6 @@ url: /vi/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo khung ảnh .NET với Aspose.Drawing
 
 ## Giới thiệu
@@ -196,11 +192,3 @@ A: Aspose cung cấp các mô hình giấy phép vĩnh viễn, thuê bao và d�
 - [Cách vẽ hình chữ nhật với Aspose.Drawing cho .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Cách vẽ văn bản với Aspose.Drawing cho .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Cách thêm chú thích với Aspose.Drawing cho .NET](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

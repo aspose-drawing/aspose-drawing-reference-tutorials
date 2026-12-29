@@ -53,10 +53,6 @@ url: /zh/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing for .NET 创建带文本的图像
 
 ## 介绍
@@ -166,11 +162,3 @@ A: 有，遍历图像列表，在循环中应用相同的绘制逻辑，然后�
 - [绘制文本](/drawing/net/text-and-fonts/draw-text/)
 - [格式化文本](/drawing/net/text-and-fonts/format-text/)
 - [图像上的文本](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

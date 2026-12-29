@@ -47,10 +47,6 @@ url: /ar/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة Callouts باستخدام Aspose.Drawing لـ .NET
 
 ## مقدمة
@@ -198,15 +194,8 @@ void DrawCallOut(Graphics graphic, PointF startAnchor, PointF endAnchor, int val
 **تم الاختبار مع:** Aspose.Drawing 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية رسم أقواس وأشكال أخرى باستخدام Aspose.Drawing لـ .NET](/drawing/net/lines-curves-and-shapes/)
 - [دورة تحويل المصفوفات: تحويلات المصفوفة في Aspose.Drawing لـ .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [كيفية ربط المسارات باستخدام Pen في Aspose.Drawing .NET](/drawing/net/pens/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

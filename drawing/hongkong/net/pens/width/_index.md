@@ -57,10 +57,6 @@ url: /zh-hant/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Drawing 中設定筆寬
 
 ## 介紹
@@ -182,10 +178,3 @@ A7：在開始繪圖前設定 `graphics.SmoothingMode = System.Drawing.Drawing2D
 - [如何在 Aspose.Drawing for .NET 中設定筆色](/drawing/net/pens/colors/)
 - [使用 Aspose.Drawing for .NET 建立自訂筆 – 完整教學](/drawing/net/pens/)
 - [使用 Aspose.Drawing 繪製多條線段](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

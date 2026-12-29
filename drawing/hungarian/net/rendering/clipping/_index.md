@@ -75,10 +75,6 @@ url: /hu/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre vágóútvonalat az Aspose.Drawing segítségével .NET-ben
 
 ## Bevezetés
@@ -237,10 +233,3 @@ Most már elsajátította, hogyan **create clipping path**, **clip image** tarta
 - [Hogyan rajzoljunk téglalapot – Koordináta rendszer transzformáció (Oldal transzformáció) az Aspose.Drawing API használatával .NET-hez](/drawing/net/coordinate-transformations/page-transformation/)
 - [Hogyan rajzoljunk ívet és mentsünk PNG képet az Aspose.Drawing segítségével](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Képminőség javítása anti‑aliasinggel az Aspose.Drawing‑ben](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

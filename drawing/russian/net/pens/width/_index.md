@@ -59,10 +59,6 @@ url: /ru/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить толщину пера в Aspose.Drawing
 
 ## Введение
@@ -186,11 +182,3 @@ bitmap.Save("Your Document Directory" + @"Pens\Width_out.png");
 - [Как установить цвет пера в Aspose.Drawing для .NET](/drawing/net/pens/colors/)
 - [Создание пользовательских перьев с Aspose.Drawing для .NET – Полные руководства](/drawing/net/pens/)
 - [Рисование нескольких линий с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -63,10 +63,6 @@ url: /ar/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # منع تجاوز النص – ضبط محاذاة النص باستخدام Aspose.Drawing
 
 ## مقدمة
@@ -215,14 +211,8 @@ bitmap.Save("Your Document Directory" + @"TextFonts\FormatText_out.png");
 **تم الاختبار مع:** Aspose.Drawing 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية رسم نص باستخدام Aspose.Drawing لـ .NET](/drawing/net/text-and-fonts/draw-text/)
 - [إضافة نص على الصور في Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
 - [كيفية رسم نص وخطوط باستخدام Aspose.Drawing لـ .NET](/drawing/net/text-and-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -66,10 +66,6 @@ url: /fr/net/lines-curves-and-shapes/draw-closed-curve/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un bitmap en C# et l’enregistrer au format PNG avec Aspose.Drawing
 
 ## Introduction
@@ -194,15 +190,8 @@ Vous avez maintenant appris comment **créer des graphiques bitmap en C#**, trac
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment enregistrer un bitmap au format PNG en utilisant l’API Aspose.Drawing pour .NET](/drawing/net/image-editing/display/)
 - [Comment enregistrer un bitmap au format PNG tout en dessinant plusieurs lignes avec Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Comment créer un bitmap avec Aspose.Drawing – Dessiner des polygones en .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

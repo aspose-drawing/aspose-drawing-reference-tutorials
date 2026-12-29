@@ -83,10 +83,6 @@ url: /es/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de transformación de matrices: transformaciones de matrices en Aspose.Drawing para .NET
 
 ## Introducción
@@ -230,10 +226,3 @@ Ahora has completado un **tutorial de transformación de matrices** completo usa
 - [Cómo dibujar un rectángulo – Transformación del sistema de coordenadas (Transformación de página) usando la API Aspose.Drawing para .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Cómo guardar PNG con Aspose.Drawing – Transformación mundial](/drawing/net/coordinate-transformations/world-transformation/)
 - [Transformación paso a paso – Transformaciones de coordenadas](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

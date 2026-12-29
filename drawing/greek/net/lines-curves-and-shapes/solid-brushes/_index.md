@@ -79,10 +79,6 @@ url: /el/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Bitmap ως PNG με Στερεά Πινέλα στο Aspose.Drawing
 
 ## Εισαγωγή
@@ -213,10 +209,3 @@ A: Το Aspose.Drawing είναι cross‑platform· ο ίδιος κώδικα�
 - [Αποθήκευση Bitmap ως PNG & Σχεδίαση Κλειστών Καμπυλών με Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Αποθήκευση Bitmap ως PNG Χρησιμοποιώντας Μετασχηματισμό στο Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [Πώς να Κόψετε Εικόνα σε PNG με Aspose.Drawing για .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

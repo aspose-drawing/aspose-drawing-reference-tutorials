@@ -76,10 +76,6 @@ url: /net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save PNG image in C# with Aspose.Drawing and installed fonts
 
 ## Introduction
@@ -212,13 +208,6 @@ By following these steps you’ve learned how to **save PNG image in C#** that d
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
 
-
-
-
-
-
-
-
 ```csharp
 bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 ```
@@ -228,11 +217,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [How to Draw Text with Aspose.Drawing for .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Improve Image Quality with Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [How to Save PNG with Aspose.Drawing – World Transformation](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

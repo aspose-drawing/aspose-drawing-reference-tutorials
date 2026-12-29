@@ -73,10 +73,6 @@ url: /de/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Textüberlagerungen auf Bildern mit Aspose.Drawing erstellt
 
 ## Einführung
@@ -210,11 +206,3 @@ Aspose.Drawing vereinfacht Bildbearbeitungsaufgaben in .NET und bietet ein robus
 - [Wie man Text und Schriftarten mit Aspose.Drawing für .NET zeichnet](/drawing/net/text-and-fonts/)
 - [Wie man Text mit Aspose.Drawing für .NET zeichnet](/drawing/net/text-and-fonts/draw-text/)
 - [Wie man ein Rechteck zeichnet – Koordinatensystem-Transformation (Seiten-Transformation) mit Aspose.Drawing API für .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

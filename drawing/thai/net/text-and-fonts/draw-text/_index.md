@@ -50,10 +50,6 @@ url: /th/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดข้อความบนภาพด้วย Aspose.Drawing สำหรับ .NET
 
 ## บทนำ
@@ -185,10 +181,3 @@ A: ตัวอย่างทดสอบด้วย Aspose.Drawing 24.11 ส�
 - [สร้างกราฟิก Bitmap C# – บันทึกภาพ PNG และทำงานกับฟอนต์ที่ติดตั้งใน Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
 - [วิธีบันทึกบิตแมพเป็น PNG ด้วย Aspose.Drawing API สำหรับ .NET](/drawing/net/image-editing/display/)
 - [ข้อความบนภาพ](/drawing/net/use-cases/text-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

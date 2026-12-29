@@ -42,10 +42,6 @@ url: /th/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง bitmap aspose.drawing และวาดรูปหลายเหลี่ยมใน .NET
 
 ## บทนำ
@@ -168,15 +164,8 @@ A: เข้าร่วมการสนทนาที่ [Aspose.Drawing For
 **ทดสอบกับ:** Aspose.Drawing 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีบันทึก bitmap เป็น PNG ด้วย Aspose.Drawing API สำหรับ .NET](/drawing/net/image-editing/display/)
 - [วิธีวาดสี่เหลี่ยมผืนผ้าด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [สร้าง Bitmap Graphics C# – บันทึกภาพ PNG และทำงานกับฟอนต์ที่ติดตั้งใน Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

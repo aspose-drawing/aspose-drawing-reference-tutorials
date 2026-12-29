@@ -89,10 +89,6 @@ url: /fr/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment recadrer en lot des images au format PNG avec Aspose.Drawing pour .NET
 
 Dans ce guide, vous apprendrez **comment recadrer en lot** des images au format PNG en utilisant Aspose.Drawing, une alternative moderne multiplateforme à System.Drawing. Si vous devez **recadrer une image en PNG** rapidement, de manière fiable et à grande échelle dans un environnement .NET, vous êtes au bon endroit. Nous parcourrons les étapes exactes pour charger une image, définir la zone de recadrage et enregistrer le résultat sous forme de fichier PNG — le tout avec Aspose.Drawing. Vous verrez également comment étendre le flux d’une seule image en un pipeline complet de **recadrage en lot** capable de **traiter plusieurs images** en quelques secondes.
@@ -226,10 +222,3 @@ A : Rendez‑vous sur le [Aspose.Drawing Forum](https://forum.aspose.com/c/dra
 **Last Updated:** 2026-12-12  
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

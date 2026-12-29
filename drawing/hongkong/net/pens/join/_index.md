@@ -48,10 +48,6 @@ url: /zh-hant/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何繪製路徑、使用筆加入路徑並將圖像另存為 PNG
 
 ## 介紹
@@ -201,11 +197,3 @@ A: 前往 **[Aspose.Drawing 購買頁面](https://purchase.aspose.com/buy)**。
 - [如何使用 Aspose.Drawing 繪製弧線並另存為 PNG 圖像](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [如何在 Aspose.Drawing 中繪製多條線並另存為 PNG](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [如何使用 Aspose.Drawing API for .NET 將 bitmap 另存為 PNG](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

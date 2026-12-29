@@ -87,10 +87,6 @@ url: /nl/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe afbeeldingen in batch bijsnijden naar PNG met Aspose.Drawing voor .NET
 
 In deze gids leer je **hoe je afbeeldingen in batch kunt bijsnijden** naar PNG met Aspose.Drawing, een modern cross‑platform alternatief voor System.Drawing. Als je **afbeeldingen naar PNG wilt bijsnijden** snel, betrouwbaar en op schaal in een .NET‑omgeving, ben je hier op de juiste plek. We lopen de exacte stappen door om een afbeelding te laden, het bijsnijdgebied te definiëren en het resultaat op te slaan als een PNG‑bestand — allemaal met Aspose.Drawing. Je ziet ook hoe je de single‑image‑flow kunt uitbreiden naar een volledige **batch‑bijsnijd**‑pipeline die **meerdere afbeeldingen** in seconden kan **verwerken**.
@@ -229,10 +225,3 @@ A: Ga naar het [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) om 
 **Laatst bijgewerkt:** 2026-12-12  
 **Getest met:** Aspose.Drawing 24.11 for .NET  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

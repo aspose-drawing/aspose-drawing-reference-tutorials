@@ -83,10 +83,6 @@ url: /ru/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по матричным преобразованиям: матричные преобразования в Aspose.Drawing для .NET
 
 ## Введение
@@ -230,11 +226,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Matri
 - [Как нарисовать прямоугольник – преобразование системы координат (преобразование страницы) с использованием Aspose.Drawing API для .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Как сохранить PNG с Aspose.Drawing – глобальное преобразование](/drawing/net/coordinate-transformations/world-transformation/)
 - [Пошаговое преобразование – преобразования координат](/drawing/net/coordinate-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

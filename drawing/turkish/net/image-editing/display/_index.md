@@ -70,10 +70,6 @@ url: /tr/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bitmap'i PNG olarak kaydetme Aspose.Drawing ile
 
 ## Giriş
@@ -191,11 +187,3 @@ Artık Aspose.Drawing ile **png nasıl kaydedilir** konusunu, tek bir tuval üze
 - [Aspose.Drawing ile BMP'yi PNG ve Diğer Formatlara Yükleme, Dönüştürme](/drawing/net/image-editing/load-save/)
 - [Aspose.Drawing for .NET ile Görüntüleri Ölçeklendirme](/drawing/net/image-editing/scale/)
 - [Aspose.Drawing API for .NET ile Görüntüleri PNG'ye Toplu Kesme](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

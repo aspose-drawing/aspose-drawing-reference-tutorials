@@ -49,10 +49,6 @@ url: /ja/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ベクトル グラフィックス チュートリアル: カスタム ペン と 行列変換
 
 ## はじめに
@@ -164,10 +160,3 @@ A: Aspose の永続ライセンスまたはサブスクリプションライセ�
 - [矩形の描画方法 – 座標系変換（ページ変換） Aspose.Drawing API for .NET を使用](/drawing/net/coordinate-transformations/page-transformation/)
 - [Aspose.Drawing for .NET の単位設定方法 – 測定単位](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Aspose.Drawing でアンチエイリアスを使用して画像品質を向上させる](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

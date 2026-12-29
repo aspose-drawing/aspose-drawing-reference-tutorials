@@ -70,10 +70,6 @@ url: /nl/net/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose.Drawing voor .NET licentiëren – hoe aspose.drawing licentiëren
 
 ## Inleiding
@@ -155,10 +151,3 @@ A: Om veiligheidsredenen moet je het licentiebestand niet in openbare repositori
 **Laatst bijgewerkt:** 2026-05-24  
 **Getest met:** Aspose.Drawing 24.11 for .NET  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

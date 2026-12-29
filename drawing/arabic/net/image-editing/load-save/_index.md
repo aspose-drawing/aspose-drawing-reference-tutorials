@@ -32,10 +32,6 @@ url: /ar/net/image-editing/load-save/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل BMP إلى PNG وغيرها من الصيغ باستخدام Aspose.Drawing
 
 ## مقدمة
@@ -175,9 +171,3 @@ private static void LoadAndSave(string graphicsFileFormats)
 **آخر تحديث:** 2026-05-19  
 **تم الاختبار مع:** Aspose.Drawing 24.12 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

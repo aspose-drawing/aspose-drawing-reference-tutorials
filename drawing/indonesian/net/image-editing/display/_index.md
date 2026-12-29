@@ -70,10 +70,6 @@ url: /id/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan bitmap sebagai PNG dengan Aspose.Drawing
 
 ## Pendahuluan
@@ -191,11 +187,3 @@ Anda kini tahu **cara menyimpan png** dengan Aspose.Drawing, cara menggambar sat
 - [Muat, Konversi BMP ke PNG, dan Format Lain dengan Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Cara Menskalakan Gambar dengan Aspose.Drawing untuk .NET](/drawing/net/image-editing/scale/)
 - [Cara Memotong Gambar Secara Batch menjadi PNG dengan Aspose.Drawing API untuk .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /vi/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ Đường Dẫn trong Aspose.Drawing
 
 ## Cách Sử Dụng GraphicsPath – Giới Thiệu
@@ -183,12 +179,3 @@ Chúc mừng! Bạn đã học thành công **cách sử dụng GraphicsPath** �
 - [Lưu Bitmap dưới dạng PNG & Vẽ Đường Đóng với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Lưu Bitmap C# – Vẽ Đường Cong Bezier với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Cách Lưu Hình và Vẽ Đường Cong Cardinal trong Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -48,10 +48,6 @@ url: /ko/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing에서 알파 블렌딩
 
 ## 소개
@@ -174,14 +170,8 @@ A: 예, 반투명 브러시를 사용해 비트맵을 새 `Graphics` 표면에 �
 **테스트 환경:** Aspose.Drawing 24.12 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [알파 블렌딩 방법: Aspose.Drawing을 이용한 렌더링 기법](/drawing/net/rendering/)
 - [Aspose.Drawing에서 솔리드 브러시로 비트맵 저장](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [고성능 이미지 처리: Aspose.Drawing에서 직접 데이터 접근](/drawing/net/image-editing/direct-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

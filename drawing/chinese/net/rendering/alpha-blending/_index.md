@@ -48,10 +48,6 @@ url: /zh/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing 中的 Alpha 混合
 
 ## 介绍
@@ -179,15 +175,8 @@ A5: 文档可在 [此处](https://reference.aspose.com/drawing/net/) 获取。
 **测试环境：** Aspose.Drawing 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何混合 Alpha：使用 Aspose.Drawing 的渲染技术](/drawing/net/rendering/)
 - [在 Aspose.Drawing 中使用实心画刷保存位图](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [高性能图像处理：Aspose.Drawing 中的直接数据访问](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

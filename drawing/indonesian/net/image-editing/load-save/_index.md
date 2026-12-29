@@ -32,10 +32,6 @@ url: /id/net/image-editing/load-save/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi BMP ke PNG dan Format Lain dengan Aspose.Drawing
 
 ## Pendahuluan
@@ -166,9 +162,3 @@ Anda kini memiliki pola yang solid dan siap produksi untuk **mengonversi BMP ke 
 **Terakhir Diperbarui:** 2026-05-19  
 **Diuji Dengan:** Aspose.Drawing 24.12 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

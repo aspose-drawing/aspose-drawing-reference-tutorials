@@ -83,10 +83,6 @@ url: /id/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial transformasi matriks: transformasi matriks di Aspose.Drawing untuk .NET
 
 ## Pendahuluan
@@ -230,11 +226,3 @@ Anda kini telah menyelesaikan **tutorial transformasi matriks** lengkap mengguna
 - [Cara Menggambar Persegi Panjang – Transformasi Sistem Koordinat (Transformasi Halaman) menggunakan API Aspose.Drawing untuk .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Cara Menyimpan PNG dengan Aspose.Drawing – Transformasi Dunia](/drawing/net/coordinate-transformations/world-transformation/)
 - [Transformasi Langkah demi Langkah – Transformasi Koordinat](/drawing/net/coordinate-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

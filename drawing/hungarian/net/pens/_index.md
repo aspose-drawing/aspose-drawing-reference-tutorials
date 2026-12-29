@@ -53,10 +53,6 @@ url: /hu/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk vektorgrafikákat Pen csatlakozásokkal az Aspose.Drawing-ban
 
 ## Bevezetés
@@ -160,11 +156,3 @@ Fedezd fel a grafikák világát az Aspose.Drawing for .NET‑kel. Tanuld meg, h
 - [Hogyan mentsünk bitmapet PNG‑ként több vonal rajzolásával az Aspose.Drawing segítségével](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hogyan rajzoljunk ívet és mentsünk PNG képet az Aspose.Drawing segítségével](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Bitmap mentése C# – Bézier görbék rajzolása az Aspose.Drawing segítségével](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

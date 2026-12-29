@@ -86,10 +86,6 @@ url: /net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create photo frame .NET with Aspose.Drawing
 
 ## Introduction
@@ -198,11 +194,3 @@ A: Aspose offers perpetual, subscription, and cloud‑based licensing models. Co
 - [How to Draw Rectangle with Aspose.Drawing for .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [How to Draw Text with Aspose.Drawing for .NET](/drawing/net/text-and-fonts/draw-text/)
 - [How to Add Callouts with Aspose.Drawing for .NET](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /zh/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing 将位图保存为 PNG
 
 ## 介绍
@@ -187,10 +183,3 @@ bitmap.Save("Your Document Directory" + @"Images\Display_out.png");
 - [使用 Aspose.Drawing 加载、转换 BMP 为 PNG 及其他格式](/drawing/net/image-editing/load-save/)
 - [如何使用 Aspose.Drawing for .NET 缩放图像](/drawing/net/image-editing/scale/)
 - [如何使用 Aspose.Drawing API for .NET 批量裁剪图像为 PNG](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

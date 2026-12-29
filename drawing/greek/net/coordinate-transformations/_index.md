@@ -74,10 +74,6 @@ url: /el/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εφαρμόσετε τη μετασχηματισμό σελίδας με Aspose.Drawing .NET
 
 ## Εισαγωγή
@@ -203,10 +199,3 @@ weight: 20
 - [Παγκόσμιος Μετασχηματισμός](/drawing/net/coordinate-transformations/global-transformation/)
 - [Τοπικός Μετασχηματισμός](/drawing/net/coordinate-transformations/local-transformation/)
 - [Μετασχηματισμοί Πίνακα](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

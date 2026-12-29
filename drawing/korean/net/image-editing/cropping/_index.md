@@ -86,10 +86,6 @@ url: /ko/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET을 사용하여 PNG로 이미지 일괄 자르기 방법
 
 이 가이드에서는 현대적인 크로스‑플랫폼 대안인 Aspose.Drawing을 사용하여 PNG로 이미지를 **일괄 자르기**하는 방법을 배웁니다. .NET 환경에서 빠르고 신뢰성 있게 대규모로 **이미지를 PNG로 자르기**가 필요하다면, 여기가 바로 정답입니다. 우리는 이미지를 로드하고, 자르기 영역을 정의하고, 결과를 PNG 파일로 저장하는 정확한 단계를 안내합니다—모두 Aspose.Drawing을 사용합니다. 또한 단일 이미지 흐름을 전체 **일괄 자르기** 파이프라인으로 확장하여 **여러 이미지를 처리**하는 방법을 몇 초 안에 보여드립니다.
@@ -228,10 +224,3 @@ A: [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44)으로 이동해
 **마지막 업데이트:** 2026-12-12  
 **테스트 환경:** Aspose.Drawing 24.11 for .NET  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

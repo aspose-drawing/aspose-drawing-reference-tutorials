@@ -50,10 +50,6 @@ url: /zh/net/rendering/antialiasing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing 创建带抗锯齿的位图
 
 ## 简介
@@ -182,11 +178,3 @@ bitmap.Save("Your Document Directory" + @"Rendering\Antialiasing_out.png");
 - [如何使用 Aspose.Drawing API for .NET 将位图保存为 PNG](/drawing/net/image-editing/display/)
 - [如何使用 Aspose.Drawing for .NET 缩放图像](/drawing/net/image-editing/scale/)
 - [在使用 Aspose.Drawing 绘制多条线时将位图保存为 PNG](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

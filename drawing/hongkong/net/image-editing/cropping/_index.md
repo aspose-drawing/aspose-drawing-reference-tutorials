@@ -84,10 +84,6 @@ url: /zh-hant/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing for .NET 批次裁剪圖像為 PNG
 
 在本指南中，您將學習 **如何批次裁剪** 圖像為 PNG，使用 Aspose.Drawing——一個現代的跨平台替代方案，取代 System.Drawing。如果您需要在 .NET 環境中快速、可靠且大規模地 **裁剪圖像為 PNG**，此處即是正確的起點。我們將逐步說明如何載入圖像、定義裁剪區域，並將結果儲存為 PNG 檔案——全部使用 Aspose.Drawing。您還會看到如何將單張圖像的流程擴展為完整的 **批次裁剪** 管線，能在數秒內 **處理多張圖像**。
@@ -226,10 +222,3 @@ A: 請前往 [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) 尋�
 **最後更新：** 2026-12-12  
 **測試版本：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

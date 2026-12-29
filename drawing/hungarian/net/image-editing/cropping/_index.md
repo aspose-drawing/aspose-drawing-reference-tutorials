@@ -90,10 +90,6 @@ url: /hu/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt képvágást PNG-re az Aspose.Drawing for .NET segítségével
 
 Ebben az útmutatóban megtanulja, hogyan **kötegelt módon vágjon** képeket PNG formátumba az Aspose.Drawing segítségével, amely egy modern, platformfüggetlen alternatíva a System.Drawing helyett. Ha gyorsan, megbízhatóan és nagy mennyiségben szeretne **képet PNG-re vágni** egy .NET környezetben, jó helyen jár. Lépésről lépésre bemutatjuk, hogyan kell betölteni egy képet, meghatározni a vágási területet, és menteni az eredményt PNG fájlként – mindezt az Aspose.Drawing használatával. Emellett megmutatjuk, hogyan lehet a egyképes folyamatot egy teljes **kötegelt vágási** csővezetékké bővíteni, amely **több képet** tud feldolgozni néhány másodperc alatt.
@@ -231,10 +227,3 @@ A: Látogassa meg a [Aspose.Drawing Fórumot](https://forum.aspose.com/c/drawing
 **Utoljára frissítve:** 2026-12-12  
 **Tesztelt verzió:** Aspose.Drawing 24.11 for .NET  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

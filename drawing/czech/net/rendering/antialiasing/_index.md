@@ -52,10 +52,6 @@ url: /cs/net/rendering/antialiasing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte bitmapu s antialiasingem pomocí Aspose.Drawing
 
 ## Úvod
@@ -182,11 +178,3 @@ A: Kompletní referenci API najdete [zde](https://reference.aspose.com/drawing/n
 - [Jak uložit bitmapu jako PNG pomocí Aspose.Drawing API pro .NET](/drawing/net/image-editing/display/)
 - [Jak škálovat obrázky s Aspose.Drawing pro .NET](/drawing/net/image-editing/scale/)
 - [Jak uložit bitmapu jako PNG při kreslení více čar s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

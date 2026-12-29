@@ -47,10 +47,6 @@ url: /zh-hant/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向量圖形教學：自訂筆刷與矩陣變換  
 
 ## 簡介  
@@ -171,10 +167,3 @@ A: Aspose 提供的永久或訂閱授權可確保完整支援與更新；試用�
 - [如何繪製矩形 ─ 座標系統變換（頁面變換）使用 Aspose.Drawing API for .NET](/drawing/net/coordinate-transformations/page-transformation/)  
 - [如何在 Aspose.Drawing for .NET 中設定單位 ─ 測量單位](/drawing/net/coordinate-transformations/units-of-measure/)  
 - [使用 Aspose.Drawing 的抗鋸齒提升影像品質](/drawing/net/rendering/antialiasing/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /zh/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing 的直接数据访问读取像素
 
 ## 介绍
@@ -205,10 +201,3 @@ A: 可以，只要每个线程使用各自的 bitmap 实例，或对共享资源
 - [如何在不损失的情况下缩放图像 – 使用 Aspose.Drawing 进行图像编辑](/drawing/net/image-editing/)
 - [如何使用 Aspose.Drawing 为 .NET 缩放图像](/drawing/net/image-editing/scale/)
 - [如何使用 Aspose.Drawing 为 .NET 将图像裁剪为 PNG](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

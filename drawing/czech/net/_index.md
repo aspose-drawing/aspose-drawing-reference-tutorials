@@ -49,10 +49,6 @@ url: /cs/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návod na vektorovou grafiku: vlastní pera a maticové transformace  
 
 ## Úvod  
@@ -164,10 +160,3 @@ A: Trvalá nebo předplatitelská licence od Aspose zajišťuje plnou podporu a 
 - [Jak nakreslit obdélník – Transformace souřadnicového systému (Transformace stránky) pomocí Aspose.Drawing API pro .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Jak nastavit jednotku v Aspose.Drawing pro .NET – Jednotky měření](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Zlepšení kvality obrázku pomocí antialiasingu v Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

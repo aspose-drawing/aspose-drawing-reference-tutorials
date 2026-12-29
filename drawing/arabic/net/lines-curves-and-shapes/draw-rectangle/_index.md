@@ -47,10 +47,6 @@ url: /ar/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم مستطيل باستخدام Aspose.Drawing لـ .NET
 
 ## مقدمة
@@ -162,10 +158,3 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawRectangle_out.pn
 - [كيفية رسم إهليلج باستخدام Aspose.Drawing لـ .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [رسم خطوط متعددة باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [كيفية إنشاء bitmap Aspose.Drawing – رسم مضلعات في .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

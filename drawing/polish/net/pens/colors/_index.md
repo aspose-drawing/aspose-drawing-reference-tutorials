@@ -66,10 +66,6 @@ url: /pl/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić kolor pióra w Aspose.Drawing
 
 ## Wprowadzenie
@@ -189,11 +185,3 @@ W tym przewodniku omówiliśmy, jak **ustawić kolor pióra**, **rysować koloro
 - [Jak zapisać bitmapę jako PNG podczas rysowania wielu linii z Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Jak połączyć ścieżki przy użyciu pióra w Aspose.Drawing .NET](/drawing/net/pens/)
 - [Popraw jakość obrazu za pomocą antyaliasingu w Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

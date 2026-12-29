@@ -66,10 +66,6 @@ url: /ar/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الصورة النقطية كـ PNG أثناء رسم خطوط متعددة باستخدام Aspose.Drawing
 
 ## مقدمة
@@ -198,15 +194,8 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawLines_out.png");
 **تم الاختبار مع:** Aspose.Drawing 24.12 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [حفظ Bitmap كـ PNG ورسم منحنيات مغلقة باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [حفظ Bitmap C# – رسم منحنيات بيزيه باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [حفظ Bitmap كـ PNG باستخدام فرش صلبة في Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

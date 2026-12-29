@@ -71,10 +71,6 @@ url: /fr/net/text-and-fonts/hinting/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimiser le rendu des polices avec le hinting dans Aspose.Drawing
 
 ## Introduction
@@ -208,15 +204,8 @@ Vous savez maintenant comment **optimiser le rendu des polices** avec le hinting
 **Testé avec :** Aspose.Drawing 24.11 pour .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [How to Draw Text with Aspose.Drawing for .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Set Text Alignment with Aspose.Drawing for .NET](/drawing/net/text-and-fonts/format-text/)
 - [Adding Text on Images in Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

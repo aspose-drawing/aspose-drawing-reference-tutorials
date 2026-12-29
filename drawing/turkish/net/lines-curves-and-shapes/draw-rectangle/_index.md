@@ -48,10 +48,6 @@ url: /tr/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET ile Dikdörtgen Çizme
 
 ## Giriş
@@ -167,11 +163,3 @@ A: Evet, kütüphane .NET Core, .NET 5, .NET 6 ve sonraki sürümlerle tam
 - [Aspose.Drawing for .NET ile Elips Çizme](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Aspose.Drawing ile birden fazla çizgi çizme](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing ile bitmap oluşturma – .NET'te Çokgen Çizme](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

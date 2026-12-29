@@ -67,10 +67,6 @@ url: /el/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση bitmap ως PNG ενώ σχεδιάζετε πολλαπλές γραμμές με Aspose.Drawing
 
 ## Εισαγωγή
@@ -197,15 +193,8 @@ A: Ναι, μπορείτε να χρησιμοποιήσετε το Aspose.Draw
 **Δοκιμάστηκε με:** Aspose.Drawing 24.12 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Αποθήκευση Bitmap ως PNG & Σχεδίαση Κλειστών Καμπυλών με Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Αποθήκευση Bitmap C# – Σχεδίαση Bezier Splines με Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Αποθήκευση Bitmap ως PNG με Solid Brushes στο Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

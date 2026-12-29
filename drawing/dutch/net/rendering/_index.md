@@ -56,10 +56,6 @@ url: /nl/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe alpha te mengen: renderingtechnieken met Aspose.Drawing
 
 ## Introductie
@@ -149,15 +145,8 @@ A: Ja. Maak een `GraphicsPath` die elke vorm definieert — ster, veelhoek of vr
 **Getest met:** Aspose.Drawing 24.11 voor .NET  
 **Auteur:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Set Clipping Region in Aspose.Drawing – .NET Guide](/drawing/net/rendering/clipping/)
 - [How to Fill Region in Aspose.Drawing for .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [Matrix Transformation Tutorial: Matrix Transformations in Aspose.Drawing for .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

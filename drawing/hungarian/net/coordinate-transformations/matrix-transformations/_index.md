@@ -82,10 +82,6 @@ url: /hu/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mátrix transzformációs útmutató: mátrix transzformációk az Aspose.Drawing-ban .NET-hez
 
 ## Bevezetés
@@ -229,10 +225,3 @@ Most befejezte a teljes **mátrix transzformációs útmutatót** az Aspose.Draw
 - [Hogyan kell téglalapot rajzolni – Koordináta rendszer transzformáció (Oldal transzformáció) az Aspose.Drawing API használatával .NET-hez](/drawing/net/coordinate-transformations/page-transformation/)
 - [Hogyan kell PNG-t menteni az Aspose.Drawing használatával – Világ transzformáció](/drawing/net/coordinate-transformations/world-transformation/)
 - [Lépésről‑lépésre transzformáció – Koordináta transzformációk](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

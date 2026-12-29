@@ -74,10 +74,6 @@ url: /id/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat clipping path dengan Aspose.Drawing di .NET
 
 ## Pendahuluan
@@ -231,11 +227,3 @@ Anda kini telah menguasai cara **membuat clipping path**, **memotong konten gamb
 - [Cara Menggambar Persegi – Transformasi Sistem Koordinat (Transformasi Halaman) menggunakan Aspose.Drawing API untuk .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Cara Menggambar Busur dan Menyimpan Gambar PNG dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Meningkatkan Kualitas Gambar dengan Antialiasing di Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

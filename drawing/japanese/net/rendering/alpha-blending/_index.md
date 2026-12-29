@@ -48,10 +48,6 @@ url: /ja/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing のアルファブレンド
 
 ## はじめに
@@ -180,14 +176,8 @@ A: はい、半透明ブラシで新しい `Graphics` サーフェスにビッ�
 **テスト環境:** Aspose.Drawing 24.12 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [アルファブレンドの方法: Aspose.Drawing を使ったレンダリング技術](/drawing/net/rendering/)
 - [Aspose.Drawing でソリッドブラシを使用してビットマップを保存](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [高性能画像処理: Aspose.Drawing の直接データアクセス](/drawing/net/image-editing/direct-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

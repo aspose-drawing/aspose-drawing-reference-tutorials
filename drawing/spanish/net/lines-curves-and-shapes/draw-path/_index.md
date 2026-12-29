@@ -39,10 +39,6 @@ url: /es/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dibujar rutas en Aspose.Drawing
 
 ## Cómo usar GraphicsPath – Introducción
@@ -184,12 +180,3 @@ A: Llama a `path.Reset()` para eliminar todas las figuras y comenzar de nuevo.
 - [Guardar bitmap como PNG y dibujar curvas cerradas con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Guardar bitmap C# – Dibujar splines de Bézier con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Cómo guardar imagen y dibujar splines cardinales en Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

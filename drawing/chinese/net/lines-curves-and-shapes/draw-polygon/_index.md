@@ -42,10 +42,6 @@ url: /zh/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 bitmap aspose.drawing 并在 .NET 中绘制多边形
 
 ## 介绍
@@ -182,15 +178,8 @@ A: 加入 [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) 讨论�
 **测试环境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.Drawing API for .NET 将位图保存为 PNG](/drawing/net/image-editing/display/)
 - [如何使用 Aspose.Drawing for .NET 绘制矩形](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [创建 Bitmap Graphics C# – 保存 PNG 图像并在 Aspose.Drawing 中使用已安装字体](/drawing/net/text-and-fonts/installed-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

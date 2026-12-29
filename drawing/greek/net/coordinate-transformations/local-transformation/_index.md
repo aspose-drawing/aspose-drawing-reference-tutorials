@@ -78,10 +78,6 @@ url: /el/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση bitmap ως png χρησιμοποιώντας μετασχηματισμό στο Aspose.Drawing
 
 ## Εισαγωγή
@@ -232,10 +228,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Local
 - [Μάθημα Μετασχηματισμού Πίνακα: Matrix Transformations στο Aspose.Drawing για .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Πώς να αποθηκεύσετε PNG με το Aspose.Drawing – Παγκόσμιος Μετασχηματισμός](/drawing/net/coordinate-transformations/world-transformation/)
 - [Φόρτωση, Μετατροπή BMP σε PNG και Άλλες Μορφές με το Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

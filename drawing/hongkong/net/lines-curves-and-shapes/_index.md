@@ -56,10 +56,6 @@ url: /zh-hant/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing for .NET 繪製弧形及其他形狀
 
 ## 介紹
@@ -182,15 +178,8 @@ Learn how to fill regions in Aspose.Drawing for .NET with this step-by-step tuto
 **測試環境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Drawing for .NET 繪製橢圓](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [使用 Aspose.Drawing 繪製多條直線](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [如何建立 bitmap aspose.drawing – 在 .NET 中繪製多邊形](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

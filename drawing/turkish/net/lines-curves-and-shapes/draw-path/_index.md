@@ -39,10 +39,6 @@ url: /tr/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing'de Yolları Çizme
 
 ## GraphicsPath Nasıl Kullanılır – Giriş
@@ -180,12 +176,3 @@ Tebrikler! **how to use GraphicsPath**'i öğrenerek yolları çizmeyi ve ardın
 - [Bitmap'i PNG Olarak Kaydet & Aspose.Drawing ile Kapalı Eğriler Çiz](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Bitmap'i C# Olarak Kaydet – Aspose.Drawing ile Bezier Spline'ları Çiz](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Aspose.Drawing'de Görüntüyü Kaydetme ve Kardinal Spline'ları Çizme](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

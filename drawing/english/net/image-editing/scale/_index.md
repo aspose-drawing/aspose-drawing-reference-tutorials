@@ -71,10 +71,6 @@ url: /net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to resize bitmap c# using Aspose.Drawing for .NET
 
 ## Introduction
@@ -212,11 +208,3 @@ In this tutorial we explored the end‑to‑end workflow for **how to resize bit
 - [How to Batch Crop Images to PNG with Aspose.Drawing API for .NET](/drawing/net/image-editing/cropping/)
 - [Load, Convert BMP to PNG and Other Formats with Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [How to License Aspose.Drawing for .NET – how to license aspose.drawing](/drawing/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

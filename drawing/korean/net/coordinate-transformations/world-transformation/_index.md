@@ -75,10 +75,6 @@ url: /ko/net/coordinate-transformations/world-transformation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing으로 드로잉을 PNG로 변환하기 – 월드 변환
 
 ## 비트맵을 PNG로 저장 – 소개
@@ -233,10 +229,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\World
 - [매트릭스 변환 튜토리얼: Aspose.Drawing for .NET의 매트릭스 변환](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Aspose.Drawing 글로벌 변환으로 이미지 회전하기](/drawing/net/coordinate-transformations/global-transformation/)
 - [좌표계 변환 – Aspose.Drawing for .NET의 페이지 변환](/drawing/net/coordinate-transformations/page-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -85,10 +85,6 @@ url: /ru/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать прямоугольник – преобразование системы координат (преобразование страницы) в Aspose.Drawing для .NET
 
 ## Введение
@@ -227,9 +223,3 @@ A: Вы можете купить её [здесь](https://purchase.aspose.co
 - [Как установить единицу измерения в Aspose.Drawing для .NET – Единицы измерения](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Глобальное преобразование](/drawing/net/coordinate-transformations/global-transformation/)
 - [Пошаговое преобразование – Преобразования координат](/drawing/net/coordinate-transformations/step-by-step-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /nl/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan bitmap als png met transformatie in Aspose.Drawing
 
 ## Inleiding
@@ -234,10 +230,3 @@ Door deze gids te volgen weet u nu **hoe bitmap als png op te slaan** na het toe
 - [Matrix Transformatie Tutorial: Matrixtransformaties in Aspose.Drawing voor .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Hoe PNG opslaan met Aspose.Drawing – Wereldtransformatie](/drawing/net/coordinate-transformations/world-transformation/)
 - [Laden, BMP naar PNG en andere formaten converteren met Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

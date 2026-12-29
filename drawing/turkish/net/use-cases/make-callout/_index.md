@@ -45,10 +45,6 @@ url: /tr/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET ile Çağrı Kutuları Nasıl Eklenir
 
 ## Giriş
@@ -196,14 +192,8 @@ C: Elbette! Ücretsiz deneme sürümüyle [buradan](https://releases.aspose.com/
 **Test Edilen Versiyon:** Aspose.Drawing 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Drawing for .NET ile Yaylar ve Diğer Şekiller Nasıl Çizilir](/drawing/net/lines-curves-and-shapes/)
 - [Matris Dönüşümü Öğreticisi: Aspose.Drawing for .NET'te Matris Dönüşümleri](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Aspose.Drawing .NET'te Pen ile Yollar Nasıl Birleştirilir](/drawing/net/pens/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

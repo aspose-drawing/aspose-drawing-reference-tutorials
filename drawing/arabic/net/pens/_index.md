@@ -53,10 +53,6 @@ url: /ar/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم الرسومات المتجهية باستخدام وصلات القلم في Aspose.Drawing
 
 ## مقدمة
@@ -162,10 +158,3 @@ weight: 24
 - [كيفية حفظ bitmap كـ PNG أثناء رسم خطوط متعددة باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [كيفية رسم قوس وحفظ صورة PNG باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [حفظ Bitmap C# – رسم منحنيات بيزير باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

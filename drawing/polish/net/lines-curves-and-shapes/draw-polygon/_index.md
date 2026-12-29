@@ -43,10 +43,6 @@ url: /pl/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz bitmapę aspose.drawing i rysuj wielokąty w .NET
 
 ## Wprowadzenie
@@ -176,15 +172,8 @@ A: Dołącz do dyskusji na [forum Aspose.Drawing](https://forum.aspose.com/c/dra
 **Testowano z:** Aspose.Drawing 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak zapisać bitmapę jako PNG przy użyciu API Aspose.Drawing dla .NET](/drawing/net/image-editing/display/)
 - [Jak narysować prostokąt przy użyciu Aspose.Drawing dla .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Utwórz bitmapę Graphics C# – Zapisz obraz PNG i pracuj z zainstalowanymi czcionkami w Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -51,10 +51,6 @@ url: /hi/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पथ कैसे बनाएं, पेन के साथ पथ को जोड़ें और PNG के रूप में छवि सहेजें
 
 ## परिचय
@@ -189,10 +185,3 @@ bitmap.Save("Your Document Directory" + @"Pens\Join_out.png");
 - [Aspose.Drawing के साथ आर्क कैसे बनाएं और PNG में छवि सहेजें](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Aspose.Drawing के साथ कई लाइनों को ड्रॉ करते हुए बिटमैप को PNG के रूप में सहेजें](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing API for .NET का उपयोग करके बिटमैप को PNG के रूप में सहेजें](/drawing/net/image-editing/display/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /nl/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe je boogjes en andere vormen tekent met Aspose.Drawing voor .NET
 
 ## Introductie
@@ -194,15 +190,8 @@ Leer hoe je regio's vult in Aspose.Drawing voor .NET met deze stapsgewijze tutor
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe een ellips tekenen met Aspose.Drawing voor .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Meerdere lijnen tekenen met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hoe een bitmap maken aspose.drawing – Polygonen tekenen in .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

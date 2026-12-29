@@ -56,10 +56,6 @@ url: /zh/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Drawing 中设置笔的粗细
 
 ## 介绍
@@ -181,10 +177,3 @@ A7：在开始绘制之前设置 `graphics.SmoothingMode = System.Drawing.Drawin
 - [如何在 Aspose.Drawing for .NET 中设置笔颜色](/drawing/net/pens/colors/)
 - [使用 Aspose.Drawing for .NET 创建自定义笔 – 综合教程](/drawing/net/pens/)
 - [使用 Aspose.Drawing 绘制多条线](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

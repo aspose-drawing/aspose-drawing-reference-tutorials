@@ -87,10 +87,6 @@ url: /vi/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách cắt ảnh hàng loạt thành PNG bằng Aspose.Drawing cho .NET
 
 Trong hướng dẫn này, bạn sẽ học **cách cắt ảnh hàng loạt** thành PNG bằng Aspose.Drawing, một giải pháp thay thế hiện đại, đa nền tảng cho System.Drawing. Nếu bạn cần **cắt ảnh thành PNG** nhanh chóng, đáng tin cậy và quy mô trong môi trường .NET, bạn đang ở đúng chỗ. Chúng tôi sẽ hướng dẫn chi tiết các bước để tải ảnh, xác định vùng cắt và lưu kết quả dưới dạng tệp PNG — tất cả đều sử dụng Aspose.Drawing. Bạn cũng sẽ thấy cách mở rộng quy trình một ảnh thành một **pipeline cắt hàng loạt** có thể **xử lý nhiều ảnh** trong vài giây.
@@ -235,10 +231,3 @@ A: Truy cập [Diễn đàn Aspose.Drawing](https://forum.aspose.com/c/drawing/4
 **Cập nhật lần cuối:** 2026-12-12  
 **Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /nl/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een boog te tekenen en PNG-afbeelding op te slaan met Aspose.Drawing
 
 ## Inleiding
@@ -192,10 +188,3 @@ U weet nu **hoe u een boog kunt tekenen en een PNG‑afbeelding kunt opslaan** m
 **Laatst bijgewerkt:** 2026-05-29  
 **Getest met:** Aspose.Drawing 24.11 for .NET  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

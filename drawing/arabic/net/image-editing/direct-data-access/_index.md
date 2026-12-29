@@ -67,10 +67,6 @@ url: /ar/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة البكسلات باستخدام الوصول المباشر للبيانات في Aspose.Drawing
 
 ## مقدمة
@@ -205,10 +201,3 @@ targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png"
 - [كيفية تكبير الصورة دون فقدان – تحرير الصور باستخدام Aspose.Drawing](/drawing/net/image-editing/)
 - [كيفية تكبير الصور باستخدام Aspose.Drawing لـ .NET](/drawing/net/image-editing/scale/)
 - [كيفية قص الصورة إلى PNG باستخدام Aspose.Drawing لـ .NET](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

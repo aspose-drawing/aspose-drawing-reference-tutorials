@@ -70,10 +70,6 @@ url: /el/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση bitmap ως PNG με Aspose.Drawing
 
 ## Εισαγωγή
@@ -191,11 +187,3 @@ bitmap.Save("Your Document Directory" + @"Images\Display_out.png");
 - [Φόρτωση, Μετατροπή BMP σε PNG και Άλλες Μορφές με Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Πώς να Κλιμακώσετε Εικόνες με Aspose.Drawing για .NET](/drawing/net/image-editing/scale/)
 - [Πώς να Κόψετε Μαζικά Εικόνες σε PNG με το Aspose.Drawing API για .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ url: /es/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo mezclar alfa: técnicas de renderizado con Aspose.Drawing
 
 ## Introducción
@@ -147,15 +143,8 @@ A: Sí. Crea un `GraphicsPath` que defina cualquier forma—estrella, polígono 
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Set Clipping Region in Aspose.Drawing – .NET Guide](/drawing/net/rendering/clipping/)
 - [How to Fill Region in Aspose.Drawing for .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [Matrix Transformation Tutorial: Matrix Transformations in Aspose.Drawing for .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -65,10 +65,6 @@ url: /vi/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ngăn Tràn Văn Bản – Đặt Căn Văn Bản với Aspose.Drawing
 
 ## Giới thiệu
@@ -217,15 +213,8 @@ A: Chỉ cần thay đổi phần mở rộng tệp trong `bitmap.Save` và tùy
 **Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Vẽ Văn Bản với Aspose.Drawing cho .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Thêm Văn Bản lên Hình Ảnh trong Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
 - [Cách Vẽ Văn Bản và Phông Chữ với Aspose.Drawing cho .NET](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

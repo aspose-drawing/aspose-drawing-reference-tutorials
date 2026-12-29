@@ -53,10 +53,6 @@ url: /fr/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel sur les graphiques vectoriels : stylos personnalisés et transformations matricielles  
 
 ## Introduction  
@@ -176,10 +172,3 @@ R : Une licence perpétuelle ou d’abonnement d’Aspose garantit un support 
 - [Comment dessiner un rectangle – Transformation du système de coordonnées (Transformation de page) avec l’API Aspose.Drawing pour .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Comment définir l’unité dans Aspose.Drawing pour .NET – Unités de mesure](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Améliorer la qualité d’image avec l’antialiasing dans Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /id/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan bitmap sebagai PNG sambil menggambar beberapa garis dengan Aspose.Drawing
 
 ## Pendahuluan
@@ -198,15 +194,8 @@ Dalam panduan ini kami membahas semua yang Anda perlukan untuk **menyimpan bitma
 **Diuji Dengan:** Aspose.Drawing 24.12 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Simpan Bitmap sebagai PNG & Gambar Kurva Tertutup dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Simpan Bitmap C# – Gambar Bezier Splines dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Simpan Bitmap sebagai PNG dengan Solid Brushes di Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

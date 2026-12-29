@@ -49,10 +49,6 @@ url: /zh-hant/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Pen 連接在 Aspose.Drawing 中繪製向量圖形
 
 ## 介紹
@@ -150,10 +146,3 @@ A: 圓角或斜角連接需要更多計算；在大量渲染時，請測試並�
 - [如何在 Aspose.Drawing 中繪製多條線並將位圖儲存為 PNG](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [如何使用 Aspose.Drawing 繪製弧線並儲存為 PNG 圖片](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [儲存位圖 C# – 使用 Aspose.Drawing 繪製貝茲曲線](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ url: /de/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Stiftdicke in Aspose.Drawing einstellt
 
 ## Einführung
@@ -185,11 +181,3 @@ Sie wissen jetzt **wie man die Stiftdicke** einstellt, wie man **Bitmap‑Grafik
 - [Wie man die Stiftfarbe in Aspose.Drawing für .NET einstellt](/drawing/net/pens/colors/)
 - [Benutzerdefinierte Stifte mit Aspose.Drawing für .NET erstellen – Umfassende Tutorials](/drawing/net/pens/)
 - [Mehrere Linien mit Aspose.Drawing zeichnen](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

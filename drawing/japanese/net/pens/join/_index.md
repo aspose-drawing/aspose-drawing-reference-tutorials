@@ -48,10 +48,6 @@ url: /ja/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # パスを描画し、ペンでパスを結合して PNG として画像を保存する方法
 
 ## はじめに
@@ -196,10 +192,3 @@ A: Aspose.Drawing は **[Aspose.Drawing purchase page](https://purchase.aspose.c
 - [Aspose.Drawing で円弧を描画し PNG で画像を保存する方法](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Aspose.Drawing で複数の線を描画しながらビットマップを PNG として保存する方法](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing API for .NET を使用してビットマップを PNG として保存する方法](/drawing/net/image-editing/display/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

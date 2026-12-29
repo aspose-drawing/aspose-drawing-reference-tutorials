@@ -67,10 +67,6 @@ url: /id/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mencegah Teks Meluap – Mengatur Perataan Teks dengan Aspose.Drawing
 
 ## Pendahuluan
@@ -219,15 +215,8 @@ A: Cukup ubah ekstensi file di `bitmap.Save` dan opsional tentukan `ImageFormat.
 **Diuji Dengan:** Aspose.Drawing 24.11 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menggambar Teks dengan Aspose.Drawing untuk .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Menambahkan Teks pada Gambar di Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
 - [Cara Menggambar Teks dan Font dengan Aspose.Drawing untuk .NET](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

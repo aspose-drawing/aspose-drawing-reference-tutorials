@@ -56,10 +56,6 @@ url: /el/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε εικόνα με κείμενο χρησιμοποιώντας το Aspose.Drawing για .NET
 
 ## Εισαγωγή
@@ -169,10 +165,3 @@ A: Ναι, επαναλάβετε τη λίστα των εικόνων σας, 
 - [Σχεδίαση κειμένου](/drawing/net/text-and-fonts/draw-text/)
 - [Μορφοποίηση κειμένου](/drawing/net/text-and-fonts/format-text/)
 - [Κείμενο σε εικόνα](/drawing/net/use-cases/text-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

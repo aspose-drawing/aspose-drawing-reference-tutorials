@@ -83,10 +83,6 @@ url: /ar/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء إطار صورة .NET باستخدام Aspose.Drawing
 
 ## مقدمة
@@ -195,11 +191,3 @@ Graphics هو القماش المستخدم للرسم، وتقوم Graphics.Dra
 - [كيفية رسم مستطيل باستخدام Aspose.Drawing لـ .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [كيفية رسم نص باستخدام Aspose.Drawing لـ .NET](/drawing/net/text-and-fonts/draw-text/)
 - [كيفية إضافة توضيحات باستخدام Aspose.Drawing لـ .NET](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

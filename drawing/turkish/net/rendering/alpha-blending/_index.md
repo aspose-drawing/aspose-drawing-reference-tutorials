@@ -49,10 +49,6 @@ url: /tr/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing'de Alfa Karıştırma
 
 ## Giriş
@@ -173,15 +169,8 @@ A: Evet, bitmap'i yarı saydam bir fırça ile yeni bir `Graphics` yüzeyine çi
 **Test Edilen Versiyon:** Aspose.Drawing 24.12 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Alfa Karıştırma: Aspose.Drawing ile Rendering Teknikleri](/drawing/net/rendering/)
 - [Aspose.Drawing'de Katı Fırçalarla Bitmap Kaydetme](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [Yüksek Performanslı Görüntü İşleme: Aspose.Drawing'de Doğrudan Veri Erişimi](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

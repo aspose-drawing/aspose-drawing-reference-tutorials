@@ -78,10 +78,6 @@ url: /es/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar mapa de bits como PNG con pinceles sólidos en Aspose.Drawing
 
 ## Introducción
@@ -214,10 +210,3 @@ R: Aspose.Drawing es multiplataforma; el mismo código se ejecuta en Linux y mac
 - [Guardar mapa de bits como PNG y dibujar curvas cerradas con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Guardar mapa de bits como PNG usando transformación en Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [Cómo recortar una imagen a PNG con Aspose.Drawing para .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

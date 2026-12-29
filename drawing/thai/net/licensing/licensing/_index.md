@@ -50,10 +50,6 @@ url: /th/net/licensing/licensing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าใบอนุญาต Aspose.Drawing
 
 ## บทนำ
@@ -243,10 +239,3 @@ A5: เยี่ยมชม [Aspose.Drawing Forum](https://forum.aspose.com/c/d
 **อัปเดตล่าสุด:** 2026-05-29  
 **ทดสอบกับ:** Aspose.Drawing 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

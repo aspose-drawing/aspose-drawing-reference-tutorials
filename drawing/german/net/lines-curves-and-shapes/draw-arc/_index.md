@@ -65,10 +65,6 @@ url: /de/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Bogen zeichnet und ein PNG‑Bild speichert mit Aspose.Drawing
 
 ## Einführung
@@ -192,10 +188,3 @@ Sie wissen jetzt, **wie man einen Bogen zeichnet und ein PNG‑Bild speichert** 
 **Last Updated:** 2026-05-29  
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

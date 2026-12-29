@@ -66,10 +66,6 @@ url: /ru/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить цвет пера в Aspose.Drawing
 
 ## Введение
@@ -189,11 +185,3 @@ A: Да, вы можете попробовать бесплатную верс�
 - [Как сохранить bitmap в PNG при рисовании нескольких линий с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Как соединять пути с помощью Pen в Aspose.Drawing .NET](/drawing/net/pens/)
 - [Повышение качества изображения с помощью сглаживания в Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

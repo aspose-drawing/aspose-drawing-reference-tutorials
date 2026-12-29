@@ -52,10 +52,6 @@ url: /tr/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET ile görüntü üzerine metin çizme
 
 ## Giriş
@@ -200,11 +196,3 @@ C: Örnekler Aspose.Drawing 24.11 for .NET ile test edilmiştir.
 - [Bitmap Grafik Oluşturma C# – PNG Görüntüsü Kaydetme ve Aspose.Drawing'de Yüklü Yazı Tipleriyle Çalışma](/drawing/net/text-and-fonts/installed-fonts/)
 - [Aspose.Drawing API for .NET kullanarak bitmap'i PNG olarak kaydetme](/drawing/net/image-editing/display/)
 - [Görüntü Üzerinde Metin](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

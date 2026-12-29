@@ -71,10 +71,6 @@ url: /id/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat overlay teks pada gambar dengan Aspose.Drawing
 
 ## Pendahuluan
@@ -208,11 +204,3 @@ Aspose.Drawing menyederhanakan tugas manipulasi gambar di .NET, menawarkan toolk
 - [Cara Menggambar Teks dan Font dengan Aspose.Drawing untuk .NET](/drawing/net/text-and-fonts/)
 - [Cara Menggambar Teks dengan Aspose.Drawing untuk .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Cara Menggambar Persegi Panjang – Transformasi Sistem Koordinat (Transformasi Halaman) menggunakan Aspose.Drawing API untuk .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

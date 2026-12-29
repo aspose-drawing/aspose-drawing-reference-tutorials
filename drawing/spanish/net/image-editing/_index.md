@@ -64,10 +64,6 @@ title: Cómo lograr un lossless image scaling con Aspose.Drawing
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edición de imágenes
 
 ## Introducción
@@ -208,11 +204,3 @@ A: Aspose.Drawing acepta dimensiones de punto flotante, y el motor de remuestreo
 - [Cómo escalar imágenes con Aspose.Drawing para .NET](/drawing/net/image-editing/scale/)
 - [Mejorar la calidad de imagen con antialiasing en Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Cargar, convertir BMP a PNG y otros formatos con Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

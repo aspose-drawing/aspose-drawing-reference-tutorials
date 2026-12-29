@@ -50,10 +50,6 @@ url: /hu/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alfa keverés az Aspose.Drawing-ban
 
 ## Bevezetés
@@ -176,14 +172,8 @@ V: Igen, a bitmapet egy új `Graphics` felületre rajzolhatja félig átlátszó
 **Tesztelve:** Aspose.Drawing 24.12 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan keverjünk alfat: Renderelési technikák az Aspose.Drawing segítségével](/drawing/net/rendering/)
 - [Bitmap mentése szilárd ecsetekkel az Aspose.Drawing-ban](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [Nagy teljesítményű képfeldolgozás: közvetlen adat-hozzáférés az Aspose.Drawing-ban](/drawing/net/image-editing/direct-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

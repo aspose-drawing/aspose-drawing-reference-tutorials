@@ -54,10 +54,6 @@ url: /ar/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية دمج ألفا: تقنيات التصيير مع Aspose.Drawing
 
 ## مقدمة
@@ -147,14 +143,8 @@ weight: 25
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحديد منطقة القص في Aspose.Drawing – دليل .NET](/drawing/net/rendering/clipping/)
 - [كيفية ملء المنطقة في Aspose.Drawing لـ .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [دروس تحويل المصفوفة: تحويلات المصفوفة في Aspose.Drawing لـ .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

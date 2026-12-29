@@ -36,10 +36,6 @@ url: /tr/net/lines-curves-and-shapes/draw-cardinal-spline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG Kaydetme ve Aspose.Drawing ile Kardinal Spline Çizme
 
 ## Giriş
@@ -182,9 +178,3 @@ C5: Ayrıntılı bilgi ve örnekler için kapsamlı [dokümantasyona](https://re
 **Son Güncelleme:** 2026-05-29  
 **Test Edilen:** Aspose.Drawing 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

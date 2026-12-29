@@ -74,10 +74,6 @@ url: /id/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan gambar PNG di C# dengan Aspose.Drawing dan font yang terpasang
 
 ## Pendahuluan
@@ -210,13 +206,6 @@ Dengan mengikuti langkah‑langkah ini Anda telah belajar cara **menyimpan gamba
 **Diuji Dengan:** Aspose.Drawing 24.11 untuk .NET  
 **Penulis:** Aspose
 
-
-
-
-
-
-
-
 ```csharp
 bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 ```
@@ -226,11 +215,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Cara Menggambar Teks dengan Aspose.Drawing untuk .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Tingkatkan Kualitas Gambar dengan Antialiasing di Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Cara Menyimpan PNG dengan Aspose.Drawing – Transformasi Dunia](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

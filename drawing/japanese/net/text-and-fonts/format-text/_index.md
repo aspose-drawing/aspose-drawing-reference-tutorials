@@ -61,10 +61,6 @@ url: /ja/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テキストのオーバーフロー防止 – Aspose.Drawingでテキスト配置を設定する
 
 ## はじめに
@@ -211,15 +207,8 @@ A: `bitmap.Save` のファイル拡張子を変更し、必要に応じて `Imag
 **テスト環境:** Aspose.Drawing 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Drawing for .NET でテキストを描画する方法](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing で画像にテキストを追加する](/drawing/net/use-cases/text-on-image/)
 - [Aspose.Drawing for .NET でテキストとフォントを描画する方法](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

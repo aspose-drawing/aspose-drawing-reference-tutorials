@@ -44,10 +44,6 @@ url: /hu/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bitmap létrehozása aspose.drawing segítségével és sokszögek rajzolása .NET-ben
 
 ## Bevezetés
@@ -177,15 +173,8 @@ A: Csatlakozzon a beszélgetéshez a [Aspose.Drawing Forum](https://forum.aspose
 **Tesztelve a következővel:** Aspose.Drawing 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó bemutatók
 
 - [Hogyan mentse el a bitmapet PNG-ként az Aspose.Drawing API for .NET használatával](/drawing/net/image-editing/display/)
 - [Hogyan rajzoljon téglalapot az Aspose.Drawing for .NET segítségével](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Bitmap Graphics C# létrehozása – PNG kép mentése és telepített betűtípusok használata az Aspose.Drawing-ben](/drawing/net/text-and-fonts/installed-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

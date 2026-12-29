@@ -52,10 +52,6 @@ url: /it/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial di grafica vettoriale: penne personalizzate e trasformazioni di matrice  
 
 ## Introduzione  
@@ -167,10 +163,3 @@ R: Una licenza perpetua o in abbonamento da Aspose garantisce supporto completo 
 - [Come disegnare un rettangolo – Trasformazione del sistema di coordinate (Trasformazione di pagina) usando l'API Aspose.Drawing per .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Come impostare l'unità in Aspose.Drawing per .NET – Unità di misura](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Migliora la qualità dell'immagine con Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

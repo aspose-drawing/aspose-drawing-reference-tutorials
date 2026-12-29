@@ -55,10 +55,6 @@ url: /nl/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding met tekst maken met Aspose.Drawing voor .NET
 
 ## Introductie
@@ -168,11 +164,3 @@ A: Ja, itereer over je afbeeldingslijst, pas dezelfde tekenlogica toe binnen een
 - [Tekst tekenen](/drawing/net/text-and-fonts/draw-text/)
 - [Tekst formatteren](/drawing/net/text-and-fonts/format-text/)
 - [Tekst op afbeelding](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

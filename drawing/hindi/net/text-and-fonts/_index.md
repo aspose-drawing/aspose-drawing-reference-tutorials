@@ -55,10 +55,6 @@ url: /hi/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET का उपयोग करके टेक्स्ट के साथ इमेज कैसे बनाएं
 
 ## परिचय
@@ -166,11 +162,3 @@ A: हाँ, अपनी इमेज लिस्ट पर इटररे�
 - [टेक्स्ट ड्रॉ करना](/drawing/net/text-and-fonts/draw-text/)
 - [टेक्स्ट फ़ॉर्मेट करना](/drawing/net/text-and-fonts/format-text/)
 - [इमेज पर टेक्स्ट](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

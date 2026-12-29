@@ -66,10 +66,6 @@ url: /tr/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing'de kalem rengini nasıl ayarlarsınız
 
 ## Giriş
@@ -189,11 +185,3 @@ Bu rehberde, Aspose.Drawing for .NET kullanarak **kalem rengini ayarlama**, **re
 - [Aspose.Drawing ile birden çok çizgi çizerken bitmap'i PNG olarak kaydetme](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing .NET'te Pen ile Yolları Birleştirme](/drawing/net/pens/)
 - [Aspose.Drawing'de Antialiasing ile Görüntü Kalitesini Artırma](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

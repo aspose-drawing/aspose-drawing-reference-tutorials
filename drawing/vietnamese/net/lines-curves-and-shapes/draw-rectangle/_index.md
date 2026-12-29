@@ -47,10 +47,6 @@ url: /vi/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Vẽ Hình Chữ Nhật với Aspose.Drawing cho .NET
 
 ## Giới thiệu
@@ -162,10 +158,3 @@ A: Có, thư viện hoàn toàn tương thích với .NET Core, .NET 5, .NET
 - [Cách Vẽ Elip với Aspose.Drawing cho .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Vẽ nhiều đường thẳng với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cách tạo bitmap aspose.drawing – Vẽ Đa giác trong .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

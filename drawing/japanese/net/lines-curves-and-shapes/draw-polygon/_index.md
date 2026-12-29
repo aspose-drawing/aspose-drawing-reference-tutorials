@@ -42,10 +42,6 @@ url: /ja/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ビットマップ aspose.drawing を作成し、.NET でポリゴンを描画する
 
 ## はじめに
@@ -173,15 +169,8 @@ A: 質問やサンプルの共有は [Aspose.Drawing Forum](https://forum.aspose
 **テスト環境:** Aspose.Drawing 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Drawing API for .NET を使用してビットマップを PNG として保存する方法](/drawing/net/image-editing/display/)
 - [Aspose.Drawing for .NET で矩形を描画する方法](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Bitmap Graphics C# を作成 – PNG 画像を保存し、Aspose.Drawing でインストール済みフォントを使用する方法](/drawing/net/text-and-fonts/installed-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

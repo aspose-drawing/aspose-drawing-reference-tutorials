@@ -87,10 +87,6 @@ url: /ru/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как пакетно обрезать изображения до PNG с помощью Aspose.Drawing для .NET
 
 В этом руководстве вы узнаете **как пакетно обрезать** изображения до PNG с помощью Aspose.Drawing, современного кросс‑платформенного альтернативного решения System.Drawing. Если вам нужно **быстро, надёжно и масштабируемо обрезать изображение до PNG** в среде .NET, вы попали по адресу. Мы пройдём через точные шаги загрузки изображения, определения области обрезки и сохранения результата в файл PNG — всё с использованием Aspose.Drawing. Вы также увидите, как расширить процесс обработки одного изображения до полноценного **пакетного обреза**, способного **обрабатывать несколько изображений** за секунды.
@@ -229,10 +225,3 @@ bitmap.Save("Your Document Directory" + @"Images\Cropping_out.png");
 **Последнее обновление:** 2026-12-12  
 **Тестировано с:** Aspose.Drawing 24.11 for .NET  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

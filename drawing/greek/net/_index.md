@@ -53,10 +53,6 @@ url: /el/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκπαίδευση γραφικών διανυσματικών: προσαρμοσμένα πένες και μετασχηματισμοί πίνακα  
 
 ## Εισαγωγή  
@@ -176,10 +172,3 @@ A: Μια άδεια perpetual ή συνδρομής από την Aspose εξα
 - [Πώς να Σχεδιάσετε Ορθογώνιο – Μετασχηματισμός Συστήματος Συντεταγμένων (Μετασχηματισμός Σελίδας) χρησιμοποιώντας το Aspose.Drawing API για .NET](/drawing/net/coordinate-transformations/page-transformation/)  
 - [Πώς να Ορίσετε Μονάδα στο Aspose.Drawing για .NET – Μονάδες Μέτρησης](/drawing/net/coordinate-transformations/units-of-measure/)  
 - [Βελτιώστε την Ποιότητα Εικόνας με Antialiasing στο Aspose.Drawing](/drawing/net/rendering/antialiasing/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

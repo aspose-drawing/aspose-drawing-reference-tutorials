@@ -54,10 +54,6 @@ url: /vi/net/rendering/antialiasing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bitmap với khử răng cưa bằng Aspose.Drawing
 
 ## Giới thiệu
@@ -186,11 +182,3 @@ bitmap.Save("Your Document Directory" + @"Rendering\Antialiasing_out.png");
 - [Cách lưu bitmap dưới dạng PNG bằng API Aspose.Drawing cho .NET](/drawing/net/image-editing/display/)
 - [Cách thay đổi kích thước ảnh với Aspose.Drawing cho .NET](/drawing/net/image-editing/scale/)
 - [Cách lưu bitmap dưới dạng PNG khi vẽ nhiều đường với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -84,10 +84,6 @@ url: /vi/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách vẽ hình chữ nhật – chuyển đổi hệ tọa độ (chuyển đổi trang) trong Aspose.Drawing cho .NET
 
 ## Giới thiệu
@@ -226,9 +222,3 @@ Bây giờ bạn đã biết **how to draw rectangle** đồ họa với chuyể
 - [Cách đặt đơn vị trong Aspose.Drawing cho .NET – Đơn vị đo lường](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Chuyển đổi toàn cục](/drawing/net/coordinate-transformations/global-transformation/)
 - [Chuyển đổi từng bước – Chuyển đổi tọa độ](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

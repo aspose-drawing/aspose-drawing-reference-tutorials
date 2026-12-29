@@ -70,10 +70,6 @@ url: /tr/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET kullanarak bitmap'i C#'ta yeniden boyutlandırma
 
 ## Giriş
@@ -211,11 +207,3 @@ Bu öğreticide, Aspose.Drawing kullanarak **how to resize bitmap c#** işlemini
 - [Aspose.Drawing API for .NET ile PNG'ye Toplu Görüntü Kırpma Nasıl Yapılır](/drawing/net/image-editing/cropping/)
 - [Aspose.Drawing ile BMP'yi PNG ve Diğer Formatlara Yükleme, Dönüştürme](/drawing/net/image-editing/load-save/)
 - [Aspose.Drawing for .NET Lisanslama – aspose.drawing nasıl lisanslanır](/drawing/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

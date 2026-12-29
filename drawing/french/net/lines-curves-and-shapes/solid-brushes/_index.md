@@ -79,10 +79,6 @@ url: /fr/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un bitmap au format PNG avec des pinceaux solides dans Aspose.Drawing
 
 ## Introduction
@@ -215,10 +211,3 @@ R : Aspose.Drawing est multiplateforme ; le même code s’exécute sous Lin
 - [Enregistrer un bitmap au format PNG et dessiner des courbes fermées avec Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Enregistrer un bitmap au format PNG en utilisant la transformation dans Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [Comment recadrer une image au format PNG avec Aspose.Drawing pour .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

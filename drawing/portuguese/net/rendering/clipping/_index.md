@@ -74,10 +74,6 @@ url: /pt/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar caminho de recorte com Aspose.Drawing em .NET
 
 ## Introdução
@@ -231,11 +227,3 @@ Agora você dominou como **criar caminho de recorte**, **recortar conteúdo de i
 - [Como desenhar retângulo – Transformação do sistema de coordenadas (Transformação de página) usando a API Aspose.Drawing para .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Como desenhar arco e salvar imagem PNG com Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Melhorar a qualidade da imagem com antialiasing no Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

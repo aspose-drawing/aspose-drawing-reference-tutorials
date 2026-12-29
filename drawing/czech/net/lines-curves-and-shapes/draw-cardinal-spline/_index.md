@@ -35,10 +35,6 @@ url: /cs/net/lines-curves-and-shapes/draw-cardinal-spline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit PNG a kreslit kardinální spline pomocí Aspose.Drawing
 
 ## Úvod
@@ -181,9 +177,3 @@ A5: Odkazujte na komplexní [dokumentaci](https://reference.aspose.com/drawing/n
 **Poslední aktualizace:** 2026-05-29  
 **Testováno s:** Aspose.Drawing 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

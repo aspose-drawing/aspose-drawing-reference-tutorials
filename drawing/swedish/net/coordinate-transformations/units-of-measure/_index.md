@@ -67,10 +67,6 @@ url: /sv/net/coordinate-transformations/units-of-measure/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man anger enhet i Aspose.Drawing för .NET – Måttenheter
 
 ## Introduktion
@@ -212,9 +208,3 @@ A5: Den omfattande dokumentationen finns [here](https://reference.aspose.com/dra
 **Last Updated:** 2026-05-24  
 **Tested With:** Aspose.Drawing 24.11 för .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

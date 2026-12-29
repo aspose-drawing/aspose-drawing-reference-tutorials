@@ -56,10 +56,6 @@ url: /hi/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अल्फा ब्लेंड कैसे करें: Aspose.Drawing के साथ रेंडरिंग तकनीकें
 
 ## परिचय
@@ -149,15 +145,8 @@ Aspose.Drawing की शक्ति को .NET के लिए इस चर
 **परीक्षण किया गया:** Aspose.Drawing 24.11 for .NET  
 **लेखक:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.Drawing में क्लिपिंग रीजन सेट करें – .NET गाइड](/drawing/net/rendering/clipping/)
 - [Aspose.Drawing के लिए .NET में रीजन भरें कैसे](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [मैट्रिक्स ट्रांसफ़ॉर्मेशन ट्यूटोरियल: Aspose.Drawing के लिए .NET में मैट्रिक्स ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

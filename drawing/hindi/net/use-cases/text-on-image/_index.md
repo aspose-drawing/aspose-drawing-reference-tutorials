@@ -71,10 +71,6 @@ url: /hi/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing के साथ छवियों पर टेक्स्ट ओवरले कैसे बनाएं
 
 ## परिचय
@@ -206,11 +202,3 @@ Aspose.Drawing .NET में इमेज मैनिपुलेशन का
 - [Aspose.Drawing for .NET के साथ टेक्स्ट और फ़ॉन्ट कैसे ड्रॉ करें](/drawing/net/text-and-fonts/)
 - [Aspose.Drawing for .NET के साथ टेक्स्ट कैसे ड्रॉ करें](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing API for .NET का उपयोग करके आयत ड्रॉ करें – कोऑर्डिनेट सिस्टम ट्रांसफ़ॉर्मेशन (पेज ट्रांसफ़ॉर्मेशन)](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

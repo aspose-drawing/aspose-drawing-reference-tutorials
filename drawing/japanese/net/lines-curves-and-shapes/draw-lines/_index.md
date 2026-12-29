@@ -65,10 +65,6 @@ url: /ja/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing を使用して複数の線を描画しながらビットマップを PNG として保存する
 
 ## はじめに
@@ -197,14 +193,8 @@ A: はい、商用プロジェクトで Aspose.Drawing を使用できます。�
 **テスト環境:** Aspose.Drawing 24.12 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [ビットマップを PNG として保存し、閉曲線を描画する (Aspose.Drawing)](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [ビットマップを保存 C# – Bezier スプラインを描画する (Aspose.Drawing)](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [ビットマップを PNG として保存し、ソリッドブラシを使用する (Aspose.Drawing)](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

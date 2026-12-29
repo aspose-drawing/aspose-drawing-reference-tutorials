@@ -66,10 +66,6 @@ url: /pl/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz bitmapę jako PNG podczas rysowania wielu linii przy użyciu Aspose.Drawing
 
 ## Wprowadzenie
@@ -203,15 +199,8 @@ W tym przewodniku omówiliśmy wszystko, co potrzebne, aby **zapisać bitmapę j
 **Testowano z:** Aspose.Drawing 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Zapisz bitmapę jako PNG i rysuj zamknięte krzywe przy użyciu Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Zapisz bitmapę C# – rysuj splajny Beziera przy użyciu Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Zapisz bitmapę jako PNG z jednorodnymi pędzlami w Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

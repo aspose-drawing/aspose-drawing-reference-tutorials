@@ -65,10 +65,6 @@ url: /es/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dibujar un arco y guardar una imagen PNG con Aspose.Drawing
 
 ## Introducción
@@ -198,11 +194,3 @@ Ahora sabe **how to draw arc and save image PNG** usando Aspose.Drawing, desde l
 - [Cómo dibujar arcos y otras formas con Aspose.Drawing para .NET](/drawing/net/lines-curves-and-shapes/)
 - [Cómo dibujar una elipse con Aspose.Drawing para .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Cómo crear un bitmap aspose.drawing – Dibujar polígonos en .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

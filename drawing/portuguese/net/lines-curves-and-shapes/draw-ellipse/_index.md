@@ -50,10 +50,6 @@ url: /pt/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Imagem de Elipse .NET com Aspose.Drawing
 
 ## Introdução
@@ -170,10 +166,3 @@ R: Aspose.Drawing funciona com .NET Framework 4.6+, .NET Core 3.1+, .NET�
 - [Como Desenhar Retângulo com Aspose.Drawing para .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Como criar bitmap aspose.drawing – Desenhar Polígonos em .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [Transformação de Sistema de Coordenadas – Transformação de Página no Aspose.Drawing para .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

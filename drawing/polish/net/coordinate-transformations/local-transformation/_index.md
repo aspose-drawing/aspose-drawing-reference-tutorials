@@ -79,10 +79,6 @@ url: /pl/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz bitmapę jako png przy użyciu transformacji w Aspose.Drawing
 
 ## Wprowadzenie
@@ -235,10 +231,3 @@ Korzystając z tego przewodnika, teraz wiesz **how to save bitmap as png** po za
 - [Samouczek Transformacji Macierzy: Transformacje macierzy w Aspose.Drawing dla .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Jak zapisać PNG przy użyciu Aspose.Drawing – Transformacja Świata](/drawing/net/coordinate-transformations/world-transformation/)
 - [Ładowanie, konwersja BMP do PNG i inne formaty z Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /fr/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir la couleur du stylo dans Aspose.Drawing
 
 ## Introduction
@@ -188,11 +184,3 @@ Dans ce guide, nous avons vu comment **définir la couleur du stylo**, **dessine
 - [Comment enregistrer un bitmap en PNG tout en dessinant plusieurs lignes avec Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Comment joindre des chemins avec un stylo dans Aspose.Drawing .NET](/drawing/net/pens/)
 - [Améliorer la qualité d’image avec l’antialiasing dans Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

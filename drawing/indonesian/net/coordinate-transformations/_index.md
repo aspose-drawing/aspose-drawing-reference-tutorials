@@ -74,10 +74,6 @@ url: /id/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menerapkan transformasi halaman dengan Aspose.Drawing .NET
 
 ## Pendahuluan
@@ -203,11 +199,3 @@ Mengganti `System.Drawing.Common` menghilangkan ketergantungan GDI+ yang spesifi
 - [Global Transformation](/drawing/net/coordinate-transformations/global-transformation/)
 - [Local Transformation](/drawing/net/coordinate-transformations/local-transformation/)
 - [Matrix Transformations](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

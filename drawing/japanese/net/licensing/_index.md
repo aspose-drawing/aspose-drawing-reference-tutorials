@@ -69,10 +69,6 @@ url: /ja/net/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET のライセンス取得方法 – aspose.drawing のライセンス取得
 
 ## はじめに
@@ -155,10 +151,3 @@ A: `new Aspose.Drawing.License().SetLicense("Aspose.Drawing.lic");` を呼び出
 **最終更新日:** 2026-05-24  
 **テスト環境:** Aspose.Drawing 24.11 for .NET  
 **著者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

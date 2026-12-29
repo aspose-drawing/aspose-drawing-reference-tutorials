@@ -63,10 +63,6 @@ url: /zh-hant/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing 繪製弧線並儲存 PNG 圖片
 
 ## 介紹
@@ -190,10 +186,3 @@ A：完成後呼叫 `graphics.Dispose();` 與 `bitmap.Dispose();` 以釋放原�
 **最後更新：** 2026-05-29  
 **測試環境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

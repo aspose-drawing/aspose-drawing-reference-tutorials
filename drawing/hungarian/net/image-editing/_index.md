@@ -67,10 +67,6 @@ title: Hogyan érhetünk el veszteségmentes képméretezést az Aspose.Drawing 
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képszerkesztés
 
 ## Bevezetés
@@ -211,11 +207,3 @@ V: Az Aspose.Drawing lebegőpontos méreteket is elfogad, és az újramintavéte
 - [Hogyan méretezzen képeket az Aspose.Drawing for .NET használatával](/drawing/net/image-editing/scale/)
 - [Képminőség javítása antialiasinggel az Aspose.Drawing-ban](/drawing/net/rendering/antialiasing/)
 - [Betöltés, BMP konvertálása PNG-re és egyéb formátumok az Aspose.Drawing segítségével](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

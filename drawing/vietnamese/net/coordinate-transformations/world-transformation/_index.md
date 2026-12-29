@@ -77,10 +77,6 @@ url: /vi/net/coordinate-transformations/world-transformation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi bản vẽ sang PNG với Aspose.Drawing – biến đổi thế giới
 
 ## Lưu bitmap dưới dạng PNG – giới thiệu
@@ -235,11 +231,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\World
 - [Hướng dẫn biến đổi ma trận: biến đổi ma trận trong Aspose.Drawing cho .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Cách quay ảnh với biến đổi toàn cục Aspose.Drawing](/drawing/net/coordinate-transformations/global-transformation/)
 - [Biến đổi hệ tọa độ – biến đổi trang trong Aspose.Drawing cho .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

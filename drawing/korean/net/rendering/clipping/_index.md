@@ -73,10 +73,6 @@ url: /ko/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing을 사용하여 .NET에서 클리핑 경로 만들기
 
 ## 소개
@@ -230,10 +226,3 @@ A: 클리핑은 가벼운 작업이며, Aspose.Drawing은 네이티브 GDI+ 최�
 - [How to Draw Rectangle – Coordinate System Transformation (Page Transformation) using Aspose.Drawing API for .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [How to Draw Arc and Save Image PNG with Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Improve Image Quality with Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

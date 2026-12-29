@@ -56,10 +56,6 @@ url: /vi/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách pha trộn alpha: kỹ thuật render với Aspose.Drawing
 
 ## Giới thiệu
@@ -149,15 +145,8 @@ A: Có. Tạo một `GraphicsPath` định nghĩa bất kỳ hình dạng nào�
 **Được kiểm tra với:** Aspose.Drawing 24.11 for .NET  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Đặt vùng Clip trong Aspose.Drawing – Hướng dẫn .NET](/drawing/net/rendering/clipping/)
 - [Cách điền vùng trong Aspose.Drawing cho .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [Hướng dẫn biến đổi Ma trận: Biến đổi Ma trận trong Aspose.Drawing cho .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

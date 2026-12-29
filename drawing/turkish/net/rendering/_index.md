@@ -56,10 +56,6 @@ url: /tr/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alfa karıştırma: Aspose.Drawing ile render teknikleri
 
 ## Giriş
@@ -149,15 +145,8 @@ C: Evet. Herhangi bir şekli—yıldız, çokgen veya serbest form eğriyi—tan
 **Test Edilen Versiyon:** Aspose.Drawing 24.11 for .NET  
 **Yazar:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Drawing'de Kırpma Bölgesi Ayarlama – .NET Kılavuzu](/drawing/net/rendering/clipping/)
 - [Aspose.Drawing'de Bölge Doldurma – .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [Matris Dönüşümü Öğreticisi: Aspose.Drawing'de Matris Dönüşümleri – .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

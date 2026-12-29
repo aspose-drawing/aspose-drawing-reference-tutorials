@@ -77,10 +77,6 @@ url: /vi/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Bitmap dưới dạng PNG với Solid Brushes trong Aspose.Drawing
 
 ## Giới thiệu
@@ -213,10 +209,3 @@ Lặp lại các bước này, tùy chỉnh màu và hình dạng để phù h�
 - [Save Bitmap as PNG & Draw Closed Curves with Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Save Bitmap as PNG Using Transformation in Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [How to Crop Image to PNG with Aspose.Drawing for .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

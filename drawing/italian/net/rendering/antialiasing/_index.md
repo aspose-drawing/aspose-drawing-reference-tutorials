@@ -53,10 +53,6 @@ url: /it/net/rendering/antialiasing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea bitmap con antialiasing usando Aspose.Drawing
 
 ## Introduzione
@@ -185,11 +181,3 @@ R: Il riferimento API completo è disponibile [qui](https://reference.aspose.com
 - [Come salvare una bitmap come PNG usando l'API Aspose.Drawing per .NET](/drawing/net/image-editing/display/)
 - [Come ridimensionare le immagini con Aspose.Drawing per .NET](/drawing/net/image-editing/scale/)
 - [Come salvare una bitmap come PNG disegnando più linee con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /ko/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET을 사용하여 이미지에 텍스트 그리기
 
 ## 소개
@@ -196,11 +192,3 @@ A: 예제는 Aspose.Drawing 24.11 for .NET으로 테스트되었습니다.
 - [Bitmap 그래픽 만들기 C# – PNG 이미지 저장 및 Aspose.Drawing에서 설치된 폰트 사용](/drawing/net/text-and-fonts/installed-fonts/)
 - [Aspose.Drawing API for .NET을 사용하여 비트맵을 PNG로 저장하는 방법](/drawing/net/image-editing/display/)
 - [이미지에 텍스트](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /zh-hant/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 防止文字溢位 – 使用 Aspose.Drawing 設定文字對齊
 
 ## 介紹
@@ -214,15 +210,8 @@ A：只要在 `bitmap.Save` 中更改檔案副檔名，並視需要指定 `Image
 **測試環境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Drawing for .NET 繪製文字](/drawing/net/text-and-fonts/draw-text/)
 - [在 Aspose.Drawing 中於影像加入文字](/drawing/net/use-cases/text-on-image/)
 - [如何使用 Aspose.Drawing for .NET 繪製文字與字型](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

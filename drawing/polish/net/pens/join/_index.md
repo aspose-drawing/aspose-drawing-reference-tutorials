@@ -51,10 +51,6 @@ url: /pl/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rysować ścieżki, łączyć ścieżki piórami i zapisywać obraz jako PNG
 
 ## Wprowadzenie
@@ -204,11 +200,3 @@ W tym przewodniku omówiliśmy, jak **draw path** obiekty, zastosować różne s
 - [Jak narysować łuk i zapisać obraz PNG przy użyciu Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Jak zapisać bitmapę jako PNG podczas rysowania wielu linii przy użyciu Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Jak zapisać bitmapę jako PNG przy użyciu API Aspose.Drawing dla .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

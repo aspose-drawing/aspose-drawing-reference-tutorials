@@ -70,10 +70,6 @@ url: /hi/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बिटमैप को रीसेज़ करने का तरीका C# में Aspose.Drawing for .NET
 
 ## परिचय
@@ -211,10 +207,3 @@ A: हाँ, Aspose.Drawing `NearestNeighbor`, `Bilinear`, `Bicubic`, और `H
 - [Aspose.Drawing API for .NET के साथ PNG में बैच क्रॉप इमेज कैसे करें](/drawing/net/image-editing/cropping/)
 - [Aspose.Drawing के साथ BMP को PNG और अन्य फॉर्मेट में लोड और कनवर्ट करें](/drawing/net/image-editing/load-save/)
 - [Aspose.Drawing for .NET को लाइसेंस कैसे करें – how to license aspose.drawing](/drawing/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

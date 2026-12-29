@@ -68,10 +68,6 @@ url: /th/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับขนาด bitmap c# ด้วย Aspose.Drawing สำหรับ .NET
 
 ## บทนำ
@@ -209,10 +205,3 @@ A: ได้, Aspose.Drawing มีโหมด `NearestNeighbor`, `Bilinear`, `
 - [วิธีตัดภาพเป็นชุดเป็น PNG ด้วย Aspose.Drawing API สำหรับ .NET](/drawing/net/image-editing/cropping/)
 - [โหลด, แปลง BMP เป็น PNG และรูปแบบอื่น ๆ ด้วย Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [วิธีรับใบอนุญาต Aspose.Drawing สำหรับ .NET – วิธีรับใบอนุญาต aspose.drawing](/drawing/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

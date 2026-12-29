@@ -63,10 +63,6 @@ url: /zh-hant/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Drawing 中設定筆的顏色
 
 ## 介紹
@@ -184,10 +180,3 @@ A: 有，您可以前往 **[Aspose.Drawing 下載頁面](https://releases.aspose
 - [如何在 Aspose.Drawing 中繪製多條線時將位圖儲存為 PNG](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [如何在 Aspose.Drawing .NET 中使用筆合併路徑](/drawing/net/pens/)
 - [如何在 Aspose.Drawing 中使用抗鋸齒提升影像品質](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

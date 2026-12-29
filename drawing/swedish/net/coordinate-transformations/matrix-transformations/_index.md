@@ -83,10 +83,6 @@ url: /sv/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Matrix‑transformationshandledning: matrisomvandlingar i Aspose.Drawing för .NET
 
 ## Introduktion
@@ -230,11 +226,3 @@ Du har nu slutfört en fullständig **matrix transformation tutorial** med Aspos
 - [Hur man ritar rektangel – koordinatsystemtransformation (sidtransformation) med Aspose.Drawing API för .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Hur man sparar PNG med Aspose.Drawing – världstransformation](/drawing/net/coordinate-transformations/world-transformation/)
 - [Steg‑för‑steg‑transformation – koordinattransformationer](/drawing/net/coordinate-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

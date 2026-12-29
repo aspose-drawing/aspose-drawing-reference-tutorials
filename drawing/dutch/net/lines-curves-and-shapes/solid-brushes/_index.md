@@ -79,10 +79,6 @@ url: /nl/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bitmap opslaan als PNG met vaste penselen in Aspose.Drawing
 
 ## Inleiding
@@ -215,10 +211,3 @@ A: Aspose.Drawing is cross‑platform; dezelfde code draait op Linux en macOS wa
 - [Bitmap opslaan als PNG & Gesloten krommen tekenen met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Bitmap opslaan als PNG met transformatie in Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [Hoe afbeelding bijsnijden tot PNG met Aspose.Drawing voor .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

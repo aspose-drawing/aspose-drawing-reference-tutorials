@@ -76,10 +76,6 @@ url: /zh-hant/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用實心筆刷在 Aspose.Drawing 中將位圖儲存為 PNG
 
 ## 簡介
@@ -210,10 +206,3 @@ A: Aspose.Drawing 為跨平台套件；在目標為 .NET Core 或 .NET 5 以上�
 - [將位圖儲存為 PNG 並使用 Aspose.Drawing 繪製閉合曲線](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [使用轉換在 Aspose.Drawing 中將位圖儲存為 PNG](/drawing/net/coordinate-transformations/local-transformation/)
 - [如何使用 Aspose.Drawing for .NET 裁剪圖像為 PNG](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

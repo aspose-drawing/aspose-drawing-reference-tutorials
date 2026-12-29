@@ -72,10 +72,6 @@ url: /nl/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe pagina‑transformatie toe te passen met Aspose.Drawing .NET
 
 ## Introductie
@@ -201,11 +197,3 @@ Het vervangen van `System.Drawing.Common` elimineert platform‑specifieke GDI+ 
 - [Globale transformatie](/drawing/net/coordinate-transformations/global-transformation/)
 - [Lokale transformatie](/drawing/net/coordinate-transformations/local-transformation/)
 - [Matrix‑transformaties](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

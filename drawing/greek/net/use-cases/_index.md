@@ -84,10 +84,6 @@ url: /el/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε φωτογραφικό πλαίσιο .NET με Aspose.Drawing
 
 ## Εισαγωγή
@@ -191,10 +187,3 @@ weight: 27
 - [Πώς να Σχεδιάσετε Ορθογώνιο με Aspose.Drawing για .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Πώς να Σχεδιάσετε Κείμενο με Aspose.Drawing για .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Πώς να Προσθέσετε Callouts με Aspose.Drawing για .NET](/drawing/net/use-cases/make-callout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

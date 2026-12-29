@@ -84,10 +84,6 @@ url: /de/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Foto‑Rahmen in .NET mit Aspose.Drawing erstellt
 
 ## Einführung
@@ -197,11 +193,3 @@ A: Aspose bietet unbefristete, Abonnement‑ und cloud‑basierte Lizenzmodelle 
 - [Wie man ein Rechteck mit Aspose.Drawing für .NET zeichnet](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Wie man Text mit Aspose.Drawing für .NET zeichnet](/drawing/net/text-and-fonts/draw-text/)
 - [Wie man Callouts mit Aspose.Drawing für .NET hinzufügt](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

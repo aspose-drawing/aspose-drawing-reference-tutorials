@@ -50,10 +50,6 @@ url: /th/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพวงรี .NET ด้วย Aspose.Drawing
 
 ## บทนำ
@@ -170,11 +166,3 @@ A: Aspose.Drawing ทำงานกับ .NET Framework 4.6+, .NET Core 
 - [วิธีวาดสี่เหลี่ยมด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [วิธีสร้าง bitmap aspose.drawing – วาดหลายเหลี่ยมใน .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [การแปลงระบบพิกัด – การแปลงหน้าใน Aspose.Drawing สำหรับ .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

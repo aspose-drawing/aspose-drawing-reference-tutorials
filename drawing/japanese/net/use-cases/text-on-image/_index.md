@@ -67,10 +67,6 @@ url: /ja/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing を使用した画像へのテキストオーバーレイの作成方法
 
 ## はじめに
@@ -203,11 +199,3 @@ Aspose.Drawing は .NET における画像操作タスクを簡素化し、**30 
 - [Aspose.Drawing for .NET でテキストとフォントを描画する方法](/drawing/net/text-and-fonts/)
 - [Aspose.Drawing for .NET でテキストを描画する方法](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing API for .NET を使用した矩形描画 – 座標系変換（ページ変換）](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

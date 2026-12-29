@@ -53,10 +53,6 @@ url: /pl/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rysować grafikę wektorową z łączeniami pióra w Aspose.Drawing
 
 ## Wprowadzenie
@@ -160,11 +156,3 @@ Odkryj świat grafiki z Aspose.Drawing dla .NET. Dowiedz się, jak dynamicznie u
 - [Jak zapisać bitmapę jako PNG podczas rysowania wielu linii z Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Jak narysować łuk i zapisać obraz PNG z Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Zapisz bitmapę C# – Rysuj krzywe Beziera z Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

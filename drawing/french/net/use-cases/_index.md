@@ -84,10 +84,6 @@ url: /fr/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un cadre photo .NET avec Aspose.Drawing
 
 ## Introduction
@@ -194,10 +190,3 @@ R : Aspose propose des licences perpétuelles, d’abonnement et basées sur le 
 - [Comment dessiner un rectangle avec Aspose.Drawing pour .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Comment dessiner du texte avec Aspose.Drawing pour .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Comment ajouter des bulles d’appel avec Aspose.Drawing pour .NET](/drawing/net/use-cases/make-callout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

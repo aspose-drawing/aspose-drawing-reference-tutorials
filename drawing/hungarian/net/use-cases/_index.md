@@ -84,10 +84,6 @@ url: /hu/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk fényképkeretet .NET-ben az Aspose.Drawing segítségével
 
 ## Bevezetés
@@ -196,11 +192,3 @@ V: Az Aspose örökös, előfizetéses és felhő‑alapú licencmodelleket kín
 - [Hogyan rajzoljunk téglalapot az Aspose.Drawing for .NET‑ben](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Hogyan rajzoljunk szöveget az Aspose.Drawing for .NET‑ben](/drawing/net/text-and-fonts/draw-text/)
 - [Hogyan adjunk hozzá calloutokat az Aspose.Drawing for .NET‑ben](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

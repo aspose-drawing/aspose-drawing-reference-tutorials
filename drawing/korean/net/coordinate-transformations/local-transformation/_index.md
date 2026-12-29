@@ -77,10 +77,6 @@ url: /ko/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing에서 변환을 사용하여 비트맵을 PNG로 저장하기
 
 ## 소개
@@ -233,10 +229,3 @@ A: 네, [다운로드 링크](https://releases.aspose.com/drawing/net/)를 통�
 - [매트릭스 변환 튜토리얼: Aspose.Drawing for .NET의 매트릭스 변환](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Aspose.Drawing으로 PNG 저장하기 – 월드 변환](/drawing/net/coordinate-transformations/world-transformation/)
 - [Aspose.Drawing으로 BMP를 PNG 및 기타 포맷으로 로드·변환](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

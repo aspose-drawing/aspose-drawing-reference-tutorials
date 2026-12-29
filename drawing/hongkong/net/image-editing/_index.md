@@ -64,10 +64,6 @@ title: 如何使用 Aspose.Drawing 實現 lossless image scaling
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圖像編輯
 
 ## 介紹
@@ -210,11 +206,3 @@ A: Aspose.Drawing 支援浮點數尺寸，重取樣引擎會計算最佳像素�
 - [如何使用 Aspose.Drawing for .NET 縮放圖像](/drawing/net/image-editing/scale/)
 - [在 Aspose.Drawing 中使用抗鋸齒提升圖像品質](/drawing/net/rendering/antialiasing/)
 - [使用 Aspose.Drawing 載入、轉換 BMP 為 PNG 及其他格式](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

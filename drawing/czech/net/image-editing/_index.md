@@ -66,10 +66,6 @@ title: Jak dosáhnout bezztrátového škálování obrázků s Aspose.Drawing
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava obrázků
 
 ## Úvod
@@ -208,11 +204,3 @@ A: Aspose.Drawing přijímá rozměry s desetinnou čárkou a engine resamplingu
 - [Jak škálovat obrázky s Aspose.Drawing pro .NET](/drawing/net/image-editing/scale/)
 - [Zlepšení kvality obrázku pomocí antialiasingu v Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Načíst, převést BMP na PNG a další formáty s Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

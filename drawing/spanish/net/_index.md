@@ -53,10 +53,6 @@ url: /es/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de gráficos vectoriales: lápices personalizados y transformaciones de matriz  
 
 ## Introducción  
@@ -168,10 +164,3 @@ A: Una licencia perpetua o de suscripción de Aspose garantiza soporte completo 
 - [Cómo dibujar un rectángulo – Transformación del sistema de coordenadas (Transformación de página) usando la API Aspose.Drawing para .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Cómo establecer la unidad en Aspose.Drawing para .NET – Unidades de medida](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Mejorar la calidad de imagen con antialiasing en Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

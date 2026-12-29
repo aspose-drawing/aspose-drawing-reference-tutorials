@@ -32,10 +32,6 @@ url: /nl/net/image-editing/load-save/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BMP naar PNG en andere formaten converteren met Aspose.Drawing
 
 ## Inleiding
@@ -175,9 +171,3 @@ Je hebt nu een solide, productie‑klaar patroon om **BMP naar PNG te convertere
 **Laatst bijgewerkt:** 2026-05-19  
 **Getest met:** Aspose.Drawing 24.12 voor .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

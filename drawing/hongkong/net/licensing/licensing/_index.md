@@ -49,10 +49,6 @@ url: /zh-hant/net/licensing/licensing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 Aspose.Drawing 授權
 
 ## 介紹
@@ -244,10 +240,3 @@ A5：請前往 [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) 取
 **最後更新：** 2026-05-29  
 **測試環境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

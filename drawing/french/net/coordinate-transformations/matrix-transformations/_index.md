@@ -83,10 +83,6 @@ url: /fr/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel de transformation matricielle : transformations matricielles dans Aspose.Drawing pour .NET
 
 ## Introduction
@@ -230,10 +226,3 @@ Vous avez maintenant terminé un **tutoriel complet de transformation matriciell
 - [Comment dessiner un rectangle – Transformation du système de coordonnées (Transformation de page) en utilisant l’API Aspose.Drawing pour .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Comment enregistrer un PNG avec Aspose.Drawing – Transformation du monde](/drawing/net/coordinate-transformations/world-transformation/)
 - [Transformation étape par étape – Transformations de coordonnées](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

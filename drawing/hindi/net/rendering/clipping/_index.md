@@ -74,10 +74,6 @@ url: /hi/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing के साथ .NET में क्लिपिंग पाथ कैसे बनाएं
 
 ## परिचय
@@ -231,11 +227,3 @@ bitmap.Save("Your Document Directory" + @"Rendering\Clipping_out.png");
 - [Aspose.Drawing API for .NET का उपयोग करके रेक्टैंगल ड्रॉ करना – कोऑर्डिनेट सिस्टम ट्रांसफ़ॉर्मेशन (पेज ट्रांसफ़ॉर्मेशन)](/drawing/net/coordinate-transformations/page-transformation/)
 - [Aspose.Drawing के साथ आर्क ड्रॉ करना और इमेज PNG सेव करना](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Aspose.Drawing में एंटीएलियासिंग के साथ इमेज क्वालिटी सुधारें](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

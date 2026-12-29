@@ -65,10 +65,6 @@ url: /el/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Σχεδιάσετε Τόξο και να Αποθηκεύσετε Εικόνα PNG με Aspose.Drawing
 
 ## Εισαγωγή
@@ -192,10 +188,3 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawArc_out.png");
 **Τελευταία Ενημέρωση:** 2026-05-29  
 **Δοκιμάστηκε Με:** Aspose.Drawing 24.11 for .NET  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

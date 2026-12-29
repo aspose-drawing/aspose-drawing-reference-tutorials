@@ -70,10 +70,6 @@ url: /id/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah ukuran bitmap c# menggunakan Aspose.Drawing untuk .NET
 
 ## Pendahuluan
@@ -211,11 +207,3 @@ Dalam tutorial ini kami mengeksplorasi alur kerja end‑to‑end untuk **how to 
 - [Cara Memotong Gambar Secara Batch menjadi PNG dengan Aspose.Drawing API untuk .NET](/drawing/net/image-editing/cropping/)
 - [Muat, Konversi BMP ke PNG dan Format Lain dengan Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Cara Melisensikan Aspose.Drawing untuk .NET – cara melisensikan aspose.drawing](/drawing/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /sv/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in penntjocklek i Aspose.Drawing
 
 ## Introduktion
@@ -186,11 +182,3 @@ Du vet nu **hur man ställer in pen**‑tjocklek, hur du **skapar bitmap‑grafi
 - [Hur man ställer in penfärg i Aspose.Drawing för .NET](/drawing/net/pens/colors/)
 - [Skapa anpassade pennor med Aspose.Drawing för .NET – Omfattande handledningar](/drawing/net/pens/)
 - [Rita flera linjer med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

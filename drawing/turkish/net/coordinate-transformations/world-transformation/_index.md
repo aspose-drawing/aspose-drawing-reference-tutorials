@@ -77,10 +77,6 @@ url: /tr/net/coordinate-transformations/world-transformation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing ile Çizimi PNG'ye Dönüştürme – dünya dönüşümü
 
 ## Bitmap'i PNG Olarak Kaydet – Giriş
@@ -237,11 +233,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\World
 - [Matris dönüşüm öğreticisi: Aspose.Drawing için .NET'te matris dönüşümleri](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Aspose.Drawing global dönüşümü ile görüntüyü nasıl döndürürsünüz](/drawing/net/coordinate-transformations/global-transformation/)
 - [Koordinat sistemi dönüşümü – Aspose.Drawing için .NET'te sayfa dönüşümü](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /sv/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ställer du in pennfärg i Aspose.Drawing
 
 ## Introduktion
@@ -188,11 +184,3 @@ I den här guiden har vi gått igenom hur du **ställer in pennfärg**, **ritar 
 - [Hur man sparar bitmap som PNG medan man ritar flera linjer med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hur man förenar banor med penna i Aspose.Drawing .NET](/drawing/net/pens/)
 - [Förbättra bildkvalitet med kantutjämning i Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

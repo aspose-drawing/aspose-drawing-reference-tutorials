@@ -49,10 +49,6 @@ url: /hu/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk téglalapot az Aspose.Drawing for .NET segítségével
 
 ## Bevezetés
@@ -168,11 +164,3 @@ Gratulálunk! Sikeresen befejezte a **hogyan rajzoljon téglalapot** használat�
 - [Hogyan rajzoljunk ellipszist az Aspose.Drawing for .NET segítségével](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Több vonal rajzolása az Aspose.Drawing segítségével](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hogyan hozzunk létre bitmapet aspose.drawing – Sokszögek rajzolása .NET-ben](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

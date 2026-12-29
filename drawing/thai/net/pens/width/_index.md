@@ -58,10 +58,6 @@ url: /th/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งความหนาของปากกาใน Aspose.Drawing
 
 ## บทนำ
@@ -183,10 +179,3 @@ A7: ตั้งค่า `graphics.SmoothingMode = System.Drawing.Drawing2D.Smo
 - [วิธีตั้งสีปากกาใน Aspose.Drawing สำหรับ .NET](/drawing/net/pens/colors/)
 - [สร้าง Pen แบบกำหนดเองด้วย Aspose.Drawing สำหรับ .NET – บทแนะนำเชิงลึก](/drawing/net/pens/)
 - [วาดหลายเส้นด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

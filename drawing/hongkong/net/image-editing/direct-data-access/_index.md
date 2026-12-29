@@ -66,10 +66,6 @@ url: /zh-hant/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing 直接資料存取讀取像素
 
 ## 介紹
@@ -204,10 +200,3 @@ targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png"
 - [如何在不失真的情況下縮放影像 – 使用 Aspose.Drawing 進行影像編輯](/drawing/net/image-editing/)
 - [如何使用 Aspose.Drawing for .NET 縮放影像](/drawing/net/image-editing/scale/)
 - [如何使用 Aspose.Drawing for .NET 將影像裁剪為 PNG](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

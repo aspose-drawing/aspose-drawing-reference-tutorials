@@ -49,10 +49,6 @@ url: /tr/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vektör grafik öğreticisi: özel kalemler ve matris dönüşümleri  
 
 ## Giriş  
@@ -168,10 +164,3 @@ A: Aspose'dan kalıcı veya abonelik lisansı, tam destek ve güncellemeler sağ
 - [Dikdörtgen Çizme – Koordinat Sistemi Dönüşümü (Sayfa Dönüşümü) Aspose.Drawing API for .NET kullanarak](/drawing/net/coordinate-transformations/page-transformation/)  
 - [Aspose.Drawing for .NET'te Birim Nasıl Ayarlanır – Ölçü Birimleri](/drawing/net/coordinate-transformations/units-of-measure/)  
 - [Aspose.Drawing'de Antialiasing ile Görüntü Kalitesini Artırma](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

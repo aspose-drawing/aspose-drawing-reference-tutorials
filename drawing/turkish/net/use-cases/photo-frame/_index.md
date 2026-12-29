@@ -77,10 +77,6 @@ url: /tr/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET ile resim etrafına kenarlık çizin
 
 ## Giriş
@@ -235,11 +231,3 @@ C: Evet, ticari kullanım için bir lisans satın alabilirsiniz: [lisans satın 
 - [Aspose.Drawing for .NET ile Fotoğraf Çerçevesi Oluşturma](/drawing/net/use-cases/photo-frame/)
 - [Aspose.Drawing ile BMP'yi PNG ve Diğer Formatlara Yükleme ve Dönüştürme](/drawing/net/image-editing/load-save/)
 - [Aspose.Drawing API for .NET ile Dikdörtgen Çizme – Koordinat Sistemi Dönüşümü (Sayfa Dönüşümü)](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

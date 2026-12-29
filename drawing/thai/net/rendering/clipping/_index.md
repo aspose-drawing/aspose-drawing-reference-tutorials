@@ -73,10 +73,6 @@ url: /th/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเส้นทางคลิปด้วย Aspose.Drawing ใน .NET
 
 ## บทนำ
@@ -229,11 +225,3 @@ A: การคลิปมีน้ำหนักเบา; Aspose.Drawing ใ
 - [วิธีวาดสี่เหลี่ยม – การแปลงระบบพิกัด (การแปลงหน้า) ด้วย Aspose.Drawing API สำหรับ .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [วิธีวาดโค้งและบันทึกภาพ PNG ด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [ปรับปรุงคุณภาพภาพด้วย Antialiasing ใน Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

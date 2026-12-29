@@ -72,10 +72,6 @@ url: /ko/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing .NET을 사용한 페이지 변환 적용 방법
 
 ## 소개
@@ -203,10 +199,3 @@ Aspose.Drawing for .NET에서 월드 변환을 탐색하세요. 따라하기 쉬
 - [전역 변환](/drawing/net/coordinate-transformations/global-transformation/)
 - [로컬 변환](/drawing/net/coordinate-transformations/local-transformation/)
 - [매트릭스 변환](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

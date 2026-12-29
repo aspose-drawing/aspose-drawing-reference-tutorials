@@ -79,10 +79,6 @@ url: /tr/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing'de Katı Fırçalarla Bitmap'i PNG Olarak Kaydet
 
 ## Giriş
@@ -213,10 +209,3 @@ Bu adımları tekrarlayarak renkleri ve şekilleri uygulamanızın görsel tasar
 - [Bitmap'i PNG Olarak Kaydet ve Aspose.Drawing ile Kapalı Eğrileri Çiz](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Aspose.Drawing'da Dönüşüm Kullanarak Bitmap'i PNG Olarak Kaydet](/drawing/net/coordinate-transformations/local-transformation/)
 - [Aspose.Drawing for .NET ile Görüntüyü PNG'ye Kırpma](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

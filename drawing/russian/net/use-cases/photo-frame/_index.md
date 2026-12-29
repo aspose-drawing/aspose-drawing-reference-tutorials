@@ -77,10 +77,6 @@ url: /ru/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Нарисовать рамку вокруг изображения с Aspose.Drawing для .NET
 
 ## Введение
@@ -234,11 +230,3 @@ A: Да, вы можете приобрести лицензию [purchase a lic
 - [Как создать фоторамку с Aspose.Drawing для .NET](/drawing/net/use-cases/photo-frame/)
 - [Загрузка, конвертация BMP в PNG и другие форматы с Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Как нарисовать прямоугольник – преобразование системы координат (трансформация страницы) с использованием Aspose.Drawing API для .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

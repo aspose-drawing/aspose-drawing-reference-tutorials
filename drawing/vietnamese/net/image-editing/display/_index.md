@@ -69,10 +69,6 @@ url: /vi/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu bitmap dưới dạng PNG với Aspose.Drawing
 
 ## Giới thiệu
@@ -190,11 +186,3 @@ Bây giờ bạn đã biết **cách lưu png** với Aspose.Drawing, cách vẽ
 - [Tải, Chuyển đổi BMP sang PNG và Các Định dạng Khác với Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Cách Thu phóng Hình ảnh với Aspose.Drawing cho .NET](/drawing/net/image-editing/scale/)
 - [Cách Cắt Hình ảnh Hàng loạt thành PNG với Aspose.Drawing API cho .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

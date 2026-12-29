@@ -58,10 +58,6 @@ url: /vi/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Vẽ Đoạn cung và Các Hình dạng Khác với Aspose.Drawing cho .NET
 
 ## Giới thiệu
@@ -194,15 +190,8 @@ Học cách đổ khu vực trong Aspose.Drawing cho .NET với hướng dẫn c
 **Kiểm tra với:** Aspose.Drawing 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Vẽ Hình elip với Aspose.Drawing cho .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Vẽ nhiều đường thẳng với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cách tạo bitmap aspose.drawing – Vẽ Đa giác trong .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

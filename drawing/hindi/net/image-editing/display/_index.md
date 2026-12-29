@@ -69,10 +69,6 @@ url: /hi/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बिटमैप को PNG के रूप में सहेजें Aspose.Drawing
 
 ## परिचय
@@ -189,10 +185,3 @@ bitmap.Save("Your Document Directory" + @"Images\Display_out.png");
 - [Aspose.Drawing के साथ BMP को PNG और अन्य फ़ॉर्मेट में लोड, कनवर्ट करें](/drawing/net/image-editing/load-save/)
 - [Aspose.Drawing for .NET के साथ इमेज स्केल करने का तरीका](/drawing/net/image-editing/scale/)
 - [Aspose.Drawing API for .NET के साथ इमेज को PNG में बैच क्रॉप करने का तरीका](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /es/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear superposición de texto en imágenes con Aspose.Drawing
 
 ## Introducción
@@ -208,11 +204,3 @@ Aspose.Drawing simplifica las tareas de manipulación de imágenes en .NET, ofre
 - [Cómo dibujar texto y fuentes con Aspose.Drawing para .NET](/drawing/net/text-and-fonts/)
 - [Cómo dibujar texto con Aspose.Drawing para .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Cómo dibujar rectángulo – Transformación del sistema de coordenadas (Transformación de página) usando la API Aspose.Drawing para .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

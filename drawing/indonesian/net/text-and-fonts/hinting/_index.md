@@ -70,10 +70,6 @@ url: /id/net/text-and-fonts/hinting/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalkan Rendering Font dengan Hinting di Aspose.Drawing
 
 ## Pendahuluan
@@ -207,15 +203,8 @@ Anda kini tahu cara **mengoptimalkan rendering font** dengan hinting di Aspose.D
 **Diuji Dengan:** Aspose.Drawing 24.11 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menggambar Teks dengan Aspose.Drawing untuk .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Atur Perataan Teks dengan Aspose.Drawing untuk .NET](/drawing/net/text-and-fonts/format-text/)
 - [Menambahkan Teks pada Gambar di Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

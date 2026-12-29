@@ -45,10 +45,6 @@ url: /cs/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat popisky pomocí Aspose.Drawing pro .NET
 
 ## Úvod
@@ -194,15 +190,8 @@ A: Samozřejmě! Začněte s bezplatnou zkušební verzí [zde](https://releases
 **Testováno s:** Aspose.Drawing 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak kreslit oblouky a další tvary pomocí Aspose.Drawing pro .NET](/drawing/net/lines-curves-and-shapes/)
 - [Tutoriál o maticových transformacích: Maticové transformace v Aspose.Drawing pro .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Jak spojit cesty pomocí Pen v Aspose.Drawing .NET](/drawing/net/pens/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -49,10 +49,6 @@ url: /pl/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek grafiki wektorowej: własne pióra i transformacje macierzy  
 
 ## Wprowadzenie  
@@ -164,10 +160,3 @@ A: Licencja wieczysta lub subskrypcyjna od Aspose zapewnia pełne wsparcie i akt
 - [Jak narysować prostokąt – Transformacja układu współrzędnych (Transformacja strony) przy użyciu Aspose.Drawing API dla .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Jak ustawić jednostkę w Aspose.Drawing dla .NET – Jednostki miary](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Popraw jakość obrazu za pomocą antyaliasingu w Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

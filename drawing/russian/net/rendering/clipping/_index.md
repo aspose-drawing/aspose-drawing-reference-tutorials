@@ -74,10 +74,6 @@ url: /ru/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать путь обрезки с Aspose.Drawing в .NET
 
 ## Введение
@@ -232,11 +228,3 @@ A: Обрезка лёгкая; Aspose.Drawing использует нативн
 - [Как нарисовать прямоугольник – преобразование системы координат (трансформация страницы) с использованием Aspose.Drawing API для .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Как нарисовать дугу и сохранить изображение PNG с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Улучшение качества изображения с помощью сглаживания в Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

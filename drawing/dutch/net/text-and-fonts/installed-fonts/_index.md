@@ -74,10 +74,6 @@ url: /nl/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG-afbeelding opslaan in C# met Aspose.Drawing en geïnstalleerde lettertypen
 
 ## Inleiding
@@ -219,11 +215,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Hoe tekst tekenen met Aspose.Drawing voor .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Verbeter beeldkwaliteit met antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Hoe PNG opslaan met Aspose.Drawing – Wereldtransformatie](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

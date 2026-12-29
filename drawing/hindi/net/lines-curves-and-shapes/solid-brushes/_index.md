@@ -79,10 +79,6 @@ url: /hi/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Solid Brushes के साथ Aspose.Drawing में Bitmap को PNG के रूप में सहेजें
 
 ## परिचय
@@ -215,10 +211,3 @@ A: Aspose.Drawing क्रॉस‑प्लेटफ़ॉर्म है; �
 - [Bitmap को PNG के रूप में सहेजें और Aspose.Drawing के साथ बंद वक्र बनाएं](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Aspose.Drawing में ट्रांसफ़ॉर्मेशन का उपयोग करके Bitmap को PNG के रूप में सहेजें](/drawing/net/coordinate-transformations/local-transformation/)
 - [Aspose.Drawing for .NET के साथ इमेज को PNG में क्रॉप कैसे करें](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

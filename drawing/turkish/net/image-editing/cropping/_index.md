@@ -87,10 +87,6 @@ url: /tr/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET kullanarak PNG'ye toplu kırpma nasıl yapılır
 
 Bu rehberde Aspose.Drawing kullanarak PNG'ye **toplu kırpma** nasıl yapılacağını öğreneceksiniz; bu, System.Drawing'e modern bir çapraz‑platform alternatiftir. .NET ortamında **görüntüyü PNG'ye kırpmak** istiyorsanız, hızlı, güvenilir ve ölçeklenebilir bir çözüm arıyorsanız doğru yerdesiniz. Bir görüntüyü nasıl yükleyeceğinizi, kırpma alanını nasıl tanımlayacağınızı ve sonucu PNG dosyası olarak nasıl kaydedeceğinizi adım adım göstereceğiz—tüm bunlar Aspose.Drawing ile. Ayrıca tek‑görüntü akışını, **toplu kırpma** boru hattına genişleterek **birden fazla görüntüyü** saniyeler içinde işleyebileceğinizi göreceksiniz.
@@ -229,10 +225,3 @@ C: Yardım almak ve toplulukla iletişime geçmek için [Aspose.Drawing Forum](h
 **Last Updated:** 2026-12-12  
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

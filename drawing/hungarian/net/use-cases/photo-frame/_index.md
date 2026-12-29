@@ -77,10 +77,6 @@ url: /hu/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép köré keret rajzolása az Aspose.Drawing for .NET használatával
 
 ## Bevezetés
@@ -234,11 +230,3 @@ V: Igen, megvásárolhat egy licencet a [purchase a license](https://purchase.as
 - [Hogyan készítsünk fotókeretet az Aspose.Drawing for .NET használatával](/drawing/net/use-cases/photo-frame/)
 - [BMP betöltése, PNG-re és egyéb formátumokra konvertálása az Aspose.Drawing segítségével](/drawing/net/image-editing/load-save/)
 - [Hogyan rajzoljunk téglalapot – koordináta rendszer átalakítás (oldal átalakítás) az Aspose.Drawing API for .NET használatával](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

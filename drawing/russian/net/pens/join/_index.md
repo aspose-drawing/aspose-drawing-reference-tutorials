@@ -53,10 +53,6 @@ url: /ru/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как рисовать путь, соединять пути с помощью перьев и сохранять изображение в PNG
 
 ## Введение
@@ -204,11 +200,3 @@ A: Приобретите Aspose.Drawing на **[странице покупки
 - [Как нарисовать дугу и сохранить изображение PNG с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Как сохранить bitmap в PNG при рисовании нескольких линий с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Как сохранить bitmap в PNG, используя Aspose.Drawing API для .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

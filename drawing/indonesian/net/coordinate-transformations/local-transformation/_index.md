@@ -79,10 +79,6 @@ url: /id/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan bitmap sebagai png menggunakan transformasi di Aspose.Drawing
 
 ## Pendahuluan
@@ -236,10 +232,3 @@ Dengan mengikuti panduan ini Anda kini tahu **how to save bitmap as png** setela
 - [Tutorial Transformasi Matriks: Transformasi Matriks di Aspose.Drawing untuk .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Cara Menyimpan PNG dengan Aspose.Drawing – Transformasi Dunia](/drawing/net/coordinate-transformations/world-transformation/)
 - [Muat, Konversi BMP ke PNG dan Format Lain dengan Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

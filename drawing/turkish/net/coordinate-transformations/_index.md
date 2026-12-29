@@ -72,10 +72,6 @@ url: /tr/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing .NET ile sayfa dönüşümünü nasıl uygularız
 
 ## Giriş
@@ -201,11 +197,3 @@ Birden fazla dönüşümü `Matrix` nesnelerini zincirleyerek birleştirin. Öl�
 - [Global Dönüşüm](/drawing/net/coordinate-transformations/global-transformation/)
 - [Yerel Dönüşüm](/drawing/net/coordinate-transformations/local-transformation/)
 - [Matrix Dönüşümleri](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

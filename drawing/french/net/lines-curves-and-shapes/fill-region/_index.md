@@ -78,10 +78,6 @@ url: /fr/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment remplir une région dans Aspose.Drawing
 
 Créer des graphiques visuellement attrayants implique souvent **comment remplir une région** avec des couleurs, des motifs ou des dégradés. Aspose.Drawing pour .NET vous offre une API propre et haute performance pour aborder cette tâche, que vous construisiez un moteur de reporting, un outil de conception ou que vous génériez des images dynamiques à la volée. Dans ce tutoriel, vous verrez exactement **comment remplir une région** étape par étape, depuis la configuration du bitmap jusqu’à l’enregistrement de l’image finale.
@@ -200,15 +196,8 @@ Remplir des régions avec Aspose.Drawing est une technique simple mais puissante
 **Testé avec :** Aspose.Drawing 24.11 for .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Définir la région de découpage dans Aspose.Drawing – Guide .NET](/drawing/net/rendering/clipping/)
 - [Comment dessiner des arcs et d’autres formes avec Aspose.Drawing pour .NET](/drawing/net/lines-curves-and-shapes/)
 - [Comment dessiner un rectangle – Transformation du système de coordonnées (Transformation de page) en utilisant l’API Aspose.Drawing pour .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

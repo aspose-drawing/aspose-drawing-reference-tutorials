@@ -67,10 +67,6 @@ url: /net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set pen color in Aspose.Drawing
 
 ## Introduction
@@ -190,11 +186,3 @@ In this guide we covered how to **set pen color**, **draw colored lines**, **cre
 - [How to save bitmap as PNG while drawing multiple lines with Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [How to Join Paths with Pen in Aspose.Drawing .NET](/drawing/net/pens/)
 - [Improve Image Quality with Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

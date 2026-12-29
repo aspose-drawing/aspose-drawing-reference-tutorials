@@ -68,10 +68,6 @@ url: /ko/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing으로 비트맵을 PNG로 저장하기
 
 ## 소개
@@ -189,11 +185,3 @@ bitmap.Save("Your Document Directory" + @"Images\Display_out.png");
 - [Aspose.Drawing으로 BMP를 PNG 및 기타 포맷으로 로드·변환](/drawing/net/image-editing/load-save/)
 - [Aspose.Drawing for .NET으로 이미지 스케일링하는 방법](/drawing/net/image-editing/scale/)
 - [Aspose.Drawing API for .NET으로 이미지를 배치 크롭하여 PNG로 저장하는 방법](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

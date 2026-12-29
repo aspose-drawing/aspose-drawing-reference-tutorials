@@ -64,10 +64,6 @@ url: /zh/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Drawing 中设置笔颜色
 
 ## 介绍
@@ -187,11 +183,3 @@ bitmap.Save("Your Document Directory" + @"Pens\Colors_out.png");
 - [如何在使用 Aspose.Drawing 绘制多条线时将位图保存为 PNG](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [如何在 Aspose.Drawing .NET 中使用 Pen 合并路径](/drawing/net/pens/)
 - [使用抗锯齿提升 Aspose.Drawing 图像质量](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /th/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านพิกเซลด้วยการเข้าถึงข้อมูลโดยตรงใน Aspose.Drawing
 
 ## บทนำ
@@ -205,10 +201,3 @@ targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png"
 - [วิธีปรับขนาดภาพโดยไม่สูญเสีย – การแก้ไขภาพด้วย Aspose.Drawing](/drawing/net/image-editing/)
 - [วิธีปรับขนาดภาพด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/image-editing/scale/)
 - [วิธีครอปภาพเป็น PNG ด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

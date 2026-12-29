@@ -51,10 +51,6 @@ url: /ru/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение эллипса .NET с помощью Aspose.Drawing
 
 ## Введение
@@ -171,11 +167,3 @@ A: Aspose.Drawing работает с .NET Framework 4.6+, .NET Core 3.1+,
 - [Как нарисовать прямоугольник с помощью Aspose.Drawing для .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Как создать bitmap aspose.drawing – рисовать полигоны в .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [Преобразование системы координат – трансформация страницы в Aspose.Drawing для .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

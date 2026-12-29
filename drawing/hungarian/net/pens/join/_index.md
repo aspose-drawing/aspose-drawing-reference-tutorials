@@ -53,10 +53,6 @@ url: /hu/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Útvonal rajzolása, útvonalak összekapcsolása tollal és kép mentése PNG formátumban
 
 ## Bevezetés
@@ -204,11 +200,3 @@ Ebben az útmutatóban bemutattuk, hogyan **rajzoljunk útvonal** objektumokat, 
 - [Hogyan rajzoljunk ívet és mentsünk PNG képet az Aspose.Drawing segítségével](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Hogyan mentsünk bitmapet PNG‑ként több vonal rajzolása közben az Aspose.Drawing segítségével](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hogyan mentsünk bitmapet PNG‑ként az Aspose.Drawing API for .NET használatával](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

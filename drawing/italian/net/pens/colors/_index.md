@@ -66,10 +66,6 @@ url: /it/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare il colore della penna in Aspose.Drawing
 
 ## Introduzione
@@ -189,11 +185,3 @@ In questa guida abbiamo coperto come **impostare il colore della penna**, **dise
 - [Come salvare un bitmap come PNG disegnando più linee con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Come unire percorsi con la penna in Aspose.Drawing .NET](/drawing/net/pens/)
 - [Migliorare la qualità dell'immagine con l'Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

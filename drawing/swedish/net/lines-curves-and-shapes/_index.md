@@ -58,10 +58,6 @@ url: /sv/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar bågar och andra former med Aspose.Drawing för .NET
 
 ## Introduktion
@@ -194,15 +190,8 @@ Lär dig att fylla regioner i Aspose.Drawing för .NET med denna steg‑för‑s
 **Testad med:** Aspose.Drawing 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man ritar ellips med Aspose.Drawing för .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Rita flera linjer med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hur man skapar bitmap aspose.drawing – Rita polygoner i .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

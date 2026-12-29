@@ -49,10 +49,6 @@ url: /ko/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 벡터 그래픽 튜토리얼: 사용자 정의 펜 및 매트릭스 변환  
 
 ## 소개  
@@ -172,10 +168,3 @@ A: Aspose의 영구 라이선스 또는 구독 라이선스는 전체 지원 및
 - [Aspose.Drawing API for .NET을 사용한 사각형 그리기 – 좌표 시스템 변환 (페이지 변환)](/drawing/net/coordinate-transformations/page-transformation/)
 - [Aspose.Drawing for .NET에서 단위 설정하기 – 측정 단위](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Aspose.Drawing에서 안티앨리어싱으로 이미지 품질 향상](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -86,10 +86,6 @@ url: /de/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Rechteck zeichnet – Koordinatensystemtransformation (Seitentransformation) in Aspose.Drawing für .NET
 
 ## Einführung
@@ -228,9 +224,3 @@ Sie wissen jetzt **wie man ein Rechteck** zeichnet mit seitenniveau Transformati
 - [Wie man Einheit in Aspose.Drawing für .NET festlegt – Maßeinheiten](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Globale Transformation](/drawing/net/coordinate-transformations/global-transformation/)
 - [Schritt‑für‑Schritt‑Transformation – Koordinatentransformationen](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /tr/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing'de kalem kalınlığını ayarlama
 
 ## Giriş
@@ -184,10 +180,3 @@ Artık Aspose.Drawing for .NET kullanarak **kalem kalınlığını nasıl ayarla
 - [Aspose.Drawing for .NET'te kalem rengini nasıl ayarlarsınız](/drawing/net/pens/colors/)
 - [Aspose.Drawing for .NET ile Özel Kalemler Oluşturma – Kapsamlı Öğreticiler](/drawing/net/pens/)
 - [Aspose.Drawing ile birden fazla çizgi çizme](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

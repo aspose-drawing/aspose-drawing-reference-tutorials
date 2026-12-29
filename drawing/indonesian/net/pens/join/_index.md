@@ -53,10 +53,6 @@ url: /id/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggambar path, menggabungkan path dengan pena, dan menyimpan gambar sebagai PNG
 
 ## Pendahuluan
@@ -206,10 +202,3 @@ Dalam panduan ini kami membahas cara **draw path** objek, menerapkan gaya `LineJ
 - [Cara Menggambar Arc dan Menyimpan Gambar PNG dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Cara menyimpan bitmap sebagai PNG sambil menggambar beberapa garis dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cara menyimpan bitmap sebagai PNG menggunakan API Aspose.Drawing untuk .NET](/drawing/net/image-editing/display/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

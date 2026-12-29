@@ -67,10 +67,6 @@ title: Comment obtenir un redimensionnement d'image sans perte avec Aspose.Drawi
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Édition d'images
 
 ## Introduction
@@ -211,11 +207,3 @@ R: Aspose.Drawing accepte les dimensions à virgule flottante, et le moteur de r
 - [Comment redimensionner des images avec Aspose.Drawing pour .NET](/drawing/net/image-editing/scale/)
 - [Améliorer la qualité d'image avec l'anticrénelage dans Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Charger, convertir BMP en PNG et autres formats avec Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

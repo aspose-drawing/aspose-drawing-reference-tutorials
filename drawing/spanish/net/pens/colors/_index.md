@@ -66,10 +66,6 @@ url: /es/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer el color de la pluma en Aspose.Drawing
 
 ## Introducción
@@ -189,11 +185,3 @@ En esta guía cubrimos cómo **establecer el color de la pluma**, **dibujar lín
 - [Cómo guardar un bitmap como PNG mientras se dibujan múltiples líneas con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cómo unir rutas con Pen en Aspose.Drawing .NET](/drawing/net/pens/)
 - [Mejorar la calidad de imagen con antialiasing en Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

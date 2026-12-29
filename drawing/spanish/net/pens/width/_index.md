@@ -59,10 +59,6 @@ url: /es/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer el grosor del lápiz en Aspose.Drawing
 
 ## Introducción
@@ -184,11 +180,3 @@ Ahora sabes **cómo establecer el grosor del lápiz**, cómo **crear gráficos b
 - [Cómo establecer el color del lápiz en Aspose.Drawing para .NET](/drawing/net/pens/colors/)
 - [Crear lápices personalizados con Aspose.Drawing para .NET – Tutoriales completos](/drawing/net/pens/)
 - [Dibujar múltiples líneas con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

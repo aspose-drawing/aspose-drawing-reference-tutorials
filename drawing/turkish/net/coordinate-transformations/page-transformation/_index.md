@@ -84,10 +84,6 @@ url: /tr/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET'te dikdörtgen çizme – koordinat sistemi dönüşümü (sayfa dönüşümü)
 
 ## Giriş
@@ -226,9 +222,3 @@ Artık Aspose.Drawing for .NET kullanarak sayfa‑seviyesinde dönüşümle **ho
 - [Aspose.Drawing for .NET'te Birim Nasıl Ayarlanır – Units of Measure](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Genel Dönüşüm](/drawing/net/coordinate-transformations/global-transformation/)
 - [Adım Adım Dönüşüm – Coordinate Transformations](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

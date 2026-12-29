@@ -50,10 +50,6 @@ url: /ja/net/rendering/antialiasing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing を使用したアンチエイリアス付きビットマップの作成
 
 ## はじめに
@@ -180,11 +176,3 @@ A: 完全な API リファレンスは[こちら](https://reference.aspose.com/d
 - [Aspose.Drawing API for .NET を使用してビットマップを PNG として保存する方法](/drawing/net/image-editing/display/)
 - [Aspose.Drawing for .NET で画像をスケールする方法](/drawing/net/image-editing/scale/)
 - [Aspose.Drawing で複数の線を描画しながらビットマップを PNG として保存する方法](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

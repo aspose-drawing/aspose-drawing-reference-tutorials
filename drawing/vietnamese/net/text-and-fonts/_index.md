@@ -55,10 +55,6 @@ url: /vi/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo hình ảnh với văn bản bằng Aspose.Drawing cho .NET
 
 ## Giới thiệu
@@ -166,11 +162,3 @@ A: Có, lặp qua danh sách hình ảnh của bạn, áp dụng cùng một log
 - [Vẽ Văn bản](/drawing/net/text-and-fonts/draw-text/)
 - [Định dạng Văn bản](/drawing/net/text-and-fonts/format-text/)
 - [Văn bản trên Hình ảnh](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

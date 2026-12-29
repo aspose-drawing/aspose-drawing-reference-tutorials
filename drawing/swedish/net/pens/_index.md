@@ -53,10 +53,6 @@ url: /sv/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar vektorgrafik med Pen-anslutningar i Aspose.Drawing
 
 ## Introduktion
@@ -162,11 +158,3 @@ Explore the world of graphics with Aspose.Drawing for .NET. Learn how to set pen
 - [Hur man sparar bitmap som PNG medan man ritar flera linjer med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hur man ritar båge och sparar bild som PNG med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Spara Bitmap C# – Rita Bezier-splines med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

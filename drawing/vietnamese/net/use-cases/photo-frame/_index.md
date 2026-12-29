@@ -77,10 +77,6 @@ url: /vi/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ viền quanh hình ảnh với Aspose.Drawing cho .NET
 
 ## Giới thiệu
@@ -234,11 +230,3 @@ Bây giờ bạn đã **vẽ thành công một viền quanh hình ảnh** và t
 - [Cách tạo khung ảnh với Aspose.Drawing cho .NET](/drawing/net/use-cases/photo-frame/)
 - [Tải, chuyển đổi BMP sang PNG và các định dạng khác với Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Cách vẽ hình chữ nhật – Biến đổi hệ tọa độ (Biến đổi trang) bằng API Aspose.Drawing cho .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

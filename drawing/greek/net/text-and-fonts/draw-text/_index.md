@@ -53,10 +53,6 @@ url: /el/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να σχεδιάσετε κείμενο σε εικόνα με Aspose.Drawing για .NET
 
 ## Εισαγωγή
@@ -201,11 +197,3 @@ A: Τα παραδείγματα δοκιμάστηκαν με το Aspose.Drawi
 - [Δημιουργία Bitmap Graphics C# – Αποθήκευση PNG εικόνας και εργασία με εγκατεστημένες γραμματοσειρές στο Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
 - [Πώς να αποθηκεύσετε ένα bitmap ως PNG χρησιμοποιώντας το Aspose.Drawing API για .NET](/drawing/net/image-editing/display/)
 - [Κείμενο σε εικόνα](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /cs/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nakreslit rámeček kolem obrázku pomocí Aspose.Drawing pro .NET
 
 ## Úvod
@@ -236,11 +232,3 @@ A: Ano, můžete zakoupit licenci [purchase a license](https://purchase.aspose.c
 - [Jak vytvořit foto rámeček pomocí Aspose.Drawing pro .NET](/drawing/net/use-cases/photo-frame/)
 - [Načíst, převést BMP na PNG a další formáty pomocí Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Jak nakreslit obdélník – Transformace souřadnicového systému (transformace stránky) pomocí Aspose.Drawing API pro .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

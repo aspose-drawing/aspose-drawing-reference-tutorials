@@ -48,10 +48,6 @@ url: /id/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengedit gambar dengan Aspose.Drawing – penguasaan grafis
 
 Jika Anda perlu **mengedit gambar dengan Aspose.Drawing** dalam proyek .NET, Anda berada di tempat yang tepat. Baik Anda sedang membangun mesin pelaporan, plugin alat desain, atau alur kerja branding otomatis, panduan ini menunjukkan cara mendapatkan hasil pixel‑perfect sambil menjaga kode Anda tetap bersih dan dapat dipindahkan. Kami akan membahas skenario paling umum—membuat grafik vektor, menerapkan transformasi koordinat, menyematkan teks, menyesuaikan font, dan membentuk geometri—sehingga Anda dapat mulai menghasilkan grafik berkualitas tinggi segera.
@@ -139,10 +135,3 @@ A: Di halaman produk Aspose.Drawing pada bagian “Release History” atau dalam
 **Terakhir diperbarui:** 2026-10-29  
 **Diuji dengan:** Aspose.Drawing 24.11 for .NET  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

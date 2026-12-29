@@ -86,10 +86,6 @@ url: /ja/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET を使用した画像のバッチクロップ（PNG）方法
 
 このガイドでは、System.Drawing のモダンなクロスプラットフォーム代替である Aspose.Drawing を使用して、画像を PNG に **バッチクロップ** する方法を学びます。.NET 環境で **画像を PNG にクロップ** する必要がある場合、迅速かつ信頼性が高く、スケールして処理できます。画像の読み込み、クロップ領域の定義、PNG ファイルとして保存する手順をすべて Aspose.Drawing で実演します。また、単一画像のフローを拡張して、**複数の画像を数秒で処理** できる **バッチクロップ** パイプラインの作り方も紹介します。
@@ -226,10 +222,3 @@ A: [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) にアクセス
 **最終更新日:** 2026-12-12  
 **テスト環境:** Aspose.Drawing 24.11 for .NET  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

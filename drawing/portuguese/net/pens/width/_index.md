@@ -59,10 +59,6 @@ url: /pt/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como definir a espessura da caneta no Aspose.Drawing
 
 ## Introdução
@@ -186,11 +182,3 @@ Agora você sabe **como definir a espessura da caneta**, como **criar gráficos 
 - [Como definir a cor da caneta no Aspose.Drawing para .NET](/drawing/net/pens/colors/)
 - [Criar Canetas Personalizadas com Aspose.Drawing para .NET – Tutoriais Abrangentes](/drawing/net/pens/)
 - [Desenhar múltiplas linhas com Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

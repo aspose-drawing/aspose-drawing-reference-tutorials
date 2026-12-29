@@ -73,10 +73,6 @@ url: /hu/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre szöveges átfedést képeken az Aspose.Drawing segítségével
 
 ## Bevezetés
@@ -211,11 +207,3 @@ Az Aspose.Drawing egyszerűsíti a képek manipulálásával kapcsolatos feladat
 - [Hogyan rajzoljunk szöveget és betűtípusokat az Aspose.Drawing for .NET segítségével](/drawing/net/text-and-fonts/)
 - [Hogyan rajzoljunk szöveget az Aspose.Drawing for .NET segítségével](/drawing/net/text-and-fonts/draw-text/)
 - [Hogyan rajzoljunk téglalapot – Koordináta rendszer átalakítás (Oldal átalakítás) az Aspose.Drawing API for .NET használatával](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

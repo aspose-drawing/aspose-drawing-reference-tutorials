@@ -39,10 +39,6 @@ url: /hu/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Útvonalak rajzolása az Aspose.Drawing-ban
 
 ## A GraphicsPath használata – Bevezetés
@@ -177,12 +173,3 @@ Gratulálunk! Sikeresen megtanulta, **hogyan használja a GraphicsPath‑t** út
 - [Bitmap mentése PNG‑ként és zárt görbék rajzolása az Aspose.Drawing‑dal](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Bitmap mentése C# – Bézier-spline-ok rajzolása az Aspose.Drawing‑dal](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Hogyan mentse a képet és rajzoljon kardinal spline‑okat az Aspose.Drawing‑ban](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -77,10 +77,6 @@ url: /ar/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ صورة bitmap كـ png باستخدام التحويل في Aspose.Drawing
 
 ## مقدمة
@@ -233,10 +229,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Local
 - [دروس تحويل المصفوفة: تحويلات المصفوفة في Aspose.Drawing لـ .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [كيفية حفظ PNG باستخدام Aspose.Drawing – التحويل العالمي](/drawing/net/coordinate-transformations/world-transformation/)
 - [تحميل، تحويل BMP إلى PNG وتنسيقات أخرى باستخدام Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

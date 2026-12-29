@@ -70,10 +70,6 @@ url: /hu/net/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan licenceljük az Aspose.Drawing-et .NET-hez – hogyan licenceljük az aspose.drawing-et
 
 ## Bevezetés
@@ -154,10 +150,3 @@ A: Biztonsági okokból kerülje a licencfájl nyilvános tárolókba való elk�
 **Legutóbb frissítve:** 2026-05-24  
 **Tesztelve:** Aspose.Drawing 24.11 for .NET  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

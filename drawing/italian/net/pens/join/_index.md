@@ -53,10 +53,6 @@ url: /it/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come disegnare percorsi, unire percorsi con penne e salvare l'immagine come PNG
 
 ## Introduzione
@@ -206,11 +202,3 @@ In questa guida abbiamo mostrato come **disegnare percorsi**, applicare diversi 
 - [Come disegnare un arco e salvare l'immagine PNG con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Come salvare un bitmap come PNG disegnando più linee con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Come salvare un bitmap come PNG usando l'API Aspose.Drawing per .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

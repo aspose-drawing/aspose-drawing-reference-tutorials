@@ -55,10 +55,6 @@ url: /net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to draw vector graphics with Pen joins in Aspose.Drawing
 
 ## Introduction
@@ -164,11 +160,3 @@ A: Rounded or beveled joins require more calculations; for high‑volume renderi
 - [How to save bitmap as PNG while drawing multiple lines with Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [How to Draw Arc and Save Image PNG with Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Save Bitmap C# – Draw Bezier Splines with Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

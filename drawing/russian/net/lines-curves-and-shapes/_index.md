@@ -58,10 +58,6 @@ url: /ru/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как рисовать дуги и другие формы с Aspose.Drawing для .NET
 
 ## Введение
@@ -194,15 +190,8 @@ Learn how to fill regions in Aspose.Drawing for .NET with this step-by-step tuto
 **Тестировано с:** Aspose.Drawing 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Как рисовать эллипс с Aspose.Drawing для .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Рисовать несколько линий с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Как создать bitmap aspose.drawing – Рисовать полигоны в .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -46,10 +46,6 @@ url: /de/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Callouts mit Aspose.Drawing für .NET hinzufügt
 
 ## Einführung
@@ -195,15 +191,8 @@ A: Natürlich! Starten Sie mit einer kostenlosen Testversion [hier](https://rele
 **Getestet mit:** Aspose.Drawing 24.11 für .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Bögen und andere Formen mit Aspose.Drawing für .NET zeichnet](/drawing/net/lines-curves-and-shapes/)
 - [Matrix‑Transformations‑Tutorial: Matrix‑Transformationen in Aspose.Drawing für .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Wie man Pfade mit Pen in Aspose.Drawing .NET verbindet](/drawing/net/pens/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

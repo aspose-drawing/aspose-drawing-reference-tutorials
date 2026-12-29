@@ -47,10 +47,6 @@ url: /ko/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET으로 사각형 그리기
 
 ## 소개
@@ -168,11 +164,3 @@ A: 예, 이 라이브러리는 .NET Core, .NET 5, .NET 6 및 이후 버전
 - [Aspose.Drawing for .NET으로 타원 그리기](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Aspose.Drawing으로 여러 선 그리기](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing으로 비트맵 만들기 – .NET에서 다각형 그리기](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

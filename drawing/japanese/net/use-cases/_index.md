@@ -82,10 +82,6 @@ url: /ja/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing を使用した .NET の写真フレームの作成方法
 
 ## Introduction
@@ -194,11 +190,3 @@ A: Aspose は永久ライセンス、サブスクリプション、クラウド�
 - [Aspose.Drawing for .NET で矩形を描画する方法](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Aspose.Drawing for .NET でテキストを描画する方法](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing for .NET でコールアウトを追加する方法](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

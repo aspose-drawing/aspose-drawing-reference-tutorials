@@ -83,10 +83,6 @@ url: /el/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μαθήματα μετασχηματισμού πινάκων: μετασχηματισμοί πινάκων στο Aspose.Drawing για .NET
 
 ## Εισαγωγή
@@ -228,11 +224,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Matri
 - [Πώς να Σχεδιάσετε Ορθογώνιο – Μετασχηματισμός Συστήματος Συντεταγμένων (Μετασχηματισμός Σελίδας) χρησιμοποιώντας το Aspose.Drawing API για .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Πώς να Αποθηκεύσετε PNG με Aspose.Drawing – Παγκόσμιος Μετασχηματισμός](/drawing/net/coordinate-transformations/world-transformation/)
 - [Μετασχηματισμός Βήμα προς Βήμα – Μετασχηματισμοί Συντεταγμένων](/drawing/net/coordinate-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

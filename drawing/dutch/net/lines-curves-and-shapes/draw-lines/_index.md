@@ -67,10 +67,6 @@ url: /nl/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bewaar bitmap als PNG terwijl je meerdere lijnen tekent met Aspose.Drawing
 
 ## Inleiding
@@ -199,15 +195,8 @@ In deze gids hebben we alles behandeld wat je nodig hebt om **een bitmap als PNG
 **Getest met:** Aspose.Drawing 24.12 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Bitmap opslaan als PNG & Gesloten krommen tekenen met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Bitmap opslaan C# – Bezier‑splines tekenen met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Bitmap opslaan als PNG met solide penselen in Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

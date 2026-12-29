@@ -45,10 +45,6 @@ url: /id/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Callout dengan Aspose.Drawing untuk .NET
 
 ## Pendahuluan
@@ -194,14 +190,8 @@ A: Tentu! Mulailah dengan percobaan gratis [di sini](https://releases.aspose.com
 **Diuji Dengan:** Aspose.Drawing 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menggambar Busur dan Bentuk Lain dengan Aspose.Drawing untuk .NET](/drawing/net/lines-curves-and-shapes/)
 - [Tutorial Transformasi Matriks: Transformasi Matriks dalam Aspose.Drawing untuk .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Cara Menggabungkan Path dengan Pen di Aspose.Drawing .NET](/drawing/net/pens/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -58,10 +58,6 @@ url: /hi/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET के साथ आर्क और अन्य आकार कैसे बनाएं
 
 ## परिचय
@@ -194,14 +190,8 @@ Aspose.Drawing का उपयोग करके .NET में रेक्�
 **परीक्षित संस्करण:** Aspose.Drawing 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.Drawing for .NET के साथ एलिप्स कैसे बनाएं](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Aspose.Drawing के साथ कई रेखाएँ ड्रॉ करें](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [बिटमैप aspose.drawing कैसे बनाएं – .NET में पॉलीगॉन ड्रॉ करें](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

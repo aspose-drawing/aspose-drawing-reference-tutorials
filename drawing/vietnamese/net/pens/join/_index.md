@@ -51,10 +51,6 @@ url: /vi/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách vẽ đường dẫn, nối các đường với bút và lưu ảnh dưới dạng PNG
 
 ## Giới thiệu
@@ -204,11 +200,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày cách **draw path** các
 - [Cách vẽ cung và lưu ảnh PNG với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Cách lưu bitmap dưới dạng PNG khi vẽ nhiều đường với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cách lưu bitmap dưới dạng PNG bằng API Aspose.Drawing cho .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

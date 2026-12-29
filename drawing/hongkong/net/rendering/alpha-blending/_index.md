@@ -48,10 +48,6 @@ url: /zh-hant/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing 中的 Alpha 混合
 
 ## 簡介
@@ -180,15 +176,8 @@ A：可以，您可將位圖繪製到新的 `Graphics` 表面並使用半透明�
 **測試環境：** Aspose.Drawing 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何混合 Alpha：使用 Aspose.Drawing 的渲染技術](/drawing/net/rendering/)
 - [在 Aspose.Drawing 中使用實心筆刷儲存位圖](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [高效能影像處理：Aspose.Drawing 中的直接資料存取](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

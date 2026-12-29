@@ -67,10 +67,6 @@ url: /ja/net/coordinate-transformations/units-of-measure/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET の単位設定方法 – 測定単位
 
 ## はじめに
@@ -217,9 +213,3 @@ A5: 包括的なドキュメントは[こちら](https://reference.aspose.com/dr
 **最終更新日:** 2026-05-24  
 **テスト環境:** Aspose.Drawing 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

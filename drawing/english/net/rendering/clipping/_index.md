@@ -76,10 +76,6 @@ url: /net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create clipping path with Aspose.Drawing in .NET
 
 ## Introduction
@@ -233,11 +229,3 @@ You’ve now mastered how to **create clipping path**, **clip image** content, a
 - [How to Draw Rectangle – Coordinate System Transformation (Page Transformation) using Aspose.Drawing API for .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [How to Draw Arc and Save Image PNG with Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Improve Image Quality with Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /el/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να σχεδιάζετε διανυσματικά γραφικά με συνδέσεις Pen στο Aspose.Drawing
 
 ## Εισαγωγή
@@ -155,10 +151,3 @@ A: Οι στρογγυλεμένες ή κοφτές (beveled) συνδέσει�
 - [Πώς να αποθηκεύσετε bitmap ως PNG ενώ σχεδιάζετε πολλαπλές γραμμές με Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Πώς να σχεδιάσετε τόξο και να αποθηκεύσετε εικόνα PNG με Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Αποθήκευση Bitmap C# – Σχεδίαση Bezier Splines με Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

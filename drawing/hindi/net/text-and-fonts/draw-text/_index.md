@@ -52,10 +52,6 @@ url: /hi/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET के साथ छवि पर टेक्स्ट कैसे ड्रॉ करें
 
 ## परिचय
@@ -200,11 +196,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\DrawText_out.png");
 - [बिटमैप ग्राफ़िक्स C# बनाएं – PNG इमेज सहेजें और Aspose.Drawing में इंस्टॉल्ड फ़ॉन्ट्स के साथ काम करें](/drawing/net/text-and-fonts/installed-fonts/)
 - [Aspose.Drawing API for .NET का उपयोग करके बिटमैप को PNG के रूप में कैसे सहेजें](/drawing/net/image-editing/display/)
 - [छवि पर टेक्स्ट](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

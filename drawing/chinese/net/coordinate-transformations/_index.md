@@ -70,10 +70,6 @@ url: /zh/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing .NET 应用页面转换
 
 ## 介绍
@@ -201,11 +197,3 @@ Aspose.Drawing 提供一致的跨平台图形引擎，在 Windows、Linux 和 ma
 - [全局转换](/drawing/net/coordinate-transformations/global-transformation/)
 - [局部转换](/drawing/net/coordinate-transformations/local-transformation/)
 - [矩阵转换](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

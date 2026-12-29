@@ -52,10 +52,6 @@ url: /pt/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desenhar caminhos, unir caminhos com canetas e salvar imagem como PNG
 
 ## Introdução
@@ -205,11 +201,3 @@ Neste guia cobrimos como **draw path** objetos, aplicar diferentes estilos `Line
 - [Como desenhar arco e salvar imagem PNG com Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Como salvar bitmap como PNG ao desenhar múltiplas linhas com Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Como salvar um bitmap como PNG usando a API Aspose.Drawing para .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

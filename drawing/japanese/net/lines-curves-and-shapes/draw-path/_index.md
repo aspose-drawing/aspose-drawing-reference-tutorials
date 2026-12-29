@@ -37,10 +37,6 @@ url: /ja/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing でパスを描画する
 
 ## GraphicsPath の使用方法 – はじめに
@@ -185,11 +181,3 @@ A: `path.Reset()` を呼び出してすべての図形を削除し、リセッ�
 - [ビットマップを PNG として保存し、Aspose.Drawing で閉曲線を描画する](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [ビットマップを保存 C# – Aspose.Drawing でベジエスプラインを描画する](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Aspose.Drawing で画像を保存し、カーディナルスプラインを描画する方法](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

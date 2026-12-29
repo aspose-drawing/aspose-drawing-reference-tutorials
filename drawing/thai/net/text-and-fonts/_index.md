@@ -53,10 +53,6 @@ url: /th/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างภาพพร้อมข้อความโดยใช้ Aspose.Drawing สำหรับ .NET
 
 ## บทนำ
@@ -161,11 +157,3 @@ A: มี ให้วนลูปผ่านรายการภาพขอ�
 - [วาดข้อความ](/drawing/net/text-and-fonts/draw-text/)
 - [จัดรูปแบบข้อความ](/drawing/net/text-and-fonts/format-text/)
 - [ข้อความบนภาพ](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

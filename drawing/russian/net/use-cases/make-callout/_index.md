@@ -45,10 +45,6 @@ url: /ru/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить выноски с помощью Aspose.Drawing для .NET
 
 ## Введение
@@ -194,15 +190,8 @@ void DrawCallOut(Graphics graphic, PointF startAnchor, PointF endAnchor, int val
 **Тестировано с:** Aspose.Drawing 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как рисовать дуги и другие формы с помощью Aspose.Drawing для .NET](/drawing/net/lines-curves-and-shapes/)
 - [Учебник по матричным преобразованиям: Матричные преобразования в Aspose.Drawing для .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Как соединять пути с помощью Pen в Aspose.Drawing .NET](/drawing/net/pens/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

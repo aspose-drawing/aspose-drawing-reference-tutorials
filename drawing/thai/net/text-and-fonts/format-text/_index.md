@@ -66,10 +66,6 @@ url: /th/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ป้องกันการล้นของข้อความ – ตั้งการจัดแนวข้อความด้วย Aspose.Drawing
 
 ## บทนำ
@@ -214,15 +210,8 @@ A: เพียงเปลี่ยนส่วนขยายไฟล์ใ�
 **ทดสอบด้วย:** Aspose.Drawing 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีวาดข้อความด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/text-and-fonts/draw-text/)
 - [การเพิ่มข้อความบนภาพใน Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
 - [วิธีวาดข้อความและฟอนต์ด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

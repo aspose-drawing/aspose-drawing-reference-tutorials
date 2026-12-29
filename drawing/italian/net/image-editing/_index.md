@@ -67,10 +67,6 @@ title: Come ottenere il ridimensionamento lossless delle immagini con Aspose.Dra
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica delle immagini
 
 ## Introduzione
@@ -211,11 +207,3 @@ R: Aspose.Drawing accetta dimensioni in floating‑point, e il motore di ricampi
 - [How to Scale Images with Aspose.Drawing for .NET](/drawing/net/image-editing/scale/)
 - [Improve Image Quality with Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Load, Convert BMP to PNG and Other Formats with Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ url: /fr/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment mélanger l'alpha : techniques de rendu avec Aspose.Drawing
 
 ## Introduction
@@ -149,15 +145,8 @@ R : Oui. Créez un `GraphicsPath` qui définit n’importe quelle forme —�
 **Testé avec :** Aspose.Drawing 24.11 pour .NET  
 **Auteur :** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Définir la région de découpe dans Aspose.Drawing – Guide .NET](/drawing/net/rendering/clipping/)
 - [Comment remplir une région dans Aspose.Drawing pour .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [Tutoriel de transformation matricielle : Transformations matricielles dans Aspose.Drawing pour .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

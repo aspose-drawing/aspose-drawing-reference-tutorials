@@ -58,10 +58,6 @@ url: /ko/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing에서 펜 두께 설정 방법
 
 ## 소개
@@ -184,10 +180,3 @@ A7: 그리기를 시작하기 전에 `graphics.SmoothingMode = System.Drawing.Dr
 - [Aspose.Drawing for .NET에서 펜 색상 설정 방법](/drawing/net/pens/colors/)
 - [Aspose.Drawing for .NET으로 커스텀 펜 만들기 – 종합 튜토리얼](/drawing/net/pens/)
 - [Aspose.Drawing으로 여러 선 그리기](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

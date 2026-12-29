@@ -49,10 +49,6 @@ url: /th/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำกราฟิกเวกเตอร์: ปากกาแบบกำหนดเองและการแปลงเมทริกซ์  
 
 ## บทนำ  
@@ -172,10 +168,3 @@ A: ใบอนุญาตแบบถาวรหรือแบบสมั�
 - [วิธีวาดสี่เหลี่ยม – การแปลงระบบพิกัด (การแปลงหน้า) ด้วย Aspose.Drawing API สำหรับ .NET](/drawing/net/coordinate-transformations/page-transformation/)  
 - [วิธีตั้งหน่วยใน Aspose.Drawing สำหรับ .NET – หน่วยวัด](/drawing/net/coordinate-transformations/units-of-measure/)  
 - [ปรับปรุงคุณภาพภาพด้วย Antialiasing ใน Aspose.Drawing](/drawing/net/rendering/antialiasing/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

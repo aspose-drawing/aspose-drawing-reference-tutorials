@@ -44,10 +44,6 @@ url: /fr/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un bitmap aspose.drawing et dessiner des polygones en .NET
 
 ## Introduction
@@ -177,15 +173,8 @@ R : Rejoignez la discussion sur le [forum Aspose.Drawing](https://forum.aspose
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment enregistrer un bitmap au format PNG avec l’API Aspose.Drawing pour .NET](/drawing/net/image-editing/display/)
 - [Comment dessiner un rectangle avec Aspose.Drawing pour .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Créer des graphiques Bitmap C# – Enregistrer une image PNG et travailler avec les polices installées dans Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

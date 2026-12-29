@@ -56,10 +56,6 @@ url: /ja/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing でペンの太さを設定する方法
 
 ## はじめに
@@ -183,11 +179,3 @@ A7: 描画を開始する前に `graphics.SmoothingMode = System.Drawing.Drawing
 - [Aspose.Drawing for .NET でペンの色を設定する方法](/drawing/net/pens/colors/)
 - [Aspose.Drawing for .NET でカスタムペンを作成する – 包括的チュートリアル](/drawing/net/pens/)
 - [Aspose.Drawing で複数の線を描く](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

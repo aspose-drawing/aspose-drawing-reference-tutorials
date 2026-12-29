@@ -49,10 +49,6 @@ url: /hu/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vektorgrafika oktató: egyéni tollak és mátrix transzformációk  
 
 ## Bevezetés  
@@ -164,10 +160,3 @@ A: Az Aspose örökös vagy előfizetéses licence teljes támogatást és friss
 - [Hogyan rajzoljunk téglalapot – Koordináta rendszer transzformáció (Oldal transzformáció) az Aspose.Drawing API használatával .NET-hez](/drawing/net/coordinate-transformations/page-transformation/)  
 - [Hogyan állíts be egységet az Aspose.Drawing for .NET-ben – Mértékegységek](/drawing/net/coordinate-transformations/units-of-measure/)  
 - [Képminőség javítása antialiasinggal az Aspose.Drawing-ben](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

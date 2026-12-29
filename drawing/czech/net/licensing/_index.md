@@ -70,10 +70,6 @@ url: /cs/net/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak licencovat Aspose.Drawing pro .NET – jak licencovat aspose.drawing
 
 ## Úvod
@@ -152,10 +148,3 @@ A: Z bezpečnostních důvodů se vyhněte commitování licenčního souboru do
 **Poslední aktualizace:** 2026-05-24  
 **Testováno s:** Aspose.Drawing 24.11 for .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

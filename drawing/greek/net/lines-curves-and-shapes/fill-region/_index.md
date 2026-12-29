@@ -77,10 +77,6 @@ url: /el/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να γεμίσετε περιοχή στο Aspose.Drawing
 
 Δημιουργώντας οπτικά ελκυστικά γραφικά συχνά περιλαμβάνει **how to fill region** με χρώματα, μοτίβα ή διαβαθμίσεις. Το Aspose.Drawing για .NET σας παρέχει ένα καθαρό, υψηλής απόδοσης API για να αντιμετωπίσετε αυτήν την εργασία, είτε δημιουργείτε μηχανή αναφορών, εργαλείο σχεδίασης ή παράγετε δυναμικές εικόνες σε πραγματικό χρόνο. Σε αυτό το tutorial θα δείτε ακριβώς **how to fill region** βήμα προς βήμα, από τη ρύθμιση του bitmap μέχρι την αποθήκευση της τελικής εικόνας.
@@ -198,15 +194,8 @@ A: Ναι, οι προσωρινές άδειες μπορούν να ληφθο
 **Δοκιμάστηκε με:** Aspose.Drawing 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά μαθήματα
 
 - [Ορισμός περιοχής αποκοπής στο Aspose.Drawing – Οδηγός .NET](/drawing/net/rendering/clipping/)
 - [Πώς να σχεδιάσετε τόξα και άλλα σχήματα με το Aspose.Drawing για .NET](/drawing/net/lines-curves-and-shapes/)
 - [Πώς να σχεδιάσετε ορθογώνιο – Μετασχηματισμός συστήματος συντεταγμένων (Μετασχηματισμός σελίδας) χρησιμοποιώντας το API Aspose.Drawing για .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

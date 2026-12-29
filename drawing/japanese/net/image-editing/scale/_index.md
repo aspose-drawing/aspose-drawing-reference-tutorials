@@ -68,10 +68,6 @@ url: /ja/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET を使用した bitmap のサイズ変更方法 (C#)
 
 ## はじめに
@@ -209,11 +205,3 @@ A: はい、Aspose.Drawing は `NearestNeighbor`、`Bilinear`、`Bicubic`、`Hig
 - [Aspose.Drawing API for .NET を使用した画像のバッチクロップ（PNG）方法](/drawing/net/image-editing/cropping/)
 - [Aspose.Drawing で BMP を PNG など他フォーマットに変換する方法](/drawing/net/image-editing/load-save/)
 - [Aspose.Drawing for .NET のライセンス取得方法 – how to license aspose.drawing](/drawing/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

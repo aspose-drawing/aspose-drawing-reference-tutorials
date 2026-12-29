@@ -83,10 +83,6 @@ url: /pl/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek transformacji macierzy: transformacje macierzy w Aspose.Drawing dla .NET
 
 ## Wprowadzenie
@@ -230,11 +226,3 @@ Ukończyłeś pełny **samouczek transformacji macierzy** przy użyciu Aspose.Dr
 - [Jak narysować prostokąt – Transformacja układu współrzędnych (Transformacja strony) przy użyciu Aspose.Drawing API dla .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Jak zapisać PNG przy użyciu Aspose.Drawing – Transformacja świata](/drawing/net/coordinate-transformations/world-transformation/)
 - [Krok po kroku Transformacja – Transformacje współrzędnych](/drawing/net/coordinate-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

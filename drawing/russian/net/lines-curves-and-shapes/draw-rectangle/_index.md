@@ -49,10 +49,6 @@ url: /ru/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать прямоугольник с помощью Aspose.Drawing для .NET
 
 ## Введение
@@ -170,11 +166,3 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawRectangle_out.pn
 - [Как нарисовать эллипс с помощью Aspose.Drawing для .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Нарисовать несколько линий с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Как создать bitmap aspose.drawing – Рисовать полигоны в .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

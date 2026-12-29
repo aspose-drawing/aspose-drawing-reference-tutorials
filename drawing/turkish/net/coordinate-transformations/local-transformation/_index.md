@@ -79,10 +79,6 @@ url: /tr/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing'de dönüşüm kullanarak bitmap'i png olarak kaydetme
 
 ## Giriş
@@ -235,10 +231,3 @@ Bu kılavuzu izleyerek, Aspose.Drawing for .NET ile yerel bir dönüşüm uygula
 - [Matris Dönüşüm Öğreticisi: Aspose.Drawing for .NET'te Matris Dönüşümleri](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Aspose.Drawing ile PNG Kaydetme – Dünya Dönüşümü](/drawing/net/coordinate-transformations/world-transformation/)
 - [Aspose.Drawing ile BMP'yi PNG ve Diğer Formatlara Yükleme, Dönüştürme](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

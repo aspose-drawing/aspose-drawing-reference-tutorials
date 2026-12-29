@@ -51,10 +51,6 @@ url: /sv/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar text på bild med Aspose.Drawing för .NET
 
 ## Introduktion
@@ -199,11 +195,3 @@ A: Exemplen testades med Aspose.Drawing 24.11 för .NET.
 - [Create Bitmap Graphics C# – Save PNG Image and Work with Installed Fonts in Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
 - [How to save a bitmap as PNG using the Aspose.Drawing API for .NET](/drawing/net/image-editing/display/)
 - [Text On Image](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

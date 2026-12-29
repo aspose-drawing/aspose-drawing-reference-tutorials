@@ -83,10 +83,6 @@ url: /nl/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Matrix-transformatietutorial: matrixtransformaties in Aspose.Drawing voor .NET
 
 ## Inleiding
@@ -228,10 +224,3 @@ Je hebt nu een volledige **matrix-transformatietutorial** voltooid met Aspose.Dr
 - [Hoe een rechthoek tekenen – Coördinatensysteemtransformatie (Pagina-transformatie) met Aspose.Drawing API voor .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Hoe PNG opslaan met Aspose.Drawing – Wereldtransformatie](/drawing/net/coordinate-transformations/world-transformation/)
 - [Stapsgewijze transformatie – Coördinatentransformaties](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

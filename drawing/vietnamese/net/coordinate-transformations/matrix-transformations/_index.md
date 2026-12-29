@@ -83,10 +83,6 @@ url: /vi/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn biến đổi ma trận: biến đổi ma trận trong Aspose.Drawing cho .NET
 
 ## Giới thiệu
@@ -230,11 +226,3 @@ Bạn đã hoàn thành một **hướng dẫn biến đổi ma trận** đầy 
 - [Cách vẽ hình chữ nhật – Biến đổi hệ tọa độ (Biến đổi trang) bằng API Aspose.Drawing cho .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Cách lưu PNG với Aspose.Drawing – Biến đổi toàn cục](/drawing/net/coordinate-transformations/world-transformation/)
 - [Biến đổi từng bước – Biến đổi hệ tọa độ](/drawing/net/coordinate-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

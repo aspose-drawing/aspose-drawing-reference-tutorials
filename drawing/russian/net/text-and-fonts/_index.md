@@ -55,10 +55,6 @@ url: /ru/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать изображение с текстом с помощью Aspose.Drawing для .NET
 
 ## Введение
@@ -165,10 +161,3 @@ A: Да, пройдитесь по списку изображений, прим
 - [Рисовать текст](/drawing/net/text-and-fonts/draw-text/)
 - [Форматировать текст](/drawing/net/text-and-fonts/format-text/)
 - [Текст на изображении](/drawing/net/use-cases/text-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

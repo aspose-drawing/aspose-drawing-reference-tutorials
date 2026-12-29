@@ -51,10 +51,6 @@ url: /ja/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pen の結合を使用したベクトル グラフィックスの描画方法
 
 ## はじめに
@@ -156,10 +152,3 @@ A: 丸みを帯びた結合やベベル結合は計算が多く必要です。�
 - [Aspose.Drawing で複数の線を描画しながらビットマップを PNG として保存する方法](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing で円弧を描画し PNG 画像として保存する方法](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [C# でビットマップを保存 – Aspose.Drawing でベジエスプラインを描画](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

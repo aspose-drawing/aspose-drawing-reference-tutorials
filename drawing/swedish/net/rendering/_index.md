@@ -54,10 +54,6 @@ url: /sv/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så blandar du alfa: renderingsmetoder med Aspose.Drawing
 
 ## Introduktion
@@ -145,15 +141,8 @@ A: Ja. Skapa en `GraphicsPath` som definierar vilken form som helst — stjärna
 **Tested With:** Aspose.Drawing 24.11 för .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Ställ in klippningsregion i Aspose.Drawing – .NET‑guide](/drawing/net/rendering/clipping/)
 - [Hur man fyller region i Aspose.Drawing för .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [Matrix‑transformationshandledning: Matrix‑transformeringar i Aspose.Drawing för .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -77,10 +77,6 @@ url: /fr/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tracer une bordure autour de l'image avec Aspose.Drawing pour .NET
 
 ## Introduction
@@ -230,11 +226,3 @@ R : Oui, vous pouvez acheter une licence [purchase a license](https://purchase
 - [Comment créer un cadre photo avec Aspose.Drawing pour .NET](/drawing/net/use-cases/photo-frame/)
 - [Charger, convertir BMP en PNG et autres formats avec Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Comment dessiner un rectangle – Transformation du système de coordonnées (Transformation de page) en utilisant l'API Aspose.Drawing pour .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

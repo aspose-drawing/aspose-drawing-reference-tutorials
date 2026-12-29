@@ -55,10 +55,6 @@ url: /cs/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit obrázek s textem pomocí Aspose.Drawing pro .NET
 
 ## Úvod
@@ -168,11 +164,3 @@ A: Ano, iterujte přes seznam obrázků, aplikujte stejnou kreslicí logiku uvni
 - [Kreslení textu](/drawing/net/text-and-fonts/draw-text/)
 - [Formátování textu](/drawing/net/text-and-fonts/format-text/)
 - [Text na obrázku](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

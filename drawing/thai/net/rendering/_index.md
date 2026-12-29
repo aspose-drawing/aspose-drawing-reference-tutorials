@@ -54,10 +54,6 @@ url: /th/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีผสมแอลฟา: เทคนิคการเรนเดอร์ด้วย Aspose.Drawing
 
 ## บทนำ
@@ -144,15 +140,8 @@ Alpha blending คือสูตรลับเบื้องหลังเ�
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ตั้งค่าพื้นที่คลิปใน Aspose.Drawing – คู่มือ .NET](/drawing/net/rendering/clipping/)
 - [วิธีเติมพื้นที่ใน Aspose.Drawing สำหรับ .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [บทแนะนำการแปลงเมทริกซ์: การแปลงเมทริกซ์ใน Aspose.Drawing สำหรับ .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

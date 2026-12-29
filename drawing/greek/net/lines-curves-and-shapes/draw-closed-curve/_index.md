@@ -66,10 +66,6 @@ url: /el/net/lines-curves-and-shapes/draw-closed-curve/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία bitmap σε C# και αποθήκευση ως PNG με Aspose.Drawing
 
 ## Εισαγωγή
@@ -192,14 +188,8 @@ A: Δημοσιεύστε ερωτήσεις στο [Φόρουμ Aspose.Drawing
 **Δοκιμή με:** Aspose.Drawing 24.11 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά μαθήματα
 
 - [Πώς να αποθηκεύσετε ένα bitmap ως PNG χρησιμοποιώντας το Aspose.Drawing API για .NET](/drawing/net/image-editing/display/)
 - [Πώς να αποθηκεύσετε bitmap ως PNG ενώ σχεδιάζετε πολλαπλές γραμμές με το Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Πώς να δημιουργήσετε bitmap aspose.drawing – Σχεδίαση Πολυγώνων σε .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

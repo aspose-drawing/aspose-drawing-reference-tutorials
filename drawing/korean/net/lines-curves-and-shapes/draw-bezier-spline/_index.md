@@ -62,10 +62,6 @@ url: /ko/net/lines-curves-and-shapes/draw-bezier-spline/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 비트맵 저장 C# – Aspose.Drawing으로 베지어 스플라인 그리기
 
 우리의 단계별 튜토리얼에 오신 것을 환영합니다. **how to save bitmap C#**와 Aspose.Drawing for .NET을 사용한 베지어 스플라인 그리기에 대해 안내합니다! 베지어 스플라인은 컴퓨터 그래픽에서 널리 사용되는 다재다능한 곡선입니다. 강력한 .NET 라이브러리인 Aspose.Drawing을 사용하면 손쉽게 멋진 그래픽을 만들 수 있습니다. 이 가이드는 이유, 방법 및 고품질 비트맵 이미지를 생성하기 위한 모범 사례를 설명합니다.
@@ -185,9 +181,3 @@ A: 예, 저장하기 전에 새로운 점으로 `graphics.DrawBezier`를 다시 
 **마지막 업데이트:** 2026-05-29  
 **테스트 환경:** Aspose.Drawing 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

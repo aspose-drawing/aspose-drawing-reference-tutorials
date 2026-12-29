@@ -43,10 +43,6 @@ url: /id/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat bitmap aspose.drawing dan gambar poligon di .NET
 
 ## Pendahuluan
@@ -176,15 +172,8 @@ A: Bergabunglah dalam diskusi di [Aspose.Drawing Forum](https://forum.aspose.com
 **Diuji Dengan:** Aspose.Drawing 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara menyimpan bitmap sebagai PNG menggunakan API Aspose.Drawing untuk .NET](/drawing/net/image-editing/display/)
 - [Cara Menggambar Persegi Panjang dengan Aspose.Drawing untuk .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Buat Bitmap Graphics C# – Simpan Gambar PNG dan Bekerja dengan Font yang Terpasang di Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

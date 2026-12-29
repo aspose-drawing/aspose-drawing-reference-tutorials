@@ -45,10 +45,6 @@ url: /sv/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till förklarande textrutor med Aspose.Drawing för .NET
 
 ## Introduktion
@@ -194,15 +190,8 @@ A: Självklart! Kom igång med en gratis provversion [här](https://releases.asp
 **Testat med:** Aspose.Drawing 24.11 för .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man ritar bågar och andra former med Aspose.Drawing för .NET](/drawing/net/lines-curves-and-shapes/)
 - [Matrix‑transformationshandledning: Matrix‑transformeringar i Aspose.Drawing för .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Hur man förenar banor med Pen i Aspose.Drawing .NET](/drawing/net/pens/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -50,10 +50,6 @@ url: /pl/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mieszanie alfa w Aspose.Drawing
 
 ## Wprowadzenie
@@ -176,15 +172,8 @@ A5: Dokumentacja jest dostępna [tutaj](https://reference.aspose.com/drawing/net
 **Testowano z:** Aspose.Drawing 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak mieszać alfa: techniki renderowania z Aspose.Drawing](/drawing/net/rendering/)
 - [Zapisz bitmapę z pędzlami stałymi w Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [Wysokowydajne przetwarzanie obrazów: bezpośredni dostęp do danych w Aspose.Drawing](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

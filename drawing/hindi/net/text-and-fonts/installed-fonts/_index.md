@@ -74,10 +74,6 @@ url: /hi/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Drawing और स्थापित फ़ॉन्ट्स के साथ PNG छवि सहेजें
 
 ## परिचय
@@ -220,11 +216,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Aspose.Drawing for .NET के साथ टेक्स्ट कैसे ड्रॉ करें](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing में एंटीएलियासिंग के साथ इमेज क्वालिटी सुधारें](/drawing/net/rendering/antialiasing/)
 - [Aspose.Drawing के साथ PNG कैसे सहेजें – वर्ल्ड ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

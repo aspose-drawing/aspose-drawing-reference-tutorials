@@ -77,10 +77,6 @@ url: /pl/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rysowanie obramowania wokół obrazu przy użyciu Aspose.Drawing dla .NET
 
 ## Wprowadzenie
@@ -236,11 +232,3 @@ A: Tak, możesz zakupić licencję [purchase a license](https://purchase.aspose.
 - [Jak utworzyć ramkę zdjęcia przy użyciu Aspose.Drawing dla .NET](/drawing/net/use-cases/photo-frame/)
 - [Ładowanie, konwersja BMP do PNG i inne formaty przy użyciu Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Jak rysować prostokąt – Transformacja układu współrzędnych (transformacja strony) przy użyciu Aspose.Drawing API dla .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

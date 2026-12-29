@@ -52,10 +52,6 @@ url: /hu/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre ellipszis képet .NET-ben az Aspose.Drawing segítségével
 
 ## Bevezetés
@@ -172,11 +168,3 @@ A: Az Aspose.Drawing működik a .NET Framework 4.6+, .NET Core 3.1+, .NET
 - [Hogyan rajzoljunk téglalapot az Aspose.Drawing for .NET segítségével](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Hogyan hozzunk létre bitmapet az Aspose.Drawing‑del – Sokszögek rajzolása .NET‑ben](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [Koordináta rendszer átalakítás – Oldaltranszformáció az Aspose.Drawing for .NET‑ben](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

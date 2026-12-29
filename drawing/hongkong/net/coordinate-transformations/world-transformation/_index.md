@@ -75,10 +75,6 @@ url: /zh-hant/net/coordinate-transformations/world-transformation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing 將繪圖轉換為 PNG – 世界變換
 
 ## 將位圖儲存為 PNG – 介紹
@@ -231,11 +227,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\World
 - [矩陣變換教學：Aspose.Drawing for .NET 的矩陣變換](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [如何使用 Aspose.Drawing 全域變換旋轉圖像](/drawing/net/coordinate-transformations/global-transformation/)
 - [座標系統變換 – Aspose.Drawing for .NET 的頁面變換](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

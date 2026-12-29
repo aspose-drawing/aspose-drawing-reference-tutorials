@@ -67,10 +67,6 @@ url: /cs/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst pixely s přímým přístupem k datům v Aspose.Drawing
 
 ## Úvod
@@ -205,10 +201,3 @@ Prozkoumejte další zdroje na stránce vydání Aspose [zde](https://releases.a
 - [Jak škálovat obrázek bez ztráty – úprava obrazu s Aspose.Drawing](/drawing/net/image-editing/)
 - [Jak škálovat obrázky s Aspose.Drawing pro .NET](/drawing/net/image-editing/scale/)
 - [Jak oříznout obrázek na PNG s Aspose.Drawing pro .NET](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

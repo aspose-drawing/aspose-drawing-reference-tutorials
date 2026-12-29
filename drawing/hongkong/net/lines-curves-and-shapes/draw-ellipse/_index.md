@@ -49,10 +49,6 @@ url: /zh-hant/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing 在 .NET 中建立橢圓形圖像
 
 ## 簡介
@@ -169,11 +165,3 @@ A: Aspose.Drawing 支援 .NET Framework 4.6+、.NET Core 3.1+、.NET 5�
 - [如何使用 Aspose.Drawing for .NET 繪製矩形](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [如何使用 Aspose.Drawing 建立位圖 – 在 .NET 中繪製多邊形](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [座標系統轉換 – Aspose.Drawing for .NET 中的頁面轉換](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

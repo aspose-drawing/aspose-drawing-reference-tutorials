@@ -51,10 +51,6 @@ url: /hi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वेक्टर ग्राफ़िक्स ट्यूटोरियल: कस्टम पेन और मैट्रिक्स ट्रांसफ़ॉर्म्स  
 
 ## परिचय  
@@ -166,10 +162,3 @@ Aspose.Drawing के साथ .NET ग्राफ़िक मास्टर
 - [How to Draw Rectangle – Coordinate System Transformation (Page Transformation) using Aspose.Drawing API for .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [How to Set Unit in Aspose.Drawing for .NET – Units of Measure](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Improve Image Quality with Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

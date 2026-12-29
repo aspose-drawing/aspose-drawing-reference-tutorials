@@ -50,10 +50,6 @@ url: /el/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συνδυασμός Άλφα στο Aspose.Drawing
 
 ## Εισαγωγή
@@ -179,15 +175,8 @@ A5: Η τεκμηρίωση είναι διαθέσιμη [εδώ](https://refer
 **Δοκιμάστηκε Με:** Aspose.Drawing 24.12 for .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Συνδυάσετε Άλφα: Τεχνικές Απόδοσης με Aspose.Drawing](/drawing/net/rendering/)
 - [Αποθήκευση Bitmap με Στερεά Πινέλα στο Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [Επεξεργασία Εικόνας Υψηλής Απόδοσης: Άμεση Πρόσβαση Δεδομένων στο Aspose.Drawing](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -84,10 +84,6 @@ url: /sv/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar rektangel – koordinatsystemstransformation (sidtransformation) i Aspose.Drawing för .NET
 
 ## Introduktion
@@ -226,9 +222,3 @@ Du vet nu **how to draw rectangle** grafik med sid‑nivå transformation med As
 - [Hur man ställer in enhet i Aspose.Drawing för .NET – Måttenheter](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Global transformation](/drawing/net/coordinate-transformations/global-transformation/)
 - [Steg för steg transformation – Koordinattransformationer](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

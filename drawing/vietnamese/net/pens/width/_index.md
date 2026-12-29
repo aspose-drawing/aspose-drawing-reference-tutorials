@@ -59,10 +59,6 @@ url: /vi/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập độ dày bút trong Aspose.Drawing
 
 ## Giới thiệu
@@ -186,11 +182,3 @@ Bạn đã biết **cách thiết lập độ dày bút**, **cách tạo đồ h
 - [Cách thiết lập màu bút trong Aspose.Drawing cho .NET](/drawing/net/pens/colors/)
 - [Tạo bút tùy chỉnh với Aspose.Drawing cho .NET – Hướng dẫn toàn diện](/drawing/net/pens/)
 - [Vẽ nhiều đường với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

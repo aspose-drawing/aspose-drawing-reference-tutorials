@@ -52,10 +52,6 @@ url: /zh-hant/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何混合 Alpha：使用 Aspose.Drawing 的渲染技術
 
 ## 介紹
@@ -145,15 +141,8 @@ A：可以。建立一個 `GraphicsPath`，定義任意形狀——星形、多�
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Set Clipping Region in Aspose.Drawing – .NET Guide](/drawing/net/rendering/clipping/)
 - [How to Fill Region in Aspose.Drawing for .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [Matrix Transformation Tutorial: Matrix Transformations in Aspose.Drawing for .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

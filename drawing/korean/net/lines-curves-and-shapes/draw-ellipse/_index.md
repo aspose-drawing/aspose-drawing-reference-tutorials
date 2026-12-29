@@ -49,10 +49,6 @@ url: /ko/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing을 사용하여 .NET에서 타원 이미지 만들기
 
 ## 소개
@@ -167,11 +163,3 @@ A: Aspose.Drawing은 .NET Framework 4.6+, .NET Core 3.1+, .NET 5, .NET�
 - [Aspose.Drawing을 사용하여 .NET에서 사각형 그리기](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Aspose.Drawing으로 비트맵 만들기 – .NET에서 다각형 그리기](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [좌표계 변환 – Aspose.Drawing for .NET에서 페이지 변환](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

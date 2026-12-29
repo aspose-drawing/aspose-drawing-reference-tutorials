@@ -43,10 +43,6 @@ url: /cs/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte bitmapu aspose.drawing a nakreslete mnohoúhelníky v .NET
 
 ## Úvod
@@ -176,15 +172,8 @@ A: Připojte se k diskuzi na [Fóru Aspose.Drawing](https://forum.aspose.com/c/d
 **Testováno s:** Aspose.Drawing 24.11 pro .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak uložit bitmapu jako PNG pomocí Aspose.Drawing API pro .NET](/drawing/net/image-editing/display/)
 - [Jak nakreslit obdélník pomocí Aspose.Drawing pro .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Vytvořit bitmapové grafiky C# – Uložit PNG obrázek a pracovat s nainstalovanými fonty v Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

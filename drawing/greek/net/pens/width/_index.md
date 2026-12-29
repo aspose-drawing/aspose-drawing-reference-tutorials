@@ -60,10 +60,6 @@ url: /el/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το πάχος της πέννας στο Aspose.Drawing
 
 ## Εισαγωγή
@@ -187,11 +183,3 @@ bitmap.Save("Your Document Directory" + @"Pens\Width_out.png");
 - [Πώς να ορίσετε το χρώμα της πέννας στο Aspose.Drawing για .NET](/drawing/net/pens/colors/)
 - [Δημιουργία προσαρμοσμένων πέννων με Aspose.Drawing για .NET – Πλήρη μαθήματα](/drawing/net/pens/)
 - [Σχεδίαση πολλαπλών γραμμών με Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

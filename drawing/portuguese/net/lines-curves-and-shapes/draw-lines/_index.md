@@ -66,10 +66,6 @@ url: /pt/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar bitmap como PNG ao desenhar múltiplas linhas com Aspose.Drawing
 
 ## Introdução
@@ -198,15 +194,8 @@ Neste guia cobrimos tudo o que você precisa para **salvar bitmap como PNG ao de
 **Testado com:** Aspose.Drawing 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Salvar Bitmap como PNG e Desenhar Curvas Fechadas com Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Salvar Bitmap C# – Desenhar Splines Bézier com Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Salvar Bitmap como PNG com Pincéis Sólidos em Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

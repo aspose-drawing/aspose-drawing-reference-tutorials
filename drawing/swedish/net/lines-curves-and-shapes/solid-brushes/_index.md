@@ -78,10 +78,6 @@ url: /sv/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara bitmap som PNG med solida penslar i Aspose.Drawing
 
 ## Introduktion
@@ -214,10 +210,3 @@ A: Aspose.Drawing är plattformsoberoende; samma kod körs på Linux och macOS n
 - [Spara bitmap som PNG & rita slutna kurvor med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Spara bitmap som PNG med transformation i Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [Hur man beskär bild till PNG med Aspose.Drawing för .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

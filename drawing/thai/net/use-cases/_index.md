@@ -82,10 +82,6 @@ url: /th/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างกรอบรูป .NET ด้วย Aspose.Drawing
 
 ## บทนำ
@@ -190,11 +186,3 @@ A: Aspose offers perpetual, subscription, and cloud‑based licensing models. Co
 - [วิธีวาดสี่เหลี่ยมด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [วิธีวาดข้อความด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/text-and-fonts/draw-text/)
 - [วิธีเพิ่ม Callouts ด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

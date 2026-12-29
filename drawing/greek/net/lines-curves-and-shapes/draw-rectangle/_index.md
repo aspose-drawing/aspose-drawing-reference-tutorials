@@ -48,10 +48,6 @@ url: /el/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Σχεδιάσετε Ορθογώνιο με το Aspose.Drawing για .NET
 
 ## Εισαγωγή
@@ -169,11 +165,3 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawRectangle_out.pn
 - [Πώς να Σχεδιάσετε Έλλειψη με το Aspose.Drawing για .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Σχεδίαση πολλαπλών γραμμών με το Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Πώς να δημιουργήσετε bitmap aspose.drawing – Σχεδίαση Πολυγώνων σε .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

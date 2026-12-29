@@ -78,10 +78,6 @@ url: /cs/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení bitmapy jako png pomocí transformace v Aspose.Drawing
 
 ## Úvod
@@ -234,10 +230,3 @@ Po přečtení tohoto návodu nyní víte **how to save bitmap as png** po aplik
 - [Tutoriál transformace matice: Matrix Transformations v Aspose.Drawing pro .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Jak uložit PNG s Aspose.Drawing – World Transformation](/drawing/net/coordinate-transformations/world-transformation/)
 - [Načíst, konvertovat BMP na PNG a další formáty s Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

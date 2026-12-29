@@ -53,10 +53,6 @@ url: /it/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come disegnare grafica vettoriale con le giunzioni della Pen in Aspose.Drawing
 
 ## Introduzione
@@ -160,11 +156,3 @@ R: Le giunzioni arrotondate o smussate richiedono più calcoli; per rendering ad
 - [Come salvare bitmap come PNG disegnando più linee con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Come disegnare un arco e salvare l'immagine PNG con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Salva Bitmap C# – Disegna spline Bézier con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

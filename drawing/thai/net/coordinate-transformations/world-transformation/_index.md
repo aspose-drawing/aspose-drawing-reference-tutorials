@@ -76,10 +76,6 @@ url: /th/net/coordinate-transformations/world-transformation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง drawing เป็น PNG ด้วย Aspose.Drawing – การแปลงโลก
 
 ## บันทึก bitmap เป็น PNG – บทนำ
@@ -236,11 +232,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\World
 - [บทแนะนำการแปลงเมทริกซ์: matrix transformations ใน Aspose.Drawing สำหรับ .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [วิธีหมุนภาพด้วย Aspose.Drawing global transformation](/drawing/net/coordinate-transformations/global-transformation/)
 - [การแปลงระบบพิกัด – page transformation ใน Aspose.Drawing สำหรับ .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /zh/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing 中的变换保存位图为 png
 
 ## 简介
@@ -233,10 +229,3 @@ A: 可以，通过 [download link](https://releases.aspose.com/drawing/net/) 可
 - [矩阵变换教程：Aspose.Drawing for .NET 中的矩阵变换](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [如何使用 Aspose.Drawing 保存 PNG – 世界变换](/drawing/net/coordinate-transformations/world-transformation/)
 - [使用 Aspose.Drawing 加载、转换 BMP 为 PNG 及其他格式](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

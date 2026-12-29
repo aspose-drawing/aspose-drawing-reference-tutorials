@@ -62,10 +62,6 @@ url: /th/net/lines-curves-and-shapes/draw-bezier-spline/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Bitmap C# – วาดเส้นโค้ง Bezier ด้วย Aspose.Drawing
 
 ยินดีต้อนรับสู่บทแนะนำแบบขั้นตอนของเราว่า **วิธีบันทึก bitmap C#** และวาดเส้นโค้ง Bezier ด้วย Aspose.Drawing สำหรับ .NET! เส้นโค้ง Bezier เป็นเส้นโค้งที่หลากหลายและใช้กันอย่างกว้างขวางในกราฟิกคอมพิวเตอร์ ด้วย Aspose.Drawing ซึ่งเป็นไลบรารี .NET ที่ทรงพลัง คุณสามารถสร้างกราฟิกที่สวยงามได้อย่างง่ายดาย คู่มือนี้อธิบายเหตุผล วิธีการ และแนวปฏิบัติที่ดีที่สุดสำหรับการสร้างภาพ bitmap คุณภาพสูง
@@ -182,10 +178,3 @@ A: ได้, เพียงเรียก `graphics.DrawBezier` อีกค�
 **Last Updated:** 2026-05-29  
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

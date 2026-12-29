@@ -52,10 +52,6 @@ url: /hu/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk szöveget képre az Aspose.Drawing for .NET segítségével
 
 ## Bevezetés
@@ -207,11 +203,3 @@ V: A példák az Aspose.Drawing 24.11 for .NET verzióval lettek tesztelve.
 - [Bitmap grafika létrehozása C# – PNG kép mentése és telepített betűtípusok használata az Aspose.Drawing‑ban](/drawing/net/text-and-fonts/installed-fonts/)
 - [Hogyan mentse a bitmapet PNG‑ként az Aspose.Drawing API‑val .NET‑hez](/drawing/net/image-editing/display/)
 - [Szöveg képen](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

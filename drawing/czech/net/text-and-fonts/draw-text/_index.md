@@ -52,10 +52,6 @@ url: /cs/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakreslit text na obrázek pomocí Aspose.Drawing pro .NET
 
 ## Úvod
@@ -200,11 +196,3 @@ A: Příklady byly testovány s Aspose.Drawing 24.11 pro .NET.
 - [Vytvořit bitmapovou grafiku C# – uložit PNG obrázek a pracovat s nainstalovanými fonty v Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
 - [Jak uložit bitmapu jako PNG pomocí Aspose.Drawing API pro .NET](/drawing/net/image-editing/display/)
 - [Text na obrázku](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

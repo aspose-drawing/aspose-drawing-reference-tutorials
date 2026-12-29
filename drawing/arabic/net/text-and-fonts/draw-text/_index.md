@@ -51,10 +51,6 @@ url: /ar/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم النص على صورة باستخدام Aspose.Drawing لـ .NET
 
 ## مقدمة
@@ -205,11 +201,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\DrawText_out.png");
 - [إنشاء رسومات Bitmap C# – حفظ صورة PNG والعمل مع الخطوط المثبتة في Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
 - [كيفية حفظ bitmap كـ PNG باستخدام Aspose.Drawing API لـ .NET](/drawing/net/image-editing/display/)
 - [نص على صورة](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

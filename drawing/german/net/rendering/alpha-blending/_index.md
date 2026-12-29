@@ -50,10 +50,6 @@ url: /de/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alpha-Blending in Aspose.Drawing
 
 ## Einführung
@@ -181,15 +177,8 @@ A: Ja, Sie können das Bitmap auf eine neue `Graphics`‑Oberfläche mit einem h
 **Getestet mit:** Aspose.Drawing 24.12 für .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [How to Blend Alpha: Rendering Techniques with Aspose.Drawing](/drawing/net/rendering/)
 - [Save Bitmap with Solid Brushes in Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [High Performance Image Processing: Direct Data Access in Aspose.Drawing](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

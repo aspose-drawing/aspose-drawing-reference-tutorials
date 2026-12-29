@@ -50,10 +50,6 @@ url: /ar/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم مسار، ربط المسارات بالأقلام وحفظ الصورة كـ PNG
 
 ## مقدمة
@@ -201,11 +197,3 @@ bitmap.Save("Your Document Directory" + @"Pens\Join_out.png");
 - [كيفية رسم قوس وحفظ الصورة كـ PNG باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [كيفية حفظ bitmap كـ PNG أثناء رسم خطوط متعددة باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [كيفية حفظ bitmap كـ PNG باستخدام Aspose.Drawing API لـ .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

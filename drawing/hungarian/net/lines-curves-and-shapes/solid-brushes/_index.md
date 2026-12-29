@@ -79,10 +79,6 @@ url: /hu/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bitmap mentése PNG-ként szilárd ecsetekkel az Aspose.Drawing-ban
 
 ## Bevezetés
@@ -216,10 +212,3 @@ A: Az Aspose.Drawing platformfüggetlen; ugyanaz a kód Linuxon és macOS-en is 
 - [Bitmap mentése PNG-ként és zárt görbék rajzolása az Aspose.Drawing segítségével](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Bitmap mentése PNG-ként transzformációval az Aspose.Drawing-ban](/drawing/net/coordinate-transformations/local-transformation/)
 - [Kép vágása PNG-re az Aspose.Drawing for .NET segítségével](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

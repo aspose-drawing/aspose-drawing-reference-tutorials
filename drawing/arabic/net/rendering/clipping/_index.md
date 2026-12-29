@@ -73,10 +73,6 @@ url: /ar/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مسار قص مع Aspose.Drawing في .NET
 
 ## المقدمة
@@ -230,11 +226,3 @@ bitmap.Save("Your Document Directory" + @"Rendering\Clipping_out.png");
 - [كيفية رسم مستطيل – تحويل نظام الإحداثيات (تحويل الصفحة) باستخدام Aspose.Drawing API لـ .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [كيفية رسم قوس وحفظ صورة PNG باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [تحسين جودة الصورة باستخدام مضاد التعرج في Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

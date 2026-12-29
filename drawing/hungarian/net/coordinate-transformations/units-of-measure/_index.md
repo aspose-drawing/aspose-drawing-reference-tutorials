@@ -68,10 +68,6 @@ url: /hu/net/coordinate-transformations/units-of-measure/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a mértékegységet az Aspose.Drawing for .NET‑ben – Mértékegységek
 
 ## Bevezetés
@@ -213,10 +209,3 @@ A5: A teljes körű dokumentáció [itt](https://reference.aspose.com/drawing/ne
 **Utoljára frissítve:** 2026-05-24  
 **Tesztelt verzió:** Aspose.Drawing 24.11 for .NET  
 **Szerző:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,10 +80,6 @@ url: /hi/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing में ट्रांसफ़ॉर्मेशन का उपयोग करके बिटमैप को PNG के रूप में सहेजें
 
 ## परिचय
@@ -234,10 +230,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Local
 - [मैट्रिक्स ट्रांसफ़ॉर्मेशन ट्यूटोरियल: Aspose.Drawing for .NET में मैट्रिक्स ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Aspose.Drawing के साथ PNG कैसे सहेजें – वर्ल्ड ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/world-transformation/)
 - [Aspose.Drawing के साथ BMP को PNG और अन्य फ़ॉर्मेट में लोड, कनवर्ट करें](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /hu/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a pixeleket közvetlen adat-hozzáféréssel az Aspose.Drawing-ban
 
 ## Bevezetés
@@ -206,10 +202,3 @@ Fedezze fel a további erőforrásokat az Aspose kiadások oldalán [itt](https:
 - [Hogyan méretezzen képet veszteség nélkül – Képszerkesztés az Aspose.Drawing használatával](/drawing/net/image-editing/)
 - [Hogyan méretezzen képeket az Aspose.Drawing for .NET segítségével](/drawing/net/image-editing/scale/)
 - [Hogyan vágjon le képet PNG-re az Aspose.Drawing for .NET használatával](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

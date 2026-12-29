@@ -50,10 +50,6 @@ url: /it/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusione Alpha in Aspose.Drawing
 
 ## Introduzione
@@ -181,15 +177,8 @@ A: Sì, puoi disegnare il bitmap su una nuova superficie `Graphics` con un penne
 **Tested With:** Aspose.Drawing 24.12 per .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Correlati
 
 - [Come Fondere Alpha: Tecniche di Rendering con Aspose.Drawing](/drawing/net/rendering/)
 - [Salvare Bitmap con Pennelli Solidi in Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [Elaborazione Immagini ad Alte Prestazioni: Accesso Diretto ai Dati in Aspose.Drawing](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -65,10 +65,6 @@ url: /ru/net/lines-curves-and-shapes/draw-closed-curve/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать bitmap в C# и сохранить как PNG с Aspose.Drawing
 
 ## Введение
@@ -191,15 +187,8 @@ A: Размещайте вопросы на [Aspose.Drawing Forum](https://forum
 **Тестировано с:** Aspose.Drawing 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Как сохранить bitmap как PNG с использованием Aspose.Drawing API для .NET](/drawing/net/image-editing/display/)
 - [Как сохранить bitmap как PNG при рисовании нескольких линий с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Как создать bitmap aspose.drawing – рисовать полигоны в .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

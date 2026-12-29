@@ -71,10 +71,6 @@ url: /ko/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing을 사용하여 이미지에 텍스트 오버레이 만들기
 
 ## 소개
@@ -204,11 +200,3 @@ Aspose.Drawing은 .NET에서 이미지 조작 작업을 단순화하며, **30개
 - [Aspose.Drawing for .NET에서 텍스트와 폰트 그리기](/drawing/net/text-and-fonts/)
 - [Aspose.Drawing for .NET에서 텍스트 그리기](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing API for .NET을 사용한 사각형 그리기 – 좌표계 변환 (페이지 변환)](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

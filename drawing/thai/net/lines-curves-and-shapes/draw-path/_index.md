@@ -37,10 +37,6 @@ url: /th/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วาดเส้นทางใน Aspose.Drawing
 
 ## วิธีใช้ GraphicsPath – บทนำ
@@ -182,12 +178,3 @@ A5: ได้, คุณสามารถซื้อ Aspose.Drawing ได้ 
 - [บันทึกบิตแมพเป็น PNG & วาดเส้นโค้งปิดด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [บันทึกบิตแมพ C# – วาด Bezier Spline ด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [วิธีบันทึกภาพและวาด Cardinal Spline ใน Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

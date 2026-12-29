@@ -75,10 +75,6 @@ url: /ar/net/coordinate-transformations/world-transformation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل الرسم إلى PNG باستخدام Aspose.Drawing – تحويل عالمي
 
 ## حفظ bitmap كـ PNG – مقدمة
@@ -233,11 +229,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\World
 - [دروس تحويل المصفوفة: تحويلات المصفوفة في Aspose.Drawing لـ .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [كيفية تدوير الصورة باستخدام التحويل العالمي في Aspose.Drawing](/drawing/net/coordinate-transformations/global-transformation/)
 - [تحويل نظام الإحداثيات – تحويل الصفحة في Aspose.Drawing لـ .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

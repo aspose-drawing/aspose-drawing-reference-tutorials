@@ -51,10 +51,6 @@ url: /hi/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing के साथ .NET में एलिप्स इमेज कैसे बनाएं
 
 ## परिचय
@@ -175,10 +171,3 @@ A: Aspose.Drawing .NET Framework 4.6+, .NET Core 3.1+, .NET 5, .NET 6,
 - [Aspose.Drawing for .NET के साथ रेक्टैंगल कैसे ड्रॉ करें](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Aspose.Drawing के साथ बिटमैप बनाएं – .NET में पॉलीगॉन ड्रॉ करें](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [कोऑर्डिनेट सिस्टम ट्रांसफ़ॉर्मेशन – Aspose.Drawing for .NET में पेज ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/page-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

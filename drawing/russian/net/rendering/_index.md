@@ -56,10 +56,6 @@ url: /ru/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как смешивать альфа-канал: техники рендеринга с Aspose.Drawing
 
 ## Введение
@@ -149,15 +145,8 @@ weight: 25
 **Тестировано с:** Aspose.Drawing 24.11 for .NET  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебные материалы
 
 - [Установить область обрезки в Aspose.Drawing – руководство .NET](/drawing/net/rendering/clipping/)
 - [Как заполнить область в Aspose.Drawing для .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [Учебник по матричным преобразованиям: матричные преобразования в Aspose.Drawing для .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -51,10 +51,6 @@ url: /de/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vektorgrafik‑Tutorial: benutzerdefinierte Stifte und Matrix‑Transformationen  
 
 ## Einführung  
@@ -166,10 +162,3 @@ A: Ein unbefristetes oder Abonnement‑Lizenzmodell von Aspose stellt vollständ
 - [Wie man ein Rechteck zeichnet – Koordinatensystem‑Transformation (Seiten‑Transformation) mit Aspose.Drawing API für .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Wie man die Einheit in Aspose.Drawing für .NET festlegt – Maßeinheiten](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Verbessern Sie die Bildqualität mit Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

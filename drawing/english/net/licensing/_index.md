@@ -68,10 +68,6 @@ schemas:
       Use environment‑specific deployment mechanisms instead.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to License Aspose.Drawing for .NET – how to license aspose.drawing
 
 ## Introduction
@@ -152,10 +148,3 @@ A: For security reasons, avoid committing the license file to public repositorie
 **Last Updated:** 2026-05-24  
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

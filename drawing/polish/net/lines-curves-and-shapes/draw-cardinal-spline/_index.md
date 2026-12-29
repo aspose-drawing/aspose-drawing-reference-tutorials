@@ -35,10 +35,6 @@ url: /pl/net/lines-curves-and-shapes/draw-cardinal-spline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać PNG i rysować splajny kardynalne przy użyciu Aspose.Drawing
 
 ## Wprowadzenie
@@ -181,9 +177,3 @@ A5: Odwołaj się do obszernej [dokumentacji](https://reference.aspose.com/drawi
 **Ostatnia aktualizacja:** 2026-05-29  
 **Testowano z:** Aspose.Drawing 24.11 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

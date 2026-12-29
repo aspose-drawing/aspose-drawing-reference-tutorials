@@ -53,10 +53,6 @@ url: /nl/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe pad te tekenen, paden te verbinden met pennen en afbeelding opslaan als PNG
 
 ## Introductie
@@ -206,11 +202,3 @@ In deze gids hebben we behandeld hoe je **draw path** objecten maakt, verschille
 - [Hoe een boog te tekenen en afbeelding PNG op te slaan met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Hoe bitmap op te slaan als PNG tijdens het tekenen van meerdere lijnen met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hoe een bitmap op te slaan als PNG met de Aspose.Drawing API voor .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

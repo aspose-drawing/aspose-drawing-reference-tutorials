@@ -43,10 +43,6 @@ url: /zh-hant/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing for .NET 添加 Callouts
 
 ## 介紹
@@ -192,15 +188,8 @@ A: 當然！請於此處取得免費試用版 [here](https://releases.aspose.com
 **測試環境:** Aspose.Drawing 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Drawing for .NET 繪製弧線與其他形狀](/drawing/net/lines-curves-and-shapes/)
 - [矩陣變換教學：Aspose.Drawing for .NET 中的矩陣變換](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [如何在 Aspose.Drawing .NET 中使用 Pen 合併路徑](/drawing/net/pens/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

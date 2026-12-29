@@ -58,10 +58,6 @@ url: /ar/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم الأقواس والأشكال الأخرى باستخدام Aspose.Drawing لـ .NET
 
 ## المقدمة
@@ -194,15 +190,8 @@ Aspose.Drawing توفر محرك رسومات موحدًا وعبر‑المنص
 **تم الاختبار مع:** Aspose.Drawing 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [How to Draw Ellipse with Aspose.Drawing for .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Draw multiple lines with Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [How to create bitmap aspose.drawing – Draw Polygons in .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

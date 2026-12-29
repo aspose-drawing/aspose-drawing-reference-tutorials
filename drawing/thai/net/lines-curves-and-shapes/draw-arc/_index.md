@@ -64,10 +64,6 @@ url: /th/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดส่วนโค้งและบันทึกภาพ PNG ด้วย Aspose.Drawing
 
 ## บทนำ
@@ -191,10 +187,3 @@ A: เรียก `graphics.Dispose();` และ `bitmap.Dispose();` เมื
 **อัปเดตล่าสุด:** 2026-05-29  
 **ทดสอบด้วย:** Aspose.Drawing 24.11 for .NET  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

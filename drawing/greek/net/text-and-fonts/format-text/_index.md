@@ -67,10 +67,6 @@ url: /el/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποτροπή Υπέρβασης Κειμένου – Ορισμός Στοίχισης Κειμένου με Aspose.Drawing
 
 ## Εισαγωγή
@@ -219,15 +215,8 @@ bitmap.Save("Your Document Directory" + @"TextFonts\FormatText_out.png");
 **Δοκιμή Με:** Aspose.Drawing 24.11 για .NET  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [How to Draw Text with Aspose.Drawing for .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Adding Text on Images in Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
 - [How to Draw Text and Fonts with Aspose.Drawing for .NET](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

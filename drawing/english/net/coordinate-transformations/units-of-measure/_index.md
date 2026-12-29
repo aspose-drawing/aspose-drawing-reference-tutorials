@@ -66,10 +66,6 @@ schemas:
       unit for consistency.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Unit in Aspose.Drawing for .NET – Units of Measure
 
 ## Introduction
@@ -211,9 +207,3 @@ A5: The comprehensive documentation is available [here](https://reference.aspose
 **Last Updated:** 2026-05-24  
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

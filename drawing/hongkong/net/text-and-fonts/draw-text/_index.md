@@ -50,10 +50,6 @@ url: /zh-hant/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing for .NET 在圖像上繪製文字
 
 ## 簡介
@@ -199,11 +195,3 @@ A: 範例已在 Aspose.Drawing 24.11 for .NET 上測試。
 - [建立 Bitmap 圖形 C# – 儲存 PNG 圖像並使用已安裝的字型於 Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
 - [如何使用 Aspose.Drawing API for .NET 將 bitmap 儲存為 PNG](/drawing/net/image-editing/display/)
 - [圖像上的文字](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

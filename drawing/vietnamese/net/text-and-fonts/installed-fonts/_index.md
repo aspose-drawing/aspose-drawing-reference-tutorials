@@ -74,10 +74,6 @@ url: /vi/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu hình ảnh PNG trong C# với Aspose.Drawing và các phông chữ đã cài đặt
 
 ## Giới thiệu
@@ -220,11 +216,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Cách vẽ văn bản với Aspose.Drawing cho .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Cải thiện chất lượng ảnh với Antialiasing trong Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Cách lưu PNG với Aspose.Drawing – Biến đổi thế giới](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

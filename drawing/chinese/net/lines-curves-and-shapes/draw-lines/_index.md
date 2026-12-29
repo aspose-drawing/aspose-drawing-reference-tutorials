@@ -64,10 +64,6 @@ url: /zh/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Drawing 中绘制多条线并将位图保存为 PNG
 
 ## 介绍
@@ -196,15 +192,8 @@ A: 可以，您可以在商业项目中使用 Aspose.Drawing。请访问 [购买
 **测试环境：** Aspose.Drawing 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [将 Bitmap 保存为 PNG 并使用 Aspose.Drawing 绘制闭合曲线](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [保存 Bitmap C# – 使用 Aspose.Drawing 绘制贝塞尔样条](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [在 Aspose.Drawing 中使用实心画刷将 Bitmap 保存为 PNG](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

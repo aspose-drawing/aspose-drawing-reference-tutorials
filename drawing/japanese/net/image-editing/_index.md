@@ -64,10 +64,6 @@ title: Aspose.Drawing を使用したロスレス画像スケーリングの実�
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像編集
 
 ## 概要
@@ -208,10 +204,3 @@ A: Aspose.Drawing は浮動小数点の寸法を受け入れ、リサンプリ�
 - [Aspose.Drawing for .NET で画像をスケールする方法](/drawing/net/image-editing/scale/)
 - [Aspose.Drawing でアンチエイリアシングによる画像品質向上](/drawing/net/rendering/antialiasing/)
 - [Aspose.Drawing で BMP を PNG などにロード・変換](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

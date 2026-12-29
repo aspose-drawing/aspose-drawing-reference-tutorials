@@ -67,10 +67,6 @@ url: /pt/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prevenir Transbordamento de Texto – Definir Alinhamento de Texto com Aspose.Drawing
 
 ## Introdução
@@ -219,15 +215,8 @@ A: Basta mudar a extensão do arquivo em `bitmap.Save` e, opcionalmente, especif
 **Testado com:** Aspose.Drawing 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como desenhar texto com Aspose.Drawing para .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Adicionar texto em imagens no Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
 - [Como desenhar texto e fontes com Aspose.Drawing para .NET](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

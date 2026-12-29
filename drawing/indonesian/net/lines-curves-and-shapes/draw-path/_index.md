@@ -39,10 +39,6 @@ url: /id/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggambar Jalur di Aspose.Drawing
 
 ## Cara Menggunakan GraphicsPath – Pendahuluan
@@ -186,12 +182,3 @@ Selamat! Anda telah berhasil mempelajari **cara menggunakan GraphicsPath** untuk
 - [Simpan Bitmap sebagai PNG & Gambar Kurva Tertutup dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Simpan Bitmap C# – Gambar Spline Bezier dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Cara Menyimpan Gambar dan Menggambar Spline Kardinal di Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

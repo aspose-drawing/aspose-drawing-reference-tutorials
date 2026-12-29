@@ -49,10 +49,6 @@ url: /vi/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn đồ họa vector: bút tùy chỉnh và biến đổi ma trận  
 
 ## Giới thiệu  
@@ -172,10 +168,3 @@ A: Giấy phép vĩnh viễn hoặc thuê bao từ Aspose đảm bảo hỗ tr�
 - [Cách vẽ hình chữ nhật – Biến đổi hệ tọa độ (Biến đổi trang) sử dụng Aspose.Drawing API cho .NET](/drawing/net/coordinate-transformations/page-transformation/)  
 - [Cách đặt đơn vị trong Aspose.Drawing cho .NET – Đơn vị đo](/drawing/net/coordinate-transformations/units-of-measure/)  
 - [Cải thiện chất lượng ảnh với khử răng cưa trong Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

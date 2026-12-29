@@ -67,10 +67,6 @@ url: /tr/net/coordinate-transformations/units-of-measure/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET'te Birimi Ayarlama – Ölçü Birimleri
 
 ## Giriş
@@ -212,9 +208,3 @@ A5: Kapsamlı dokümantasyon [burada](https://reference.aspose.com/drawing/net/)
 **Son Güncelleme:** 2026-05-24  
 **Test Edilen:** Aspose.Drawing 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

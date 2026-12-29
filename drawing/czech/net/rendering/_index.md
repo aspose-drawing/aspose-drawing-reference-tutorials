@@ -54,10 +54,6 @@ url: /cs/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak smíchat alfa: techniky vykreslování s Aspose.Drawing
 
 ## Úvod
@@ -147,15 +143,8 @@ A: Ano. Vytvořte `GraphicsPath`, který definuje libovolný tvar — hvězd
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Nastavení oblasti ořezu v Aspose.Drawing – .NET průvodce](/drawing/net/rendering/clipping/)
 - [Jak vyplnit oblast v Aspose.Drawing pro .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [Tutoriál o maticových transformacích: Maticové transformace v Aspose.Drawing pro .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

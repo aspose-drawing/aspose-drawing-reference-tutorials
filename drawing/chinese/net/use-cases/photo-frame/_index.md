@@ -75,10 +75,6 @@ url: /zh/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing for .NET 为图像绘制边框
 
 ## 介绍
@@ -232,11 +228,3 @@ A: 可以，您可以购买许可证 [purchase a license](https://purchase.aspos
 - [如何使用 Aspose.Drawing for .NET 创建相框](/drawing/net/use-cases/photo-frame/)
 - [使用 Aspose.Drawing 加载、将 BMP 转换为 PNG 及其他格式](/drawing/net/image-editing/load-save/)
 - [使用 Aspose.Drawing API for .NET 绘制矩形 – 坐标系转换（页面转换）](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

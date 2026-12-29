@@ -85,10 +85,6 @@ url: /id/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggambar persegi panjang – transformasi sistem koordinat (transformasi halaman) di Aspose.Drawing untuk .NET
 
 ## Pendahuluan
@@ -213,9 +209,3 @@ Anda kini tahu **cara menggambar persegi panjang** grafik dengan transformasi ti
 - [Cara Mengatur Unit di Aspose.Drawing untuk .NET – Unit Pengukuran](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Transformasi Global](/drawing/net/coordinate-transformations/global-transformation/)
 - [Transformasi Langkah demi Langkah – Transformasi Koordinat](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

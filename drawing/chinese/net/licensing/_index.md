@@ -68,10 +68,6 @@ url: /zh/net/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何为 .NET 许可 Aspose.Drawing – 如何许可 aspose.drawing
 
 ## 介绍
@@ -152,10 +148,3 @@ A: 出于安全考虑，避免将许可证文件提交到公共仓库。请使�
 **Last Updated:** 2026-05-24  
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

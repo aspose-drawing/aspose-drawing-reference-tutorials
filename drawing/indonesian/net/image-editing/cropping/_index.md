@@ -91,10 +91,6 @@ url: /id/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memotong gambar secara batch menjadi PNG menggunakan Aspose.Drawing untuk .NET
 
 Dalam panduan ini Anda akan belajar **cara memotong secara batch** gambar menjadi PNG menggunakan Aspose.Drawing, alternatif lintas‑platform modern untuk System.Drawing. Jika Anda perlu **memotong gambar menjadi PNG** dengan cepat, dapat diandalkan, dan dalam skala besar di lingkungan .NET, Anda berada di tempat yang tepat. Kami akan menjelaskan langkah‑langkah tepat untuk memuat gambar, menentukan area pemotongan, dan menyimpan hasilnya sebagai file PNG—semua menggunakan Aspose.Drawing. Anda juga akan melihat cara memperluas alur satu‑gambar menjadi **pipeline pemotongan batch** yang dapat **memproses banyak gambar** dalam hitungan detik.
@@ -233,10 +229,3 @@ A: Kunjungi [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) untuk 
 **Last Updated:** 2026-12-12  
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

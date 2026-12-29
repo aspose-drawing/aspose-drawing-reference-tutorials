@@ -77,10 +77,6 @@ url: /hi/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET के साथ छवि के चारों ओर बॉर्डर बनाएं
 
 ## परिचय
@@ -234,10 +230,3 @@ A: हाँ, आप व्यावसायिक उपयोग के ल�
 - [Aspose.Drawing for .NET के साथ फोटो फ्रेम कैसे बनाएं](/drawing/net/use-cases/photo-frame/)
 - [Aspose.Drawing के साथ BMP को PNG और अन्य फ़ॉर्मेट में लोड और कनवर्ट करें](/drawing/net/image-editing/load-save/)
 - [Aspose.Drawing API for .NET का उपयोग करके आयत बनाना – कोऑर्डिनेट सिस्टम ट्रांसफ़ॉर्मेशन (पेज ट्रांसफ़ॉर्मेशन)](/drawing/net/coordinate-transformations/page-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

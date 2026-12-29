@@ -62,10 +62,6 @@ url: /it/net/lines-curves-and-shapes/draw-bezier-spline/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Bitmap C# – Disegna Spline Bezier con Aspose.Drawing
 
 Benvenuti al nostro tutorial passo‑a‑passo su **come salvare bitmap C#** e disegnare spline Bezier usando Aspose.Drawing per .NET! Le spline Bezier sono curve versatili ampiamente utilizzate nella grafica computerizzata. Con Aspose.Drawing, una potente libreria .NET, potete creare grafiche sorprendenti con facilità. Questa guida spiega il perché, il come e le migliori pratiche per generare immagini bitmap ad alta qualità.
@@ -185,10 +181,3 @@ A: Sì, basta chiamare nuovamente `graphics.DrawBezier` con nuovi punti prima di
 **Ultimo Aggiornamento:** 2026-05-29  
 **Testato Con:** Aspose.Drawing 24.11 for .NET  
 **Autore:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

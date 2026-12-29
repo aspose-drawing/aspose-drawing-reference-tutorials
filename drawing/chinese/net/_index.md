@@ -49,10 +49,6 @@ url: /zh/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 矢量图形教程：自定义画笔和矩阵变换  
 
 ## 简介  
@@ -164,10 +160,3 @@ A: 来自 Aspose 的永久授权或订阅授权可确保完整的支持和更新
 - [如何绘制矩形 – 使用 Aspose.Drawing API for .NET 的坐标系变换（页面变换）](/drawing/net/coordinate-transformations/page-transformation/)
 - [如何在 Aspose.Drawing for .NET 中设置单位 – 度量单位](/drawing/net/coordinate-transformations/units-of-measure/)
 - [使用 Aspose.Drawing 的抗锯齿提升图像质量](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

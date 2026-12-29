@@ -36,10 +36,6 @@ url: /ru/net/lines-curves-and-shapes/draw-cardinal-spline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить PNG и нарисовать кардинальные сплайны с помощью Aspose.Drawing
 
 ## Введение
@@ -184,9 +180,3 @@ A5: Обратитесь к полной [документации](https://refe
 **Последнее обновление:** 2026-05-29  
 **Тестировано с:** Aspose.Drawing 24.11 для .NET  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /id/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar bingkai di sekitar gambar dengan Aspose.Drawing untuk .NET
 
 ## Pendahuluan
@@ -236,11 +232,3 @@ J: Ya, Anda dapat membeli lisensi [purchase a license](https://purchase.aspose.c
 - [Cara Membuat Bingkai Foto dengan Aspose.Drawing untuk .NET](/drawing/net/use-cases/photo-frame/)
 - [Muat, Konversi BMP ke PNG dan Format Lain dengan Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Cara Menggambar Persegi Panjang – Transformasi Sistem Koordinat (Transformasi Halaman) menggunakan Aspose.Drawing API untuk .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

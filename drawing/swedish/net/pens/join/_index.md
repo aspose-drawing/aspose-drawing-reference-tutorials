@@ -50,10 +50,6 @@ url: /sv/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar bana, förenar banor med pennor och sparar bild som PNG
 
 ## Introduktion
@@ -203,11 +199,3 @@ I den här guiden gick vi igenom hur man **draw path**‑objekt, tillämpar olik
 - [Hur man ritar båge och sparar bild PNG med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Hur man sparar bitmap som PNG medan man ritar flera linjer med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hur man sparar en bitmap som PNG med Aspose.Drawing‑API för .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /id/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Gambar Elips .NET dengan Aspose.Drawing
 
 ## Pendahuluan
@@ -171,11 +167,3 @@ A: Aspose.Drawing bekerja dengan .NET Framework 4.6+, .NET Core 3.1+, .NET
 - [Cara Menggambar Persegi Panjang dengan Aspose.Drawing untuk .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Cara membuat bitmap aspose.drawing – Menggambar Poligon di .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [Transformasi Sistem Koordinat – Transformasi Halaman dalam Aspose.Drawing untuk .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

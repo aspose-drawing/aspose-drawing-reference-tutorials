@@ -53,10 +53,6 @@ url: /hi/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pen joins के साथ वेक्टर ग्राफिक्स कैसे बनाएं Aspose.Drawing में
 
 ## परिचय
@@ -160,10 +156,3 @@ A: राउंडेड या बीवेल्ड जॉइन्स मे�
 - [Aspose.Drawing के साथ कई लाइनों को ड्रॉ करते हुए बिटमैप को PNG के रूप में सहेजें](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing के साथ आर्क ड्रॉ करें और इमेज PNG के रूप में सहेजें](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Bitmap C# सहेजें – Aspose.Drawing के साथ Bezier स्प्लाइन्स ड्रॉ करें](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

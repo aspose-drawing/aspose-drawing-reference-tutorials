@@ -81,10 +81,6 @@ url: /ko/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET에서 사각형 그리기 – 좌표계 변환 (페이지 변환)
 
 ## 소개
@@ -223,9 +219,3 @@ A: 전체 라이선스는 [here](https://purchase.aspose.com/buy)에서 구매
 - [Aspose.Drawing for .NET에서 단위 설정 방법 – 측정 단위](/drawing/net/coordinate-transformations/units-of-measure/)
 - [전역 변환](/drawing/net/coordinate-transformations/global-transformation/)
 - [단계별 변환 – 좌표 변환](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

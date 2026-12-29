@@ -33,10 +33,6 @@ url: /it/net/image-editing/load-save/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire BMP in PNG e altri formati con Aspose.Drawing
 
 ## Introduzione
@@ -170,9 +166,3 @@ Ora hai a disposizione un modello solido e pronto per la produzione per **conver
 **Ultimo aggiornamento:** 2026-05-19  
 **Testato con:** Aspose.Drawing 24.12 for .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

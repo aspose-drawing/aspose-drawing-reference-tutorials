@@ -68,10 +68,6 @@ url: /sv/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser pixlar med direkt dataåtkomst i Aspose.Drawing
 
 ## Introduktion
@@ -208,10 +204,3 @@ Utforska ytterligare resurser på Aspose‑releases‑sidan [här](https://relea
 - [Hur man skalar bild utan förlust – Bildredigering med Aspose.Drawing](/drawing/net/image-editing/)
 - [Hur man skalar bilder med Aspose.Drawing för .NET](/drawing/net/image-editing/scale/)
 - [Hur man beskär bild till PNG med Aspose.Drawing för .NET](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

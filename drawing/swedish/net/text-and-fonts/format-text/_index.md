@@ -66,10 +66,6 @@ url: /sv/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förhindra textöversvämning – Ställ in textjustering med Aspose.Drawing
 
 ## Introduktion
@@ -218,15 +214,8 @@ A: Ändra helt enkelt filändelsen i `bitmap.Save` och ange eventuellt `ImageFor
 **Testad med:** Aspose.Drawing 24.11 for .NET  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man ritar text med Aspose.Drawing för .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Lägga till text på bilder i Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
 - [Hur man ritar text och typsnitt med Aspose.Drawing för .NET](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

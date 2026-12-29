@@ -77,10 +77,6 @@ url: /el/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σχεδίαση περιγράμματος γύρω από εικόνα με Aspose.Drawing για .NET
 
 ## Εισαγωγή
@@ -236,11 +232,3 @@ using (var image = Image.FromFile(Path.Combine("Your Document Directory", "UseCa
 - [Πώς να δημιουργήσετε φωτοπλαίσιο με Aspose.Drawing για .NET](/drawing/net/use-cases/photo-frame/)
 - [Φόρτωση, μετατροπή BMP σε PNG και άλλες μορφές με Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Πώς να σχεδιάσετε ορθογώνιο – Μετασχηματισμός συστήματος συντεταγμένων (μετασχηματισμός σελίδας) χρησιμοποιώντας το Aspose.Drawing API για .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

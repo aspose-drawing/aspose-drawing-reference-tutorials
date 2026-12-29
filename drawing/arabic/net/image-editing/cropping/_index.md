@@ -87,10 +87,6 @@ url: /ar/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قص الصور دفعةً إلى PNG باستخدام Aspose.Drawing لـ .NET
 
 في هذا الدليل ستتعلم **كيفية قص الصور دفعةً** إلى PNG باستخدام Aspose.Drawing، بديل حديث متعدد المنصات لـ System.Drawing. إذا كنت بحاجة إلى **قص الصورة إلى PNG** بسرعة، وبشكل موثوق، وعلى نطاق واسع في بيئة .NET، فأنت في المكان المناسب. سنستعرض الخطوات الدقيقة لتحميل صورة، وتحديد منطقة القص، وحفظ النتيجة كملف PNG — كل ذلك باستخدام Aspose.Drawing. سترى أيضًا كيف يمكنك توسيع تدفق الصورة الفردية إلى خط أنابيب **قص دفعي** كامل يمكنه **معالجة صور متعددة** في ثوانٍ.
@@ -225,10 +221,3 @@ bitmap.Save("Your Document Directory" + @"Images\Cropping_out.png");
 **آخر تحديث:** 2026-12-12  
 **تم الاختبار مع:** Aspose.Drawing 24.11 لـ .NET  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

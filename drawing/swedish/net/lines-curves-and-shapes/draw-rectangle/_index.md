@@ -47,10 +47,6 @@ url: /sv/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar rektangel med Aspose.Drawing för .NET
 
 ## Introduktion
@@ -166,11 +162,3 @@ A: Ja, biblioteket är fullt kompatibelt med .NET Core, .NET 5, .NET 6 och
 - [Hur man ritar ellips med Aspose.Drawing för .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Rita flera linjer med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hur man skapar bitmap aspose.drawing – Rita polygoner i .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

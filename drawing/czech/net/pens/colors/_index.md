@@ -66,10 +66,6 @@ url: /cs/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit barvu pera v Aspose.Drawing
 
 ## Úvod
@@ -189,11 +185,3 @@ V tomto průvodci jsme pokryli, jak **nastavit barvu pera**, **kreslit barevné 
 - [Jak uložit bitmapu jako PNG při kreslení více čar s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Jak spojit cesty perem v Aspose.Drawing .NET](/drawing/net/pens/)
 - [Zlepšit kvalitu obrázku pomocí antialiasingu v Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

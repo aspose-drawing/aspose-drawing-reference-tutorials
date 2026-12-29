@@ -53,10 +53,6 @@ url: /ja/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET を使用してテキスト付き画像を作成する方法
 
 ## はじめに
@@ -166,11 +162,3 @@ A: はい、画像リストを反復処理し、ループ内で同じ描画ロ�
 - [テキストを描画](/drawing/net/text-and-fonts/draw-text/)
 - [テキストをフォーマット](/drawing/net/text-and-fonts/format-text/)
 - [画像上のテキスト](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

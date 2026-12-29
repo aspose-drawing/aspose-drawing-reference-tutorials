@@ -71,10 +71,6 @@ url: /ja/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing を使用した .NET でのクリッピングパスの作成方法
 
 ## はじめに
@@ -233,10 +229,3 @@ A: クリッピングは軽量です。Aspose.Drawing はネイティブの GDI+
 - [Aspose.Drawing API for .NET を使用した矩形の描画 – 座標系変換（ページ変換）](/drawing/net/coordinate-transformations/page-transformation/)
 - [Aspose.Drawing を使用した円弧の描画と PNG 画像の保存方法](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Aspose.Drawing でアンチエイリアシングを使用して画像品質を向上させる](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

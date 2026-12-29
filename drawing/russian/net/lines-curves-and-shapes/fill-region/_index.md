@@ -76,10 +76,6 @@ url: /ru/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заполнить область в Aspose.Drawing
 
 Создание визуально привлекательной графики часто требует **как заполнить область** цветами, узорами или градиентами. Aspose.Drawing для .NET предоставляет чистый, высокопроизводительный API для решения этой задачи, будь то создание движка отчетности, инструмента дизайна или генерация динамических изображений на лету. В этом руководстве вы увидите точно **как заполнить область** шаг за шагом, от настройки bitmap до сохранения конечного изображения.
@@ -198,15 +194,8 @@ A: Да, временные лицензии можно получить на с
 **Тестировано с:** Aspose.Drawing 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Установить область отсечения в Aspose.Drawing – руководство .NET](/drawing/net/rendering/clipping/)
 - [Как рисовать дуги и другие формы с Aspose.Drawing для .NET](/drawing/net/lines-curves-and-shapes/)
 - [Как рисовать прямоугольник – преобразование системы координат (трансформация страницы) с использованием Aspose.Drawing API для .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

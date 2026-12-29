@@ -43,10 +43,6 @@ url: /zh/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing for .NET 添加标注
 
 ## 介绍
@@ -194,14 +190,8 @@ A: 当然！请在[此处](https://releases.aspose.com/)获取免费试用。
 **测试环境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.Drawing for .NET 绘制弧线和其他形状](/drawing/net/lines-curves-and-shapes/)
 - [矩阵变换教程：Aspose.Drawing for .NET 中的矩阵变换](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [如何在 Aspose.Drawing .NET 中使用 Pen 合并路径](/drawing/net/pens/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -52,10 +52,6 @@ url: /nl/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst op afbeelding te tekenen met Aspose.Drawing voor .NET
 
 ## Introductie
@@ -200,11 +196,3 @@ A: De voorbeelden zijn getest met Aspose.Drawing 24.11 voor .NET.
 - [Bitmap Graphics maken C# – PNG-afbeelding opslaan en werken met geïnstalleerde lettertypen in Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
 - [Hoe een bitmap opslaan als PNG met de Aspose.Drawing API voor .NET](/drawing/net/image-editing/display/)
 - [Tekst op afbeelding](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

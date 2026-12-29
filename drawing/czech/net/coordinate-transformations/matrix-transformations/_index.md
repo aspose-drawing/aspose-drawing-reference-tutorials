@@ -83,10 +83,6 @@ url: /cs/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriál transformace matic: transformace matic v Aspose.Drawing pro .NET
 
 ## Úvod
@@ -230,11 +226,3 @@ Dokončili jste kompletní **tutoriál transformace matic** pomocí Aspose.Drawi
 - [Jak nakreslit obdélník – Transformace souřadnicového systému (Transformace stránky) pomocí Aspose.Drawing API pro .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Jak uložit PNG s Aspose.Drawing – Světová transformace](/drawing/net/coordinate-transformations/world-transformation/)
 - [Krok za krokem Transformace – Transformace souřadnic](/drawing/net/coordinate-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

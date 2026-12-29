@@ -79,10 +79,6 @@ url: /ja/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET で矩形を描く – 座標系変換（ページ変換）
 
 ## はじめに
@@ -221,9 +217,3 @@ A: 購入は [こちら](https://purchase.aspose.com/buy) から可能です�
 - [Aspose.Drawing for .NET で単位を設定する方法 – 測定単位](/drawing/net/coordinate-transformations/units-of-measure/)
 - [グローバル変換](/drawing/net/coordinate-transformations/global-transformation/)
 - [ステップバイステップ変換 – 座標変換](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

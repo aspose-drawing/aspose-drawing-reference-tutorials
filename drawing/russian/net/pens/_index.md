@@ -53,10 +53,6 @@ url: /ru/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как рисовать векторную графику с соединениями пера в Aspose.Drawing
 
 ## Введение
@@ -160,11 +156,3 @@ A: Скруглённые или фасетные соединения треб�
 - [Как сохранить bitmap как PNG при рисовании нескольких линий с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Как нарисовать дугу и сохранить изображение PNG с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Сохранить Bitmap C# – рисовать сплайны Безье с Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

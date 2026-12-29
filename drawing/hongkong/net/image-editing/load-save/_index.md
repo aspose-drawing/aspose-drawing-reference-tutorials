@@ -30,10 +30,6 @@ url: /zh-hant/net/image-editing/load-save/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing 將 BMP 轉換為 PNG 及其他格式
 
 ## 簡介
@@ -173,9 +169,3 @@ A：絕對可以。將 `LoadAndSave` 呼叫包在 `Parallel.ForEach` 迴圈中�
 **最後更新：** 2026-05-19  
 **測試版本：** Aspose.Drawing 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

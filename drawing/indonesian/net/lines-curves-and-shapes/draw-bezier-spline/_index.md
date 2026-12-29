@@ -63,10 +63,6 @@ url: /id/net/lines-curves-and-shapes/draw-bezier-spline/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Bitmap C# – Gambar Spline Bezier dengan Aspose.Drawing
 
 Selamat datang di tutorial langkah‑demi‑langkah kami tentang **cara menyimpan bitmap C#** dan menggambar spline Bezier menggunakan Aspose.Drawing untuk .NET! Spline Bezier adalah kurva serbaguna yang banyak digunakan dalam grafis komputer. Dengan Aspose.Drawing, perpustakaan .NET yang kuat, Anda dapat membuat grafis menakjubkan dengan mudah. Panduan ini menjelaskan mengapa, bagaimana, dan praktik terbaik untuk menghasilkan gambar bitmap berkualitas tinggi.
@@ -185,9 +181,3 @@ A: Ya, cukup panggil `graphics.DrawBezier` lagi dengan titik baru sebelum menyim
 **Last Updated:** 2026-05-29  
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -84,10 +84,6 @@ url: /ru/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать фоторамку .NET с Aspose.Drawing
 
 ## Введение
@@ -196,10 +192,3 @@ A: Aspose предлагает бессрочные, подписные и об�
 - [Как нарисовать прямоугольник с Aspose.Drawing для .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Как нарисовать текст с Aspose.Drawing для .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Как добавить выноски с Aspose.Drawing для .NET](/drawing/net/use-cases/make-callout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

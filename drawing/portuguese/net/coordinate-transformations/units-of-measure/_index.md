@@ -67,10 +67,6 @@ url: /pt/net/coordinate-transformations/units-of-measure/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Definir Unidade no Aspose.Drawing para .NET – Unidades de Medida
 
 ## Introdução
@@ -212,10 +208,3 @@ A5: A documentação abrangente está disponível [aqui](https://reference.aspos
 **Última atualização:** 2026-05-24  
 **Testado com:** Aspose.Drawing 24.11 para .NET  
 **Autor:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

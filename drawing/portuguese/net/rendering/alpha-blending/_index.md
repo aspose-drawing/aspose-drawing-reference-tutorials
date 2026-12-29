@@ -50,10 +50,6 @@ url: /pt/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesclagem Alpha em Aspose.Drawing
 
 ## Introdução
@@ -181,15 +177,8 @@ A: Sim, você pode desenhar o bitmap em uma nova superfície `Graphics` com um p
 **Tested With:** Aspose.Drawing 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Mesclar Alpha: Técnicas de Renderização com Aspose.Drawing](/drawing/net/rendering/)
 - [Salvar Bitmap com Pincéis Sólidos em Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [Processamento de Imagem de Alto Desempenho: Acesso Direto a Dados em Aspose.Drawing](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

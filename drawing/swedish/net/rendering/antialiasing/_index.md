@@ -53,10 +53,6 @@ url: /sv/net/rendering/antialiasing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa bitmap med kantutjämning med Aspose.Drawing
 
 ## Introduktion
@@ -185,11 +181,3 @@ A: Den fullständiga API‑referensen finns [here](https://reference.aspose.com/
 - [Hur man sparar en bitmap som PNG med Aspose.Drawing API för .NET](/drawing/net/image-editing/display/)
 - [Hur man skalar bilder med Aspose.Drawing för .NET](/drawing/net/image-editing/scale/)
 - [Hur man sparar bitmap som PNG medan man ritar flera linjer med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

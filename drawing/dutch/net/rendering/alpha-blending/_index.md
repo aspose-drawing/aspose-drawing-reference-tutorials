@@ -49,10 +49,6 @@ url: /nl/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alpha-blending in Aspose.Drawing
 
 ## Introductie
@@ -180,15 +176,8 @@ A: Ja, je kunt de bitmap tekenen op een nieuw `Graphics`‑oppervlak met een sem
 **Getest met:** Aspose.Drawing 24.12 voor .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe Alpha te blenden: Renderingtechnieken met Aspose.Drawing](/drawing/net/rendering/)
 - [Bitmap opslaan met solide penselen in Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [High Performance Image Processing: Direct Data Access in Aspose.Drawing](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

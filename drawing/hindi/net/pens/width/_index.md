@@ -59,10 +59,6 @@ url: /hi/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing में पेन की मोटाई कैसे सेट करें
 
 ## परिचय
@@ -184,11 +180,3 @@ A7: ड्रॉइंग शुरू करने से पहले `graphic
 - [Aspose.Drawing for .NET में पेन रंग कैसे सेट करें](/drawing/net/pens/colors/)
 - [Aspose.Drawing for .NET के साथ कस्टम पेन बनाएं – व्यापक ट्यूटोरियल](/drawing/net/pens/)
 - [Aspose.Drawing के साथ कई लाइन्स ड्रॉ करें](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

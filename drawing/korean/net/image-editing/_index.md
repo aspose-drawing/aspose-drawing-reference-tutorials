@@ -64,10 +64,6 @@ title: Aspose.Drawing을 사용한 무손실 이미지 스케일링 달성 방�
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 편집
 
 ## 소개
@@ -208,10 +204,3 @@ A: Aspose.Drawing은 부동소수점 차원을 허용하며, 리샘플링 엔진
 - [Aspose.Drawing for .NET으로 이미지 스케일링하는 방법](/drawing/net/image-editing/scale/)
 - [Aspose.Drawing에서 안티앨리어싱으로 이미지 품질 향상](/drawing/net/rendering/antialiasing/)
 - [Aspose.Drawing으로 BMP를 PNG 및 기타 포맷으로 로드 및 변환](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

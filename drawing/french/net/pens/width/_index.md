@@ -60,10 +60,6 @@ url: /fr/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir l'épaisseur du crayon dans Aspose.Drawing
 
 ## Introduction
@@ -187,11 +183,3 @@ Vous savez maintenant **comment définir le crayon**, comment **créer des graph
 - [Comment définir la couleur du crayon dans Aspose.Drawing pour .NET](/drawing/net/pens/colors/)
 - [Créer des crayons personnalisés avec Aspose.Drawing pour .NET – Tutoriels complets](/drawing/net/pens/)
 - [Dessiner plusieurs lignes avec Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

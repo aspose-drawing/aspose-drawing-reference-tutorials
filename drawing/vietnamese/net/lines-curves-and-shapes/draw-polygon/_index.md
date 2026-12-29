@@ -43,10 +43,6 @@ url: /vi/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bitmap aspose.drawing và vẽ đa giác trong .NET
 
 ## Giới thiệu
@@ -175,15 +171,8 @@ A: Tham gia thảo luận trên [Diễn đàn Aspose.Drawing](https://forum.aspo
 **Kiểm tra với:** Aspose.Drawing 24.11 cho .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách lưu bitmap dưới dạng PNG bằng API Aspose.Drawing cho .NET](/drawing/net/image-editing/display/)
 - [Cách vẽ hình chữ nhật với Aspose.Drawing cho .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Tạo Bitmap Graphics C# – Lưu ảnh PNG và làm việc với các phông chữ đã cài đặt trong Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

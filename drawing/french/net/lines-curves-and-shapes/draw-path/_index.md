@@ -39,10 +39,6 @@ url: /fr/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tracer des chemins avec Aspose.Drawing
 
 ## Comment utiliser GraphicsPath – Introduction
@@ -187,12 +183,3 @@ Félicitations ! Vous avez appris avec succès **comment utiliser GraphicsPath
 - [Enregistrer le bitmap en PNG et tracer des courbes fermées avec Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Enregistrer le bitmap C# – tracer des splines de Bézier avec Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Comment enregistrer une image et tracer des splines cardinales dans Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

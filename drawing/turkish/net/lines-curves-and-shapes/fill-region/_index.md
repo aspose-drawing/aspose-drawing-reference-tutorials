@@ -76,10 +76,6 @@ url: /tr/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing'de bölgeyi nasıl doldurulur
 
 Görsel olarak çekici grafikler oluşturmak genellikle renkler, desenler veya degrade'lerle **bölgeyi doldurma** işlemini içerir. Aspose.Drawing for .NET, bir raporlama motoru, bir tasarım aracı oluşturuyor ya da anlık olarak dinamik görüntüler üretiyor olsanız da bu görevi ele almanız için temiz, yüksek performanslı bir API sunar. Bu öğreticide, **bölgeyi doldurma** işlemini adım adım, bitmap'i ayarlamaktan son resmi kaydetmeye kadar tam olarak göreceksiniz.
@@ -197,15 +193,8 @@ Aspose.Drawing ile bölgeleri doldurmak, **dinamik görüntüler oluşturma**, �
 **Test Edilen:** Aspose.Drawing 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Drawing'de Kırpma Bölgesi Ayarlama – .NET Kılavuzu](/drawing/net/rendering/clipping/)
 - [Aspose.Drawing for .NET ile Yaylar ve Diğer Şekilleri Çizme](/drawing/net/lines-curves-and-shapes/)
 - [Aspose.Drawing API for .NET kullanarak Dikdörtgen Çizme – Koordinat Sistemi Dönüşümü (Sayfa Dönüşümü)](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

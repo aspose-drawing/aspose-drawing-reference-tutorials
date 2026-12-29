@@ -85,10 +85,6 @@ url: /es/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dibujar un rectángulo – transformación del sistema de coordenadas (transformación de página) en Aspose.Drawing para .NET
 
 ## Introducción
@@ -227,9 +223,3 @@ Ahora sabes **cómo dibujar un rectángulo** gráfico con transformación a nive
 - [Cómo establecer la unidad en Aspose.Drawing para .NET – Unidades de medida](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Transformación global](/drawing/net/coordinate-transformations/global-transformation/)
 - [Transformación paso a paso – Transformaciones de coordenadas](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

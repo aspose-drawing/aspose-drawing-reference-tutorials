@@ -71,10 +71,6 @@ url: /vi/net/text-and-fonts/hinting/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tối ưu hóa việc hiển thị phông chữ với Hinting trong Aspose.Drawing
 
 ## Giới thiệu
@@ -208,15 +204,8 @@ Bây giờ bạn đã biết cách **tối ưu hóa việc hiển thị phông c
 **Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách vẽ văn bản với Aspose.Drawing cho .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Đặt căn chỉnh văn bản với Aspose.Drawing cho .NET](/drawing/net/text-and-fonts/format-text/)
 - [Thêm văn bản lên hình ảnh trong Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

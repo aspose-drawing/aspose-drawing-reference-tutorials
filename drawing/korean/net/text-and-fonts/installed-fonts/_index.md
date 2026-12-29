@@ -72,10 +72,6 @@ url: /ko/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.Drawing 및 설치된 글꼴로 PNG 이미지 저장
 
 ## 소개
@@ -217,11 +213,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Aspose.Drawing for .NET에서 텍스트 그리기 방법](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing에서 안티앨리어싱으로 이미지 품질 향상](/drawing/net/rendering/antialiasing/)
 - [Aspose.Drawing으로 PNG 저장 – 월드 변환](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

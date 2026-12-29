@@ -74,10 +74,6 @@ url: /hu/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazzuk az oldaltranszformációt az Aspose.Drawing .NET segítségével
 
 ## Bevezetés
@@ -208,10 +204,3 @@ A `System.Drawing.Common` lecserélése megszünteti a platform‑specifikus GDI
 - [Globális transzformáció](/drawing/net/coordinate-transformations/global-transformation/)
 - [Lokális transzformáció](/drawing/net/coordinate-transformations/local-transformation/)
 - [Mátrix transzformációk](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

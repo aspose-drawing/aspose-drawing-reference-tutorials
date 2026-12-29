@@ -75,10 +75,6 @@ url: /ar/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسم حدود حول الصورة باستخدام Aspose.Drawing لـ .NET
 
 ## مقدمة
@@ -231,11 +227,3 @@ using (var image = Image.FromFile(Path.Combine("Your Document Directory", "UseCa
 - [كيفية إنشاء إطار صورة باستخدام Aspose.Drawing لـ .NET](/drawing/net/use-cases/photo-frame/)
 - [تحميل، تحويل BMP إلى PNG وصيغ أخرى باستخدام Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [كيفية رسم مستطيل – تحويل نظام الإحداثيات (تحويل الصفحة) باستخدام Aspose.Drawing API لـ .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

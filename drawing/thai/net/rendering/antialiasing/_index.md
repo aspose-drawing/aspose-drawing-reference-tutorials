@@ -52,10 +52,6 @@ url: /th/net/rendering/antialiasing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบิตแมพด้วยการแอนติอัลไลซิ่งโดยใช้ Aspose.Drawing
 
 ## บทนำ
@@ -180,11 +176,3 @@ A: เอกสารอ้างอิง API เต็มรูปแบบม
 - [วิธีบันทึกบิตแมพเป็น PNG ด้วย Aspose.Drawing API สำหรับ .NET](/drawing/net/image-editing/display/)
 - [วิธีปรับขนาดภาพด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/image-editing/scale/)
 - [วิธีบันทึกบิตแมพเป็น PNG ขณะวาดหลายเส้นด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

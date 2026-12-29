@@ -70,10 +70,6 @@ url: /zh-hant/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.Drawing 與已安裝字型儲存 PNG 圖像
 
 ## 簡介
@@ -215,11 +211,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [如何使用 Aspose.Drawing for .NET 繪製文字](/drawing/net/text-and-fonts/draw-text/)
 - [使用抗鋸齒提升影像品質於 Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [如何使用 Aspose.Drawing 儲存 PNG – 世界座標變換](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

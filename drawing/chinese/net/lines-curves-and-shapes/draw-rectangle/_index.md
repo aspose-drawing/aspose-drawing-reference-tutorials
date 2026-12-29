@@ -45,10 +45,6 @@ url: /zh/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing for .NET 绘制矩形
 
 ## 介绍
@@ -164,10 +160,3 @@ A: 可以，库完全兼容 .NET Core、.NET 5、.NET 6 及更高版本。
 - [如何使用 Aspose.Drawing for .NET 绘制椭圆](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [使用 Aspose.Drawing 绘制多条线](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [如何创建位图 aspose.drawing – 在 .NET 中绘制多边形](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

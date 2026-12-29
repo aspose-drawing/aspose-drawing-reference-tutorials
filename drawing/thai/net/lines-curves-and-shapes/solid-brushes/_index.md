@@ -77,10 +77,6 @@ url: /th/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกบิตแมพเป็น PNG ด้วยแปรงสีทึบใน Aspose.Drawing
 
 ## บทนำ
@@ -198,9 +194,3 @@ A: Aspose.Drawing เป็นข้ามแพลตฟอร์ม; โค้
 - [บันทึกบิตแมพเป็น PNG และวาดเส้นโค้งปิดด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [บันทึกบิตแมพเป็น PNG ด้วยการแปลงใน Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [วิธีครอปภาพเป็น PNG ด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

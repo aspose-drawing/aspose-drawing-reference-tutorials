@@ -42,10 +42,6 @@ url: /ar/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء bitmap aspose.drawing ورسم مضلعات في .NET
 
 ## مقدمة
@@ -175,15 +171,8 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawPolygon_out.png"
 **تم الاختبار مع:** Aspose.Drawing 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية حفظ bitmap كـ PNG باستخدام Aspose.Drawing API لـ .NET](/drawing/net/image-editing/display/)
 - [كيفية رسم مستطيل باستخدام Aspose.Drawing لـ .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [إنشاء رسومات Bitmap C# – حفظ صورة PNG والعمل مع الخطوط المثبتة في Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

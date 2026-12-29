@@ -68,10 +68,6 @@ url: /tr/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing'de doğrudan veri erişimiyle pikselleri okuma
 
 ## Giriş
@@ -208,10 +204,3 @@ Aspose sürüm sitesindeki ek kaynakları [buradan](https://releases.aspose.com/
 - [Kaybı Olmadan Görüntüyü Ölçeklendirme – Aspose.Drawing ile Görüntü Düzenleme](/drawing/net/image-editing/)
 - [Aspose.Drawing for .NET ile Görüntüleri Ölçeklendirme](/drawing/net/image-editing/scale/)
 - [Aspose.Drawing for .NET ile PNG'ye Görüntü Kırpma](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

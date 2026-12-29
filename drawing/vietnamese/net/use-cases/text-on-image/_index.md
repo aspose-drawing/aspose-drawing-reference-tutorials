@@ -71,10 +71,6 @@ url: /vi/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo lớp phủ văn bản trên hình ảnh với Aspose.Drawing
 
 ## Giới thiệu
@@ -208,11 +204,3 @@ Aspose.Drawing đơn giản hoá các tác vụ thao tác ảnh trong .NET, cung
 - [Cách vẽ văn bản và phông chữ với Aspose.Drawing cho .NET](/drawing/net/text-and-fonts/)
 - [Cách vẽ văn bản với Aspose.Drawing cho .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Cách vẽ hình chữ nhật – Biến đổi hệ tọa độ (Biến đổi trang) bằng API Aspose.Drawing cho .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

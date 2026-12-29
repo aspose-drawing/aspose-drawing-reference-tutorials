@@ -49,10 +49,6 @@ url: /cs/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakreslit obdélník pomocí Aspose.Drawing pro .NET
 
 ## Úvod
@@ -168,11 +164,3 @@ A: Ano, knihovna je plně kompatibilní s .NET Core, .NET 5, .NET 6 a nov�
 - [Jak nakreslit elipsu pomocí Aspose.Drawing pro .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Nakreslit více čar pomocí Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Jak vytvořit bitmapu aspose.drawing – Nakreslit mnohoúhelníky v .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

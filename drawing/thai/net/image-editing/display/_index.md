@@ -68,10 +68,6 @@ url: /th/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกบิตแมพเป็น PNG ด้วย Aspose.Drawing
 
 ## บทนำ
@@ -188,11 +184,3 @@ bitmap.Save("Your Document Directory" + @"Images\Display_out.png");
 - [โหลด, แปลง BMP เป็น PNG และรูปแบบอื่นด้วย Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [วิธีสเกลภาพด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/image-editing/scale/)
 - [วิธีตัดภาพเป็น PNG เป็นชุดด้วย Aspose.Drawing API สำหรับ .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

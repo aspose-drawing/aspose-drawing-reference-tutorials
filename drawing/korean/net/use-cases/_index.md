@@ -82,10 +82,6 @@ url: /ko/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing을 사용하여 .NET에서 사진 프레임 만들기
 
 ## 소개
@@ -192,11 +188,3 @@ A: Aspose는 영구, 구독 및 클라우드 기반 라이선스 모델을 제�
 - [Aspose.Drawing for .NET으로 사각형 그리기](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Aspose.Drawing for .NET으로 텍스트 그리기](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing for .NET으로 콜아웃 추가하기](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

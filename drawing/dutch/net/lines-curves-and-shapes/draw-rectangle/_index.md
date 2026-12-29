@@ -48,10 +48,6 @@ url: /nl/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een rechthoek tekenen met Aspose.Drawing voor .NET
 
 ## Introductie
@@ -169,11 +165,3 @@ A: Ja, de bibliotheek is volledig compatibel met .NET Core, .NET 5, .NET 6
 - [Hoe een ellips tekenen met Aspose.Drawing voor .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Meerdere lijnen tekenen met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hoe een bitmap maken aspose.drawing – Polygonen tekenen in .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

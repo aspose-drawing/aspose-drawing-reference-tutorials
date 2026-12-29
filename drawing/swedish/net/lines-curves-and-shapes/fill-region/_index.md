@@ -76,10 +76,6 @@ url: /sv/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man fyller region i Aspose.Drawing
 
 Att skapa visuellt tilltalande grafik innebär ofta **how to fill region** med färger, mönster eller gradienter. Aspose.Drawing för .NET ger dig ett rent, högpresterande API för att lösa denna uppgift, oavsett om du bygger en rapportmotor, ett designverktyg eller genererar dynamiska bilder i realtid. I den här handledningen kommer du att se exakt **how to fill region** steg för steg, från att skapa bitmapen till att spara den färdiga bilden.
@@ -197,14 +193,8 @@ Att fylla regioner med Aspose.Drawing är en enkel men kraftfull teknik som öpp
 **Tested with:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Ställ in klippningsregion i Aspose.Drawing – .NET Guide](/drawing/net/rendering/clipping/)
 - [Hur man ritar bågar och andra former med Aspose.Drawing för .NET](/drawing/net/lines-curves-and-shapes/)
 - [Hur man ritar rektangel – koordinatsystemstransformation (sidtransformering) med Aspose.Drawing API för .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

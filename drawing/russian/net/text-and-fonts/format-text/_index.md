@@ -67,10 +67,6 @@ url: /ru/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предотвращение переполнения текста – Установка выравнивания текста с помощью Aspose.Drawing
 
 ## Введение
@@ -219,15 +215,8 @@ bitmap.Save("Your Document Directory" + @"TextFonts\FormatText_out.png");
 **Тестировано с:** Aspose.Drawing 24.11 for .NET  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [Как рисовать текст с Aspose.Drawing для .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Добавление текста к изображениям в Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
 - [Как рисовать текст и шрифты с Aspose.Drawing для .NET](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

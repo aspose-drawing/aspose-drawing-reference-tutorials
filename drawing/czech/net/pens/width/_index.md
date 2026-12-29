@@ -59,10 +59,6 @@ url: /cs/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit tloušťku pera v Aspose.Drawing
 
 ## Úvod
@@ -184,11 +180,3 @@ Nyní víte **how to set pen** tloušťku, jak **create bitmap graphics**, a jak
 - [Jak nastavit barvu pera v Aspose.Drawing pro .NET](/drawing/net/pens/colors/)
 - [Vytvořit vlastní pera s Aspose.Drawing pro .NET – komplexní tutoriály](/drawing/net/pens/)
 - [Kreslit více čar s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -61,10 +61,6 @@ url: /net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prevent Text Overflow – Set Text Alignment with Aspose.Drawing
 
 ## Introduction
@@ -213,15 +209,8 @@ A: Simply change the file extension in `bitmap.Save` and optionally specify `Ima
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Draw Text with Aspose.Drawing for .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Adding Text on Images in Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
 - [How to Draw Text and Fonts with Aspose.Drawing for .NET](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

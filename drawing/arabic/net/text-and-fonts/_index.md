@@ -53,10 +53,6 @@ url: /ar/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء صورة بنص باستخدام Aspose.Drawing لـ .NET
 
 ## مقدمة
@@ -161,10 +157,3 @@ Aspose.Drawing for .NET هي مكتبة رسومات متعددة المنصات
 - [رسم النص](/drawing/net/text-and-fonts/draw-text/)
 - [تنسيق النص](/drawing/net/text-and-fonts/format-text/)
 - [نص على صورة](/drawing/net/use-cases/text-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

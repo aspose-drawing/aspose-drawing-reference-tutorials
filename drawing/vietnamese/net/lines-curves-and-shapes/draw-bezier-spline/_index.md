@@ -63,10 +63,6 @@ url: /vi/net/lines-curves-and-shapes/draw-bezier-spline/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Bitmap C# – Vẽ Đường Cong Bezier với Aspose.Drawing
 
 Chào mừng bạn đến với hướng dẫn từng bước của chúng tôi về **cách lưu bitmap C#** và vẽ các đường cong Bezier bằng Aspose.Drawing cho .NET! Đường cong Bezier là các đường cong linh hoạt được sử dụng rộng rãi trong đồ họa máy tính. Với Aspose.Drawing, một thư viện .NET mạnh mẽ, bạn có thể tạo ra các đồ họa ấn tượng một cách dễ dàng. Hướng dẫn này giải thích lý do, cách thực hiện và các thực tiễn tốt nhất để tạo ra các ảnh bitmap chất lượng cao.
@@ -186,9 +182,3 @@ A: Có, chỉ cần gọi lại `graphics.DrawBezier` với các điểm mới t
 **Cập nhật lần cuối:** 2026-05-29  
 **Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

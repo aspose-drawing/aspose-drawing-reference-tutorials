@@ -83,10 +83,6 @@ url: /de/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Matrix‑Transformations‑Tutorial: Matrixtransformationen in Aspose.Drawing für .NET
 
 ## Einführung
@@ -230,11 +226,3 @@ Sie haben nun ein vollständiges **Matrix‑Transformations‑Tutorial** mit Asp
 - [Wie man ein Rechteck zeichnet – Koordinatensystem‑Transformation (Seiten‑Transformation) mit der Aspose.Drawing‑API für .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Wie man PNG mit Aspose.Drawing speichert – Welt‑Transformation](/drawing/net/coordinate-transformations/world-transformation/)
 - [Schritt‑für‑Schritt‑Transformation – Koordinatentransformationen](/drawing/net/coordinate-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /zh-hant/net/text-and-fonts/hinting/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Drawing 中使用 Hinting 優化字型渲染
 
 ## 介紹
@@ -204,15 +200,8 @@ A: 使用 `AntiAliasGridFit` 通常可比完整抗鋸齒減少約 20‑30 % �
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Drawing for .NET 繪製文字](/drawing/net/text-and-fonts/draw-text/)
 - [使用 Aspose.Drawing for .NET 設定文字對齊](/drawing/net/text-and-fonts/format-text/)
 - [在 Aspose.Drawing 中於影像加入文字](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

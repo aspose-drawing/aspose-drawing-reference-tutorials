@@ -68,10 +68,6 @@ url: /vi/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc pixel với truy cập dữ liệu trực tiếp trong Aspose.Drawing
 
 ## Giới thiệu
@@ -204,10 +200,3 @@ Khám phá thêm tài nguyên trên trang phát hành Aspose [tại đây](https
 - [Cách thu phóng ảnh mà không mất chất lượng – Chỉnh sửa ảnh với Aspose.Drawing](/drawing/net/image-editing/)
 - [Cách thu phóng ảnh với Aspose.Drawing cho .NET](/drawing/net/image-editing/scale/)
 - [Cách cắt ảnh thành PNG với Aspose.Drawing cho .NET](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

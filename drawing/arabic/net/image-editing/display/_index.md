@@ -68,10 +68,6 @@ url: /ar/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ bitmap كـ PNG باستخدام Aspose.Drawing
 
 ## مقدمة
@@ -189,10 +185,3 @@ bitmap.Save("Your Document Directory" + @"Images\Display_out.png");
 - [تحميل، تحويل BMP إلى PNG وصيغ أخرى باستخدام Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [كيفية تحجيم الصور باستخدام Aspose.Drawing لـ .NET](/drawing/net/image-editing/scale/)
 - [كيفية قص مجموعة من الصور إلى PNG باستخدام Aspose.Drawing API لـ .NET](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

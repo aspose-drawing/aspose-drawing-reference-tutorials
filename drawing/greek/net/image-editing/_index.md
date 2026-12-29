@@ -66,10 +66,6 @@ title: Πώς να επιτύχετε κλιμάκωση εικόνας χωρί
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία εικόνας
 
 ## Εισαγωγή
@@ -213,10 +209,3 @@ A: Το Aspose.Drawing δέχεται διαστάσεις κινητής υπο
 - [Πώς να κλιμακώσετε εικόνες με το Aspose.Drawing για .NET](/drawing/net/image-editing/scale/)
 - [Βελτιώστε την ποιότητα εικόνας με Antialiasing στο Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Φόρτωση, μετατροπή BMP σε PNG και άλλες μορφές με το Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

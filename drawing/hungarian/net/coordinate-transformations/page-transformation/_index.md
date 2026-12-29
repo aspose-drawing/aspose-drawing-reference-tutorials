@@ -85,10 +85,6 @@ url: /hu/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzoljunk téglalapot – koordináta‑rendszer átalakítás (oldal átalakítás) az Aspose.Drawing for .NET-ben
 
 ## Bevezetés
@@ -227,9 +223,3 @@ Most már tudja, **hogyan rajzoljon téglalap** grafikát oldal‑szintű átala
 - [Hogyan állítsuk be az egységet az Aspose.Drawing for .NET‑ben – Mértékegységek](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Globális átalakítás](/drawing/net/coordinate-transformations/global-transformation/)
 - [Lépésről‑lépésre átalakítás – Koordináta‑átalakítások](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

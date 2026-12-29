@@ -55,10 +55,6 @@ url: /sv/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar bild med text med Aspose.Drawing för .NET
 
 ## Introduktion
@@ -168,11 +164,3 @@ A: Ja, iterera över din bildlista, applicera samma ritlogik i en loop och spara
 - [Rita text](/drawing/net/text-and-fonts/draw-text/)
 - [Formatera text](/drawing/net/text-and-fonts/format-text/)
 - [Text på bild](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

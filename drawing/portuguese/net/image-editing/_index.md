@@ -65,10 +65,6 @@ title: Como alcançar dimensionamento de imagem sem perdas com Aspose.Drawing
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edição de imagens
 
 ## Introdução
@@ -207,11 +203,3 @@ A: Aspose.Drawing aceita dimensões em ponto flutuante, e o motor de reamostrage
 - [Como dimensionar imagens com Aspose.Drawing para .NET](/drawing/net/image-editing/scale/)
 - [Melhorar a qualidade da imagem com antialiasing no Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Carregar, converter BMP para PNG e outros formatos com Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

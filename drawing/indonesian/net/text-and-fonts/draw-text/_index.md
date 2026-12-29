@@ -52,10 +52,6 @@ url: /id/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggambar teks pada gambar dengan Aspose.Drawing untuk .NET
 
 ## Pendahuluan
@@ -200,11 +196,3 @@ J: Contoh diuji dengan Aspose.Drawing 24.11 untuk .NET.
 - [Buat Grafik Bitmap C# – Simpan Gambar PNG dan Bekerja dengan Font yang Terpasang di Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
 - [Cara menyimpan bitmap sebagai PNG menggunakan API Aspose.Drawing untuk .NET](/drawing/net/image-editing/display/)
 - [Teks Pada Gambar](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

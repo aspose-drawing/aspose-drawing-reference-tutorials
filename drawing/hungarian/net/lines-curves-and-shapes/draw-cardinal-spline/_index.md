@@ -36,10 +36,6 @@ url: /hu/net/lines-curves-and-shapes/draw-cardinal-spline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a PNG-t és rajzoljon kardinal spline-okat az Aspose.Drawing segítségével
 
 ## Bevezetés
@@ -184,9 +180,3 @@ A5: Tekintse meg a részletes [documentation](https://reference.aspose.com/drawi
 **Utoljára frissítve:** 2026-05-29  
 **Tesztelve a következővel:** Aspose.Drawing 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

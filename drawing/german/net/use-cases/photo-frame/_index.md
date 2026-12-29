@@ -77,10 +77,6 @@ url: /de/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rand um Bild zeichnen mit Aspose.Drawing für .NET
 
 ## Einleitung
@@ -236,11 +232,3 @@ A: Ja, Sie können eine Lizenz [purchase a license](https://purchase.aspose.com/
 - [Wie man einen Fotorahmen mit Aspose.Drawing für .NET erstellt](/drawing/net/use-cases/photo-frame/)
 - [Laden, BMP in PNG und andere Formate mit Aspose.Drawing konvertieren](/drawing/net/image-editing/load-save/)
 - [Wie man ein Rechteck zeichnet – Koordinatensystem-Transformation (Seiten-Transformation) mit Aspose.Drawing API für .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

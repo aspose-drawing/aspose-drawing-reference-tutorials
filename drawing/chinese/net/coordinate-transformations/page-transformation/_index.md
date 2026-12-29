@@ -81,10 +81,6 @@ url: /zh/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何绘制矩形 – 坐标系转换（页面转换）在 Aspose.Drawing for .NET 中
 
 ## 介绍
@@ -223,9 +219,3 @@ A: 您可以在 [here](https://purchase.aspose.com/buy) 购买。
 - [如何在 Aspose.Drawing for .NET 中设置单位 – 测量单位](/drawing/net/coordinate-transformations/units-of-measure/)
 - [全局转换](/drawing/net/coordinate-transformations/global-transformation/)
 - [逐步转换 – 坐标转换](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

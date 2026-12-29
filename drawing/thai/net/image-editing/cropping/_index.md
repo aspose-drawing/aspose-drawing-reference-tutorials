@@ -86,10 +86,6 @@ url: /th/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตัดภาพเป็น PNG เป็นชุดโดยใช้ Aspose.Drawing สำหรับ .NET
 
 ในคู่มือนี้คุณจะได้เรียนรู้ **วิธีตัดภาพเป็นชุด** เป็น PNG ด้วย Aspose.Drawing ซึ่งเป็นทางเลือกสมัยใหม่แบบข้ามแพลตฟอร์มของ System.Drawing หากคุณต้องการ **ตัดภาพเป็น PNG** อย่างรวดเร็ว เชื่อถือได้ และในปริมาณมากในสภาพแวดล้อม .NET คุณมาถูกที่แล้ว เราจะอธิบายขั้นตอนที่แน่นอนในการโหลดภาพ กำหนดพื้นที่การตัด และบันทึกผลลัพธ์เป็นไฟล์ PNG — ทั้งหมดโดยใช้ Aspose.Drawing คุณจะได้เห็นวิธีขยายกระบวนการภาพเดียวให้เป็น **pipeline การตัดภาพเป็นชุด** ที่สามารถ **ประมวลผลหลายภาพ** ในไม่กี่วินาที
@@ -226,10 +222,3 @@ A: ไปที่ [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44)
 **อัปเดตล่าสุด:** 2026-12-12  
 **ทดสอบด้วย:** Aspose.Drawing 24.11 สำหรับ .NET  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

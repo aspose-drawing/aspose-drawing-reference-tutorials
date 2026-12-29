@@ -64,10 +64,6 @@ url: /ar/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين لون القلم في Aspose.Drawing
 
 ## مقدمة
@@ -187,11 +183,3 @@ bitmap.Save("Your Document Directory" + @"Pens\Colors_out.png");
 - [كيفية حفظ bitmap كـ PNG أثناء رسم خطوط متعددة باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [كيفية ربط المسارات باستخدام Pen في Aspose.Drawing .NET](/drawing/net/pens/)
 - [تحسين جودة الصورة باستخدام Antialiasing في Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

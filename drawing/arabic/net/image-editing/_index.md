@@ -64,10 +64,6 @@ title: كيفية تحقيق تكبير الصور بدون فقدان الجو�
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحرير الصور
 
 ## مقدمة
@@ -210,10 +206,3 @@ A: تقبل Aspose.Drawing أبعادًا عائمة، وستقوم محرك إ�
 - [كيفية تحجيم الصور باستخدام Aspose.Drawing لـ .NET](/drawing/net/image-editing/scale/)
 - [تحسين جودة الصورة مع مضاد التعرجات في Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [تحميل، تحويل BMP إلى PNG وصيغ أخرى باستخدام Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

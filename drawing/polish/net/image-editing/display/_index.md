@@ -70,10 +70,6 @@ url: /pl/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz bitmapę jako PNG przy użyciu Aspose.Drawing
 
 ## Wprowadzenie
@@ -191,11 +187,3 @@ Teraz wiesz **jak zapisać png** przy użyciu Aspose.Drawing, jak narysować jed
 - [Ładuj, konwertuj BMP na PNG i inne formaty przy użyciu Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Jak skalować obrazy przy użyciu Aspose.Drawing dla .NET](/drawing/net/image-editing/scale/)
 - [Jak wsadowo przycinać obrazy do PNG przy użyciu Aspose.Drawing API dla .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

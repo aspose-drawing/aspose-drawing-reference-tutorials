@@ -74,10 +74,6 @@ url: /pl/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz obraz PNG w C# przy użyciu Aspose.Drawing i zainstalowanych czcionek
 
 ## Wprowadzenie
@@ -210,13 +206,6 @@ Postępując zgodnie z tymi krokami, nauczyłeś się, jak **zapisać obraz PNG 
 **Testowano z:** Aspose.Drawing 24.11 dla .NET  
 **Autor:** Aspose
 
-
-
-
-
-
-
-
 ```csharp
 bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 ```
@@ -226,11 +215,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Jak rysować tekst przy użyciu Aspose.Drawing dla .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Popraw jakość obrazu za pomocą antyaliasingu w Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Jak zapisać PNG przy użyciu Aspose.Drawing – Transformacja świata](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

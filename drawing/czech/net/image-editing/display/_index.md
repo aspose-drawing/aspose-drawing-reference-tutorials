@@ -69,10 +69,6 @@ url: /cs/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení bitmapy jako PNG s Aspose.Drawing
 
 ## Úvod
@@ -186,11 +182,3 @@ Nyní víte, **jak uložit png** pomocí Aspose.Drawing, jak kreslit jeden nebo 
 - [Načíst, převést BMP na PNG a další formáty s Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Jak škálovat obrázky s Aspose.Drawing pro .NET](/drawing/net/image-editing/scale/)
 - [Jak hromadně ořezávat obrázky na PNG pomocí Aspose.Drawing API pro .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

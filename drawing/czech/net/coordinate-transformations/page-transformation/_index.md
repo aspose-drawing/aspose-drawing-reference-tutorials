@@ -85,10 +85,6 @@ url: /cs/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakreslit obdélník – transformace souřadnicového systému (transformace stránky) v Aspose.Drawing pro .NET
 
 ## Úvod
@@ -227,9 +223,3 @@ Nyní už víte **jak nakreslit obdélník** grafiku s transformací na úrovni 
 - [Jak nastavit jednotku v Aspose.Drawing pro .NET – Jednotky měření](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Globální transformace](/drawing/net/coordinate-transformations/global-transformation/)
 - [Krok za krokem transformace – Transformace souřadnic](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

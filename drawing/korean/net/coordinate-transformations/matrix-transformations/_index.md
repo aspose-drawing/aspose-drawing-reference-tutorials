@@ -80,10 +80,6 @@ url: /ko/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Matrix 변환 튜토리얼: Aspose.Drawing for .NET에서 매트릭스 변환
 
 ## 소개
@@ -227,10 +223,3 @@ A: 라이선스는 **[here](https://purchase.aspose.com/buy)** 에서 구매하�
 - [Aspose.Drawing API for .NET를 사용한 사각형 그리기 – 좌표 시스템 변환(페이지 변환)](/drawing/net/coordinate-transformations/page-transformation/)
 - [Aspose.Drawing으로 PNG 저장 – 월드 변환](/drawing/net/coordinate-transformations/world-transformation/)
 - [단계별 변환 – 좌표 변환](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

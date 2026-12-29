@@ -56,10 +56,6 @@ url: /zh/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing for .NET 绘制弧线和其他形状
 
 ## 介绍
@@ -217,15 +213,8 @@ A: 有。调用 `DrawString` 前设置 `Graphics.TextRenderingHint = TextRenderi
 **测试环境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.Drawing for .NET 绘制椭圆](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [使用 Aspose.Drawing 绘制多条直线](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [如何创建位图 aspose.drawing – 在 .NET 中绘制多边形](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

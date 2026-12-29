@@ -64,10 +64,6 @@ url: /th/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าสีปากกาใน Aspose.Drawing
 
 ## บทนำ
@@ -187,11 +183,3 @@ bitmap.Save("Your Document Directory" + @"Pens\Colors_out.png");
 - [วิธีบันทึก bitmap เป็น PNG ขณะวาดหลายเส้นด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [วิธีเชื่อมต่อ Path ด้วย Pen ใน Aspose.Drawing .NET](/drawing/net/pens/)
 - [ปรับปรุงคุณภาพภาพด้วย Antialiasing ใน Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

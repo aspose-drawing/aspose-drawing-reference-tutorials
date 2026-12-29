@@ -52,10 +52,6 @@ url: /tr/net/rendering/antialiasing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Antialiasing kullanarak Aspose.Drawing ile bitmap oluşturma
 
 ## Giriş
@@ -184,11 +180,3 @@ C: Tam API referansı [burada](https://reference.aspose.com/drawing/net/) mevcut
 - [Aspose.Drawing API for .NET kullanarak bir bitmap'i PNG olarak kaydetme](/drawing/net/image-editing/display/)
 - [Aspose.Drawing for .NET ile Görüntüleri Ölçeklendirme](/drawing/net/image-editing/scale/)
 - [Aspose.Drawing ile birden fazla çizgi çizerken bitmap'i PNG olarak kaydetme](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

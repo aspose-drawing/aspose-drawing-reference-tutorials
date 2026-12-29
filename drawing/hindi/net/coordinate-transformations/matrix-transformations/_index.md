@@ -83,10 +83,6 @@ url: /hi/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मैट्रिक्स ट्रांसफ़ॉर्मेशन ट्यूटोरियल: Aspose.Drawing के लिए .NET में मैट्रिक्स ट्रांसफ़ॉर्मेशन
 
 ## परिचय
@@ -230,11 +226,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Matri
 - [आयत कैसे बनाएं – कोऑर्डिनेट सिस्टम ट्रांसफ़ॉर्मेशन (पेज ट्रांसफ़ॉर्मेशन) Aspose.Drawing API for .NET का उपयोग करके](/drawing/net/coordinate-transformations/page-transformation/)
 - [Aspose.Drawing के साथ PNG कैसे सहेजें – वर्ल्ड ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/world-transformation/)
 - [स्टेप बाय स्टेप ट्रांसफ़ॉर्मेशन – कोऑर्डिनेट ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

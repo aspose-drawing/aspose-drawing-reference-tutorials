@@ -65,10 +65,6 @@ url: /fr/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment tracer un arc et enregistrer une image PNG avec Aspose.Drawing
 
 ## Introduction
@@ -192,10 +188,3 @@ Vous savez maintenant **comment tracer un arc et enregistrer une image PNG** ave
 **Dernière mise à jour :** 2026-05-29  
 **Testé avec :** Aspose.Drawing 24.11 for .NET  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

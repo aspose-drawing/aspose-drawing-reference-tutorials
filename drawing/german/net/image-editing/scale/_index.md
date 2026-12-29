@@ -70,10 +70,6 @@ url: /de/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bitmap in C# mit Aspose.Drawing für .NET skaliert
 
 ## Einleitung
@@ -211,10 +207,3 @@ In diesem Tutorial haben wir den End‑zu‑End‑Workflow für **wie man Bitmap
 - [Wie man Bilder stapelweise zu PNG zuschneidet mit Aspose.Drawing API für .NET](/drawing/net/image-editing/cropping/)
 - [Laden, BMP zu PNG und andere Formate konvertieren mit Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Wie man Aspose.Drawing für .NET lizenziert – how to license aspose.drawing](/drawing/net/licensing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

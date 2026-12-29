@@ -79,10 +79,6 @@ url: /th/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำการแปลงเมทริกซ์: การแปลงเมทริกซ์ใน Aspose.Drawing สำหรับ .NET
 
 ## บทนำ
@@ -211,10 +207,3 @@ A: ซื้อไลเซนส์ของคุณ **[here](https://purchase
 - [วิธีวาดสี่เหลี่ยม – การแปลงระบบพิกัด (การแปลงหน้า) ด้วย Aspose.Drawing API สำหรับ .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [วิธีบันทึก PNG ด้วย Aspose.Drawing – การแปลงโลก](/drawing/net/coordinate-transformations/world-transformation/)
 - [การแปลงขั้นตอนต่อขั้นตอน – การแปลงระบบพิกัด](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ url: /zh/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Drawing 中绘制路径
 
 ## 如何使用 GraphicsPath – 介绍
@@ -183,11 +179,3 @@ A: 调用 `path.Reset()` 可移除所有图形并重新开始。
 - [保存位图为 PNG 并使用 Aspose.Drawing 绘制闭合曲线](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [保存位图 C# – 使用 Aspose.Drawing 绘制贝塞尔样条](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [如何保存图像并在 Aspose.Drawing 中绘制基数样条](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

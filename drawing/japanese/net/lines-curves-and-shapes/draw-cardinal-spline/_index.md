@@ -35,10 +35,6 @@ url: /ja/net/lines-curves-and-shapes/draw-cardinal-spline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG を保存し、Aspose.Drawing でカーディナルスプラインを描く方法
 
 ## はじめに
@@ -181,9 +177,3 @@ A5: 詳細情報やサンプルは包括的な [ドキュメント](https://refe
 **最終更新日:** 2026-05-29  
 **テスト環境:** Aspose.Drawing 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

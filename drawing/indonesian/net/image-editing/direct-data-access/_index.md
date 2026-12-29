@@ -68,10 +68,6 @@ url: /id/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membaca piksel dengan akses data langsung di Aspose.Drawing
 
 ## Pendahuluan
@@ -206,10 +202,3 @@ Jelajahi sumber daya tambahan di situs rilis Aspose [di sini](https://releases.a
 - [Cara Mengubah Ukuran Gambar Tanpa Kehilangan – Pengeditan Gambar dengan Aspose.Drawing](/drawing/net/image-editing/)
 - [Cara Mengubah Ukuran Gambar dengan Aspose.Drawing untuk .NET](/drawing/net/image-editing/scale/)
 - [Cara Memotong Gambar menjadi PNG dengan Aspose.Drawing untuk .NET](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ url: /hi/net/image-editing/load-save/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing के साथ BMP को PNG और अन्य फ़ॉर्मैट में बदलें
 
 ## परिचय
@@ -173,10 +169,3 @@ A5: आप इसे [here](https://purchase.aspose.com/buy) से खरीद
 **अंतिम अपडेट:** 2026-05-19  
 **परीक्षित संस्करण:** Aspose.Drawing 24.12 for .NET  
 **लेखक:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

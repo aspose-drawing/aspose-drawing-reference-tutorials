@@ -54,10 +54,6 @@ url: /fr/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment tracer un chemin, joindre des chemins avec des stylos et enregistrer l'image au format PNG
 
 ## Introduction
@@ -207,11 +203,3 @@ Dans ce guide, nous avons couvert comment créer des objets **draw path**, appli
 - [How to Draw Arc and Save Image PNG with Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [How to save bitmap as PNG while drawing multiple lines with Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [How to save a bitmap as PNG using the Aspose.Drawing API for .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

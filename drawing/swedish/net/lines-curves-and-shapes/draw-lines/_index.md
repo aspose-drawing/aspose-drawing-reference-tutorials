@@ -66,10 +66,6 @@ url: /sv/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara bitmap som PNG medan du ritar flera linjer med Aspose.Drawing
 
 ## Introduktion
@@ -198,15 +194,8 @@ I den här guiden har vi gått igenom allt du behöver för att **spara bitmap s
 **Tested With:** Aspose.Drawing 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Spara bitmap som PNG & rita slutna kurvor med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Spara bitmap C# – rita Bezier-splines med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Spara bitmap som PNG med solida penslar i Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

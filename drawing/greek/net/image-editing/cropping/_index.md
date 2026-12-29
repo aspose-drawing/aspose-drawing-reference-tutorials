@@ -90,10 +90,6 @@ url: /el/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κόψετε μαζικά εικόνες σε PNG χρησιμοποιώντας το Aspose.Drawing για .NET
 
 Σε αυτόν τον οδηγό θα μάθετε **πώς να κόψετε μαζικά** εικόνες σε PNG χρησιμοποιώντας το Aspose.Drawing, μια σύγχρονη δια‑πλατφορμική εναλλακτική λύση στο System.Drawing. Αν χρειάζεστε **περικοπή εικόνας σε PNG** γρήγορα, αξιόπιστα και σε κλίμακα σε περιβάλλον .NET, βρίσκεστε στο σωστό μέρος. Θα περάσουμε από τα ακριβή βήματα για τη φόρτωση μιας εικόνας, τον ορισμό της περιοχής περικοπής και την αποθήκευση του αποτελέσματος ως αρχείο PNG—όλα χρησιμοποιώντας το Aspose.Drawing. Θα δείτε επίσης πώς να επεκτείνετε τη ροή μιας μόνο εικόνας σε μια πλήρη **μαζική περικοπή** pipeline που μπορεί να **επεξεργαστεί πολλαπλές εικόνες** σε δευτερόλεπτα.
@@ -232,10 +228,3 @@ bitmap.Save("Your Document Directory" + @"Images\Cropping_out.png");
 **Τελευταία ενημέρωση:** 2026-12-12  
 **Δοκιμή με:** Aspose.Drawing 24.11 for .NET  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

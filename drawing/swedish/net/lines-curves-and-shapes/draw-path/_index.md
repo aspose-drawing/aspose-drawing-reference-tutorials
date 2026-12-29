@@ -39,10 +39,6 @@ url: /sv/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rita banor i Aspose.Drawing
 
 ## Hur man använder GraphicsPath – Introduktion
@@ -184,12 +180,3 @@ Grattis! Du har framgångsrikt lärt dig **how to use GraphicsPath** för att ri
 - [Spara bitmap som PNG & rita slutna kurvor med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Spara bitmap C# – rita Bezier‑splines med Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Hur man sparar bild och ritar kardinal‑splines i Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

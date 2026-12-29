@@ -67,10 +67,6 @@ url: /hi/net/coordinate-transformations/units-of-measure/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET में यूनिट सेट कैसे करें – माप की इकाइयाँ
 
 ## परिचय
@@ -212,9 +208,3 @@ A5: व्यापक दस्तावेज़ीकरण [यहाँ](ht
 **अंतिम अद्यतन:** 2026-05-24  
 **परीक्षण किया गया:** Aspose.Drawing 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

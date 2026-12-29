@@ -77,10 +77,6 @@ url: /nl/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teken rand rond afbeelding met Aspose.Drawing voor .NET
 
 ## Inleiding
@@ -236,11 +232,3 @@ A: Ja, je kunt een licentie aanschaffen [purchase a license](https://purchase.as
 - [Hoe een fotolijst maken met Aspose.Drawing voor .NET](/drawing/net/use-cases/photo-frame/)
 - [BMP laden, converteren naar PNG en andere formaten met Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Hoe een rechthoek tekenen – Coördinatensysteemtransformatie (pagina‑transformatie) met Aspose.Drawing API voor .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

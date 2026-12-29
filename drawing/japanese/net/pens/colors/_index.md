@@ -64,10 +64,6 @@ url: /ja/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing でペンの色を設定する方法
 
 ## はじめに
@@ -187,11 +183,3 @@ A: はい、無料トライアルは **[Aspose.Drawing ダウンロードペー�
 - [Aspose.Drawing で複数の線を描画しながらビットマップを PNG として保存する方法](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing .NET でペンを使用してパスを結合する方法](/drawing/net/pens/)
 - [Aspose.Drawing でアンチエイリアシングによる画像品質向上](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

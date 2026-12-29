@@ -65,10 +65,6 @@ url: /hi/net/lines-curves-and-shapes/draw-closed-curve/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बिटमैप बनाएं और Aspose.Drawing के साथ PNG के रूप में सहेजें
 
 ## परिचय
@@ -180,15 +176,8 @@ A: समुदाय और स्टाफ सहायता के लिए
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Drawing API for .NET का उपयोग करके बिटमैप को PNG के रूप में कैसे सहेजें](/drawing/net/image-editing/display/)
 - [Aspose.Drawing के साथ कई लाइनों को ड्रॉ करते हुए बिटमैप को PNG के रूप में कैसे सहेजें](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing में बिटमैप बनाएं – .NET में पॉलीगॉन ड्रॉ करें](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

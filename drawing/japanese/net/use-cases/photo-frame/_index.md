@@ -75,10 +75,6 @@ url: /ja/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET を使用して画像に枠線を描く
 
 ## はじめに
@@ -225,11 +221,3 @@ A: はい、商用利用には [ライセンスを購入](https://purchase.aspos
 - [Aspose.Drawing for .NET を使用したフォトフレームの作成方法](/drawing/net/use-cases/photo-frame/)
 - [Aspose.Drawing を使用した BMP のロード、PNG への変換およびその他フォーマット](/drawing/net/image-editing/load-save/)
 - [Aspose.Drawing API for .NET を使用した矩形描画 – 座標系変換（ページ変換）](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

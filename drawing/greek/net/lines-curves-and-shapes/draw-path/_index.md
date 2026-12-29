@@ -39,10 +39,6 @@ url: /el/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σχεδίαση Διαδρομών με το Aspose.Drawing
 
 ## Πώς να Χρησιμοποιήσετε το GraphicsPath – Εισαγωγή
@@ -179,12 +175,3 @@ A5: Ναι, μπορείτε να αγοράσετε το Aspose.Drawing [here](
 - [Αποθήκευση Bitmap ως PNG & Σχεδίαση Κλειστών Καμπυλών με το Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Αποθήκευση Bitmap C# – Σχεδίαση Bezier Splines με το Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Πώς να Αποθηκεύσετε Εικόνα και να Σχεδιάσετε Cardinal Splines στο Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

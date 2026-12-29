@@ -52,10 +52,6 @@ url: /zh/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何混合 alpha：使用 Aspose.Drawing 的渲染技术
 
 ## 介绍
@@ -147,15 +143,8 @@ Alpha blending 是 .NET 图形中惊艳半透明效果的秘密调料。使用 A
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [在 Aspose.Drawing 中设置裁剪区域 – .NET 指南](/drawing/net/rendering/clipping/)
 - [在 Aspose.Drawing 中填充区域 – .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [矩阵变换教程：Aspose.Drawing 中的矩阵变换 for .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

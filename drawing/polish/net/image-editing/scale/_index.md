@@ -70,10 +70,6 @@ url: /pl/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić rozmiar bitmapy c# przy użyciu Aspose.Drawing dla .NET
 
 ## Wprowadzenie
@@ -211,11 +207,3 @@ W tym samouczku omówiliśmy kompleksowy przepływ pracy dla **jak zmienić rozm
 - [Jak wsadowo przycinać obrazy do PNG przy użyciu Aspose.Drawing API dla .NET](/drawing/net/image-editing/cropping/)
 - [Wczytaj, konwertuj BMP do PNG i inne formaty przy użyciu Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Jak licencjonować Aspose.Drawing dla .NET – jak licencjonować aspose.drawing](/drawing/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

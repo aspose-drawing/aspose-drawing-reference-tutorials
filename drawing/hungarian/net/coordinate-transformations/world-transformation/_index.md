@@ -79,10 +79,6 @@ url: /hu/net/coordinate-transformations/world-transformation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljuk a rajzot PNG-re az Aspose.Drawing segítségével – világtranszformáció
 
 ## Bitmap mentése PNG-ként – bevezetés
@@ -235,11 +231,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\World
 - [Mátrix transzformációs oktatóanyag: mátrix transzformációk az Aspose.Drawing .NET számára](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Hogyan forgassunk képet az Aspose.Drawing globális transzformációval](/drawing/net/coordinate-transformations/global-transformation/)
 - [Koordináta rendszer transzformáció – oldal transzformáció az Aspose.Drawing .NET számára](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

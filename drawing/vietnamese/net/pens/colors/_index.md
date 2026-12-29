@@ -65,10 +65,6 @@ url: /vi/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt màu bút trong Aspose.Drawing
 
 ## Giới thiệu
@@ -188,11 +184,3 @@ Trong hướng dẫn này, chúng tôi đã trình bày cách **đặt màu bút
 - [Cách lưu bitmap dưới dạng PNG khi vẽ nhiều đường với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cách nối các đường dẫn bằng Pen trong Aspose.Drawing .NET](/drawing/net/pens/)
 - [Cải thiện chất lượng ảnh với Antialiasing trong Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

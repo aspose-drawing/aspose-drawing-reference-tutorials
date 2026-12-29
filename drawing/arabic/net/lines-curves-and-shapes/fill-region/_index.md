@@ -75,10 +75,6 @@ url: /ar/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ملء المنطقة في Aspose.Drawing
 
 إنشاء رسومات جذابة بصريًا غالبًا ما يتضمن **how to fill region** بالألوان أو الأنماط أو التدرجات. تقدم Aspose.Drawing لـ .NET واجهة برمجة تطبيقات نظيفة وعالية الأداء لمعالجة هذه المهمة، سواء كنت تبني محرك تقارير، أداة تصميم، أو تولد صورًا ديناميكية في الوقت الفعلي. في هذا الدرس ستشاهد بالضبط **how to fill region** خطوة بخطوة، من إعداد الـ bitmap إلى حفظ الصورة النهائية.
@@ -196,14 +192,8 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\FillRegion_out.png")
 **تم الاختبار مع:** Aspose.Drawing 24.11 for .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحديد منطقة القص في Aspose.Drawing – دليل .NET](/drawing/net/rendering/clipping/)
 - [كيفية رسم أقواس وأشكال أخرى باستخدام Aspose.Drawing لـ .NET](/drawing/net/lines-curves-and-shapes/)
 - [كيفية رسم مستطيل – تحويل نظام الإحداثيات (تحويل الصفحة) باستخدام Aspose.Drawing API لـ .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

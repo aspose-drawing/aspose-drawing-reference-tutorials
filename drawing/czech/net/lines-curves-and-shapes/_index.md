@@ -58,10 +58,6 @@ url: /cs/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kreslit oblouky a další tvary pomocí Aspose.Drawing pro .NET
 
 ## Úvod
@@ -194,15 +190,8 @@ Naučte se vyplňovat oblasti v Aspose.Drawing pro .NET pomocí tohoto krok‑za
 **Testováno s:** Aspose.Drawing 24.11 pro .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak kreslit elipsu s Aspose.Drawing pro .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Kreslit více čar s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Jak vytvořit bitmapu aspose.drawing – Kreslit mnohoúhelníky v .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

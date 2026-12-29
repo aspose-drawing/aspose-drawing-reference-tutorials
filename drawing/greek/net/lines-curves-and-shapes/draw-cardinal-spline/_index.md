@@ -36,10 +36,6 @@ url: /el/net/lines-curves-and-shapes/draw-cardinal-spline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε PNG και να σχεδιάσετε Καρδινάλια Σπλάινς με Aspose.Drawing
 
 ## Εισαγωγή
@@ -180,9 +176,3 @@ A5: Ανατρέξτε στην ολοκληρωμένη [τεκμηρίωση](
 **Τελευταία ενημέρωση:** 2026-05-29  
 **Δοκιμή με:** Aspose.Drawing 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

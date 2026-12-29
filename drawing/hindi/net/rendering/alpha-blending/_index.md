@@ -49,10 +49,6 @@ url: /hi/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing में Alpha Blending
 
 ## परिचय
@@ -175,14 +171,8 @@ A: हाँ, आप बिटमैप को नए `Graphics` सतह प�
 **परीक्षित संस्करण:** Aspose.Drawing 24.12 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Alpha ब्लेंड कैसे करें: Aspose.Drawing के साथ रेंडरिंग तकनीकें](/drawing/net/rendering/)
 - [Aspose.Drawing में सॉलिड ब्रशेज़ के साथ बिटमैप सहेजें](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [उच्च प्रदर्शन इमेज प्रोसेसिंग: Aspose.Drawing में डायरेक्ट डेटा एक्सेस](/drawing/net/image-editing/direct-data-access/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -84,10 +84,6 @@ url: /cs/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit fotografický rám .NET s Aspose.Drawing
 
 ## Úvod
@@ -194,11 +190,3 @@ A: Aspose nabízí trvalé, předplatné a cloudové licenční modely. Kontaktu
 - [Jak nakreslit obdélník s Aspose.Drawing pro .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Jak nakreslit text s Aspose.Drawing pro .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Jak přidat popisky s Aspose.Drawing pro .NET](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

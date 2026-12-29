@@ -52,10 +52,6 @@ url: /vi/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách vẽ văn bản lên hình ảnh với Aspose.Drawing cho .NET
 
 ## Giới thiệu
@@ -200,11 +196,3 @@ Trả lời: Các ví dụ đã được kiểm thử với Aspose.Drawing 24.11
 - [Tạo Đồ họa Bitmap C# – Lưu ảnh PNG và làm việc với phông chữ đã cài đặt trong Aspose.Drawing](/drawing/net/text-and-fonts/installed-fonts/)
 - [Cách lưu bitmap dưới dạng PNG bằng API Aspose.Drawing cho .NET](/drawing/net/image-editing/display/)
 - [Văn bản trên hình ảnh](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

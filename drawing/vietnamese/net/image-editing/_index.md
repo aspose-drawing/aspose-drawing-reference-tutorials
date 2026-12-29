@@ -65,10 +65,6 @@ title: Cách đạt được việc phóng to ảnh không mất dữ liệu v�
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa hình ảnh
 
 ## Giới thiệu
@@ -209,10 +205,3 @@ A: Aspose.Drawing chấp nhận kích thước dạng floating‑point, và engi
 - [Cách thay đổi kích thước ảnh với Aspose.Drawing cho .NET](/drawing/net/image-editing/scale/)
 - [Cải thiện chất lượng ảnh với Antialiasing trong Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Tải, chuyển đổi BMP sang PNG và các định dạng khác với Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

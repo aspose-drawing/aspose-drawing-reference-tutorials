@@ -77,10 +77,6 @@ url: /pt/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Bitmap como PNG com Pincéis Sólidos no Aspose.Drawing
 
 ## Introdução
@@ -213,10 +209,3 @@ A: Aspose.Drawing é multiplataforma; o mesmo código roda em Linux e macOS ao d
 - [Salvar Bitmap como PNG e Desenhar Curvas Fechadas com Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Salvar Bitmap como PNG Usando Transformação no Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [Como Recortar Imagem para PNG com Aspose.Drawing para .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

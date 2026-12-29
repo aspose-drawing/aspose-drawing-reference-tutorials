@@ -67,10 +67,6 @@ url: /el/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το χρώμα του πένους στο Aspose.Drawing
 
 ## Εισαγωγή
@@ -190,10 +186,3 @@ bitmap.Save("Your Document Directory" + @"Pens\Colors_out.png");
 - [Πώς να αποθηκεύσετε bitmap ως PNG ενώ σχεδιάζετε πολλαπλές γραμμές με Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Πώς να ενώσετε διαδρομές με πένους στο Aspose.Drawing .NET](/drawing/net/pens/)
 - [Βελτίωση ποιότητας εικόνας με Antialiasing στο Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

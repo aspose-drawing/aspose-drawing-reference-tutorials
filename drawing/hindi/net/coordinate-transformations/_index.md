@@ -72,10 +72,6 @@ url: /hi/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing .NET के साथ पेज ट्रांसफ़ॉर्मेशन कैसे लागू करें
 
 ## परिचय
@@ -201,11 +197,3 @@ Aspose.Drawing for .NET में वर्ल्ड ट्रांसफ़ॉ
 - [ग्लोबल ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/global-transformation/)
 - [लोकल ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/local-transformation/)
 - [मैट्रिक्स ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

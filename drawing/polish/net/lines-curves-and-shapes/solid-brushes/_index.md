@@ -78,10 +78,6 @@ url: /pl/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz bitmapę jako PNG z użyciem stałych pędzli w Aspose.Drawing
 
 ## Wprowadzenie
@@ -210,10 +206,3 @@ O: Aspose.Drawing jest wieloplatformowy; ten sam kod działa na Linux i macOS pr
 - [Zapisz bitmapę jako PNG i rysuj zamknięte krzywe z Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Zapisz bitmapę jako PNG używając transformacji w Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [Jak przyciąć obraz do PNG z Aspose.Drawing dla .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

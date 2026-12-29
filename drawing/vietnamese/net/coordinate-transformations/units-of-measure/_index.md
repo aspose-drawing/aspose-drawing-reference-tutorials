@@ -68,10 +68,6 @@ url: /vi/net/coordinate-transformations/units-of-measure/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Đơn Vị trong Aspose.Drawing cho .NET – Đơn Vị Đo Lường
 
 ## Giới thiệu
@@ -213,10 +209,3 @@ A5: Tài liệu đầy đủ có sẵn [tại đây](https://reference.aspose.co
 **Cập Nhật Cuối Cùng:** 2026-05-24  
 **Được Kiểm Tra Với:** Aspose.Drawing 24.11 for .NET  
 **Tác Giả:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /ko/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스트 오버플로 방지 – Aspose.Drawing으로 텍스트 정렬 설정
 
 ## 소개
@@ -215,14 +211,8 @@ A: `bitmap.Save`에서 파일 확장자를 변경하고 필요에 따라 `ImageF
 **테스트 환경:** Aspose.Drawing 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Drawing for .NET으로 텍스트 그리기](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing에서 이미지에 텍스트 추가](/drawing/net/use-cases/text-on-image/)
 - [Aspose.Drawing for .NET으로 텍스트와 폰트 그리기](/drawing/net/text-and-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

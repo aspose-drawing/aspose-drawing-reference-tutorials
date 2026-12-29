@@ -82,10 +82,6 @@ url: /zh/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing 创建 .NET 照片框架
 
 ## 介绍
@@ -194,11 +190,3 @@ A: Aspose 提供永久授权、订阅授权和基于云的授权模式。请联�
 - [How to Draw Rectangle with Aspose.Drawing for .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [How to Draw Text with Aspose.Drawing for .NET](/drawing/net/text-and-fonts/draw-text/)
 - [How to Add Callouts with Aspose.Drawing for .NET](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /hu/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bitmap mentése PNG formátumban több vonal rajzolásával az Aspose.Drawing használatával
 
 ## Bevezetés
@@ -205,15 +201,8 @@ Ebben az útmutatóban mindent lefedtünk, ami szükséges a **bitmap PNG formá
 **Tested With:** Aspose.Drawing 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Bitmap mentése PNG‑ként és zárt görbék rajzolása az Aspose.Drawing használatával](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Bitmap mentése C#‑ban – Bézier görbék rajzolása az Aspose.Drawing segítségével](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Bitmap mentése PNG‑ként szilárd ecsetekkel az Aspose.Drawing-ben](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

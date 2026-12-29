@@ -51,10 +51,6 @@ url: /de/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Pfade zeichnet, Pfade mit Stiften verbindet und das Bild als PNG speichert
 
 ## Einführung
@@ -202,11 +198,3 @@ In diesem Leitfaden haben wir behandelt, wie man **draw path**‑Objekte erstell
 - [Wie man einen Bogen zeichnet und das Bild als PNG speichert mit Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Wie man ein Bitmap als PNG speichert, während man mehrere Linien mit Aspose.Drawing zeichnet](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Wie man ein Bitmap als PNG speichert mit der Aspose.Drawing API für .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

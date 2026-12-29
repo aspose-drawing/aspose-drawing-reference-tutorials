@@ -76,10 +76,6 @@ url: /cs/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyplnit oblast v Aspose.Drawing
 
 Vytváření vizuálně atraktivní grafiky často zahrnuje **jak vyplnit oblast** barvami, vzory nebo přechody. Aspose.Drawing pro .NET vám poskytuje čisté, vysoce výkonné API pro řešení tohoto úkolu, ať už budujete reportingový engine, designový nástroj nebo generujete dynamické obrázky za běhu. V tomto tutoriálu uvidíte přesně **jak vyplnit oblast** krok za krokem, od nastavení bitmapy až po uložení finálního obrázku.
@@ -197,15 +193,8 @@ Vyplňování oblastí pomocí Aspose.Drawing je jednoduchá, ale výkonná tech
 **Testováno s:** Aspose.Drawing 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Nastavení ořezové oblasti v Aspose.Drawing – .NET průvodce](/drawing/net/rendering/clipping/)
 - [Jak kreslit oblouky a další tvary s Aspose.Drawing pro .NET](/drawing/net/lines-curves-and-shapes/)
 - [Jak kreslit obdélník – Transformace souřadnicového systému (transformace stránky) pomocí Aspose.Drawing API pro .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

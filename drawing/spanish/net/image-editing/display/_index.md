@@ -69,10 +69,6 @@ url: /es/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar mapa de bits como PNG con Aspose.Drawing
 
 ## Introducción
@@ -190,11 +186,3 @@ Ahora sabes **cómo guardar png** con Aspose.Drawing, cómo dibujar una o varias
 - [Cargar, convertir BMP a PNG y otros formatos con Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Cómo escalar imágenes con Aspose.Drawing para .NET](/drawing/net/image-editing/scale/)
 - [Cómo recortar imágenes en lote a PNG con la API Aspose.Drawing para .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

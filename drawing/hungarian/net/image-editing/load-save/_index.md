@@ -32,10 +32,6 @@ url: /hu/net/image-editing/load-save/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BMP konvertálása PNG-re és más formátumokra az Aspose.Drawing segítségével
 
 ## Bevezetés
@@ -175,10 +171,3 @@ Most már rendelkezik egy stabil, termelés‑kész mintával a **BMP PNG-re kon
 **Last Updated:** 2026-05-19  
 **Tested With:** Aspose.Drawing 24.12 for .NET  
 **Author:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

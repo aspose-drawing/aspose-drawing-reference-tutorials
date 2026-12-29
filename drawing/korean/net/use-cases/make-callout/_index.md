@@ -45,10 +45,6 @@ url: /ko/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET으로 호출선 추가하는 방법
 
 ## 소개
@@ -196,14 +192,8 @@ A: 물론입니다! 무료 체험을 [여기](https://releases.aspose.com/)에�
 **테스트 환경:** Aspose.Drawing 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Drawing for .NET으로 호와 기타 도형 그리기](/drawing/net/lines-curves-and-shapes/)
 - [행렬 변환 튜토리얼: Aspose.Drawing for .NET에서 행렬 변환](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Aspose.Drawing .NET에서 Pen으로 경로 연결하기](/drawing/net/pens/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

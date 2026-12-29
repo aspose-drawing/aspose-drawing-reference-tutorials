@@ -72,10 +72,6 @@ url: /ar/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق تحويل الصفحة باستخدام Aspose.Drawing .NET
 
 ## مقدمة
@@ -203,11 +199,3 @@ weight: 20
 - [التحويل العالمي](/drawing/net/coordinate-transformations/global-transformation/)
 - [التحويل المحلي](/drawing/net/coordinate-transformations/local-transformation/)
 - [التحويلات المصفوفية](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

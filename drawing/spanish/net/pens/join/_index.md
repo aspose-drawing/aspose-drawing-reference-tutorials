@@ -51,10 +51,6 @@ url: /es/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dibujar rutas, unir rutas con lápices y guardar la imagen como PNG
 
 ## Introducción
@@ -204,11 +200,3 @@ En esta guía cubrimos cómo **draw path** objetos, aplicar diferentes estilos `
 - [Cómo dibujar arco y guardar imagen PNG con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Cómo guardar bitmap como PNG mientras se dibujan múltiples líneas con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cómo guardar un bitmap como PNG usando la API Aspose.Drawing para .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

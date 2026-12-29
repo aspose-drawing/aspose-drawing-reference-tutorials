@@ -28,10 +28,6 @@ schemas:
       but handle thread‑safe disposal of `Bitmap` objects.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert BMP to PNG and Other Formats with Aspose.Drawing
 
 ## Introduction
@@ -171,10 +167,3 @@ You now have a solid, production‑ready pattern to **convert BMP to PNG**, perf
 **Last Updated:** 2026-05-19  
 **Tested With:** Aspose.Drawing 24.12 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

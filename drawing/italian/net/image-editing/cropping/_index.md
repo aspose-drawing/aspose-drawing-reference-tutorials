@@ -88,10 +88,6 @@ url: /it/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire il ritaglio batch di immagini in PNG usando Aspose.Drawing per .NET
 
 In questa guida imparerai **come eseguire il ritaglio batch** di immagini in PNG usando Aspose.Drawing, un'alternativa moderna cross‑platform a System.Drawing. Se hai bisogno di **ritagliare un'immagine in PNG** rapidamente, in modo affidabile e su larga scala in un ambiente .NET, sei nel posto giusto. Ti mostreremo passo passo come caricare un'immagine, definire l'area di ritaglio e salvare il risultato come file PNG—tutto usando Aspose.Drawing. Vedrai anche come estendere il flusso a immagine singola in una pipeline completa di **ritaglio batch** che può **elaborare più immagini** in pochi secondi.
@@ -230,10 +226,3 @@ A: Vai al [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) per chie
 **Ultimo aggiornamento:** 2026-12-12  
 **Testato con:** Aspose.Drawing 24.11 for .NET  
 **Autore:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

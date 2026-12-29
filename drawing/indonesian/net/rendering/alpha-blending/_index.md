@@ -50,10 +50,6 @@ url: /id/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alpha Blending dalam Aspose.Drawing
 
 ## Pendahuluan
@@ -181,15 +177,8 @@ A: Ya, Anda dapat menggambar bitmap ke permukaan `Graphics` baru dengan kuas sem
 **Tested With:** Aspose.Drawing 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [How to Blend Alpha: Rendering Techniques with Aspose.Drawing](/drawing/net/rendering/)
 - [Save Bitmap with Solid Brushes in Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [High Performance Image Processing: Direct Data Access in Aspose.Drawing](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

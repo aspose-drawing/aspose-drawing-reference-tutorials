@@ -67,10 +67,6 @@ url: /it/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prevenire il traboccamento del testo – Impostare l'allineamento del testo con Aspose.Drawing
 
 ## Introduzione
@@ -219,15 +215,8 @@ A: Cambia semplicemente l'estensione del file in `bitmap.Save` e, se necessario,
 **Testato con:** Aspose.Drawing 24.11 per .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come disegnare testo con Aspose.Drawing per .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Aggiungere testo su immagini in Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
 - [Come disegnare testo e font con Aspose.Drawing per .NET](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

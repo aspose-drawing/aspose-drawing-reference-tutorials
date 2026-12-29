@@ -51,10 +51,6 @@ url: /tr/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yol Çizme, Kalemlerle Yolları Birleştirme ve Görüntüyü PNG Olarak Kaydetme
 
 ## Giriş
@@ -204,11 +200,3 @@ Bu rehberde **draw path** nesnelerini nasıl oluşturacağınızı, farklı `Lin
 - [Aspose.Drawing ile Yay Çizme ve Görüntüyü PNG Olarak Kaydetme](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Aspose.Drawing ile birden fazla çizgi çizerken bitmap'i PNG olarak kaydetme](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing API for .NET kullanarak bitmap'i PNG olarak kaydetme](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

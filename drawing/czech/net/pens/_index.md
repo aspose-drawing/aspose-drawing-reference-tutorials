@@ -53,10 +53,6 @@ url: /cs/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kreslit vektorovou grafiku se spojeními per v Aspose.Drawing
 
 ## Úvod
@@ -160,11 +156,3 @@ A: Zakulacené nebo zkosené spoje vyžadují více výpočtů; pro vysoký obje
 - [Jak uložit bitmapu jako PNG při kreslení více čar s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Jak nakreslit oblouk a uložit obrázek PNG s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Uložit bitmapu C# – Nakreslit Bézierovy spline s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

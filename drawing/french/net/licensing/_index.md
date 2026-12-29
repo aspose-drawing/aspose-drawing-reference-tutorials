@@ -70,10 +70,6 @@ url: /fr/net/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment licencier Aspose.Drawing pour .NET – comment licencier aspose.drawing
 
 ## Introduction
@@ -154,10 +150,3 @@ R : Pour des raisons de sécurité, évitez de valider le fichier de licence d
 **Dernière mise à jour :** 2026-05-24  
 **Testé avec :** Aspose.Drawing 24.11 for .NET  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

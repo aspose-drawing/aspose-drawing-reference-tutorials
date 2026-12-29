@@ -68,10 +68,6 @@ url: /ko/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET을 사용한 C# 비트맵 크기 조정 방법
 
 ## 소개
@@ -209,11 +205,3 @@ A: 예, Aspose.Drawing은 `NearestNeighbor`, `Bilinear`, `Bicubic`, `HighQuality
 - [Aspose.Drawing API for .NET을 사용한 이미지 일괄 자르기 및 PNG 변환 방법](/drawing/net/image-editing/cropping/)
 - [Aspose.Drawing을 사용하여 BMP를 PNG 및 기타 형식으로 로드·변환하는 방법](/drawing/net/image-editing/load-save/)
 - [Aspose.Drawing for .NET 라이선스 적용 방법 – aspose.drawing 라이선스 적용](/drawing/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

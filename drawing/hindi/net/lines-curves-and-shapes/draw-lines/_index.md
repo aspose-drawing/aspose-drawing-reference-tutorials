@@ -67,10 +67,6 @@ url: /hi/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बिटमैप को PNG के रूप में सहेजें जबकि Aspose.Drawing के साथ कई रेखाएँ बनाएं
 
 ## परिचय
@@ -199,15 +195,8 @@ A: हाँ, आप Aspose.Drawing को व्यावसायिक प्
 **परीक्षण किया गया:** Aspose.Drawing 24.12 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Drawing के साथ बिटमैप को PNG के रूप में सहेजें और बंद वक्र बनाएं](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [C# में बिटमैप सहेजें – Aspose.Drawing के साथ बीज़ियर स्प्लाइन बनाएं](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Aspose.Drawing में सॉलिड ब्रश के साथ बिटमैप को PNG के रूप में सहेजें](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

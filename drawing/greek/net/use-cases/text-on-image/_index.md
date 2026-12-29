@@ -71,10 +71,6 @@ url: /el/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε επικάλυψη κειμένου σε εικόνες με Aspose.Drawing
 
 ## Εισαγωγή
@@ -209,11 +205,3 @@ A: Απόλυτα. Ορίστε το χρώμα του πινέλου χρησι
 - [Πώς να σχεδιάσετε κείμενο και γραμματοσειρές με το Aspose.Drawing για .NET](/drawing/net/text-and-fonts/)
 - [Πώς να σχεδιάσετε κείμενο με το Aspose.Drawing για .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Πώς να σχεδιάσετε ορθογώνιο – Μετασχηματισμός συστήματος συντεταγμένων (Μετασχηματισμός σελίδας) χρησιμοποιώντας το Aspose.Drawing API για .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

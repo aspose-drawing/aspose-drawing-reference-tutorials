@@ -45,10 +45,6 @@ url: /ja/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET を使用したコールアウトの追加方法
 
 ## はじめに
@@ -194,15 +190,8 @@ A: もちろんです！無料トライアルは [here](https://releases.aspose.
 **テスト環境:** Aspose.Drawing 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Drawing for .NET で円弧やその他の形状を描く方法](/drawing/net/lines-curves-and-shapes/)
 - [行列変換チュートリアル: Aspose.Drawing for .NET の行列変換](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Aspose.Drawing .NET で Pen を使用してパスを結合する方法](/drawing/net/pens/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

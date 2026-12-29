@@ -65,10 +65,6 @@ url: /de/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Stiftfarbe in Aspose.Drawing festlegt
 
 ## Einführung
@@ -186,11 +182,3 @@ In diesem Leitfaden haben wir behandelt, wie man **set pen color**, **draw color
 - [Wie man ein Bitmap als PNG speichert, während man mehrere Linien mit Aspose.Drawing zeichnet](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Wie man Pfade mit Pen in Aspose.Drawing .NET verbindet](/drawing/net/pens/)
 - [Verbesserung der Bildqualität mit Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

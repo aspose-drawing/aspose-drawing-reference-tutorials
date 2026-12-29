@@ -49,10 +49,6 @@ url: /ru/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по векторной графике: пользовательские кисти и матричные преобразования  
 
 ## Введение  
@@ -164,10 +160,3 @@ A: Пожизненная или подписочная лицензия от As
 - [How to Draw Rectangle – Coordinate System Transformation (Page Transformation) using Aspose.Drawing API for .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [How to Set Unit in Aspose.Drawing for .NET – Units of Measure](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Improve Image Quality with Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

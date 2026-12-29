@@ -58,10 +58,6 @@ url: /it/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come disegnare archi e altre forme con Aspose.Drawing per .NET
 
 ## Introduzione
@@ -194,15 +190,8 @@ Impara a riempire regioni in Aspose.Drawing per .NET con questo tutorial passo�
 **Testato con:** Aspose.Drawing 24.11 per .NET  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come disegnare un'ellisse con Aspose.Drawing per .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Disegnare più linee con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Come creare bitmap aspose.drawing – Disegnare poligoni in .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

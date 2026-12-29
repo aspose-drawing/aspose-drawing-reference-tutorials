@@ -78,10 +78,6 @@ url: /vi/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu bitmap dưới dạng png bằng cách biến đổi trong Aspose.Drawing
 
 ## Giới thiệu
@@ -234,10 +230,3 @@ Bằng cách làm theo hướng dẫn này, bạn giờ đã biết **cách lưu
 - [Hướng dẫn Biến đổi Ma trận: Biến đổi Ma trận trong Aspose.Drawing cho .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Cách Lưu PNG với Aspose.Drawing – Biến đổi Thế giới](/drawing/net/coordinate-transformations/world-transformation/)
 - [Tải, Chuyển đổi BMP sang PNG và Các Định dạng Khác với Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

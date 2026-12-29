@@ -82,10 +82,6 @@ url: /zh-hant/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Drawing for .NET 中繪製矩形 – 坐標系統轉換（頁面轉換）
 
 ## 介紹
@@ -224,9 +220,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\PageT
 - [如何在 Aspose.Drawing for .NET 中設定單位 – 測量單位](/drawing/net/coordinate-transformations/units-of-measure/)
 - [全域轉換](/drawing/net/coordinate-transformations/global-transformation/)
 - [逐步轉換 – 坐標系統轉換](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

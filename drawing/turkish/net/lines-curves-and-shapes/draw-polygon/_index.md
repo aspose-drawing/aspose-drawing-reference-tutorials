@@ -44,10 +44,6 @@ url: /tr/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bitmap aspose.drawing oluşturma ve .NET'te çokgen çizme
 
 ## Giriş
@@ -179,15 +175,8 @@ A: Sorular sormak ve örnekleri paylaşmak için [Aspose.Drawing Forum](https://
 **Test Edilen:** Aspose.Drawing 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Drawing API for .NET kullanarak bir bitmap'i PNG olarak kaydetme](/drawing/net/image-editing/display/)
 - [Aspose.Drawing for .NET ile Dikdörtgen Çizme](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Bitmap Graphics C# Oluşturma – PNG Görüntüsü Kaydetme ve Aspose.Drawing'de Yüklü Yazı Tipleriyle Çalışma](/drawing/net/text-and-fonts/installed-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

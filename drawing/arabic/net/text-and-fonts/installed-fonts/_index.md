@@ -72,10 +72,6 @@ url: /ar/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ صورة PNG في C# باستخدام Aspose.Drawing والخطوط المثبتة
 
 ## مقدمة
@@ -208,13 +204,6 @@ for (int i = 0; i < 6 && i < fonts.Families.Length; ++i)
 **تم الاختبار مع:** Aspose.Drawing 24.11 for .NET  
 **المؤلف:** Aspose
 
-
-
-
-
-
-
-
 ```csharp
 bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 ```
@@ -224,11 +213,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [كيفية رسم النص باستخدام Aspose.Drawing لـ .NET](/drawing/net/text-and-fonts/draw-text/)
 - [تحسين جودة الصورة باستخدام Antialiasing في Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [كيفية حفظ PNG باستخدام Aspose.Drawing – التحويل العالمي](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

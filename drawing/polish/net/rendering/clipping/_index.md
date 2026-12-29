@@ -74,10 +74,6 @@ url: /pl/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć ścieżkę przycinania za pomocą Aspose.Drawing w .NET
 
 ## Wprowadzenie
@@ -231,11 +227,3 @@ Teraz opanowałeś, jak **tworzyć ścieżkę przycinania**, **przycinać zawart
 - [Jak narysować prostokąt – Transformacja układu współrzędnych (Transformacja strony) przy użyciu Aspose.Drawing API dla .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Jak narysować łuk i zapisać obraz PNG przy użyciu Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Popraw jakość obrazu za pomocą antyaliasingu w Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

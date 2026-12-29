@@ -58,10 +58,6 @@ url: /th/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดส่วนโค้งและรูปร่างอื่น ๆ ด้วย Aspose.Drawing สำหรับ .NET
 
 ## บทนำ
@@ -218,15 +214,8 @@ A: ใช่ ตั้งค่า `Graphics.TextRenderingHint = TextRenderingHi
 **ทดสอบด้วย:** Aspose.Drawing 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีวาด Ellipse ด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [วาดหลายเส้นด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [วิธีสร้าง bitmap aspose.drawing – วาด Polygons ใน .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

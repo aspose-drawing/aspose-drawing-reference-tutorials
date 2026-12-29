@@ -84,10 +84,6 @@ url: /pt/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar moldura de foto .NET com Aspose.Drawing
 
 ## Introdução
@@ -196,11 +192,3 @@ A: Aspose oferece modelos de licenciamento perpétuo, por assinatura e baseado e
 - [Como Desenhar Retângulo com Aspose.Drawing para .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Como Desenhar Texto com Aspose.Drawing para .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Como Adicionar Anotações com Aspose.Drawing para .NET](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

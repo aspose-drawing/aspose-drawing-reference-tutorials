@@ -69,10 +69,6 @@ url: /ar/net/text-and-fonts/hinting/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين عرض الخطوط باستخدام التلميح في Aspose.Drawing
 
 ## مقدمة
@@ -206,15 +202,8 @@ private static void DrawText(Graphics graphics, string familyName, int y)
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية رسم النص باستخدام Aspose.Drawing لـ .NET](/drawing/net/text-and-fonts/draw-text/)
 - [ضبط محاذاة النص باستخدام Aspose.Drawing لـ .NET](/drawing/net/text-and-fonts/format-text/)
 - [إضافة نص على الصور في Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

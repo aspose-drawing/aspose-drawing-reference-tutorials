@@ -50,10 +50,6 @@ url: /th/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดเส้นทาง, เชื่อมต่อเส้นทางด้วยปากกาและบันทึกรูปภาพเป็น PNG
 
 ## บทนำ
@@ -203,11 +199,3 @@ A: Purchase Aspose.Drawing **[Aspose.Drawing purchase page](https://purchase.asp
 - [วิธีวาด Arc และบันทึกรูปภาพ PNG ด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [วิธีบันทึกบิตแมพเป็น PNG ขณะวาดหลายเส้นด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [วิธีบันทึกบิตแมพเป็น PNG โดยใช้ Aspose.Drawing API สำหรับ .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

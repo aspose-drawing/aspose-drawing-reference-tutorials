@@ -32,10 +32,6 @@ url: /tr/net/image-editing/load-save/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BMP'yi PNG ve Diğer Formatlara Aspose.Drawing ile Dönüştürme
 
 ## Giriş
@@ -175,9 +171,3 @@ Artık Aspose.Drawing for .NET kullanarak **BMP'yi PNG'ye dönüştürmek**, **t
 **Son Güncelleme:** 2026-05-19  
 **Test Edilen Versiyon:** Aspose.Drawing 24.12 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

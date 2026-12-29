@@ -68,10 +68,6 @@ url: /zh-hant/net/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何為 .NET 授權 Aspose.Drawing – 如何授權 aspose.drawing
 
 ## 介紹
@@ -151,10 +147,3 @@ A: 為了安全起見，請避免將授權檔案提交至公開的儲存庫。�
 **最後更新：** 2026-05-24  
 **測試版本：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

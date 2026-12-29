@@ -39,10 +39,6 @@ url: /cs/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreslení cest v Aspose.Drawing
 
 ## Jak používat GraphicsPath – Úvod
@@ -184,12 +180,3 @@ Gratulujeme! Úspěšně jste se naučili **jak používat GraphicsPath** k vykr
 - [Uložit bitmapu jako PNG a kreslit uzavřené křivky s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Uložit bitmapu C# – Kreslit Bezierovy splajny s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Jak uložit obrázek a kreslit kardinální splajny v Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

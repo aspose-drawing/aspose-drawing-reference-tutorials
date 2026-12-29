@@ -84,10 +84,6 @@ url: /tr/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing ile .NET'te fotoğraf çerçevesi nasıl oluşturulur
 
 ## Giriş
@@ -194,10 +190,3 @@ C: Aspose, kalıcı, abonelik ve bulut‑tabanlı lisans modelleri sunar. Özel 
 - [Aspose.Drawing for .NET ile Dikdörtgen Çizme](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Aspose.Drawing for .NET ile Metin Çizme](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing for .NET ile Açıklama Balonları Ekleme](/drawing/net/use-cases/make-callout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

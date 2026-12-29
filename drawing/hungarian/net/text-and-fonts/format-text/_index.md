@@ -67,10 +67,6 @@ url: /hu/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg túlcsordulásának megakadályozása – Szövegigazítás beállítása az Aspose.Drawing segítségével
 
 ## Bevezetés
@@ -218,15 +214,8 @@ A: Egyszerűen módosítsa a fájlkiterjesztést a `bitmap.Save`‑ben, és opci
 **Tesztelve:** Aspose.Drawing 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan rajzoljunk szöveget az Aspose.Drawing segítségével .NET-hez](/drawing/net/text-and-fonts/draw-text/)
 - [Szöveg hozzáadása képekhez az Aspose.Drawing-ban](/drawing/net/use-cases/text-on-image/)
 - [Hogyan rajzoljunk szöveget és betűtípusokat az Aspose.Drawing segítségével .NET-hez](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

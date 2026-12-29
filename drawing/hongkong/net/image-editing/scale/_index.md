@@ -68,10 +68,6 @@ url: /zh-hant/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing for .NET 重新調整 bitmap 大小 (C#)
 
 ## 介紹
@@ -209,11 +205,3 @@ A: 可以，Aspose.Drawing 提供 `NearestNeighbor`、`Bilinear`、`Bicubic` 與
 - [如何使用 Aspose.Drawing API for .NET 批次裁切影像為 PNG](/drawing/net/image-editing/cropping/)
 - [使用 Aspose.Drawing 載入、轉換 BMP 為 PNG 及其他格式](/drawing/net/image-editing/load-save/)
 - [如何為 Aspose.Drawing for .NET 取得授權 – how to license aspose.drawing](/drawing/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

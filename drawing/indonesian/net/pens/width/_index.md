@@ -60,10 +60,6 @@ url: /id/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur ketebalan pena di Aspose.Drawing
 
 ## Pendahuluan
@@ -185,10 +181,3 @@ Anda sekarang tahu **cara mengatur pena** ketebalan, cara **membuat grafik bitma
 - [Cara mengatur warna pena di Aspose.Drawing untuk .NET](/drawing/net/pens/colors/)
 - [Buat Pena Kustom dengan Aspose.Drawing untuk .NET – Tutorial Komprehensif](/drawing/net/pens/)
 - [Gambar beberapa garis dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

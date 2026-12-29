@@ -76,10 +76,6 @@ url: /zh-hant/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing 轉換儲存位圖為 PNG
 
 ## 簡介
@@ -233,10 +229,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Local
 - [矩陣變換教學：Aspose.Drawing for .NET 中的矩陣變換](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [如何使用 Aspose.Drawing 儲存 PNG – 世界變換](/drawing/net/coordinate-transformations/world-transformation/)
 - [載入、將 BMP 轉換為 PNG 及其他格式（使用 Aspose.Drawing）](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

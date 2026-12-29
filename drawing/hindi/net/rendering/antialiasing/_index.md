@@ -52,10 +52,6 @@ url: /hi/net/rendering/antialiasing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing का उपयोग करके एंटीएलियासिंग के साथ बिटमैप बनाएं
 
 ## परिचय
@@ -182,11 +178,3 @@ A: पूरी API रेफ़रेंस [here](https://reference.aspose.com
 - [Aspose.Drawing API for .NET का उपयोग करके PNG के रूप में बिटमैप कैसे सहेजें](/drawing/net/image-editing/display/)
 - [Aspose.Drawing for .NET के साथ इमेजेज़ को कैसे स्केल करें](/drawing/net/image-editing/scale/)
 - [Aspose.Drawing के साथ कई लाइनों को ड्रॉ करते हुए बिटमैप को PNG के रूप में कैसे सहेजें](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

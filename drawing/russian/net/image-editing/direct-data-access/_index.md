@@ -68,10 +68,6 @@ url: /ru/net/image-editing/direct-data-access/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как считывать пиксели с прямым доступом к данным в Aspose.Drawing
 
 ## Введение
@@ -208,10 +204,3 @@ A: Да, при условии, что каждый поток работает 
 - [Как масштабировать изображение без потерь – редактирование изображений с Aspose.Drawing](/drawing/net/image-editing/)
 - [Как масштабировать изображения с Aspose.Drawing для .NET](/drawing/net/image-editing/scale/)
 - [Как обрезать изображение до PNG с Aspose.Drawing для .NET](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

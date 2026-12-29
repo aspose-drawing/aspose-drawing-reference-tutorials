@@ -64,10 +64,6 @@ url: /ko/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing에서 펜 색상 설정 방법
 
 ## 소개
@@ -187,11 +183,3 @@ A: 예, **[Aspose.Drawing 다운로드 페이지](https://releases.aspose.com/dr
 - [여러 선을 그리면서 비트맵을 PNG로 저장하는 방법](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing .NET에서 Pen으로 경로 연결하기](/drawing/net/pens/)
 - [Aspose.Drawing에서 안티앨리어싱으로 이미지 품질 향상](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

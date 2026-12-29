@@ -39,10 +39,6 @@ url: /pl/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rysowanie ścieżek w Aspose.Drawing
 
 ## Jak używać GraphicsPath – wprowadzenie
@@ -179,12 +175,3 @@ Gratulacje! Pomyślnie nauczyłeś się **jak używać GraphicsPath** do rysowan
 - [Zapisz bitmapę jako PNG i rysuj zamknięte krzywe przy użyciu Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Zapisz bitmapę C# – rysuj splajny Beziera przy użyciu Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Jak zapisać obraz i rysować splajny kardynalne w Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

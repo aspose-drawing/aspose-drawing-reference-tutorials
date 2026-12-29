@@ -76,10 +76,6 @@ url: /ja/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawingでソリッドブラシを使用してビットマップをPNGとして保存
 
 ## はじめに
@@ -212,10 +208,3 @@ A: Aspose.Drawing はクロスプラットフォームで、.NET Core または 
 - [Aspose.Drawingでビットマップを PNG として保存 & 閉曲線を描く](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Aspose.Drawingで変換を使用してビットマップを PNG として保存](/drawing/net/coordinate-transformations/local-transformation/)
 - [Aspose.Drawing for .NETで画像を PNG にトリミングする方法](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

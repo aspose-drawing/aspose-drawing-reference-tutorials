@@ -50,10 +50,6 @@ url: /ko/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 경로를 그리기, 펜으로 경로 연결 및 PNG로 이미지 저장
 
 ## 소개
@@ -203,11 +199,3 @@ A: Aspose.Drawing를 **[구매 페이지](https://purchase.aspose.com/buy)**에�
 - [Aspose.Drawing으로 호를 그리기 및 PNG 이미지 저장 방법](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Aspose.Drawing으로 여러 선을 그리면서 비트맵을 PNG로 저장하는 방법](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing API for .NET을 사용해 비트맵을 PNG로 저장하는 방법](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

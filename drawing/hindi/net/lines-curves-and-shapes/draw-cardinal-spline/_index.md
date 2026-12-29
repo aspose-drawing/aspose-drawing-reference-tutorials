@@ -36,10 +36,6 @@ url: /hi/net/lines-curves-and-shapes/draw-cardinal-spline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG कैसे सहेजें और Aspose.Drawing के साथ कार्डिनल स्प्लाइन ड्रॉ करें
 
 ## परिचय
@@ -171,9 +167,3 @@ A5: विस्तृत जानकारी और उदाहरणों 
 **अंतिम अपडेट:** 2026-05-29  
 **परीक्षण किया गया:** Aspose.Drawing 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

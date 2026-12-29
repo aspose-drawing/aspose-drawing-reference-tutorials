@@ -79,10 +79,6 @@ url: /hu/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bitkép mentése png formátumban átalakítással az Aspose.Drawing használatával
 
 ## Bevezetés
@@ -235,10 +231,3 @@ Ezzel az útmutatóval most már tudja, **hogyan mentse a bitképet png‑ként*
 - [Mátrix transzformációs oktató: Mátrix transzformációk az Aspose.Drawing for .NET-ben](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Hogyan mentse PNG‑t az Aspose.Drawing‑dal – Világ transzformáció](/drawing/net/coordinate-transformations/world-transformation/)
 - [BMP betöltése, konvertálása PNG‑re és egyéb formátumokra az Aspose.Drawing segítségével](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

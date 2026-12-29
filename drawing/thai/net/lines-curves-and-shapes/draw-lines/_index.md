@@ -66,10 +66,6 @@ url: /th/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกบิตแมพเป็น PNG พร้อมวาดหลายเส้นด้วย Aspose.Drawing
 
 ## บทนำ
@@ -198,15 +194,8 @@ A: ใช่ คุณสามารถใช้ Aspose.Drawing สำหรั
 **ทดสอบด้วย:** Aspose.Drawing 24.12 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [บันทึก Bitmap เป็น PNG & วาดเส้นโค้งปิดด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [บันทึก Bitmap C# – วาด Bezier Splines ด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [บันทึก Bitmap เป็น PNG ด้วย Solid Brushes ใน Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

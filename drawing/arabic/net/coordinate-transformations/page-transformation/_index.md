@@ -84,10 +84,6 @@ url: /ar/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم مستطيل – تحويل نظام الإحداثيات (تحويل الصفحة) في Aspose.Drawing لـ .NET
 
 ## مقدمة
@@ -226,9 +222,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\PageT
 - [كيفية ضبط الوحدة في Aspose.Drawing لـ .NET – وحدات القياس](/drawing/net/coordinate-transformations/units-of-measure/)
 - [التحويل العالمي](/drawing/net/coordinate-transformations/global-transformation/)
 - [تحويل خطوة بخطوة – تحويلات الإحداثيات](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

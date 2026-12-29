@@ -66,10 +66,6 @@ title: Cara mencapai lossless image scaling dengan Aspose.Drawing
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyuntingan gambar
 
 ## Pendahuluan
@@ -210,11 +206,3 @@ J: Aspose.Drawing menerima dimensi floating‑point, dan mesin resampling akan m
 - [Cara Menskalakan Gambar dengan Aspose.Drawing untuk .NET](/drawing/net/image-editing/scale/)
 - [Meningkatkan Kualitas Gambar dengan Antialiasing di Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Muat, Konversi BMP ke PNG, dan Format Lain dengan Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

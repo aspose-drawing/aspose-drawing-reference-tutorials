@@ -50,10 +50,6 @@ url: /vi/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pha trộn Alpha trong Aspose.Drawing
 
 ## Giới thiệu
@@ -182,15 +178,8 @@ A: Có, bạn có thể vẽ bitmap lên một bề mặt `Graphics` mới với
 **Kiểm tra với:** Aspose.Drawing 24.12 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Pha trộn Alpha: Kỹ thuật Rendering với Aspose.Drawing](/drawing/net/rendering/)
 - [Lưu Bitmap với Solid Brushes trong Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [Xử lý hình ảnh hiệu suất cao: Truy cập dữ liệu trực tiếp trong Aspose.Drawing](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

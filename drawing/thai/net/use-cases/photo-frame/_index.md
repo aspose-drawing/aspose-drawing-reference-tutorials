@@ -75,10 +75,6 @@ url: /th/net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วาดกรอบรอบภาพด้วย Aspose.Drawing สำหรับ .NET
 
 ## บทนำ
@@ -234,11 +230,3 @@ using (var image = Image.FromFile(Path.Combine("Your Document Directory", "UseCa
 - [วิธีสร้างกรอบรูปด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/use-cases/photo-frame/)
 - [โหลด, แปลง BMP เป็น PNG และรูปแบบอื่น ๆ ด้วย Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [วิธีวาดสี่เหลี่ยม – การแปลงระบบพิกัด (การแปลงหน้า) ด้วย Aspose.Drawing API สำหรับ .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

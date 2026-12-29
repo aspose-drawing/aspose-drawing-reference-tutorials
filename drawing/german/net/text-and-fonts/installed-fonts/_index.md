@@ -74,10 +74,6 @@ url: /de/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG-Bild in C# mit Aspose.Drawing und installierten Schriftarten speichern
 
 ## Einleitung
@@ -211,13 +207,6 @@ Durch die Befolgung dieser Schritte haben Sie gelernt, wie man **PNG‑Bild in C
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
 
-
-
-
-
-
-
-
 ```csharp
 bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 ```
@@ -227,11 +216,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Wie man Text mit Aspose.Drawing für .NET zeichnet](/drawing/net/text-and-fonts/draw-text/)
 - [Bildqualität mit Antialiasing in Aspose.Drawing verbessern](/drawing/net/rendering/antialiasing/)
 - [Wie man PNG mit Aspose.Drawing speichert – Welttransformation](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

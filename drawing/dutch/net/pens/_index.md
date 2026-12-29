@@ -53,10 +53,6 @@ url: /nl/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe vectorafbeeldingen te tekenen met Pen‑verbindingen in Aspose.Drawing
 
 ## Introductie
@@ -160,11 +156,3 @@ A: Afgeronde of afgekapte verbindingen vereisen meer berekeningen; test bij high
 - [Hoe bitmap op te slaan als PNG tijdens het tekenen van meerdere lijnen met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hoe een boog te tekenen en afbeelding als PNG op te slaan met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Bitmap opslaan C# – Bezier‑splines tekenen met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

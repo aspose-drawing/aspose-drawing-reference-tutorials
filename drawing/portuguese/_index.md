@@ -48,10 +48,6 @@ url: /pt/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como editar imagens com Aspose.Drawing – domínio de gráficos
 
 Se você precisa **editar imagens com Aspose.Drawing** em um projeto .NET, chegou ao lugar certo. Seja construindo um motor de relatórios, um plugin de ferramenta de design ou um fluxo de trabalho de branding automatizado, este guia mostra como obter resultados pixel‑perfect enquanto mantém seu código limpo e portátil. Vamos percorrer os cenários mais comuns—criação de gráficos vetoriais, aplicação de transformações de coordenadas, inserção de texto, ajuste de fontes e modelagem de geometria—para que você possa começar a entregar gráficos de alta qualidade imediatamente.
@@ -141,10 +137,3 @@ A: Na página do produto Aspose.Drawing em “Release History” ou na descriç�
 **Última atualização:** 2026-10-29  
 **Testado com:** Aspose.Drawing 24.11 for .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

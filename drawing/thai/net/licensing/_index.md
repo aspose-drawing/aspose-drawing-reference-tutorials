@@ -69,10 +69,6 @@ url: /th/net/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีให้สิทธิ์ Aspose.Drawing สำหรับ .NET – วิธีให้สิทธิ์ aspose.drawing
 
 ## บทนำ
@@ -153,10 +149,3 @@ A: เพื่อความปลอดภัย, ควรหลีกเล
 **อัปเดตล่าสุด:** 2026-05-24  
 **ทดสอบด้วย:** Aspose.Drawing 24.11 for .NET  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

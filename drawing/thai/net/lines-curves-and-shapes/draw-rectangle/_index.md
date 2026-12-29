@@ -47,10 +47,6 @@ url: /th/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดสี่เหลี่ยมผืนผ้าด้วย Aspose.Drawing สำหรับ .NET
 
 ## บทนำ
@@ -166,10 +162,3 @@ A: ใช่, ไลบรารีนี้เข้ากันได้เต
 - [วิธีวาดวงรีด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [วาดหลายเส้นด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [วิธีสร้างบิตแมพ aspose.drawing – วาดหลายเหลี่ยมใน .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

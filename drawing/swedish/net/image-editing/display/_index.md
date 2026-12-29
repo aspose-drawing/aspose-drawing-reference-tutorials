@@ -69,10 +69,6 @@ url: /sv/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara bitmap som PNG med Aspose.Drawing
 
 ## Introduktion
@@ -190,11 +186,3 @@ Du vet nu **how to save png** med Aspose.Drawing, hur du ritar en eller flera bi
 - [Ladda, konvertera BMP till PNG och andra format med Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Hur man skalar bilder med Aspose.Drawing för .NET](/drawing/net/image-editing/scale/)
 - [Hur man batch-beskär bilder till PNG med Aspose.Drawing API för .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

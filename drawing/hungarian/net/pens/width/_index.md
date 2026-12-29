@@ -60,10 +60,6 @@ url: /hu/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a toll vastagságát az Aspose.Drawing-ban
 
 ## Bevezetés
@@ -185,11 +181,3 @@ Most már tudja, **hogyan állítsuk be a tollat** vastagságát, **hogyan hozzu
 - [Hogyan állítsuk be a toll színét az Aspose.Drawing for .NET-ben](/drawing/net/pens/colors/)
 - [Egyéni tollak létrehozása az Aspose.Drawing for .NET‑ben – Átfogó oktatóanyagok](/drawing/net/pens/)
 - [Több vonal rajzolása az Aspose.Drawing‑dal](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

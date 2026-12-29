@@ -55,10 +55,6 @@ url: /id/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat gambar dengan teks menggunakan Aspose.Drawing untuk .NET
 
 ## Pendahuluan
@@ -168,11 +164,3 @@ A: Ya, iterasikan daftar gambar Anda, terapkan logika menggambar yang sama di da
 - [Menggambar Teks](/drawing/net/text-and-fonts/draw-text/)
 - [Memformat Teks](/drawing/net/text-and-fonts/format-text/)
 - [Teks Pada Gambar](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

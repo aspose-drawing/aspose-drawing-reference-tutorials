@@ -62,10 +62,6 @@ url: /zh/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 防止文本溢出 – 使用 Aspose.Drawing 设置文本对齐
 
 ## 介绍
@@ -212,15 +208,8 @@ A5：访问 Aspose.Drawing 论坛 [here](https://forum.aspose.com/c/drawing/44) 
 **已测试于:** Aspose.Drawing 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.Drawing for .NET 绘制文本](/drawing/net/text-and-fonts/draw-text/)
 - [在 Aspose.Drawing 中向图像添加文本](/drawing/net/use-cases/text-on-image/)
 - [如何使用 Aspose.Drawing for .NET 绘制文本和字体](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

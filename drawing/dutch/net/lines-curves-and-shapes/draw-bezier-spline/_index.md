@@ -62,10 +62,6 @@ url: /nl/net/lines-curves-and-shapes/draw-bezier-spline/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan Bitmap C# – Bezier-splines tekenen met Aspose.Drawing
 
 Welkom bij onze stapsgewijze tutorial over **hoe je bitmap C# opslaat** en Bezier-splines tekent met Aspose.Drawing voor .NET! Bezier-splines zijn veelzijdige krommen die veel worden gebruikt in computergraphics. Met Aspose.Drawing, een krachtige .NET-bibliotheek, kun je moeiteloos verbluffende graphics maken. Deze gids legt het waarom, het hoe en de best practices uit voor het genereren van hoogwaardige bitmap-afbeeldingen.
@@ -187,10 +183,3 @@ A: Ja, roep gewoon `graphics.DrawBezier` opnieuw aan met nieuwe punten voordat j
 **Laatst bijgewerkt:** 2026-05-29  
 **Getest met:** Aspose.Drawing 24.11 for .NET  
 **Auteur:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

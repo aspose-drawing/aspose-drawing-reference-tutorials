@@ -74,10 +74,6 @@ url: /ru/net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как применить преобразование страницы с Aspose.Drawing .NET
 
 ## Введение
@@ -205,10 +201,3 @@ Aspose.Drawing предоставляет согласованный, кросс
 - [Глобальное преобразование](/drawing/net/coordinate-transformations/global-transformation/)
 - [Локальное преобразование](/drawing/net/coordinate-transformations/local-transformation/)
 - [Матричные преобразования](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

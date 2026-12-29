@@ -66,10 +66,6 @@ url: /vi/net/lines-curves-and-shapes/draw-lines/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu bitmap dưới dạng PNG trong khi vẽ nhiều đường với Aspose.Drawing
 
 ## Giới thiệu
@@ -196,15 +192,8 @@ Trong hướng dẫn này, chúng tôi đã bao phủ mọi thứ bạn cần đ
 **Kiểm thử với:** Aspose.Drawing 24.12 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Lưu Bitmap dưới dạng PNG & Vẽ Đường cong Đóng với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Lưu Bitmap C# – Vẽ Đường cong Bezier với Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Lưu Bitmap dưới dạng PNG với Solid Brushes trong Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

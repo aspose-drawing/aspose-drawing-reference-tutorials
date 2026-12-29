@@ -68,10 +68,6 @@ url: /nl/net/coordinate-transformations/units-of-measure/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Eenheid Instellen in Aspose.Drawing voor .NET – Eenheden van Maat
 
 ## Introductie
@@ -213,10 +209,3 @@ A5: De uitgebreide documentatie is beschikbaar [hier](https://reference.aspose.c
 **Laatst Bijgewerkt:** 2026-05-24  
 **Getest Met:** Aspose.Drawing 24.11 for .NET  
 **Auteur:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /el/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε διαδρομή αποκοπής με το Aspose.Drawing στο .NET
 
 ## Εισαγωγή
@@ -231,11 +227,3 @@ bitmap.Save("Your Document Directory" + @"Rendering\Clipping_out.png");
 - [Πώς να σχεδιάσετε ορθογώνιο – Μετασχηματισμός συστήματος συντεταγμένων (Μετασχηματισμός σελίδας) χρησιμοποιώντας το Aspose.Drawing API για .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Πώς να σχεδιάσετε τόξο και να αποθηκεύσετε εικόνα PNG με το Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Βελτιώστε την ποιότητα εικόνας με Antialiasing στο Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

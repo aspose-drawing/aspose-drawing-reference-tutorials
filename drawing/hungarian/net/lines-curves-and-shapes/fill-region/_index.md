@@ -77,10 +77,6 @@ url: /hu/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk ki területet az Aspose.Drawing-ban
 
 A vizuálisan vonzó grafikák létrehozása gyakran magában foglalja a **hogyan töltsünk ki területet** színekkel, mintákkal vagy színátmenetekkel. Az Aspose.Drawing for .NET tiszta, nagy teljesítményű API-t biztosít ennek a feladatnak a megoldásához, legyen szó jelentéskészítő motor, tervezőeszköz vagy dinamikus képek futás közbeni generálásáról. Ebben az útmutatóban lépésről lépésre megmutatjuk, hogyan **töltsünk ki területet**, a bitmap beállításától a végső kép mentéséig.
@@ -196,14 +192,8 @@ A területek kitöltése az Aspose.Drawing segítségével egy egyszerű, de er�
 **Tesztelve a következővel:** Aspose.Drawing 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Clipping régió beállítása az Aspose.Drawing-ban – .NET útmutató](/drawing/net/rendering/clipping/)
 - [Ívek és egyéb alakzatok rajzolása az Aspose.Drawing for .NET segítségével](/drawing/net/lines-curves-and-shapes/)
 - [Téglalap rajzolása – Koordináta rendszer átalakítás (Oldal átalakítás) az Aspose.Drawing API for .NET használatával](/drawing/net/coordinate-transformations/page-transformation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

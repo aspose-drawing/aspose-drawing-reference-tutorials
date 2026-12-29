@@ -66,10 +66,6 @@ url: /hi/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing में पेन रंग कैसे सेट करें
 
 ## परिचय
@@ -187,11 +183,3 @@ A: Yes, you can explore a free trial **[Aspose.Drawing download page](https://re
 - [Aspose.Drawing के साथ कई लाइनों को ड्रॉ करते हुए बिटमैप को PNG के रूप में सहेजने का तरीका](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing .NET में पेन के साथ पाथ को जोड़ने का तरीका](/drawing/net/pens/)
 - [Aspose.Drawing में एंटीएलियासिंग के साथ इमेज क्वालिटी सुधारें](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

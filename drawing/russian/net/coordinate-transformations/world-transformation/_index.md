@@ -77,10 +77,6 @@ url: /ru/net/coordinate-transformations/world-transformation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать рисунок в PNG с помощью Aspose.Drawing – мировое преобразование
 
 ## Сохранить bitmap в PNG – введение
@@ -237,11 +233,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\World
 - [Учебник по матричным преобразованиям: матричные преобразования в Aspose.Drawing для .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Как повернуть изображение с помощью глобального преобразования Aspose.Drawing](/drawing/net/coordinate-transformations/global-transformation/)
 - [Преобразование системы координат – преобразование страницы в Aspose.Drawing для .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

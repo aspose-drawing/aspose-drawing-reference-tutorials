@@ -76,10 +76,6 @@ url: /cs/net/coordinate-transformations/world-transformation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést kresbu na PNG pomocí Aspose.Drawing – světová transformace
 
 ## Uložení bitmapy jako PNG – úvod
@@ -236,11 +232,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\World
 - [Tutoriál o maticových transformacích: maticové transformace v Aspose.Drawing pro .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Jak otočit obrázek pomocí globální transformace v Aspose.Drawing](/drawing/net/coordinate-transformations/global-transformation/)
 - [Transformace souřadnicového systému – transformace stránky v Aspose.Drawing pro .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

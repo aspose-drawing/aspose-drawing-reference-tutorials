@@ -62,10 +62,6 @@ url: /hi/net/lines-curves-and-shapes/draw-bezier-spline/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बिटमैप C# सहेजें – Aspose.Drawing के साथ बीज़ियर स्प्लाइन बनाएं
 
 हमारे चरण‑दर‑चरण ट्यूटोरियल में आपका स्वागत है **how to save bitmap C#** और Aspose.Drawing for .NET का उपयोग करके बीज़ियर स्प्लाइन ड्रॉ करने के लिए! बीज़ियर स्प्लाइन बहुमुखी वक्र हैं जो कंप्यूटर ग्राफिक्स में व्यापक रूप से उपयोग होते हैं। Aspose.Drawing, एक शक्तिशाली .NET लाइब्रेरी, के साथ आप आसानी से शानदार ग्राफिक्स बना सकते हैं। यह गाइड क्यों, कैसे, और उच्च‑गुणवत्ता वाले बिटमैप इमेज बनाने के सर्वोत्तम अभ्यासों को समझाता है।
@@ -187,9 +183,3 @@ A: हाँ, सहेजने से पहले नए बिंदुओ�
 **अंतिम अपडेट:** 2026-05-29  
 **परीक्षित संस्करण:** Aspose.Drawing 24.11 for .NET  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

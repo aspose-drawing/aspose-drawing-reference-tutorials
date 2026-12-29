@@ -46,10 +46,6 @@ url: /hi/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET के साथ कॉलआउट कैसे जोड़ें
 
 ## परिचय
@@ -197,15 +193,8 @@ A: बिल्कुल! एक फ्री ट्रायल के सा�
 **परीक्षित संस्करण:** Aspose.Drawing 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Drawing for .NET के साथ आर्क और अन्य आकार कैसे बनाएं](/drawing/net/lines-curves-and-shapes/)
 - [मैट्रिक्स ट्रांसफ़ॉर्मेशन ट्यूटोरियल: Aspose.Drawing for .NET में मैट्रिक्स ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Aspose.Drawing .NET में Pen के साथ पाथ्स कैसे जोड़ें](/drawing/net/pens/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

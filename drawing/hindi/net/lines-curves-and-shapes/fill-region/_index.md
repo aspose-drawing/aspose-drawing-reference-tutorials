@@ -76,10 +76,6 @@ url: /hi/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing में क्षेत्र को कैसे भरें
 
 Creating visually appealing graphics often involves **how to fill region** with colors, patterns, or gradients. Aspose.Drawing for .NET gives you a clean, high‑performance API to tackle this task, whether you’re building a reporting engine, a design tool, or generating dynamic images on the fly. In this tutorial you’ll see exactly **how to fill region** step by step, from setting up the bitmap to saving the final picture.
@@ -195,15 +191,8 @@ Aspose.Drawing के साथ रीजन को भरना एक सर�
 **परीक्षित संस्करण:** Aspose.Drawing 24.11 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Drawing में क्लिपिंग रीजन सेट करें – .NET गाइड](/drawing/net/rendering/clipping/)
 - [Aspose.Drawing for .NET के साथ आर्क्स और अन्य शैप्स कैसे ड्रॉ करें](/drawing/net/lines-curves-and-shapes/)
 - [Aspose.Drawing API for .NET का उपयोग करके रेक्टैंगल ड्रॉ करें – कोऑर्डिनेट सिस्टम ट्रांसफ़ॉर्मेशन (पेज ट्रांसफ़ॉर्मेशन)](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

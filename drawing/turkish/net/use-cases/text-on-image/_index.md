@@ -71,10 +71,6 @@ url: /tr/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerde Metin Katmanı Oluşturma Aspose.Drawing ile
 
 ## Giriş
@@ -208,11 +204,3 @@ Aspose.Drawing, .NET'te görüntü işleme görevlerini basitleştirir ve **30'd
 - [Aspose.Drawing for .NET ile Metin ve Yazı Tipi Çizimi](/drawing/net/text-and-fonts/)
 - [Aspose.Drawing for .NET ile Metin Çizimi](/drawing/net/text-and-fonts/draw-text/)
 - [Aspose.Drawing API for .NET kullanarak Dikdörtgen Çizme – Koordinat Sistemi Dönüşümü (Sayfa Dönüşümü)](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

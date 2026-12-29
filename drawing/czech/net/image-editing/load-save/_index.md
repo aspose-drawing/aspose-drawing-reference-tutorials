@@ -32,10 +32,6 @@ url: /cs/net/image-editing/load-save/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod BMP na PNG a další formáty pomocí Aspose.Drawing
 
 ## Úvod
@@ -175,10 +171,3 @@ Nyní máte robustní, připravený vzor pro **převod BMP na PNG**, prováděn�
 **Poslední aktualizace:** 2026-05-19  
 **Testováno s:** Aspose.Drawing 24.12 pro .NET  
 **Autor:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /pl/net/lines-curves-and-shapes/draw-bezier-spline/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz bitmapę C# – Rysowanie krzywych Beziera z Aspose.Drawing
 
 Witamy w naszym krok po kroku samouczku o **jak zapisać bitmapę C#** i rysowaniu krzywych Beziera przy użyciu Aspose.Drawing dla .NET! Krzywe Beziera są wszechstronnymi krzywymi szeroko stosowanymi w grafice komputerowej. Dzięki Aspose.Drawing, potężnej bibliotece .NET, możesz z łatwością tworzyć zachwycające grafiki. Ten przewodnik wyjaśnia dlaczego, jak oraz najlepsze praktyki generowania wysokiej jakości obrazów bitmapowych.
@@ -186,9 +182,3 @@ A: Tak, po prostu wywołaj ponownie `graphics.DrawBezier` z nowymi punktami prze
 **Ostatnia aktualizacja:** 2026-05-29  
 **Testowano z:** Aspose.Drawing 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

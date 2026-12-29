@@ -84,10 +84,6 @@ url: /pl/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć ramkę zdjęcia .NET przy użyciu Aspose.Drawing
 
 ## Wprowadzenie
@@ -196,11 +192,3 @@ A: Aspose oferuje modele licencjonowania wieczystego, subskrypcyjnego i opartego
 - [Jak narysować prostokąt przy użyciu Aspose.Drawing dla .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Jak narysować tekst przy użyciu Aspose.Drawing dla .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Jak dodać dymki przy użyciu Aspose.Drawing dla .NET](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

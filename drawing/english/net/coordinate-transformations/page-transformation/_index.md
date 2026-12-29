@@ -87,10 +87,6 @@ url: /net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to draw rectangle – coordinate system transformation (page transformation) in Aspose.Drawing for .NET
 
 ## Introduction
@@ -229,10 +225,3 @@ You now know **how to draw rectangle** graphics with page‑level transformation
 - [How to Set Unit in Aspose.Drawing for .NET – Units of Measure](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Global Transformation](/drawing/net/coordinate-transformations/global-transformation/)
 - [Step by Step Transformation – Coordinate Transformations](/drawing/net/coordinate-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /el/net/coordinate-transformations/units-of-measure/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε μονάδα στο Aspose.Drawing για .NET – Μονάδες μέτρησης
 
 ## Εισαγωγή
@@ -213,9 +209,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 **Τελευταία ενημέρωση:** 2026-05-24  
 **Δοκιμή με:** Aspose.Drawing 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

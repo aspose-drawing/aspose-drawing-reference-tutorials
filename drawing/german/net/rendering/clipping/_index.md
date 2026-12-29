@@ -75,10 +75,6 @@ url: /de/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Clipping-Pfad mit Aspose.Drawing in .NET erstellt
 
 ## Einleitung
@@ -232,10 +228,3 @@ Sie haben nun gemeistert, wie man **Clipping‑Pfad erstellt**, **Bildinhalte cl
 - [Wie man ein Rechteck zeichnet – Koordinatensystem-Transformation (Seiten-Transformation) mit Aspose.Drawing API für .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Wie man einen Bogen zeichnet und das Bild als PNG speichert mit Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Verbessern Sie die Bildqualität mit Antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

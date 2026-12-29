@@ -76,10 +76,6 @@ url: /ja/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing で変換を使用してビットマップを PNG として保存する
 
 ## はじめに
@@ -230,10 +226,3 @@ A: はい、[download link](https://releases.aspose.com/drawing/net/) から完�
 - [マトリックス変換チュートリアル: Aspose.Drawing for .NET のマトリックス変換](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Aspose.Drawing で PNG を保存する方法 – ワールド変換](/drawing/net/coordinate-transformations/world-transformation/)
 - [Aspose.Drawing で BMP をロード、PNG へ変換、その他フォーマットへ変換](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

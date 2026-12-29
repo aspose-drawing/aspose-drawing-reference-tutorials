@@ -49,10 +49,6 @@ url: /zh/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何绘制路径、使用笔连接路径并将图像保存为 PNG
 
 ## 介绍
@@ -200,10 +196,3 @@ A: 请前往 **[Aspose.Drawing 购买页面](https://purchase.aspose.com/buy)** 
 - [如何使用 Aspose.Drawing 绘制弧线并保存为 PNG 图像](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [如何在使用 Aspose.Drawing 绘制多条线时将位图保存为 PNG](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [如何使用 Aspose.Drawing API for .NET 将位图保存为 PNG](/drawing/net/image-editing/display/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

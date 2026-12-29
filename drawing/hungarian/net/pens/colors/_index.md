@@ -66,10 +66,6 @@ url: /hu/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a toll színét az Aspose.Drawing-ban
 
 ## Bevezetés
@@ -187,11 +183,3 @@ Ebben az útmutatóban bemutattuk, hogyan **állítsuk be a toll színét**, **r
 - [Hogyan mentse a bitmapet PNG‑ként több vonal rajzolása közben az Aspose.Drawing segítségével](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hogyan csatlakoztassuk az útvonalakat tollal az Aspose.Drawing .NET‑ben](/drawing/net/pens/)
 - [Képminőség javítása antialiasinggal az Aspose.Drawing‑ban](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

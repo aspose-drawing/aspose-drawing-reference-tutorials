@@ -77,10 +77,6 @@ url: /cs/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit bitmapu jako PNG s pevnými štětci v Aspose.Drawing
 
 ## Úvod
@@ -213,10 +209,3 @@ Opakujte tyto kroky a přizpůsobte barvy a tvary podle vizuálního designu va�
 - [Uložit bitmapu jako PNG a kreslit uzavřené křivky s Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Uložit bitmapu jako PNG pomocí transformace v Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [Jak oříznout obrázek na PNG s Aspose.Drawing pro .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

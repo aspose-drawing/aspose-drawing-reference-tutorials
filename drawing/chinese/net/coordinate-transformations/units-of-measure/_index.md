@@ -66,10 +66,6 @@ url: /zh/net/coordinate-transformations/units-of-measure/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Drawing for .NET 中设置单位 – 度量单位
 
 ## 简介
@@ -211,9 +207,3 @@ A5：完整的文档可在 [here](https://reference.aspose.com/drawing/net/) 获
 **最后更新：** 2026-05-24  
 **测试版本：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

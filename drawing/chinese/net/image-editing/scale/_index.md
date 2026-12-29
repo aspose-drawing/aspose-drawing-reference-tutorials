@@ -66,10 +66,6 @@ url: /zh/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing for .NET 在 C# 中调整位图大小
 
 ## 简介
@@ -205,11 +201,3 @@ A: 可以，Aspose.Drawing 提供 `NearestNeighbor`、`Bilinear`、`Bicubic` 和
 - [如何使用 Aspose.Drawing API for .NET 批量裁剪图像为 PNG](/drawing/net/image-editing/cropping/)
 - [使用 Aspose.Drawing 加载、转换 BMP 为 PNG 及其他格式](/drawing/net/image-editing/load-save/)
 - [如何为 .NET 许可 Aspose.Drawing – 如何许可 aspose.drawing](/drawing/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

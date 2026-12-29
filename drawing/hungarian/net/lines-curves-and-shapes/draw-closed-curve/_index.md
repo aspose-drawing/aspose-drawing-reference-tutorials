@@ -66,10 +66,6 @@ url: /hu/net/lines-curves-and-shapes/draw-closed-curve/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bitmap létrehozása C#-ban és mentése PNG-ként az Aspose.Drawing segítségével
 
 ## Bevezetés
@@ -193,14 +189,8 @@ Most már megtanultad, hogyan **hozz létre bitmap grafikákat C#‑ban**, hogya
 **Tesztelve a következővel:** Aspose.Drawing 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan mentsünk bitmapet PNG‑ként az Aspose.Drawing API for .NET használatával](/drawing/net/image-editing/display/)
 - [Hogyan mentsünk bitmapet PNG‑ként több vonal rajzolása közben az Aspose.Drawing segítségével](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hogyan hozzunk létre bitmapet aspose.drawing – Sokszögek rajzolása .NET‑ben](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -70,10 +70,6 @@ url: /nl/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe bitmap c# te verkleinen met Aspose.Drawing voor .NET
 
 ## Inleiding
@@ -211,11 +207,3 @@ In deze tutorial hebben we de end‑to‑end‑workflow voor **hoe bitmap c# te 
 - [Hoe afbeeldingen batch‑bijsnijden naar PNG met Aspose.Drawing API voor .NET](/drawing/net/image-editing/cropping/)
 - [Laad, converteer BMP naar PNG en andere formaten met Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Hoe Aspose.Drawing licentiëren voor .NET – hoe aspose.drawing licentiëren](/drawing/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

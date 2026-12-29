@@ -77,10 +77,6 @@ url: /net/coordinate-transformations/world-transformation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to convert drawing to PNG with Aspose.Drawing – world transformation
 
 ## Save bitmap as PNG – introduction
@@ -237,11 +233,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\World
 - [Matrix transformation tutorial: matrix transformations in Aspose.Drawing for .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [How to rotate image with Aspose.Drawing global transformation](/drawing/net/coordinate-transformations/global-transformation/)
 - [Coordinate system transformation – page transformation in Aspose.Drawing for .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

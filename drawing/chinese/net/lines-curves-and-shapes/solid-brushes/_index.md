@@ -75,10 +75,6 @@ url: /zh/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用实心画刷在 Aspose.Drawing 中将位图保存为 PNG
 
 ## 介绍
@@ -211,10 +207,3 @@ bitmap.Save("Your Document Directory" + @"Brushes\Solid_out.png");
 - [保存位图为 PNG 并使用 Aspose.Drawing 绘制闭合曲线](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [使用 Aspose.Drawing 中的变换保存位图为 PNG](/drawing/net/coordinate-transformations/local-transformation/)
 - [如何使用 Aspose.Drawing for .NET 将图像裁剪为 PNG](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

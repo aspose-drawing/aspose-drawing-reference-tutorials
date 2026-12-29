@@ -32,10 +32,6 @@ url: /vi/net/image-editing/load-save/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi BMP sang PNG và các Định dạng Khác với Aspose.Drawing
 
 ## Giới thiệu
@@ -175,10 +171,3 @@ Bạn đã có một mẫu sẵn sàng cho sản xuất để **chuyển đổi 
 **Last Updated:** 2026-05-19  
 **Tested With:** Aspose.Drawing 24.12 for .NET  
 **Author:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

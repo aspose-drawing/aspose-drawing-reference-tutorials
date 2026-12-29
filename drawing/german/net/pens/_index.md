@@ -53,10 +53,6 @@ url: /de/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Vektorgrafiken mit Pen‑Verbindungen in Aspose.Drawing zeichnet
 
 ## Einführung
@@ -160,11 +156,3 @@ A: Abgerundete oder abgeschrägte Verbindungen erfordern mehr Berechnungen; bei 
 - [Wie man Bitmap als PNG speichert, während man mehrere Linien mit Aspose.Drawing zeichnet](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Wie man einen Bogen zeichnet und das Bild als PNG speichert mit Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Bitmap speichern C# – Bezier‑Splines mit Aspose.Drawing zeichnen](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

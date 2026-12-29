@@ -48,10 +48,6 @@ url: /zh/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing 在 .NET 中创建椭圆图像
 
 ## 介绍
@@ -168,11 +164,3 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawEllipse_out.png"
 - [如何使用 Aspose.Drawing for .NET 绘制矩形](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [如何创建 bitmap aspose.drawing – 在 .NET 中绘制多边形](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [坐标系转换 – Aspose.Drawing for .NET 中的页面转换](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

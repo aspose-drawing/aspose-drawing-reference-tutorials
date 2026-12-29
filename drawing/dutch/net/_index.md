@@ -49,10 +49,6 @@ url: /nl/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vector graphics tutorial: aangepaste pennen en matrixtransformaties  
 
 ## Introductie  
@@ -164,10 +160,3 @@ A: A perpetual or subscription license from Aspose ensures full support and upda
 - [Hoe een rechthoek te tekenen – Coördinatensysteemtransformatie (Pagina‑transformatie) met Aspose.Drawing API voor .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Hoe een eenheid in te stellen in Aspose.Drawing voor .NET – Eenheden van maat](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Verbeter de beeldkwaliteit met antialiasing in Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

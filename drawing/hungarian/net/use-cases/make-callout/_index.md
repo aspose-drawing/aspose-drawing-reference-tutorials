@@ -47,10 +47,6 @@ url: /hu/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk felhívásokat az Aspose.Drawing for .NET használatával
 
 ## Bevezetés
@@ -196,14 +192,8 @@ Most már rendelkezik egy teljes, termelésre kész mintával arra, **hogyan adj
 **Tesztelve:** Aspose.Drawing 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan rajzolj íveket és egyéb alakzatokat az Aspose.Drawing for .NET használatával](/drawing/net/lines-curves-and-shapes/)
 - [Mátrix transzformációs útmutató: Mátrix transzformációk az Aspose.Drawing for .NET-ben](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Hogyan kapcsoljunk össze útvonalakat Pen-nel az Aspose.Drawing .NET-ben](/drawing/net/pens/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

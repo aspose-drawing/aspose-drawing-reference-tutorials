@@ -55,10 +55,6 @@ url: /tr/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing for .NET kullanarak metinli görüntü nasıl oluşturulur
 
 ## Giriş
@@ -168,11 +164,3 @@ A: Evet, görüntü listeniz üzerinde döngü kurarak aynı çizim mantığın�
 - [Metin Çizme](/drawing/net/text-and-fonts/draw-text/)
 - [Metin Biçimlendirme](/drawing/net/text-and-fonts/format-text/)
 - [Görüntü Üzerinde Metin](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

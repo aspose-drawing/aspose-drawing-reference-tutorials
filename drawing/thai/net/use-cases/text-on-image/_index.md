@@ -69,10 +69,6 @@ url: /th/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างข้อความซ้อนบนรูปภาพด้วย Aspose.Drawing
 
 ## บทนำ
@@ -206,11 +202,3 @@ Aspose.Drawing ทำให้การจัดการภาพใน .NET �
 - [วิธีวาดข้อความและแบบอักษรด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/text-and-fonts/)
 - [วิธีวาดข้อความด้วย Aspose.Drawing สำหรับ .NET](/drawing/net/text-and-fonts/draw-text/)
 - [วิธีวาดสี่เหลี่ยม – การแปลงระบบพิกัด (การแปลงหน้า) ด้วย Aspose.Drawing API สำหรับ .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

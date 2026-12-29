@@ -58,10 +58,6 @@ url: /hu/net/lines-curves-and-shapes/
 weight: 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rajzolj íveket és egyéb alakzatokat az Aspose.Drawing for .NET segítségével
 
 ## Bevezetés
@@ -194,14 +190,8 @@ Tanuld meg, hogyan töltsd ki a régiókat az Aspose.Drawing for .NET‑ben ebbe
 **Tesztelve a következővel:** Aspose.Drawing 24.11 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan rajzolj ellipszist az Aspose.Drawing for .NET‑vel](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Több vonal rajzolása az Aspose.Drawing segítségével](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Hogyan hozz létre bitmapet aspose.drawing – Sokszögek rajzolása .NET‑ben](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

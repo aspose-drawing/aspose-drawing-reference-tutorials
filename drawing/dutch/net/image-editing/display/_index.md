@@ -69,10 +69,6 @@ url: /nl/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bitmap opslaan als PNG met Aspose.Drawing
 
 ## Introductie
@@ -190,11 +186,3 @@ Je weet nu **hoe je png kunt opslaan** met Aspose.Drawing, hoe je één of meerd
 - [Laad, converteer BMP naar PNG en andere formaten met Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Hoe afbeeldingen schalen met Aspose.Drawing voor .NET](/drawing/net/image-editing/scale/)
 - [Hoe afbeeldingen in batch bijsnijden naar PNG met Aspose.Drawing API voor .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

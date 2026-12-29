@@ -53,10 +53,6 @@ url: /pl/net/rendering/antialiasing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz bitmapę z antyaliasingiem przy użyciu Aspose.Drawing
 
 ## Wprowadzenie
@@ -185,11 +181,3 @@ A: The full API reference is available [**tutaj**](https://reference.aspose.com/
 - [Jak zapisać bitmapę jako PNG przy użyciu Aspose.Drawing API dla .NET](/drawing/net/image-editing/display/)
 - [Jak skalować obrazy przy użyciu Aspose.Drawing dla .NET](/drawing/net/image-editing/scale/)
 - [Jak zapisać bitmapę jako PNG podczas rysowania wielu linii przy użyciu Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

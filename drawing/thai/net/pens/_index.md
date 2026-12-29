@@ -51,10 +51,6 @@ url: /th/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีวาดกราฟิกเวกเตอร์ด้วยการเชื่อมต่อ Pen ใน Aspose.Drawing
 
 ## บทนำ
@@ -155,11 +151,3 @@ Aspose.Drawing ให้ **ความสอดคล้องข้ามแ�
 - [วิธีบันทึก bitmap เป็น PNG ขณะวาดหลายเส้นด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [วิธีวาด Arc และบันทึกภาพ PNG ด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [บันทึก Bitmap C# – วาด Bezier Splines ด้วย Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

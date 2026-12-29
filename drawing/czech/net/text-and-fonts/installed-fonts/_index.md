@@ -74,10 +74,6 @@ url: /cs/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení PNG obrázku v C# s Aspose.Drawing a nainstalovanými fonty
 
 ## Úvod
@@ -210,13 +206,6 @@ Postupným sledováním těchto kroků jste se naučili, jak **uložit PNG obrá
 **Testováno s:** Aspose.Drawing 24.11 pro .NET  
 **Autor:** Aspose
 
-
-
-
-
-
-
-
 ```csharp
 bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 ```
@@ -226,11 +215,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Jak kreslit text s Aspose.Drawing pro .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Zlepšení kvality obrázku pomocí antialiasingu v Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Jak uložit PNG s Aspose.Drawing – Světová transformace](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

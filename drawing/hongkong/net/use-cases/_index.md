@@ -80,10 +80,6 @@ url: /zh-hant/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing 在 .NET 中建立相框
 
 ## 介紹
@@ -192,11 +188,3 @@ A: Aspose 提供永久授權、訂閱制以及雲端授權模式。請聯絡業�
 - [如何使用 Aspose.Drawing for .NET 繪製矩形](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [如何使用 Aspose.Drawing for .NET 繪製文字](/drawing/net/text-and-fonts/draw-text/)
 - [如何使用 Aspose.Drawing for .NET 添加標註](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

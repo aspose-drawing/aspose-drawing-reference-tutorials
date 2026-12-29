@@ -65,10 +65,6 @@ title: Как достичь lossless image scaling с Aspose.Drawing
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Редактирование изображений
 
 ## Введение
@@ -209,11 +205,3 @@ Aspose.Drawing предоставляет кросс‑платформенны�
 - [Как масштабировать изображения с Aspose.Drawing для .NET](/drawing/net/image-editing/scale/)
 - [Улучшение качества изображения с помощью сглаживания в Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Загрузка, конвертация BMP в PNG и другие форматы с Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ url: /id/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Bitmap sebagai PNG dengan Kuas Solid di Aspose.Drawing
 
 ## Pendahuluan
@@ -215,10 +211,3 @@ A: Aspose.Drawing bersifat lintas‑platform; kode yang sama berjalan di Linux d
 - [Simpan Bitmap sebagai PNG & Gambar Kurva Tertutup dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Simpan Bitmap sebagai PNG Menggunakan Transformasi di Aspose.Drawing](/drawing/net/coordinate-transformations/local-transformation/)
 - [Cara Memotong Gambar menjadi PNG dengan Aspose.Drawing untuk .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

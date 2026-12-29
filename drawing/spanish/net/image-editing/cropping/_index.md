@@ -87,10 +87,6 @@ url: /es/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo recortar imágenes en lote a PNG usando Aspose.Drawing para .NET
 
 En esta guía aprenderás **cómo recortar en lote** imágenes a PNG usando Aspose.Drawing, una alternativa moderna multiplataforma a System.Drawing. Si necesitas **recortar una imagen a PNG** de forma rápida, fiable y a gran escala en un entorno .NET, estás en el lugar correcto. Repasaremos paso a paso cómo cargar una imagen, definir el área de recorte y guardar el resultado como archivo PNG, todo con Aspose.Drawing. También verás cómo ampliar el flujo de una sola imagen a una canalización completa de **recorte por lotes** que puede **procesar múltiples imágenes** en segundos.
@@ -229,10 +225,3 @@ A: Dirígete al [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) pa
 **Última actualización:** 2026-12-12  
 **Probado con:** Aspose.Drawing 24.11 para .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

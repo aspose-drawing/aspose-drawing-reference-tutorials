@@ -64,10 +64,6 @@ url: /ja/net/lines-curves-and-shapes/draw-closed-curve/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でビットマップを作成し、Aspose.Drawing で PNG として保存
 
 ## はじめに
@@ -191,14 +187,8 @@ A: コミュニティやスタッフの支援を受けるには、[Aspose.Drawin
 **テスト済み:** Aspose.Drawing 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Drawing API for .NET を使用してビットマップを PNG として保存する方法](/drawing/net/image-editing/display/)
 - [Aspose.Drawing で複数の線を描画しながらビットマップを PNG として保存する方法](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing でビットマップを作成 – .NET でポリゴンを描く方法](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

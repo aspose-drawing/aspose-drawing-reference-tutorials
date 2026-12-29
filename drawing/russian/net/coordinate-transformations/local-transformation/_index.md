@@ -78,10 +78,6 @@ url: /ru/net/coordinate-transformations/local-transformation/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить bitmap как png с использованием трансформации в Aspose.Drawing
 
 ## Введение
@@ -234,10 +230,3 @@ A: Да, полностью функциональная бесплатная п
 - [Учебник по матричным трансформациям: Matrix Transformations в Aspose.Drawing для .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Как сохранить PNG с Aspose.Drawing – мировая трансформация](/drawing/net/coordinate-transformations/world-transformation/)
 - [Загрузка, конвертация BMP в PNG и другие форматы с Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /es/net/lines-curves-and-shapes/draw-rectangle/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dibujar un rectángulo con Aspose.Drawing para .NET
 
 ## Introducción
@@ -169,11 +165,3 @@ A: Sí, la biblioteca es totalmente compatible con .NET Core, .NET 5, .NET�
 - [Cómo dibujar una elipse con Aspose.Drawing para .NET](/drawing/net/lines-curves-and-shapes/draw-ellipse/)
 - [Dibujar múltiples líneas con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cómo crear bitmap aspose.drawing – Dibujar polígonos en .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

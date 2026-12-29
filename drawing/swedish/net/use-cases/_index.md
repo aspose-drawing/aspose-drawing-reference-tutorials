@@ -83,10 +83,6 @@ url: /sv/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar fotram .NET med Aspose.Drawing
 
 ## Introduktion
@@ -195,11 +191,3 @@ A: Aspose erbjuder eviga, prenumerations‑ och molnbaserade licensmodeller. Kon
 - [Hur man ritar rektangel med Aspose.Drawing för .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Hur man ritar text med Aspose.Drawing för .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Hur man lägger till pratbubblor med Aspose.Drawing för .NET](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ url: /nl/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe stel je de pen-dikte in Aspose.Drawing
 
 ## Introductie
@@ -184,11 +180,3 @@ Je weet nu **hoe je de pen** dikte instelt, hoe je **bitmap‑graphics maakt**, 
 - [Hoe stel je penkleur in Aspose.Drawing voor .NET](/drawing/net/pens/colors/)
 - [Aangepaste pennen maken met Aspose.Drawing voor .NET – Uitgebreide tutorials](/drawing/net/pens/)
 - [Meerdere lijnen tekenen met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -65,10 +65,6 @@ url: /pt/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desenhar arco e salvar imagem PNG com Aspose.Drawing
 
 ## Introdução
@@ -192,10 +188,3 @@ Agora você sabe **como desenhar arco e salvar imagem PNG** usando Aspose.Drawin
 **Última atualização:** 2026-05-29  
 **Testado com:** Aspose.Drawing 24.11 para .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

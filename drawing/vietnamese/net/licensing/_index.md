@@ -70,10 +70,6 @@ url: /vi/net/licensing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách cấp phép Aspose.Drawing cho .NET – cách cấp phép aspose.drawing
 
 ## Giới thiệu
@@ -154,10 +150,3 @@ A: Vì lý do bảo mật, tránh commit tệp giấy phép vào các kho công 
 **Cập nhật lần cuối:** 2026-05-24  
 **Kiểm thử với:** Aspose.Drawing 24.11 cho .NET  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

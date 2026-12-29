@@ -65,10 +65,6 @@ url: /tr/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing ile Yay Çizme ve PNG Görüntüsü Kaydetme
 
 ## Giriş
@@ -181,10 +177,3 @@ Artık Aspose.Drawing kullanarak **how to draw arc and save image PNG** işlemin
 **Son Güncelleme:** 2026-05-29  
 **Test Edilen:** Aspose.Drawing 24.11 for .NET  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

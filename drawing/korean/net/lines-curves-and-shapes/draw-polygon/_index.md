@@ -42,10 +42,6 @@ url: /ko/net/lines-curves-and-shapes/draw-polygon/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 비트맵 aspose.drawing 생성 및 .NET에서 다각형 그리기
 
 ## 소개
@@ -177,14 +173,8 @@ A: 질문을 하고 예제를 공유하려면 [Aspose.Drawing Forum](https://for
 **테스트 환경:** Aspose.Drawing 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Drawing API for .NET를 사용하여 비트맵을 PNG로 저장하는 방법](/drawing/net/image-editing/display/)
 - [Aspose.Drawing for .NET으로 사각형 그리기](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Bitmap Graphics C# 생성 – PNG 이미지 저장 및 Aspose.Drawing에서 설치된 폰트 사용](/drawing/net/text-and-fonts/installed-fonts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

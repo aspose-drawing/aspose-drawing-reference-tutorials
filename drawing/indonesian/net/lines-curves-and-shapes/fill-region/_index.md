@@ -76,10 +76,6 @@ url: /id/net/lines-curves-and-shapes/fill-region/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengisi region di Aspose.Drawing
 
 Membuat grafik yang menarik secara visual sering melibatkan **cara mengisi region** dengan warna, pola, atau gradien. Aspose.Drawing untuk .NET memberikan Anda API yang bersih dan berperforma tinggi untuk menangani tugas ini, baik Anda membangun mesin pelaporan, alat desain, atau menghasilkan gambar dinamis secara langsung. Dalam tutorial ini Anda akan melihat secara tepat **cara mengisi region** langkah demi langkah, mulai dari menyiapkan bitmap hingga menyimpan gambar akhir.
@@ -197,15 +193,8 @@ Mengisi region dengan Aspose.Drawing adalah teknik yang sederhana namun kuat yan
 **Diuji dengan:** Aspose.Drawing 24.11 for .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Atur Region Pemotongan di Aspose.Drawing – Panduan .NET](/drawing/net/rendering/clipping/)
 - [Cara Menggambar Busur dan Bentuk Lain dengan Aspose.Drawing untuk .NET](/drawing/net/lines-curves-and-shapes/)
 - [Cara Menggambar Persegi Panjang – Transformasi Sistem Koordinat (Transformasi Halaman) menggunakan Aspose.Drawing API untuk .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

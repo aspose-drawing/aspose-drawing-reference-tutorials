@@ -39,10 +39,6 @@ url: /nl/net/lines-curves-and-shapes/draw-path/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekenpaden in Aspose.Drawing
 
 ## Hoe GraphicsPath te gebruiken – Introductie
@@ -184,12 +180,3 @@ Gefeliciteerd! Je hebt met succes geleerd **how to use GraphicsPath** om paden t
 - [Bitmap opslaan als PNG & Gesloten krommen tekenen met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Bitmap opslaan C# – Bezier‑splines tekenen met Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
 - [Hoe afbeelding opslaan en Cardinal‑splines tekenen in Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-cardinal-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

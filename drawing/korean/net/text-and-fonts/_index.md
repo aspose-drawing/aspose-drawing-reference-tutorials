@@ -53,10 +53,6 @@ url: /ko/net/text-and-fonts/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지와 텍스트를 Aspose.Drawing for .NET으로 만드는 방법
 
 ## 소개
@@ -166,11 +162,3 @@ A: 예, 이미지 목록을 반복하면서 루프 안에서 동일한 그리기
 - [텍스트 그리기](/drawing/net/text-and-fonts/draw-text/)
 - [텍스트 서식 지정](/drawing/net/text-and-fonts/format-text/)
 - [이미지에 텍스트](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

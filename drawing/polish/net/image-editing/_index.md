@@ -67,10 +67,6 @@ title: Jak osiągnąć bezstratne skalowanie obrazu przy użyciu Aspose.Drawing
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edycja obrazów
 
 ## Wprowadzenie
@@ -211,11 +207,3 @@ A: Aspose.Drawing akceptuje wymiary zmiennoprzecinkowe, a silnik resamplingu obl
 - [Jak skalować obrazy przy użyciu Aspose.Drawing dla .NET](/drawing/net/image-editing/scale/)
 - [Popraw jakość obrazu za pomocą antyaliasingu w Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Ładuj, konwertuj BMP na PNG i inne formaty przy użyciu Aspose.Drawing](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

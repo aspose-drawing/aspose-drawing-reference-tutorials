@@ -65,10 +65,6 @@ url: /cs/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakreslit oblouk a uložit obrázek PNG pomocí Aspose.Drawing
 
 ## Úvod
@@ -192,10 +188,3 @@ Nyní víte **jak nakreslit oblouk a uložit obrázek PNG** pomocí Aspose.Drawi
 **Poslední aktualizace:** 2026-05-29  
 **Testováno s:** Aspose.Drawing 24.11 pro .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

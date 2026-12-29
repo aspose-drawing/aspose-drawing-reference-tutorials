@@ -71,10 +71,6 @@ url: /ru/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать текстовое наложение на изображениях с Aspose.Drawing
 
 ## Введение
@@ -208,11 +204,3 @@ Aspose.Drawing упрощает задачи манипуляции изобра
 - [Как рисовать текст и шрифты с Aspose.Drawing для .NET](/drawing/net/text-and-fonts/)
 - [Как рисовать текст с Aspose.Drawing для .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Как рисовать прямоугольник – трансформация системы координат (трансформация страницы) с использованием Aspose.Drawing API для .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

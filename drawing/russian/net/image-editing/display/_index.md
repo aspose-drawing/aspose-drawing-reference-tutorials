@@ -70,10 +70,6 @@ url: /ru/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить bitmap как PNG с помощью Aspose.Drawing
 
 ## Введение
@@ -191,10 +187,3 @@ bitmap.Save("Your Document Directory" + @"Images\Display_out.png");
 - [Загрузить, конвертировать BMP в PNG и другие форматы с Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Как масштабировать изображения с Aspose.Drawing для .NET](/drawing/net/image-editing/scale/)
 - [Как пакетно обрезать изображения до PNG с помощью Aspose.Drawing API для .NET](/drawing/net/image-editing/cropping/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

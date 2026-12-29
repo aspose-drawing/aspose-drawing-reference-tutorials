@@ -66,10 +66,6 @@ title: Aspose.Drawing के साथ लॉसलेस इमेज स्क
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि संपादन
 
 ## परिचय
@@ -208,8 +204,3 @@ Aspose.Drawing का उपयोग करके .NET में इमेज �
 - [Aspose.Drawing for .NET के साथ इमेज स्केल कैसे करें](/drawing/net/image-editing/scale/)
 - [Aspose.Drawing में एंटीएलियासिंग के साथ इमेज क्वालिटी सुधारें](/drawing/net/rendering/antialiasing/)
 - [Aspose.Drawing के साथ BMP को PNG और अन्य फ़ॉर्मेट्स में लोड और कन्वर्ट करें](/drawing/net/image-editing/load-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

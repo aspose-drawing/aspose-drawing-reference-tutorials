@@ -67,10 +67,6 @@ title: Aspose.Drawing ile kayıpsız görüntü ölçeklendirme nasıl yapılır
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü düzenleme
 
 ## Giriş
@@ -213,11 +209,3 @@ C: Aspose.Drawing, kayan nokta boyutlarını kabul eder ve yeniden örnekleme mo
 - [Aspose.Drawing for .NET ile Görüntüleri Nasıl Ölçeklendirirsiniz](/drawing/net/image-editing/scale/)
 - [Aspose.Drawing'de Antialiasing ile Görüntü Kalitesini Nasıl İyileştirirsiniz](/drawing/net/rendering/antialiasing/)
 - [Aspose.Drawing ile BMP'yi PNG ve Diğer Formatlara Nasıl Yükleyip Dönüştürürsünüz](/drawing/net/image-editing/load-save/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

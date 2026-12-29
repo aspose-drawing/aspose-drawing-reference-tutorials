@@ -51,10 +51,6 @@ url: /tr/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing ile .NET'te Elips Görüntüsü Oluşturma
 
 ## Giriş
@@ -171,11 +167,3 @@ A: Aspose.Drawing, .NET Framework 4.6+, .NET Core 3.1+, .NET 5, .NET 6
 - [Aspose.Drawing ile .NET'te Dikdörtgen Çizme](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Aspose.Drawing ile bitmap oluşturma – .NET'te Çokgen Çizme](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [Koordinat Sistemi Dönüşümü – Aspose.Drawing for .NET'te Sayfa Dönüşümü](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /ar/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء تغطية نصية على الصور باستخدام Aspose.Drawing
 
 ## مقدمة
@@ -208,11 +204,3 @@ Aspose.Drawing يبسط مهام معالجة الصور في .NET، مقدما�
 - [كيفية رسم النصوص والخطوط باستخدام Aspose.Drawing لـ .NET](/drawing/net/text-and-fonts/)
 - [كيفية رسم النص باستخدام Aspose.Drawing لـ .NET](/drawing/net/text-and-fonts/draw-text/)
 - [كيفية رسم مستطيل – تحويل نظام الإحداثيات (تحويل الصفحة) باستخدام Aspose.Drawing API لـ .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

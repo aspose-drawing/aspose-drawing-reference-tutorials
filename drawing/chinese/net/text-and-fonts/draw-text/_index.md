@@ -50,10 +50,6 @@ url: /zh/net/text-and-fonts/draw-text/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing for .NET 在图像上绘制文本
 
 ## 介绍
@@ -198,11 +194,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\DrawText_out.png");
 - [创建位图图形 C# – 保存 PNG 图像并使用 Aspose.Drawing 中已安装的字体](/drawing/net/text-and-fonts/installed-fonts/)
 - [如何使用 Aspose.Drawing API for .NET 将位图保存为 PNG](/drawing/net/image-editing/display/)
 - [图像上的文字](/drawing/net/use-cases/text-on-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

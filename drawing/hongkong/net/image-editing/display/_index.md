@@ -66,10 +66,6 @@ url: /zh-hant/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Drawing 將位圖儲存為 PNG
 
 ## 簡介
@@ -186,11 +182,3 @@ bitmap.Save("Your Document Directory" + @"Images\Display_out.png");
 - [使用 Aspose.Drawing 載入、轉換 BMP 為 PNG 及其他格式](/drawing/net/image-editing/load-save/)
 - [如何使用 Aspose.Drawing for .NET 縮放影像](/drawing/net/image-editing/scale/)
 - [如何使用 Aspose.Drawing API for .NET 批次裁剪影像為 PNG](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

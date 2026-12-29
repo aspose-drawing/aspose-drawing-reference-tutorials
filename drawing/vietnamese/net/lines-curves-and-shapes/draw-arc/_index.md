@@ -64,10 +64,6 @@ url: /vi/net/lines-curves-and-shapes/draw-arc/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Vẽ Cung và Lưu Ảnh PNG với Aspose.Drawing
 
 ## Giới thiệu
@@ -191,10 +187,3 @@ Bây giờ bạn đã biết **cách vẽ cung và lưu ảnh PNG** bằng Aspos
 **Cập nhật lần cuối:** 2026-05-29  
 **Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

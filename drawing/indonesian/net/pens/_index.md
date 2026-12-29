@@ -53,10 +53,6 @@ url: /id/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggambar grafik vektor dengan sambungan Pen di Aspose.Drawing
 
 ## Pendahuluan
@@ -160,10 +156,3 @@ J: Sambungan melengkung atau bevel memerlukan lebih banyak perhitungan; untuk re
 - [Cara menyimpan bitmap sebagai PNG saat menggambar beberapa garis dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cara Menggambar Busur dan Menyimpan Gambar PNG dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Simpan Bitmap C# – Gambar Bezier Spline dengan Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

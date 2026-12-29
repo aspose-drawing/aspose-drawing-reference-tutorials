@@ -63,10 +63,6 @@ url: /cs/net/lines-curves-and-shapes/draw-bezier-spline/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení bitmapy C# – Kreslení Bézierových spline s Aspose.Drawing
 
 Vítejte v našem podrobném tutoriálu o **jak uložit bitmapu v C#** a kreslení Bézierových spline pomocí Aspose.Drawing pro .NET! Bézierové spline jsou univerzální křivky široce používané v počítačové grafice. S Aspose.Drawing, výkonnou .NET knihovnou, můžete snadno vytvářet úchvatnou grafiku. Tento průvodce vysvětluje proč, jak a osvědčené postupy pro generování vysoce kvalitních bitmapových obrázků.
@@ -188,9 +184,3 @@ A: Ano, stačí znovu zavolat `graphics.DrawBezier` s novými body před uložen
 **Poslední aktualizace:** 2026-05-29  
 **Testováno s:** Aspose.Drawing 24.11 pro .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ schemas:
       free native resources.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Draw Arc and Save Image PNG with Aspose.Drawing
 
 ## Introduction
@@ -189,10 +185,3 @@ You now know **how to draw arc and save image PNG** using Aspose.Drawing, from c
 **Last Updated:** 2026-05-29  
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

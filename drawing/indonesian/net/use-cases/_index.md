@@ -84,10 +84,6 @@ url: /id/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat bingkai foto .NET dengan Aspose.Drawing
 
 ## Pendahuluan
@@ -196,10 +192,3 @@ A: Aspose menawarkan model lisensi perpetual, berlangganan, dan berbasis cloud. 
 - [Cara Menggambar Persegi Panjang dengan Aspose.Drawing untuk .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Cara Menggambar Teks dengan Aspose.Drawing untuk .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Cara Menambahkan Callout dengan Aspose.Drawing untuk .NET](/drawing/net/use-cases/make-callout/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

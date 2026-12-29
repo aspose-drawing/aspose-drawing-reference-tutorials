@@ -51,10 +51,6 @@ url: /ko/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pen 조인을 사용한 벡터 그래픽 그리기 (Aspose.Drawing)
 
 ## 소개
@@ -156,11 +152,3 @@ A: 라운드 또는 베벨 조인은 계산이 더 많이 필요합니다; 대�
 - [Aspose.Drawing을 사용하여 여러 선을 그리면서 비트맵을 PNG로 저장하는 방법](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing을 사용하여 호를 그리고 PNG 이미지로 저장하는 방법](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [C# 비트맵 저장 – Aspose.Drawing으로 베지어 스플라인 그리기](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

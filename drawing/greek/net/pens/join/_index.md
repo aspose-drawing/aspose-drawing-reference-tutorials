@@ -54,10 +54,6 @@ url: /el/net/pens/join/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να σχεδιάσετε διαδρομή, να ενώσετε διαδρομές με πένες και να αποθηκεύσετε την εικόνα ως PNG
 
 ## Εισαγωγή
@@ -205,11 +201,3 @@ bitmap.Save("Your Document Directory" + @"Pens\Join_out.png");
 - [Πώς να Σχεδιάσετε Τόξο και να Αποθηκεύσετε Εικόνα PNG με Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Πώς να αποθηκεύσετε bitmap ως PNG ενώ σχεδιάζετε πολλαπλές γραμμές με Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Πώς να αποθηκεύσετε ένα bitmap ως PNG χρησιμοποιώντας το Aspose.Drawing API για .NET](/drawing/net/image-editing/display/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

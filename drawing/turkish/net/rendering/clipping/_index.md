@@ -74,10 +74,6 @@ url: /tr/net/rendering/clipping/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing ile .NET'te kırpma yolu oluşturma
 
 ## Giriş
@@ -231,11 +227,3 @@ Artık Aspose.Drawing for .NET kullanarak **create clipping path**, **clip image
 - [Aspose.Drawing API for .NET kullanarak Dikdörtgen Çizme – Koordinat Sistemi Dönüşümü (Sayfa Dönüşümü)](/drawing/net/coordinate-transformations/page-transformation/)
 - [Aspose.Drawing ile Yay Çizme ve PNG Görüntüsü Kaydetme](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Aspose.Drawing'de Antialiasing ile Görüntü Kalitesini Artırma](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

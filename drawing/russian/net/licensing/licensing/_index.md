@@ -51,10 +51,6 @@ url: /ru/net/licensing/licensing/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить лицензию Aspose.Drawing
 
 ## Введение
@@ -246,10 +242,3 @@ A5: Посетите [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/4
 **Последнее обновление:** 2026-05-29  
 **Тестировано с:** Aspose.Drawing 24.11 for .NET  
 **Автор:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

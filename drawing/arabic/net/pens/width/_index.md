@@ -58,10 +58,6 @@ url: /ar/net/pens/width/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط سمك القلم في Aspose.Drawing
 
 ## المقدمة
@@ -185,11 +181,3 @@ bitmap.Save("Your Document Directory" + @"Pens\Width_out.png");
 - [كيفية ضبط لون القلم في Aspose.Drawing لـ .NET](/drawing/net/pens/colors/)
 - [إنشاء أقلام مخصصة باستخدام Aspose.Drawing لـ .NET – دروس شاملة](/drawing/net/pens/)
 - [رسم خطوط متعددة باستخدام Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -52,10 +52,6 @@ url: /ja/net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アルファブレンドの方法: Aspose.Drawing を使用したレンダリング技術
 
 ## はじめに
@@ -147,15 +143,8 @@ A: はい。`GraphicsPath` を作成して任意の形状（星形、ポリゴ�
 **テスト環境:** Aspose.Drawing 24.11 for .NET  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Drawing でクリッピング領域を設定 – .NET ガイド](/drawing/net/rendering/clipping/)
 - [Aspose.Drawing で領域を塗りつぶす方法 – .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [マトリックス変換チュートリアル: Aspose.Drawing の .NET 用マトリックス変換](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

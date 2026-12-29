@@ -49,10 +49,6 @@ url: /cs/net/rendering/alpha-blending/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alfa míchání v Aspose.Drawing
 
 ## Úvod
@@ -180,15 +176,8 @@ A: Ano, můžete bitmapu nakreslit na novou `Graphics` plochu s poloprůhledným
 **Testováno s:** Aspose.Drawing 24.12 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak míchat alfa: Techniky renderování s Aspose.Drawing](/drawing/net/rendering/)
 - [Uložit bitmapu s pevnými štětci v Aspose.Drawing](/drawing/net/lines-curves-and-shapes/solid-brushes/)
 - [Vysoce výkonné zpracování obrazu: Přímý přístup k datům v Aspose.Drawing](/drawing/net/image-editing/direct-data-access/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

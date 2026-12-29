@@ -71,10 +71,6 @@ url: /sv/net/use-cases/text-on-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar textöverlägg på bilder med Aspose.Drawing
 
 ## Introduktion
@@ -207,11 +203,3 @@ Aspose.Drawing simplifies image manipulation tasks in .NET, offering a robust to
 - [Hur man ritar text och teckensnitt med Aspose.Drawing för .NET](/drawing/net/text-and-fonts/)
 - [Hur man ritar text med Aspose.Drawing för .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Hur man ritar rektangel – koordinatsystemstransformation (sidtransformering) med Aspose.Drawing API för .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

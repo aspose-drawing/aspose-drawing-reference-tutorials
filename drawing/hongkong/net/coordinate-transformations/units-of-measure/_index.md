@@ -66,10 +66,6 @@ url: /zh-hant/net/coordinate-transformations/units-of-measure/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Drawing for .NET 中設定單位 – 測量單位
 
 ## 介紹
@@ -216,9 +212,3 @@ A5：完整文件可在[此處](https://reference.aspose.com/drawing/net/)取得
 **最後更新：** 2026-05-24  
 **測試環境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

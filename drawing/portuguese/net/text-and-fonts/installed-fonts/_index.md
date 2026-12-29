@@ -74,10 +74,6 @@ url: /pt/net/text-and-fonts/installed-fonts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar imagem PNG em C# com Aspose.Drawing e fontes instaladas
 
 ## Introdução
@@ -219,11 +215,3 @@ bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");
 - [Como desenhar texto com Aspose.Drawing para .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Melhorar a qualidade da imagem com antialiasing no Aspose.Drawing](/drawing/net/rendering/antialiasing/)
 - [Como salvar PNG com Aspose.Drawing – Transformação Mundial](/drawing/net/coordinate-transformations/world-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

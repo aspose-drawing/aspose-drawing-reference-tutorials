@@ -31,10 +31,6 @@ url: /th/net/image-editing/load-save/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง BMP เป็น PNG และรูปแบบอื่นด้วย Aspose.Drawing
 
 ## บทนำ
@@ -167,10 +163,3 @@ A: แน่นอน. ห่อการเรียก `LoadAndSave` ในล
 **อัปเดตล่าสุด:** 2026-05-19  
 **ทดสอบกับ:** Aspose.Drawing 24.12 for .NET  
 **ผู้เขียน:** Aspose  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

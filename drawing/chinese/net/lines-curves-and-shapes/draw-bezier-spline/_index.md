@@ -61,10 +61,6 @@ url: /zh/net/lines-curves-and-shapes/draw-bezier-spline/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存位图 C# – 使用 Aspose.Drawing 绘制贝塞尔样条
 
 欢迎阅读我们的分步教程，了解 **如何在 C# 中保存位图** 并使用 Aspose.Drawing for .NET 绘制贝塞尔样条！贝塞尔样条是一种广泛用于计算机图形学的多功能曲线。借助强大的 .NET 库 Aspose.Drawing，您可以轻松创建惊艳的图形。本指南将解释原因、方法以及生成高质量位图图像的最佳实践。
@@ -184,9 +180,3 @@ A: 可以，只需在保存之前再次使用新点调用 `graphics.DrawBezier` 
 **最后更新：** 2026-05-29  
 **测试环境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

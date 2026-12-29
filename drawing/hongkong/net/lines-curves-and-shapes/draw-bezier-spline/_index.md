@@ -61,10 +61,6 @@ url: /zh-hant/net/lines-curves-and-shapes/draw-bezier-spline/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 儲存 Bitmap C# – 使用 Aspose.Drawing 繪製貝塞爾樣條
 
 歡迎閱讀我們的逐步教學，說明 **如何在 C# 中儲存 bitmap** 並使用 Aspose.Drawing for .NET 繪製貝塞爾樣條！貝塞爾樣條是廣泛應用於電腦圖形的多功能曲線。藉助功能強大的 .NET 函式庫 Aspose.Drawing，您可以輕鬆建立驚豔的圖形。本指南將說明原因、方法以及產生高品質 bitmap 圖像的最佳實踐。
@@ -182,9 +178,3 @@ A: 可以，只需在儲存前再次使用新點呼叫 `graphics.DrawBezier` 即
 **最後更新：** 2026-05-29  
 **測試環境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

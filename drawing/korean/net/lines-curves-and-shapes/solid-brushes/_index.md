@@ -76,10 +76,6 @@ url: /ko/net/lines-curves-and-shapes/solid-brushes/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing에서 솔리드 브러시를 사용하여 비트맵을 PNG로 저장하기
 
 ## 소개
@@ -212,10 +208,3 @@ A: Aspose.Drawing은 크로스 플랫폼이며, .NET Core 또는 .NET 5+를 대�
 - [Aspose.Drawing으로 비트맵을 PNG로 저장 및 닫힌 곡선 그리기](/drawing/net/lines-curves-and-shapes/draw-closed-curve/)
 - [Aspose.Drawing에서 변환을 사용하여 비트맵을 PNG로 저장](/drawing/net/coordinate-transformations/local-transformation/)
 - [.NET용 Aspose.Drawing으로 이미지를 PNG로 자르기](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

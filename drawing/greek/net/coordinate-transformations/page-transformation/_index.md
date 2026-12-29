@@ -86,10 +86,6 @@ url: /el/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να σχεδιάσετε ορθογώνιο – μετασχηματισμός συστήματος συντεταγμένων (μετασχηματισμός σελίδας) στο Aspose.Drawing για .NET
 
 ## Εισαγωγή
@@ -228,9 +224,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\PageT
 - [Πώς να ορίσετε μονάδα στο Aspose.Drawing για .NET – Μονάδες Μέτρησης](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Γενικός Μετασχηματισμός](/drawing/net/coordinate-transformations/global-transformation/)
 - [Μετασχηματισμός βήμα προς βήμα – Μετασχηματισμοί Συντεταγμένων](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -85,10 +85,6 @@ url: /pl/net/coordinate-transformations/page-transformation/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narysować prostokąt – transformacja układu współrzędnych (transformacja strony) w Aspose.Drawing dla .NET
 
 ## Wprowadzenie
@@ -227,9 +223,3 @@ Teraz wiesz **jak narysować prostokąt** grafiki z transformacją na poziomie s
 - [Jak ustawić jednostkę w Aspose.Drawing dla .NET – Jednostki miary](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Transformacja globalna](/drawing/net/coordinate-transformations/global-transformation/)
 - [Krok po kroku transformacja – Transformacje współrzędnych](/drawing/net/coordinate-transformations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

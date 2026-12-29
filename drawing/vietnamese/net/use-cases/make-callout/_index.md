@@ -46,10 +46,6 @@ url: /vi/net/use-cases/make-callout/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Callout với Aspose.Drawing cho .NET
 
 ## Giới thiệu
@@ -195,15 +191,8 @@ A: Chắc chắn! Bắt đầu với bản dùng thử miễn phí [tại đây]
 **Được kiểm tra với:** Aspose.Drawing 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Vẽ Cung và Các Hình Khác với Aspose.Drawing cho .NET](/drawing/net/lines-curves-and-shapes/)
 - [Hướng dẫn Biến Đổi Ma trận: Biến Đổi Ma trận trong Aspose.Drawing cho .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Cách Nối Đường Path bằng Pen trong Aspose.Drawing .NET](/drawing/net/pens/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

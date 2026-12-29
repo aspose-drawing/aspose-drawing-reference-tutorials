@@ -91,10 +91,6 @@ url: /pl/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przycinać obrazy wsadowo do formatu PNG przy użyciu Aspose.Drawing dla .NET
 
 W tym przewodniku dowiesz się, **jak przycinać wsadowo** obrazy do formatu PNG przy użyciu Aspose.Drawing, nowoczesnej, wieloplatformowej alternatywy dla System.Drawing. Jeśli potrzebujesz **przyciąć obraz do PNG** szybko, niezawodnie i na dużą skalę w środowisku .NET, jesteś we właściwym miejscu. Przeprowadzimy Cię przez dokładne kroki ładowania obrazu, określenia obszaru przycięcia i zapisania wyniku jako pliku PNG — wszystko przy użyciu Aspose.Drawing. Zobaczysz także, jak rozszerzyć przepływ dla pojedynczego obrazu do pełnej **wsadowej procedury przycinania**, która może **przetwarzać wiele obrazów** w ciągu kilku sekund.
@@ -233,10 +229,3 @@ O: Odwiedź [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44), aby u
 **Ostatnia aktualizacja:** 2026-12-12  
 **Testowano z:** Aspose.Drawing 24.11 for .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

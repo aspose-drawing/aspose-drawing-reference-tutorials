@@ -35,10 +35,6 @@ url: /zh-hant/net/lines-curves-and-shapes/draw-cardinal-spline/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Drawing 儲存 PNG 並繪製基數樣條曲線
 
 ## 介紹
@@ -181,9 +177,3 @@ A5：請參考完整的[文件說明](https://reference.aspose.com/drawing/net/)
 **最後更新：** 2026-05-29  
 **測試環境：** Aspose.Drawing 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

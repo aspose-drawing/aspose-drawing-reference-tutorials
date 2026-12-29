@@ -49,10 +49,6 @@ url: /ar/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل الرسوميات المتجهة: الأقلام المخصصة وتحويلات المصفوفة  
 
 ## مقدمة  
@@ -164,10 +160,3 @@ weight: 10
 - [كيفية رسم مستطيل – تحويل نظام الإحداثيات (تحويل الصفحة) باستخدام Aspose.Drawing API لـ .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [كيفية ضبط الوحدة في Aspose.Drawing لـ .NET – وحدات القياس](/drawing/net/coordinate-transformations/units-of-measure/)
 - [تحسين جودة الصورة باستخدام مضاد التعرج في Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

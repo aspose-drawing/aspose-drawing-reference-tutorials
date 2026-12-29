@@ -87,10 +87,6 @@ url: /sv/net/image-editing/cropping/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man beskär bilder i batch till PNG med Aspose.Drawing för .NET
 
 I den här guiden kommer du att lära dig **hur man beskär i batch** bilder till PNG med Aspose.Drawing, ett modernt plattformsoberoende alternativ till System.Drawing. Om du behöver **beskära bild till PNG** snabbt, pålitligt och i skala i en .NET-miljö, är du på rätt plats. Vi går igenom de exakta stegen för att ladda en bild, definiera beskärningsområdet och spara resultatet som en PNG‑fil — allt med Aspose.Drawing. Du kommer också att se hur du kan utöka flödet för en enskild bild till en fullständig **batch‑beskärnings**‑pipeline som kan **behandla flera bilder** på sekunder.
@@ -229,10 +225,3 @@ A: Gå till [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) för a
 **Senast uppdaterad:** 2026-12-12  
 **Testat med:** Aspose.Drawing 24.11 for .NET  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

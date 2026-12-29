@@ -70,10 +70,6 @@ url: /fr/net/image-editing/display/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un bitmap au format PNG avec Aspose.Drawing
 
 ## Introduction
@@ -191,11 +187,3 @@ Vous savez maintenant **comment enregistrer un PNG** avec Aspose.Drawing, commen
 - [Charger, convertir BMP en PNG et autres formats avec Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Comment redimensionner des images avec Aspose.Drawing pour .NET](/drawing/net/image-editing/scale/)
 - [Comment recadrer en lot des images en PNG avec l’API Aspose.Drawing pour .NET](/drawing/net/image-editing/cropping/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /tr/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing'de Pen birleşimleriyle vektör grafikleri nasıl çizilir
 
 ## Giriş
@@ -160,11 +156,3 @@ C: Yuvarlak veya keskin kenarlı birleşimler daha fazla hesaplama gerektirir; y
 - [Aspose.Drawing ile birden fazla çizgi çizerken bitmap'i PNG olarak kaydetme](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Aspose.Drawing ile Yay Çizme ve PNG Olarak Görüntü Kaydetme](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Bitmap'i C# ile Kaydet – Aspose.Drawing ile Bezier Spline Çizme](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

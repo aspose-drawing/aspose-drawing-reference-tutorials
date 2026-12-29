@@ -84,10 +84,6 @@ url: /nl/net/use-cases/
 weight: 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een foto-frame .NET met Aspose.Drawing
 
 ## Introductie
@@ -196,11 +192,3 @@ A: Aspose biedt eeuwigdurende, abonnements‑ en cloud‑gebaseerde licentiemode
 - [Hoe een rechthoek te tekenen met Aspose.Drawing voor .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Hoe tekst te tekenen met Aspose.Drawing voor .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Hoe callouts toe te voegen met Aspose.Drawing voor .NET](/drawing/net/use-cases/make-callout/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

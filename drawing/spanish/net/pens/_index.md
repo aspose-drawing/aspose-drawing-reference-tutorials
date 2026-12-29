@@ -53,10 +53,6 @@ url: /es/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dibujar gráficos vectoriales con uniones de Pen en Aspose.Drawing
 
 ## Introducción
@@ -160,10 +156,3 @@ R: Las uniones redondeadas o biseladas requieren más cálculos; para renderizad
 - [Cómo guardar bitmap como PNG mientras dibujas múltiples líneas con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Cómo dibujar arco y guardar imagen PNG con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Guardar bitmap C# – Dibujar splines Bézier con Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

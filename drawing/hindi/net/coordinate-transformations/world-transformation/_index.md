@@ -77,10 +77,6 @@ url: /hi/net/coordinate-transformations/world-transformation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing के साथ ड्रॉइंग को PNG में बदलना – वर्ल्ड ट्रांसफ़ॉर्मेशन
 
 ## बिटमैप को PNG के रूप में सहेजें – परिचय
@@ -237,11 +233,3 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\World
 - [मैट्रिक्स ट्रांसफ़ॉर्मेशन ट्यूटोरियल: Aspose.Drawing के लिए .NET में मैट्रिक्स ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/matrix-transformations/)
 - [Aspose.Drawing ग्लोबल ट्रांसफ़ॉर्मेशन के साथ इमेज कैसे घुमाएँ](/drawing/net/coordinate-transformations/global-transformation/)
 - [कोऑर्डिनेट सिस्टम ट्रांसफ़ॉर्मेशन – Aspose.Drawing के लिए .NET में पेज ट्रांसफ़ॉर्मेशन](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

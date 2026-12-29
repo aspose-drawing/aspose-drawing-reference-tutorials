@@ -51,10 +51,6 @@ url: /zh/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Pen 连接在 Aspose.Drawing 中绘制矢量图形
 
 ## 介绍
@@ -160,11 +156,3 @@ A: 圆角或斜角连接需要更多计算；在大批量渲染时，请测试�
 - [在 Aspose.Drawing 中绘制多条线时将位图保存为 PNG](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [使用 Aspose.Drawing 绘制弧线并保存为 PNG 图像](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [保存位图 C# – 使用 Aspose.Drawing 绘制贝塞尔样条](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

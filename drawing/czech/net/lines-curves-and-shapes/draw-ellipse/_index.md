@@ -50,10 +50,6 @@ url: /cs/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit eliptický obrázek .NET pomocí Aspose.Drawing
 
 ## Úvod
@@ -168,11 +164,3 @@ A: Aspose.Drawing funguje s .NET Framework 4.6+, .NET Core 3.1+, .NET 5,
 - [Jak nakreslit obdélník pomocí Aspose.Drawing pro .NET](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Jak vytvořit bitmapu aspose.drawing – Kreslit polygon v .NET](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [Transformace souřadnicového systému – Transformace stránky v Aspose.Drawing pro .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

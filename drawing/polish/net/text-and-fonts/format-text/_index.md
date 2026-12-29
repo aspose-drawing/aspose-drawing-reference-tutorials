@@ -67,10 +67,6 @@ url: /pl/net/text-and-fonts/format-text/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapobieganie przepełnieniu tekstu – Ustawianie wyrównania tekstu w Aspose.Drawing
 
 ## Wprowadzenie
@@ -219,15 +215,8 @@ A: Po prostu zmień rozszerzenie pliku w `bitmap.Save` i opcjonalnie określ `Im
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak rysować tekst przy użyciu Aspose.Drawing dla .NET](/drawing/net/text-and-fonts/draw-text/)
 - [Dodawanie tekstu na obrazach w Aspose.Drawing](/drawing/net/use-cases/text-on-image/)
 - [Jak rysować tekst i czcionki przy użyciu Aspose.Drawing dla .NET](/drawing/net/text-and-fonts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

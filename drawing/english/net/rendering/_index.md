@@ -56,10 +56,6 @@ url: /net/rendering/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to blend alpha: rendering techniques with Aspose.Drawing
 
 ## Introduction
@@ -149,15 +145,8 @@ A: Yes. Create a `GraphicsPath` that defines any shape—star, polygon, or free�
 **Tested With:** Aspose.Drawing 24.11 for .NET  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Set Clipping Region in Aspose.Drawing – .NET Guide](/drawing/net/rendering/clipping/)
 - [How to Fill Region in Aspose.Drawing for .NET](/drawing/net/lines-curves-and-shapes/fill-region/)
 - [Matrix Transformation Tutorial: Matrix Transformations in Aspose.Drawing for .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

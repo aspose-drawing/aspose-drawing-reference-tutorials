@@ -70,10 +70,6 @@ url: /sv/net/image-editing/scale/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ändrar storlek på bitmap c# med Aspose.Drawing för .NET
 
 ## Introduktion
@@ -211,11 +207,3 @@ I den här handledningen utforskade vi det kompletta arbetsflödet för **hur ma
 - [Hur man batch‑beskär bilder till PNG med Aspose.Drawing API för .NET](/drawing/net/image-editing/cropping/)
 - [Ladda, konvertera BMP till PNG och andra format med Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [Hur man licensierar Aspose.Drawing för .NET – hur man licensierar aspose.drawing](/drawing/net/licensing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

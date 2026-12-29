@@ -65,10 +65,6 @@ url: /pt/net/pens/colors/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como definir a cor da caneta no Aspose.Drawing
 
 ## Introdução
@@ -188,11 +184,3 @@ Neste guia abordamos como **definir a cor da caneta**, **desenhar linhas colorid
 - [Como salvar bitmap como PNG ao desenhar múltiplas linhas com Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Como juntar caminhos com caneta no Aspose.Drawing .NET](/drawing/net/pens/)
 - [Melhorar a qualidade da imagem com antialiasing no Aspose.Drawing](/drawing/net/rendering/antialiasing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

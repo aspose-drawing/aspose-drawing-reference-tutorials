@@ -79,10 +79,6 @@ url: /net/use-cases/photo-frame/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Draw border around image with Aspose.Drawing for .NET
 
 ## Introduction
@@ -238,11 +234,3 @@ A: Yes, you can purchase a license [purchase a license](https://purchase.aspose.
 - [How to Create Photo Frame with Aspose.Drawing for .NET](/drawing/net/use-cases/photo-frame/)
 - [Load, Convert BMP to PNG and Other Formats with Aspose.Drawing](/drawing/net/image-editing/load-save/)
 - [How to Draw Rectangle – Coordinate System Transformation (Page Transformation) using Aspose.Drawing API for .NET](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

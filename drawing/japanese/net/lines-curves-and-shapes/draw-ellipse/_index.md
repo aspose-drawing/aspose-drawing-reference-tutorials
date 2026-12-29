@@ -49,10 +49,6 @@ url: /ja/net/lines-curves-and-shapes/draw-ellipse/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Drawing を使用した .NET の楕円画像の作成方法
 
 ## はじめに
@@ -169,11 +165,3 @@ A: Aspose.Drawing は .NET Framework 4.6 以降、.NET Core 3.1 以降、.
 - [Aspose.Drawing for .NET で矩形を描画する方法](/drawing/net/lines-curves-and-shapes/draw-rectangle/)
 - [Aspose.Drawing でビットマップを作成 – .NET で多角形を描画する方法](/drawing/net/lines-curves-and-shapes/draw-polygon/)
 - [座標系変換 – Aspose.Drawing for .NET のページ変換](/drawing/net/coordinate-transformations/page-transformation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

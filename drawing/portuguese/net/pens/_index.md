@@ -53,10 +53,6 @@ url: /pt/net/pens/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desenhar gráficos vetoriais com junções de caneta no Aspose.Drawing
 
 ## Introdução
@@ -162,10 +158,3 @@ Explore o mundo dos gráficos com Aspose.Drawing para .NET. Aprenda a definir la
 - [Como salvar bitmap como PNG ao desenhar múltiplas linhas com Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-lines/)
 - [Como desenhar arco e salvar imagem PNG com Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-arc/)
 - [Salvar Bitmap C# – Desenhar Splines de Bézier com Aspose.Drawing](/drawing/net/lines-curves-and-shapes/draw-bezier-spline/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

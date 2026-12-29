@@ -54,10 +54,6 @@ url: /hu/net/rendering/antialiasing/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bitmap létrehozása antialiasinggal az Aspose.Drawing használatával
 
 ## Bevezetés
@@ -186,11 +182,3 @@ V: A teljes API referencia [itt](https://reference.aspose.com/drawing/net/) érh
 - [Hogyan menthetünk bitmapet PNG-ként az Aspose.Drawing API for .NET használatával](/drawing/net/image-editing/display/)
 - [Hogyan méretezhetünk képeket az Aspose.Drawing for .NET segítségével](/drawing/net/image-editing/scale/)
 - [Hogyan menthetünk bitmapet PNG-ként több vonal rajzolása közben az Aspose.Drawing használatával](/drawing/net/lines-curves-and-shapes/draw-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

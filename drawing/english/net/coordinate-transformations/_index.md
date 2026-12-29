@@ -74,10 +74,6 @@ url: /net/coordinate-transformations/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to apply page transformation with Aspose.Drawing .NET
 
 ## Introduction
@@ -205,11 +201,3 @@ Replacing `System.Drawing.Common` eliminates platform‑specific GDI+ dependenci
 - [Global Transformation](/drawing/net/coordinate-transformations/global-transformation/)
 - [Local Transformation](/drawing/net/coordinate-transformations/local-transformation/)
 - [Matrix Transformations](/drawing/net/coordinate-transformations/matrix-transformations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
