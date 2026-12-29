@@ -41,11 +41,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -171,18 +171,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### Krok 1: Ustaw jednostkę strony na cale  
 `PageUnit.Inch` zmienia system współrzędnych tak, że 1 jednostka równa się 1 cala, zapewniając prosty sposób na określanie rozmiarów elementów w układach przeznaczonych do druku.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### Krok 2: Narysuj prostokąt w calach  
 Teraz każdy kształt, który narysujesz, używa cali jako podstawy pomiarowej, co jest idealne dla układów drukowanych i do komunikowania wymiarów interesariuszom przyzwyczajonym do jednostek imperialnych.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Zapisz wynik
 
 Po zakończeniu przykładów zapisz powstały obraz w swoim katalogu dokumentów. Metoda `Bitmap.Save` zapisuje plik w formacie, który określisz (PNG, JPEG itp.).
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 Teraz pomyślnie opanowałeś różnorodne jednostki miary w Aspose.Drawing dla .NET, tworząc wizualną reprezentację prostokątów przy użyciu punktów, milimetrów i cali.
 

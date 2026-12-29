@@ -42,11 +42,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -172,18 +172,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### 1. lépés: Oldal egységének beállítása Hüvelykben  
 A `PageUnit.Inch` úgy módosítja a koordináta rendszert, hogy 1 egység = 1 hüvelyk, egyszerű módot biztosítva az elemek méretezésére nyomtatási elrendezésekhez.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### 2. lépés: Téglalap rajzolása Hüvelykben  
 Most minden alakzat hüvelykben mérve kerül rajzolásra, ami ideális nyomtatási elrendezésekhez és az imperial egységekkel dolgozó érintettek számára.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Az eredmény mentése
 
 A példák befejezése után mentse a kapott képet a dokumentumkönyvtárba. A `Bitmap.Save` metódus a megadott formátumban (PNG, JPEG stb.) írja ki a fájlt.
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 Most sikeresen megtanulta az Aspose.Drawing for .NET különböző mértékegységeit, és pontok, milliméter és hüvelyk használatával hozott létre téglalapokat.
 

@@ -41,11 +41,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -171,18 +171,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### चरण 1: पेज यूनिट को इंच पर सेट करें  
 `PageUnit.Inch` कोऑर्डिनेट सिस्टम को बदलता है ताकि 1 यूनिट = 1 इंच हो, जिससे प्रिंट‑उन्मुख लेआउट के लिए एलिमेंट्स का आकार निर्धारित करना सीधा हो जाता है।
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### चरण 2: इंच में एक आयत बनाएं  
 अब आप जो भी आकार बनाते हैं वह इंच को अपने माप आधार के रूप में उपयोग करता है, जो प्रिंट लेआउट और इम्पीरियल यूनिट्स के आदी स्टेकहोल्डर्स को आयाम संप्रेषित करने के लिए आदर्श है।
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## परिणाम सहेजें
 
 उदाहरण पूर्ण करने के बाद, परिणामी इमेज को अपने डॉक्यूमेंट डायरेक्टरी में सहेजें। `Bitmap.Save` मेथड फ़ाइल को उस फॉर्मेट में लिखता है जिसे आप निर्दिष्ट करते हैं (PNG, JPEG, आदि)।
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 अब, आपने Aspose.Drawing for .NET में विभिन्न माप की इकाइयों को सफलतापूर्वक नेविगेट कर लिया है, पॉइंट्स, मिलीमीटर और इंच का उपयोग करके आयतों का दृश्य प्रतिनिधित्व बनाया है।
 

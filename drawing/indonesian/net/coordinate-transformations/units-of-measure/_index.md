@@ -41,11 +41,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -171,18 +171,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### Langkah 1: Atur Page Unit ke Inches  
 `PageUnit.Inch` mengubah sistem koordinat sehingga 1 unit sama dengan 1 inch, memberikan cara sederhana untuk mengukur elemen dalam tata letak yang berorientasi cetak.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### Langkah 2: Gambar Persegi Panjang dalam Inches  
 Sekarang setiap bentuk yang Anda gambar menggunakan inches sebagai dasar pengukuran, yang ideal untuk tata letak cetak dan untuk mengkomunikasikan dimensi kepada pemangku kepentingan yang terbiasa dengan unit imperial.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Simpan Hasil
 
 Setelah menyelesaikan contoh, simpan gambar hasil ke direktori dokumen Anda. Metode `Bitmap.Save` menulis file dalam format yang Anda tentukan (PNG, JPEG, dll).
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 Sekarang, Anda telah berhasil menjelajahi berbagai satuan ukuran dalam Aspose.Drawing untuk .NET, membuat representasi visual persegi panjang menggunakan points, millimeters, dan inches.
 

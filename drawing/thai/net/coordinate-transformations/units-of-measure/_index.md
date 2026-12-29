@@ -41,11 +41,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -171,18 +171,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### ขั้นตอน 1: ตั้ง Page Unit เป็น Inches  
 `PageUnit.Inch` เปลี่ยนระบบพิกัดให้ 1 หน่วยเท่ากับ 1 inch ให้วิธีที่ตรงไปตรงมาสำหรับการกำหนดขนาดองค์ประกอบในเลย์เอาต์ที่มุ่งเน้นการพิมพ์
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### ขั้นตอน 2: วาดสี่เหลี่ยมในหน่วย Inches  
 ตอนนี้รูปทรงใด ๆ ที่คุณวาดจะใช้หน่วยนิ้วเป็นฐานการวัด ซึ่งเหมาะสำหรับเลย์เอาต์การพิมพ์และการสื่อสารขนาดให้กับผู้ที่คุ้นเคยกับหน่วยอิมพีเรียล
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## บันทึกผลลัพธ์
 
 หลังจากทำตัวอย่างครบแล้ว ให้บันทึกภาพที่ได้ลงในโฟลเดอร์เอกสารของคุณ เมธอด `Bitmap.Save` จะเขียนไฟล์ในรูปแบบที่คุณระบุ (PNG, JPEG, ฯลฯ)
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 ตอนนี้คุณได้สำรวจหน่วยวัดที่หลากหลายใน Aspose.Drawing สำหรับ .NET แล้ว โดยสร้างภาพสี่เหลี่ยมในรูปแบบ points, millimeters, และ inches อย่างสมบูรณ์
 

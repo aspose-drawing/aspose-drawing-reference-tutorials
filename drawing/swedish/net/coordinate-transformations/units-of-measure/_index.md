@@ -41,11 +41,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -171,18 +171,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### Steg 1: Ställ in Page Unit till tum  
 `PageUnit.Inch` ändrar koordinatsystemet så att 1 enhet motsvarar 1 tum, vilket ger ett enkelt sätt att dimensionera element för utskriftsorienterade layouter.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### Steg 2: Rita en rektangel i tum  
 Nu använder alla former du ritar tum som mätnorm, vilket är idealiskt för utskriftslayouter och för att kommunicera dimensioner till intressenter som är vana vid det imperiska systemet.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Spara resultatet
 
 Efter att ha slutfört exemplen, spara den resulterande bilden i din dokumentkatalog. `Bitmap.Save`‑metoden skriver filen i det format du specificerar (PNG, JPEG, osv.).
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 Nu har du framgångsrikt navigerat de olika måttenheterna i Aspose.Drawing för .NET och skapat en visuell representation av rektanglar med punkter, millimeter och tum.
 

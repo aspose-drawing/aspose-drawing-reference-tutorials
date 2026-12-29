@@ -41,11 +41,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -171,18 +171,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### Passo 1: Definir Page Unit para Polegadas  
 `PageUnit.Inch` altera o sistema de coordenadas de modo que 1 unidade equivale a 1 polegada, oferecendo uma maneira direta de dimensionar elementos para layouts orientados à impressão.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### Passo 2: Desenhar um Retângulo em Polegadas  
 Agora qualquer forma que você desenhar usa polegadas como base de medição, o que é ideal para layouts de impressão e para comunicar dimensões a partes interessadas acostumadas ao sistema imperial.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Salvar o Resultado
 
 Após concluir os exemplos, salve a imagem resultante no seu diretório de documentos. O método `Bitmap.Save` grava o arquivo no formato que você especificar (PNG, JPEG, etc.).
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 Agora, você navegou com sucesso pelas diversas unidades de medida no Aspose.Drawing para .NET, criando uma representação visual de retângulos usando pontos, milímetros e polegadas.
 

@@ -41,11 +41,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -171,18 +171,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### 단계 1: 페이지 단위를 인치로 설정  
 `PageUnit.Inch`는 좌표 시스템을 변경하여 1 단위가 1 인치가 되도록 하며, 인쇄 지향 레이아웃의 요소 크기를 지정하는 간단한 방법을 제공합니다.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### 단계 2: 인치 단위로 사각형 그리기  
 이제 그리는 모든 도형은 인치를 측정 기준으로 사용하므로 인쇄 레이아웃에 이상적이며, 제국 단위에 익숙한 이해관계자에게 치수를 전달하는 데도 적합합니다.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## 결과 저장
 
 예제를 모두 완료한 후, 결과 이미지를 문서 디렉터리에 저장하십시오. `Bitmap.Save` 메서드는 지정한 형식(PNG, JPEG 등)으로 파일을 기록합니다.
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 이제 Aspose.Drawing for .NET에서 다양한 측정 단위를 성공적으로 활용하여 포인트, 밀리미터, 인치를 사용한 사각형의 시각적 표현을 만들었습니다.
 

@@ -42,11 +42,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -172,18 +172,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### Bước 1: Đặt Page Unit thành Inches  
 `PageUnit.Inch` thay đổi hệ tọa độ sao cho 1 đơn vị bằng 1 inch, cung cấp cách đơn giản để định kích thước các yếu tố cho bố cục hướng in.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### Bước 2: Vẽ Hình Chữ Nhật bằng Inches  
 Bây giờ bất kỳ hình nào bạn vẽ đều sử dụng inches làm cơ sở đo lường, điều này lý tưởng cho bố cục in và cho việc truyền đạt kích thước tới các bên liên quan quen thuộc với đơn vị imperial.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Lưu Kết Quả
 
 Sau khi hoàn thành các ví dụ, lưu hình ảnh kết quả vào thư mục tài liệu của bạn. Phương thức `Bitmap.Save` ghi file ở định dạng bạn chỉ định (PNG, JPEG, v.v.).
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 Bây giờ, bạn đã thành công trong việc sử dụng các đơn vị đo lường đa dạng trong Aspose.Drawing cho .NET, tạo ra hình ảnh trực quan của các hình chữ nhật bằng points, millimeters và inches.
 

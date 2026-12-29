@@ -40,11 +40,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -170,18 +170,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### 步骤 1：将页面单位设置为英寸  
 `PageUnit.Inch` 更改坐标系统，使 1 单位等于 1 inch，提供了一种直接的方式来为面向打印的布局设置元素大小。
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### 步骤 2：使用英寸绘制矩形  
 现在您绘制的任何形状都使用英寸作为度量基准，这对于打印布局以及向习惯使用英制单位的利益相关者传达尺寸非常理想。
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## 保存结果
 
 完成示例后，将生成的图像保存到您的文档目录。`Bitmap.Save` 方法以您指定的格式（PNG、JPEG 等）写入文件。
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 现在，您已成功掌握 Aspose.Drawing for .NET 中多种度量单位，使用点、毫米和英寸创建矩形的可视化表示。
 

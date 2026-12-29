@@ -41,11 +41,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -171,18 +171,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### Krok 1: Nastavit jednotku stránky na Inches  
 `PageUnit.Inch` mění souřadnicový systém tak, že 1 jednotka odpovídá 1 inch, což poskytuje jednoduchý způsob, jak dimenzovat prvky pro tiskové rozvržení.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### Krok 2: Nakreslit obdélník v Inches  
 Nyní jakýkoli tvar, který nakreslíte, používá palce jako základ měření, což je ideální pro tiskové rozvržení a pro komunikaci rozměrů se zúčastněnými, kteří jsou zvyklí na imperiální jednotky.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Uložit výsledek
 
 Po dokončení příkladů uložte výsledný obrázek do svého dokumentového adresáře. Metoda `Bitmap.Save` zapíše soubor ve formátu, který specifikujete (PNG, JPEG, atd.).
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 Nyní jste úspěšně zvládli různé jednotky měření v Aspose.Drawing pro .NET a vytvořili vizuální reprezentaci obdélníků pomocí bodů, milimetrů a palců.
 

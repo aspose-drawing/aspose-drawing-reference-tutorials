@@ -41,11 +41,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -171,18 +171,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### الخطوة 1: ضبط وحدة الصفحة إلى البوصات  
 `PageUnit.Inch` يغيّر نظام الإحداثيات بحيث تكون الوحدة الواحدة مساوية لـ 1 بوصة، مما يوفر طريقة بسيطة لتحديد حجم العناصر لتصاميم موجهة للطباعة.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### الخطوة 2: رسم مستطيل بالبوصات  
 الآن أي شكل ترسمه يستخدم البوصة كأساس للقياس، وهو مثالي لتصاميم الطباعة وللتواصل حول الأبعاد مع أصحاب المصلحة الذين يعتادون على الوحدات الإمبراطورية.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## حفظ النتيجة
 
 بعد إكمال الأمثلة، احفظ الصورة الناتجة في دليل المستندات الخاص بك. طريقة `Bitmap.Save` تكتب الملف بالتنسيق الذي تحدده (PNG، JPEG، إلخ).
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 الآن، لقد نجحت في التعامل مع وحدات القياس المتنوعة في Aspose.Drawing لـ .NET، وإنشاء تمثيل بصري للمستطيلات باستخدام النقاط، المليمترات، والبوصات.
 

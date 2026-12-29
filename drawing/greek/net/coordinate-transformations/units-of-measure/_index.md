@@ -42,11 +42,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -172,18 +172,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### Βήμα 1: Ορισμός Μονάδας Σελίδας σε Ίντσες  
 `PageUnit.Inch` αλλάζει το σύστημα συντεταγμένων ώστε 1 μονάδα να ισούται με 1 ίντσα, παρέχοντας έναν απλό τρόπο για να διαμορφώσετε στοιχεία για διατάξεις προσανατολισμένες στην εκτύπωση.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### Βήμα 2: Σχεδίαση Ορθογωνίου σε Ίντσες  
 Τώρα οποιοδήποτε σχήμα σχεδιάζετε χρησιμοποιεί τις ίντσες ως βάση μέτρησης, κάτι που είναι ιδανικό για διατάξεις εκτύπωσης και για την επικοινωνία διαστάσεων σε ενδιαφερόμενους που είναι εξοικειωμένοι με τις αυτοκρατορικές μονάδες.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Αποθήκευση του Αποτελέσματος
 
 Μετά την ολοκλήρωση των παραδειγμάτων, αποθηκεύστε την προκύπτουσα εικόνα στον φάκελο εγγράφων σας. Η μέθοδος `Bitmap.Save` γράφει το αρχείο στη μορφή που καθορίζετε (PNG, JPEG, κ.λπ.).
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 Τώρα, έχετε πλοηγηθεί επιτυχώς στις διάφορες μονάδες μέτρησης στο Aspose.Drawing για .NET, δημιουργώντας μια οπτική αναπαράσταση ορθογωνίων χρησιμοποιώντας σημεία, χιλιοστά και ίντσες.
 

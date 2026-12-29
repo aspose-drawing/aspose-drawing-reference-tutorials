@@ -45,11 +45,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
 - type: FAQPage
   questions:
   - question: What is the primary way to change units?
@@ -170,18 +170,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### Step 1: Set Page Unit to Inches  
 `PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch, providing a straightforward way to size elements for print‑oriented layouts.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### Step 2: Draw a Rectangle in Inches  
 Now any shape you draw uses inches as its measurement base, which is ideal for print layouts and for communicating dimensions to stakeholders accustomed to imperial units.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Save the Result
 
 After completing the examples, save the resulting image to your document directory. The `Bitmap.Save` method writes the file in the format you specify (PNG, JPEG, etc.).
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 Now, you've successfully navigated the diverse units of measure in Aspose.Drawing for .NET, creating a visual representation of rectangles using points, millimeters, and inches.
 

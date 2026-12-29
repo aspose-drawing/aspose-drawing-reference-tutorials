@@ -41,11 +41,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -171,18 +171,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### Adım 1: Sayfa Birimini İnçlere Ayarlama  
 `PageUnit.Inch`, koordinat sistemini değiştirir ve 1 birim = 1 inç olur, bu da baskı odaklı düzenler için öğeleri boyutlandırmanın basit bir yolunu sunar.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### Adım 2: İnç Cinsinden Bir Dikdörtgen Çizin  
 Şimdi çizdiğiniz her şekil, ölçüm temeli olarak inç kullanır; bu, baskı düzenleri ve imparatorluk birimlerine alışkın paydaşlara boyutları iletmek için idealdir.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Sonucu Kaydet
 
 Örnekleri tamamladıktan sonra, oluşan görüntüyü belge dizininize kaydedin. `Bitmap.Save` yöntemi, belirttiğiniz formatta (PNG, JPEG vb.) dosyayı yazar.
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 Artık Aspose.Drawing for .NET'te çeşitli ölçü birimlerini başarıyla yönettiniz ve nokta, milimetre ve inç kullanarak dikdörtgenlerin görsel temsillerini oluşturdunuz.
 

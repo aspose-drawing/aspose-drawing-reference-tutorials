@@ -42,11 +42,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -172,18 +172,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### Stap 1: Paginanaam Instellen op Inches  
 `PageUnit.Inch` wijzigt het coördinatensysteem zodat 1 eenheid gelijk is aan 1 inch, wat een eenvoudige manier biedt om elementen te dimensioneren voor print‑gerichte lay-outs.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### Stap 2: Een Rechthoek Tekenen in Inches  
 Nu gebruikt elke vorm die je tekent inches als meetbasis, wat ideaal is voor print‑lay-outs en voor het communiceren van afmetingen aan belanghebbenden die gewend zijn aan imperiale eenheden.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Resultaat Opslaan
 
 Na het voltooien van de voorbeelden, sla je de resulterende afbeelding op in je documentdirectory. De `Bitmap.Save`‑methode schrijft het bestand in het formaat dat je opgeeft (PNG, JPEG, enz.).
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 Nu heb je met succes de verschillende eenheden van maat in Aspose.Drawing voor .NET doorlopen, en een visuele weergave van rechthoeken gemaakt met points, millimeters en inches.
 

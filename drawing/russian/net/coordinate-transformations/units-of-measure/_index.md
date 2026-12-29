@@ -42,11 +42,11 @@ schemas:
   - name: Set Page Unit to Inches
     text: '`PageUnit.Inch` changes the coordinate system so that 1 unit equals 1 inch,
       providing a straightforward way to size elements for print‑oriented layouts.
-      CODE_BLOCK_PLACEHOLDER_10_END'
+'
   - name: Draw a Rectangle in Inches
     text: Now any shape you draw uses inches as its measurement base, which is ideal
       for print layouts and for communicating dimensions to stakeholders accustomed
-      to imperial units. CODE_BLOCK_PLACEHOLDER_11_END
+      to imperial units.
   type: HowTo
 - questions:
   - answer: Call `graphics.PageUnit = PageUnit.Point` (or `.Millimeter`, `.Inch`)
@@ -172,18 +172,12 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Units
 ### Шаг 1: Установить единицу страницы в дюймы  
 `PageUnit.Inch` меняет систему координат так, что 1 единица равна 1 дюйму, предоставляя простой способ задавать размеры элементов для печатных макетов.
 
-CODE_BLOCK_PLACEHOLDER_10_END
-
 ### Шаг 2: Нарисовать прямоугольник в дюймах  
 Теперь любая фигура, которую вы рисуете, использует дюймы в качестве базовой единицы измерения, что идеально подходит для печатных макетов и для передачи размеров заинтересованным сторонам, привыкшим к имперской системе.
-
-CODE_BLOCK_PLACEHOLDER_11_END
 
 ## Сохранить результат
 
 После завершения примеров сохраните полученное изображение в ваш каталог документов. Метод `Bitmap.Save` записывает файл в указанном вами формате (PNG, JPEG и т.д.).
-
-CODE_BLOCK_PLACEHOLDER_12_END
 
 Теперь вы успешно освоили различные единицы измерения в Aspose.Drawing для .NET, создав визуальное представление прямоугольников с использованием пунктов, миллиметров и дюймов.
 
