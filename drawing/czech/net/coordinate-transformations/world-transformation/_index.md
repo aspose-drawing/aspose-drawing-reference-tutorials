@@ -1,31 +1,32 @@
 ---
-date: 2026-10-18
-description: Převod kresby na PNG pomocí Aspose.Drawing při aplikaci world transformations.
-  Naučte se příklady posunu, otáčení a škálování v C# a exportujte průhledné PNG soubory.
+date: 2026-12-29
+description: Naučte se, jak otočit obrázek v C# a převést kresbu na PNG pomocí Aspose.Drawing,
+  aplikací world transformations jako translate, rotate a scale pro transparentní
+  PNG výstup.
+images:
+- /net/coordinate-transformations/world-transformation/og-image.png
 keywords:
+- rotate image in c#
+- how to export transparent png
 - convert drawing to png
-- save graphics as png
-- rotate image .net
-- scale graphics .net
-- transparent png bitmap
-lastmod: 2026-10-18
+lastmod: 2026-12-29
 linktitle: World transformation v Aspose.Drawing
-og_description: Převod kresby na PNG pomocí Aspose.Drawing, aplikace world transformations
-  a export průhledných PNG souborů. Naučte se příklady posunu, otáčení a škálování
-  v C# pro .NET.
+og_description: Naučte se, jak otočit obrázek v C# a převést kresbu na PNG pomocí
+  Aspose.Drawing, aplikací world transformations jako translate, rotate a scale pro
+  transparentní PNG výstup.
 og_image_alt: Tutorial showing how to convert drawing to PNG using Aspose.Drawing
   with world transformation
-og_title: Jak převést kresbu na PNG pomocí Aspose.Drawing – world transformation
+og_title: Jak otočit obrázek v C# a převést kresbu na PNG
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
-  description: Convert drawing to PNG with Aspose.Drawing while applying world transformations.
-    Learn translate, rotate and scale examples in C# and export transparent PNGs.
-  headline: How to convert drawing to PNG with Aspose.Drawing – world transformation
+  dateModified: '2026-12-29'
+  description: Learn how to rotate image in C# and convert drawing to PNG using Aspose.Drawing,
+    applying world transformations for transparent PNG output.
+  headline: How to rotate image in C# and convert drawing to PNG
   type: TechArticle
-- description: Convert drawing to PNG with Aspose.Drawing while applying world transformations.
-    Learn translate, rotate and scale examples in C# and export transparent PNGs.
-  name: How to convert drawing to PNG with Aspose.Drawing – world transformation
+- description: Learn how to rotate image in C# and convert drawing to PNG using Aspose.Drawing,
+    applying world transformations for transparent PNG output.
+  name: How to rotate image in C# and convert drawing to PNG
   steps:
   - name: create a bitmap
     text: '**Definition:** `Bitmap` is Aspose.Drawing’s in‑memory representation of
@@ -66,12 +67,13 @@ schemas:
   type: FAQPage
 second_title: Aspose.Drawing .NET API - Alternative to System.Drawing.Common
 tags:
+- rotate image in c#
 - convert drawing to png
 - Aspose.Drawing
 - .NET graphics
 - PNG export
 - world transformation
-title: Jak převést kresbu na PNG pomocí Aspose.Drawing – world transformation
+title: Jak otočit obrázek v C# a převést kresbu na PNG
 url: /cs/net/coordinate-transformations/world-transformation/
 weight: 15
 ---
@@ -80,41 +82,41 @@ weight: 15
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Jak převést kresbu na PNG pomocí Aspose.Drawing – světová transformace
+# Jak otočit obrázek v C# a převést kresbu na PNG
 
 ## Uložení bitmapy jako PNG – úvod
 
-**Jak převést kresbu na PNG** pomocí Aspose.Drawing je běžná potřeba, když potřebujete vysoce kvalitní, průhledné obrázky generované za běhu. V tomto tutoriálu se naučíte, jak **uložit bitmapu jako PNG**, aplikovat světové transformace jako posunutí, otáčení a škálování a nakonec převést grafiku na PNG – vše s čistým, udržovatelným C# kódem. Ať už vytváříte reportingový engine, komponentu pro grafy nebo vlastní vykreslovací UI, zvládnutí těchto kroků vám umožní vytvářet dynamické obrázky, které vypadají skvěle na jakémkoli zařízení.
+**How to rotate image in C#** a převést kresbu na PNG pomocí Aspose.Drawing je běžná požadavek, když potřebujete vysoce kvalitní, průhledné obrázky generované za běhu. V tomto tutoriálu se naučíte, jak **uložit bitmapu jako PNG**, použít world transformace jako translate, rotate a scale a nakonec exportovat výsledek jako bezztrátový PNG — vše s čistým, udržovatelným C# kódem. Ať už budujete reporting engine, komponentu pro grafy nebo vlastní UI renderer, zvládnutí těchto kroků vám umožní vytvářet dynamické obrázky, které vypadají skvěle na jakémkoli zařízení.
+
+Aspose.Drawing podporuje více než 30 výstupních formátů a dokáže vykreslit plátno 1920 × 1080 za méně než 0,2 sekundy na typickém vývojářském notebooku, což z něj činí ideální nástroj pro generování grafiky v reálném čase.
 
 ## Rychlé odpovědi
-- **Co znamená „world transformation“?** Mapuje logické (světové) souřadnice vašeho kreslení na souřadnice stránky (zařízení), což vám umožní přemístit, otočit nebo škálovat vše pomocí jediné matice.  
-- **Mohu výsledek exportovat jako PNG?** Ano – po kreslení jednoduše zavoláte `bitmap.Save(...)` s příponou `.png`.  
+- **Co znamená „world transformation“?** Mapuje logické (world) souřadnice vašeho kreslení na souřadnice stránky (zařízení), což vám umožní přemístit, otočit nebo změnit měřítko všeho pomocí jediné matice.  
+- **Mohu výsledek exportovat jako PNG?** Ano – po kreslení jednoduše zavoláte `bitmap.Save(...)` s příponou `.png`.  
 - **Potřebuji licenci pro Aspose.Drawing?** Bezplatná zkušební verze funguje pro vývoj; pro produkci je vyžadována komerční licence.  
-- **Je to kompatibilní s .NET 6/7?** Rozhodně – Aspose.Drawing podporuje .NET Framework 4.5+ a .NET Core/5/6/7, pokrývající více než 90 % současných .NET nasazení.  
-- **Kolik transformací mohu řetězit?** Můžete aplikovat **více grafických transformací** v sekvenci (posunutí, otáčení, škálování atd.) bez penalizace výkonu.
+- **Je to kompatibilní s .NET 6/7?** Naprosto – Aspose.Drawing podporuje .NET Framework 4.5+ a .NET Core/5/6/7, pokrývající více než 90 % současných .NET nasazení.  
+- **Kolik transformací mohu řetězit?** Můžete aplikovat **více grafických transformací** v sekvenci (translate, rotate, scale, atd.) bez dopadu na výkon.
 
 ## Co je world transformation v Aspose.Drawing?
 
-World transformation mění souřadnicový systém, který používají vaše kreslicí příkazy. Ve výchozím nastavení je (0,0) levý horní roh bitmapy. Pomocí `TranslateTransform`, `RotateTransform` nebo `ScaleTransform` můžete přemístit tento počátek, otáčet tvary nebo je měnit velikost, aniž byste měnili původní geometrii. To vám umožní navrhnout jednou a vykreslovat v libovolné velikosti nebo orientaci.
+World transformation v Aspose.Drawing je matice, která mapuje logické (world) souřadnice na souřadnice zařízení (pixel), což vám umožní přemístit, otočit nebo změnit měřítko všech kreslicích operací jedním voláním. Úpravou této matice můžete posunout počátek, aplikovat úhly rotace nebo změnit faktory měřítka, což ovlivní každý následně nakreslený tvar, aniž byste měnili jeho původní geometrii.
 
 ## Jak uložit PNG pomocí Aspose.Drawing?
 
-Načtěte objekt `Bitmap`, nastavte požadované world transformace na jeho instanci `Graphics`, nakreslete své tvary a nakonec zavolejte `bitmap.Save("output.png", ImageFormat.Png)`. Tento jednorázový příkaz pro uložení zapíše bezztrátový PNG soubor, který zachovává průhlednost a věrnost barev, což je ideální pro webové zdroje a UI překrytí. API zajišťuje veškeré nízkoúrovňové kódování, takže získáte připravený PNG během méně než jedné sekundy pro typické velikosti plátna.
+PNG v Aspose.Drawing uložíte vytvořením `Bitmap`, aplikací libovolných world transformací na jeho objekt `Graphics`, nakreslením vašich tvarů a následným voláním `bitmap.Save(...)` s příponou `.png`. Toto jediné volání zapíše bezztrátový PNG s plnou podporou alfa kanálu, zachovávající průhlednost a věrnost barev pro web nebo UI použití.
 
-## Proč použít příklad grafického posunutí?
+## Proč použít příklad graphics translate?
 
-Příklad grafického posunutí vám umožní přesunout počátek kresby jednou místo přepočítávání každého bodu. Posunutím počátku do středu plátna zjednodušíte geometrii, snížíte duplicitní kód a necháte grafický engine provádět násobení matic v nativním kódu, což může na velkých plátnech zvýšit rychlost vykreslování až o 30 %. Tento vzor také usnadňuje údržbu kódu, když později přidáte otáčení nebo škálování.
+Použití příkladu graphics translate zjednodušuje umístění, protože přesouvá počátek na pohodlné místo, takže můžete kreslit tvary relativně k novému počátku místo výpočtu absolutních souřadnic pokaždé. To snižuje duplicitní kód a umožňuje enginu efektivně zpracovávat maticové výpočty, čímž zvyšuje rychlost vykreslování až o 30 % na velkých plátnech.
 
-## Příklad grafického posunutí
+## Příklad graphics translate
 
-**Příklad grafického posunutí** ukazuje, jak přesun počátku zjednodušuje umístění. Místo přepočítávání každého bodu posunete souřadnicový systém jednou a kreslíte, jako by nový počátek byl středem plátna.
+**Příklad graphics translate** ukazuje, jak přesunutí počátku zjednodušuje umístění. Místo přepočítávání každého bodu posunete souřadnicový systém jednou a kreslíte, jako by nový počátek byl středem plátna.
 
 ## Požadavky
 
-Before we begin, ensure you have:
-
 - **Knihovna Aspose.Drawing** integrovaná do vašeho .NET projektu – stáhněte ji z oficiální [Aspose.Drawing release page](https://releases.aspose.com/drawing/net/).  
-- **Adresář dokumentů**, kam bude výstupní obrázek uložen.  
+- Adresář **document**, kam bude výstupní obrázek uložen.  
 - Základní znalost syntaxe **C#** a Visual Studia nebo vašeho preferovaného IDE.  
 
 Nyní se ponořme do kódu!
@@ -122,87 +124,92 @@ Nyní se ponořme do kódu!
 ## Importování jmenných prostorů
 
 `Bitmap`, `Graphics` a Aspose kreslicí utility se nacházejí v těchto jmenných prostorech.  
-**Definice:** `System.Drawing` poskytuje základní typy GDI+, zatímco `Aspose.Drawing` je rozšiřuje o multiplatformní možnosti, což vám umožní spouštět stejný kód na Windows, Linuxu a macOS bez dalších závislostí.
+**Definice:** `System.Drawing` poskytuje základní typy GDI+, zatímco `Aspose.Drawing` je rozšiřuje o cross‑platformové schopnosti, což vám umožní spouštět stejný kód na Windows, Linuxu a macOS bez dalších závislostí.
 
 ## Průvodce krok za krokem
 
 ### Krok 1: vytvořit bitmapu
 
-**Definice:** `Bitmap` je v‑paměti reprezentace rastrového obrázku v Aspose.Drawing, na který můžete kreslit nebo jej uložit na disk.  
+**Definice:** `Bitmap` je v‑paměťová reprezentace rastrového obrázku v Aspose.Drawing, na který můžete kreslit nebo jej uložit na disk.  
 
 Začínáme vytvořením prázdného plátna, který bude obsahovat naše kreslení.
 
-`new Bitmap(width, height, PixelFormat.Format32bppPArgb)` vytváří 32‑bitovou bitmapu na pixel s přednásobenou alfu, což je optimální formát pro PNG výstup, protože zachovává průhlednost bez dalších konverzních kroků.
+`new Bitmap(width, height, PixelFormat.Format32bppPArgb)` vytváří 32‑bitovou bitmapu na pixel s přednásobenou alfou, což je optimální formát pro PNG výstup, protože zachovává průhlednost bez dalších konverzních kroků.
 
-- **Proč 32bppPArgb?** Tento formát pixelu podporuje alfa průhlednost a vysoce kvalitní vykreslování barev, ideální pro PNG výstup.  
-- **Tip:** Přizpůsobte šířku/výšku tak, aby odpovídala cílové velikosti obrázku; plátno 1920 × 1080 se vykreslí za méně než 0,2 sekundy na typickém vývojářském laptopu.
+- **Proč 32bppPArgb?** Tento formát pixelu podporuje alfa průhlednost a vysoce kvalitní renderování barev, ideální pro PNG výstup.  
+- **Tip:** Přizpůsobte šířku/výšku tak, aby odpovídala cílové velikosti obrázku; plátno 1920 × 1080 se vykreslí za méně než 0,2 sekundy na typickém vývojářském notebooku.
 
-### Krok 2: nastavit world transformaci (příklad grafického posunutí)
+### Krok 2: nastavit world transformation (příklad graphics translate)
 
 **Definice:** `Graphics` je kreslicí plocha, která vykresluje tvary na `Bitmap`.  
 
-`TranslateTransform` přesouvá počátek souřadnicového systému na novou pozici.  
-`graphics.TranslateTransform(bitmap.Width / 2, bitmap.Height / 2)` posune bod (0,0) do středu plátna. Po tomto volání se jakýkoli tvar, který kreslíte pomocí souřadnic (0,0), objeví uprostřed obrázku.
+`TranslateTransform` přesouvá počátek souřadnicového systému na nové místo.  
+`graphics.TranslateTransform(bitmap.Width / 2, bitmap.Height / 2)` posouvá bod (0,0) do středu plátna. Po tomto volání se jakýkoli tvar nakreslený pomocí souřadnic (0,0) objeví uprostřed obrázku.
 
-- Toto posune bod (0,0) na (500, 400) – střed plátna 1000 × 800.  
-- Můžete řetězit další transformace: `RotateTransform` otáčí souřadnicový systém a `ScaleTransform` jej škáluje, což umožňuje **více grafických transformací** v jedné pipeline.
+- Toto posouvá bod (0,0) na (500, 400) – střed plátna 1000 × 800.  
+- Můžete řetězit další transformace: `RotateTransform` otáčí souřadnicový systém a `ScaleTransform` jej mění, což umožňuje **více grafických transformací** v jednom pipeline.
 
 ### Krok 3: nakreslit obdélník pomocí transformovaných souřadnic
 
-**Definice:** `DrawRectangle` je metoda `Graphics`, která vykresluje obdélníkový obrys nebo vyplněný tvar na základě zadaného pera a souřadnic.  
+**Definice:** `DrawRectangle` je metoda `Graphics`, která vykresluje obdélníkový obrys nebo vyplněný tvar na základě dodaného pera a souřadnic.  
 
 `graphics.DrawRectangle(pen, -150, -100, 300, 200)` kreslí obdélník uprostřed plátna, protože jeho levý horní roh je posunut o polovinu šířky a výšky od transformovaného počátku.
 
 - Levý horní roh obdélníku začíná v transformovaném počátku (střed obrázku).  
-- Klidně experimentujte s dalšími tvary – elipsami, čarami nebo vlastními cestami.
+- Klidně experimentujte s dalšími tvary — elipsami, čarami nebo vlastními cestami.
 
 ### Krok 4: uložit výsledek – převést grafiku na PNG
 
-**Definice:** `ImageFormat` je výčtová hodnota, která říká metodě `Save`, který formát souboru použít.  
+**Definice:** `ImageFormat` je výčet, který říká metodě `Save`, jaký formát souboru použít.  
 
 `Save` zapíše bitmapu do souboru ve zvoleném formátu obrázku.  
 `bitmap.Save(outputPath, ImageFormat.Png)` zapíše bezztrátový PNG soubor, který lze použít přímo ve webových stránkách nebo UI komponentách.
 
 - PNG zachovává přesné barvy a průhlednost, které jsme nastavili dříve.  
 - Nahraďte `"Your Document Directory"` skutečnou cestou na vašem počítači.  
-- Pro dávkové zpracování projděte kolekci objektů `Bitmap` a v cyklu zavolejte `Save` – knihovna dokáže zpracovat tisíce obrázků s méně než 200 MB RAM.
+- Pro dávkové zpracování projděte kolekci objektů `Bitmap` a v cyklu volejte `Save` – knihovna zvládne tisíce obrázků s méně než 200 MB RAM.
+
+## Jak otočit obrázek v C# pomocí Aspose.Drawing?
+
+`RotateTransform` otáčí souřadnicový systém o zadaný úhel.  
+Načtěte svůj objekt `Graphics`, zavolejte `graphics.RotateTransform(angle)` pro nastavení úhlu rotace, nakreslete své tvary a poté uložte bitmapu jako PNG. Rotace se aplikuje kolem aktuálního počátku, který můžete nejprve přesunout pomocí `TranslateTransform` pro přesnou kontrolu. Tento přístup vám umožní otočit jakýkoli kreslicí prvek bez manuálního výpočtu otočených souřadnic.
 
 ## Časté problémy a řešení
 
-| Problém | Proč k tomu dochází | Řešení |
-|-------|----------------|-----|
-| **File not found error** when saving | Cílová složka neexistuje. | Vytvořte složku programově (`Directory.CreateDirectory`) před voláním `Save`. |
-| **Blank image** after transformation | `TranslateTransform` byl zavolán po kreslení. | Ujistěte se, že transformace je nastavena **před** jakýmikoli kreslicími příkazy. |
-| **Distorted colors** | Použití nekompatibilního formátu pixelu. | Držte se `Format32bppPArgb` pro PNG výstup. |
-| **Out‑of‑memory on large canvases** | Načítání celé bitmapy do paměti. | Použijte možnosti streamování `Bitmap` nebo rozdělte obrázek na dlaždice; Aspose.Drawing může vykreslovat dlaždice nezávisle. |
+| Problém | Proč se to děje | Oprava |
+|---------|----------------|--------|
+| **Chyba souboru nenalezen** při ukládání | Cílová složka neexistuje. | Vytvořte složku programově (`Directory.CreateDirectory`) před voláním `Save`. |
+| **Prázdný obrázek** po transformaci | `TranslateTransform` byl zavolán po kreslení. | Ujistěte se, že transformace je nastavena **před** jakýmikoli kreslicími příkazy. |
+| **Deformované barvy** | Použití nekompatibilního formátu pixelu. | Držte se `Format32bppPArgb` pro PNG výstup. |
+| **Nedostatek paměti na velkých plátnech** | Načítání celé bitmapy do paměti. | Použijte streamingové možnosti `Bitmap` nebo rozdělte obrázek na dlaždice; Aspose.Drawing může vykreslovat dlaždice nezávisle. |
 
 ## Často kladené otázky
 
-**Q: Mohu použít více než jednu transformaci?**  
-A: Ano – můžete řetězit `TranslateTransform`, `RotateTransform` a `ScaleTransform` pro dosažení složitých efektů v jedné grafické pipeline.
+**Q: Mohu aplikovat více než jednu transformaci?**  
+A: Ano – můžete řetězit `TranslateTransform`, `RotateTransform` a `ScaleTransform` pro dosažení komplexních efektů v jednom grafickém pipeline.
 
 **Q: Je Aspose.Drawing zdarma pro komerční projekty?**  
-A: Bezplatná zkušební verze je k dispozici pro vyhodnocení, ale pro produkční použití je vyžadována komerční licence.
+A: K dispozici je bezplatná zkušební verze pro hodnocení, ale pro produkční použití je vyžadována komerční licence.
 
 **Q: Funguje to s .NET Core a .NET 5/6/7?**  
-A: Rozhodně. Aspose.Drawing podporuje všechny moderní .NET runtime, včetně .NET Core, .NET 5, .NET 6 a .NET 7.
+A: Naprosto. Aspose.Drawing podporuje všechny moderní .NET runtime, včetně .NET Core, .NET 5, .NET 6 a .NET 7.
 
-**Q: Kde najdu kompletní referenci API?**  
-A: Úplná dokumentace je k dispozici na [Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/).
+**Q: Kde najdu úplnou referenci API?**  
+A: Kompletní dokumentace je dostupná [Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/).
 
 **Q: Jak řešit chybějící výstupní soubor?**  
 A: Ověřte řetězec cesty, zajistěte oprávnění k zápisu a potvrďte, že adresář existuje před voláním `Save`.
 
 ## Závěr
 
-Nyní jste se naučili **jak převést kresbu na PNG** pomocí Aspose.Drawing, aplikovali **world transformaci** a provedli **příklad grafického posunutí**, který lze rozšířit o otáčení nebo škálování. Ovládnutím těchto stavebních bloků můžete generovat dynamické obrázky, vytvářet vlastní grafy nebo vytvářet grafiku za běhu pro jakoukoli .NET aplikaci. Dále prozkoumejte tutoriál o transformacích založených na maticích, který kombinuje více operací do jedné matice pro ještě lepší výkon.
+Nyní jste se naučili **jak otočit obrázek v C# a převést kresbu na PNG** pomocí Aspose.Drawing, aplikovali **world transformation** a provedli **příklad graphics translate**, který lze rozšířit o rotaci nebo škálování. Ovládnutím těchto stavebních bloků můžete generovat dynamické obrázky, vytvářet vlastní grafy nebo vytvářet grafiku za běhu pro jakoukoli .NET aplikaci. Dále prozkoumejte tutoriál o transformacích založených na maticích, který kombinuje více operací do jedné matice pro ještě vyšší výkon.
 
 ---
 
-**Poslední aktualizace:** 2026-10-18  
-**Testováno s:** Aspose.Drawing 24.11 for .NET  
-**Autor:** Aspose  
-**Související zdroje:** [Aspose.Drawing API reference](https://reference.aspose.com/drawing/net/) | [Download free trial](https://releases.aspose.com/drawing/net/)
+**Last Updated:** 2026-12-29  
+**Tested With:** Aspose.Drawing 24.11 for .NET  
+**Author:** Aspose  
+**Related resources:** [Aspose.Drawing API reference](https://reference.aspose.com/drawing/net/) | [Download free trial](https://releases.aspose.com/drawing/net/)
 
 ```csharp
 using System.Drawing;
@@ -233,9 +240,9 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\World
 
 ## Související tutoriály
 
-- [Tutoriál o maticových transformacích: maticové transformace v Aspose.Drawing pro .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
-- [Jak otočit obrázek pomocí globální transformace v Aspose.Drawing](/drawing/net/coordinate-transformations/global-transformation/)
-- [Transformace souřadnicového systému – transformace stránky v Aspose.Drawing pro .NET](/drawing/net/coordinate-transformations/page-transformation/)
+- [Tutoriál o maticových transformacích: matrix transformations in Aspose.Drawing for .NET](/drawing/net/coordinate-transformations/matrix-transformations/)
+- [Jak otočit obrázek s globální transformací Aspose.Drawing](/drawing/net/coordinate-transformations/global-transformation/)
+- [Transformace souřadnicového systému – page transformation v Aspose.Drawing pro .NET](/drawing/net/coordinate-transformations/page-transformation/)
 
 
 {{< /blocks/products/pf/tutorial-page-section >}}

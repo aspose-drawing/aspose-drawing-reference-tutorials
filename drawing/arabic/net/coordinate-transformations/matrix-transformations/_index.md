@@ -1,34 +1,36 @@
 ---
-date: 2026-08-28
-description: تعلم هذا الدرس حول تحويل المصفوفات لـ Aspose.Drawing .NET، بما يشمل كيفية
-  رسم مستطيل مُدوَّر، تطبيق دوران المصفوفة، وإجراء تحجيم المصفوفة باستخدام C#.
+date: 2026-12-29
+description: تعلم كيفية تدوير المستطيل باستخدام Aspose.Drawing matrix API في .NET.
+  يوضح هذا الدرس كيفية رسم مستطيل مدور، وتطبيق matrix rotation، translation و scaling
+  في C#.
+images:
+- /net/coordinate-transformations/matrix-transformations/og-image.png
 keywords:
-- matrix transformation tutorial
-- draw rotated rectangle
-- matrix rotation c#
+- how to rotate rectangle
+- apply matrix rotation
 - matrix scaling c#
 - Aspose.Drawing graphics
-lastmod: 2026-08-28
+- matrix transformation tutorial
+lastmod: 2026-12-29
 linktitle: تحويلات المصفوفة في Aspose.Drawing
-og_description: دروس تحويل المصفوفة لـ Aspose.Drawing .NET. تعلم كيفية رسم مستطيل
-  مُدوَّر، تطبيق دوران المصفوفة، إزاحة وتكبير الرسومات باستخدام C# في دقائق.
+og_description: تعلم كيفية تدوير المستطيل باستخدام Aspose.Drawing matrix API في .NET.
+  يوضح هذا الدرس كيفية رسم مستطيل مدور، وتطبيق matrix rotation، translation و scaling
+  في C#.
 og_image_alt: Screenshot of a rotated rectangle created with Aspose.Drawing using
   matrix transformations
-og_title: دروس تحويل المصفوفة – تطبيق الدوران، التحجيم والإزاحة في Aspose.Drawing
+og_title: كيفية تدوير المستطيل باستخدام Aspose.Drawing matrix API
 schemas:
 - author: Aspose
-  dateModified: '2026-08-28'
-  description: Learn this matrix transformation tutorial for Aspose.Drawing .NET,
-    covering how to draw rotated rectangle, apply matrix rotation, and perform matrix
-    scaling C#.
-  headline: 'Matrix transformation tutorial: matrix transformations in Aspose.Drawing
-    for .NET'
+  dateModified: '2026-12-29'
+  description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
+    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
+    and scaling in C#.
+  headline: How to rotate rectangle with Aspose.Drawing matrix API
   type: TechArticle
-- description: Learn this matrix transformation tutorial for Aspose.Drawing .NET,
-    covering how to draw rotated rectangle, apply matrix rotation, and perform matrix
-    scaling C#.
-  name: 'Matrix transformation tutorial: matrix transformations in Aspose.Drawing
-    for .NET'
+- description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
+    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
+    and scaling in C#.
+  name: How to rotate rectangle with Aspose.Drawing matrix API
   steps:
   - name: set up the canvas
     text: Create a bitmap that will serve as the drawing surface. We also clear it
@@ -39,7 +41,7 @@ schemas:
     text: This rectangle is the base shape we’ll transform. Its coordinates are chosen
       to keep it well within the canvas bounds.
   - name: rotate the rectangle (draw rotated rectangle)
-    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
+    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
       transformation matrix used for rotation, scaling and translation. We now **apply
       matrix rotation** of 15 degrees around the origin. The helper method `TransformPath`
       (shown later) takes a lambda that receives a `Matrix` instance
@@ -56,25 +58,25 @@ schemas:
       the supplied matrix, and draws the transformed shape. It’s a compact w
   type: HowTo
 - questions:
-  - answer: The documentation is available **[here](https://reference.aspose.com/drawing/net/)**.
+  - answer: The documentation is available **[Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/)**.
     question: Where can I find the Aspose.Drawing documentation?
-  - answer: Obtain a temporary license **[here](https://purchase.aspose.com/temporary-license/)**.
+  - answer: Obtain a temporary license **[temporary license page](https://purchase.aspose.com/temporary-license/)**.
     question: How do I get a temporary license for Aspose.Drawing?
-  - answer: Visit the Aspose.Drawing forum **[here](https://forum.aspose.com/c/drawing/44)**.
+  - answer: Visit the Aspose.Drawing forum **[Aspose.Drawing forum](https://forum.aspose.com/c/drawing/44)**.
     question: Where can I seek support or connect with the community?
-  - answer: Yes, download it from **[here](https://releases.aspose.com/drawing/net/)**.
+  - answer: Yes, download it from **[Aspose.Drawing download page](https://releases.aspose.com/drawing/net/)**.
     question: Can I download Aspose.Drawing for .NET?
-  - answer: Purchase your license **[here](https://purchase.aspose.com/buy)**.
+  - answer: Purchase your license **[Aspose.Drawing purchase page](https://purchase.aspose.com/buy)**.
     question: How can I purchase Aspose.Drawing?
   type: FAQPage
 second_title: Aspose.Drawing .NET API - Alternative to System.Drawing.Common
 tags:
+- how to rotate rectangle
+- apply matrix rotation
 - matrix transformation
 - Aspose.Drawing
 - .NET graphics
-- C# drawing
-- cross‑platform rendering
-title: 'دروس تحويل المصفوفات: تحويلات المصفوفة في Aspose.Drawing لـ .NET'
+title: كيفية تدوير المستطيل باستخدام Aspose.Drawing matrix API
 url: /ar/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
@@ -83,36 +85,42 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# دليل تحويل المصفوفة: تحويلات المصفوفة في Aspose.Drawing لـ .NET
+# كيفية تدوير المستطيل باستخدام واجهة برمجة تطبيقات مصفوفة Aspose.Drawing
 
 ## مقدمة
 
-في هذا **دليل تحويل المصفوفة** ستكتشف كيف تسمح لك فئة `Matrix` في Aspose.Drawing بتدوير، ترجمة، وتكبير/تصغير كائنات الرسومات بدقة بيكسل مثالية. سواءً كنت تبني محرر مخططات، تولد تقارير آلية، أو تضيف تأثيرات بصرية إلى خدمة على الخادم، فإن إتقان تحويلات المصفوفة أمر أساسي لإنتاج مخرجات ذات مظهر احترافي عبر Windows وLinux وmacOS.
+في هذا **درس تحويل المصفوفة** ستتعلم **كيفية تدوير المستطيل** باستخدام فئة `Matrix` في Aspose.Drawing. سواء كنت تبني محرر مخططات، أو تولد تقارير آلية، أو تضيف تأثيرات بصرية إلى خدمة على الخادم، فإن إتقان تحويلات المصفوفة أمر أساسي لإنتاج مخرجات ذات مظهر احترافي عبر Windows وLinux وmacOS.
 
 ## إجابات سريعة
-- **ما الذي يغطيه هذا الدليل؟** يوضح كيفية تدوير، ترجمة وتكبير/تصغير مستطيل باستخدام واجهة برمجة تطبيقات المصفوفة في Aspose.Drawing.  
-- **هل أحتاج إلى ترخيص؟** النسخة التجريبية المجانية تعمل للتطوير؛ يلزم ترخيص تجاري للاستخدام في الإنتاج.  
+- **ما الذي يغطيه هذا الدرس؟** يوضح كيفية تدوير، إزاحة وتكبير مستطيل باستخدام واجهة برمجة تطبيقات مصفوفة Aspose.Drawing.  
+- **هل أحتاج إلى ترخيص؟** نسخة تجريبية مجانية تكفي للتطوير؛ يلزم ترخيص تجاري للاستخدام في الإنتاج.  
 - **ما إصدارات .NET المدعومة؟** .NET Framework 4.5+، .NET Core 3.1+، .NET 5/6/7 وما بعدها.  
-- **كم من الوقت تستغرق التنفيذ؟** تقريبًا 10‑15 دقيقة للمثال الكامل.  
-- **هل يمكنني رؤية صورة الناتج؟** نعم – يحفظ الدليل ملف PNG يمكنك فتحه فورًا.
+- **كم من الوقت سيستغرق التنفيذ؟** تقريباً 10‑15 دقيقة للمثال الكامل.  
+- **هل يمكنني رؤية صورة الناتج؟** نعم – يحفظ الدرس ملف PNG يمكنك فتحه فوراً.
 
-## ما هو دليل تحويل المصفوفة؟
+## كيفية تدوير المستطيل؟
 
-يشرح دليل تحويل المصفاة كيفية استخدام مصفوفة إحداثية 3 × 3 لتتحرك، تدور، تكبر/تصغر أو تقصّ الرسومات الأولية. في Aspose.Drawing، فئة `Matrix` تُجسد هذه العمليات، مما يسمح بتحويل أي `GraphicsPath` أو شكل باستخدام كائن واحد قابل لإعادة الاستخدام.
+حمّل صورة bitmap بحجم 500 × 500 بكسل، أنشئ `Matrix`، دوّرها 15 درجة، وارسم المستطيل – هذا هو جوهر تدوير المستطيل في Aspose.Drawing. الخطوات التالية ترشدك عبر كل سطر من الشيفرة، بحيث يمكنك النسخ واللصق ورؤية النتيجة فوراً.
+
+## ما هو درس تحويل المصفوفة؟
+
+يشرح درس تحويل المصفاة كيفية استخدام مصفوفة إقليدية 3 × 3 لتحريك، تدوير، تكبير أو قص الرسوميات الأولية. في Aspose.Drawing، فئة `Matrix` تغلف هذه العمليات، مما يسمح لأي `GraphicsPath` أو شكل أن يُحوَّل باستخدام كائن واحد قابل لإعادة الاستخدام.
 
 ## لماذا نستخدم Aspose.Drawing لتحويلات المصفوفة؟
 
-يدعم Aspose.Drawing **ثلاث أنظمة تشغيل رئيسية** (Windows، Linux، macOS) ويمكنه إنشاء صور تصل إلى **10,000 × 10,000 px** في أقل من **200 ms** لكل عملية على عتاد الخادم المعتاد. توفر المكتبة **توافق 100 % مع API الخاص بـ GDI+**، لذا يمكنك نقل شفرة System.Drawing الحالية دون إعادة كتابة المنطق، مع تجنب قيود الترخيص التي تؤثر على System.Drawing.Common على المنصات غير Windows.
+Aspose.Drawing يعمل على **ثلاث أنظمة تشغيل رئيسية** (Windows، Linux، macOS) ويمكنه إنشاء صور تصل إلى **10,000 × 10,000 بكسل** في أقل من **200 مللي ثانية** لكل عملية على عتاد خادم عادي. المكتبة توفر **توافق 100 % مع API GDI+**، لذا يمكنك ترحيل شفرة System.Drawing الحالية دون إعادة كتابة المنطق، مع تجنب قيود الترخيص التي تؤثر على System.Drawing.Common على المنصات غير Windows.
 
 ## المتطلبات المسبقة
 
 - بيئة تطوير C# تعمل (Visual Studio، Rider، أو VS Code).  
-- Aspose.Drawing لـ .NET مثبت – قم بتنزيله من الموقع الرسمي **[هنا](https://releases.aspose.com/drawing/net/)** أو **[هذا الرابط](https://releases.aspose.com/drawing/net/)** إذا لم تقم بتنزيله بعد.  
-- فهم أساسي للكانفاسات bitmap، المستطيلات ومسارات الرسومات.
+- Aspose.Drawing لـ .NET مثبت – حمّله من الموقع الرسمي **[صفحة تحميل Aspose.Drawing (الرئيسية)](https://releases.aspose.com/drawing/net/)** أو **[صفحة تحميل Aspose.Drawing (الثانوية)](https://releases.aspose.com/drawing/net/)** إذا لم تقم بتحميله بعد.  
+- فهم أساسي لسطوح bitmap، المستطيلات ومسارات الرسوميات.
 
-## استيراد المساحات الاسمية
+## استيراد مساحات الأسماء
 
-أولاً، استدعِ المساحات الاسمية المطلوبة إلى النطاق:
+فئة `Bitmap` تمثل صورة في الذاكرة يمكنك الرسم عليها.  
+`Graphics` توفر طرق رسم لتلك الصورة.  
+`Matrix` تُعرّف التحويلات الإقليدية المطبقة على كائنات الرسوميات.
 
 ```csharp
 using System;
@@ -120,15 +128,15 @@ using System.Drawing;
 using System.Drawing.Drawing2D;
 ```
 
-توفر لك هذه المساحات الاسمية الوصول إلى `Bitmap` و `Graphics` وفئة `Matrix` اللازمة للتحويلات.
+هذه المساحات تمنحك الوصول إلى `Bitmap` و`Graphics` وفئة `Matrix` اللازمة للتحويلات.
 
 ## دليل خطوة بخطوة
 
-فيما يلي دليل مختصر مرقم. كل خطوة تتضمن شرحًا موجزًا يليه الشيفرة الدقيقة التي ستحتاجها (كتل الشيفرة تبقى دون تغيير من الدليل الأصلي).
+فيما يلي دليل مختصر مرقم. كل خطوة تتضمن شرحاً موجزاً يليه الشيفرة الدقيقة التي تحتاجها (كتل الشيفرة تبقى كما هي من الدرس الأصلي).
 
-### الخطوة 1: إعداد السطح
+### الخطوة 1: إعداد القماش
 
-أنشئ bitmap سيعمل كسطح الرسم. نقوم أيضًا بمسحه بخلفية رمادية محايدة حتى تبرز الأشكال المحوّلة.
+أنشئ bitmap سيعمل كسطح للرسم. نقوم أيضاً بمسحه بخلفية رمادية محايدة حتى تبرز الأشكال المحوَّلة.
 
 ```csharp
 // Code snippet for setting up the canvas
@@ -137,38 +145,38 @@ Graphics graphics = Graphics.FromImage(bitmap);
 graphics.Clear(Color.FromKnownColor(KnownColor.Gray));
 ```
 
-> **نصيحة احترافية:** استخدام `Format32bppPArgb` يضمن معالجة صحيحة للـ alpha عندما تقوم لاحقًا بتطبيق مضاد التعرج.
+> **نصيحة احترافية:** استخدام `Format32bppPArgb` يضمن معالجة صحيحة للشفافية عندما تطبق مضاد التعرجات لاحقاً.
 
 ### الخطوة 2: تعريف المستطيل الأصلي
 
-هذا المستطيل هو الشكل الأساسي الذي سنحوّله. تم اختيار إحداثياته لتظل داخل حدود السطح بشكل جيد.
+هذا المستطيل هو الشكل الأساسي الذي سنحوِّله. تم اختيار إحداثياته لتظل داخل حدود القماش.
 
 ```csharp
 // Code snippet for defining the original rectangle
 Rectangle originalRectangle = new Rectangle(300, 300, 300, 200);
 ```
 
-### الخطوة 3: تدوير المستطيل (رسم مستطيل مدور)
+### الخطوة 3: تدوير المستطيل (رسم المستطيل المدور)
 
-فئة `Matrix` هي تمثيل Aspose.Drawing لمصفوفة تحويل إحداثية 3 × 3 تُستخدم للتدوير، التكبير/التصغير والترجمة. الآن نقوم **بتطبيق تدوير المصفوفة** بزاوية 15 درجة حول الأصل. الطريقة المساعدة `TransformPath` (الموضحة لاحقًا) تأخذ دالة لامبدا تستقبل كائن `Matrix`.
+فئة `Matrix` هي تمثيل Aspose.Drawing لمصفوفة إقليدية 3 × 3 تُستخدم للتدوير، التكبير والإزاحة. الآن نطبق **تدوير المصفوفة** بزاوية 15 درجة حول الأصل. الطريقة المساعدة `TransformPath` تنشئ `GraphicsPath`، تطبق المصفوفة المعطاة، وترسم الشكل المحوَّل. الطريقة المساعدة `TransformPath` (الموضحة لاحقاً) تأخذ لامبدا تستقبل كائن `Matrix`.
 
 ```csharp
 // Code snippet for rotating the rectangle
 TransformPath(graphics, originalRectangle, (matrix) => matrix.Rotate(15.0f));
 ```
 
-### الخطوة 4: ترجمة المستطيل
+### الخطوة 4: إزاحة المستطيل
 
-الترجمة تحرك الشكل دون تغيير حجمه أو اتجاهه. هنا نقوم بإزاحته إلى اليسار‑أعلى بمقدار 250 بكسل.
+الإزاحة تحرك الشكل دون تغيير حجمه أو اتجاهه. هنا نُحركه إلى اليسار‑أعلى بمقدار 250 بكسل.
 
 ```csharp
 // Code snippet for translating the rectangle
 TransformPath(graphics, originalRectangle, (matrix) => matrix.Translate(-250, -250));
 ```
 
-### الخطوة 5: تكبير/تصغير المستطيل (matrix scaling C#)
+### الخطوة 5: تحجيم المستطيل (تحجيم المصفوفة C#)
 
-التكبير/التصغير يغيّر أبعاد المستطيل. عامل `0.3f` يقلل كل من العرض والارتفاع إلى 30 % من الحجم الأصلي.
+التحجيم يغيّر أبعاد المستطيل. عامل `0.3f` يقلل كل من العرض والارتفاع إلى 30 % من الحجم الأصلي.
 
 ```csharp
 // Code snippet for scaling the rectangle
@@ -177,49 +185,53 @@ TransformPath(graphics, originalRectangle, (matrix) => matrix.Scale(0.3f, 0.3f))
 
 ### الخطوة 6: حفظ النتيجة
 
-أخيرًا، احفظ الصورة المحوّلة إلى القرص. عدّل المسار ليشير إلى مجلد موجود على جهازك.
+أخيراً، اكتب الصورة المحوَّلة إلى القرص. عدّل المسار ليتطابق مع مجلد موجود على جهازك.
 
 ```csharp
 // Code snippet for saving the result
 bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\MatrixTransformations_out.png");
 ```
 
-> **ملاحظة:** الطريقة `TransformPath` (المستخدمة في الخطوات السابقة) تنشئ `GraphicsPath` من المستطيل، تطبق المصفوفة المقدمة، وترسم الشكل المحوَّل. إنها طريقة مختصرة لإعادة استخدام نفس منطق الرسم لكل تحويل.
+> **ملاحظة:** طريقة `TransformPath` (المستخدمة في الخطوات أعلاه) تنشئ `GraphicsPath` من المستطيل، تطبق المصفوفة المقدَّمة، وترسم الشكل المحوَّل. إنها طريقة مختصرة لإعادة استخدام منطق الرسم نفسه لكل تحويل.
+
+## كيفية تطبيق تدوير المصفوفة؟
+
+تطبق تدوير المصفوفة باستدعاء `matrix.Rotate(angle, MatrixOrder.Append)` حيث *angle* بالدرجات. هذه الطريقة تضرب مصفوفة التحويل الحالية بمصفوفة تدوير، مما يدور جميع عمليات الرسم اللاحقة حول الأصل. للنقاط المحورية غير الأصلية، إزاح الشكل إلى نقطة المحور المطلوبة قبل التدوير، ثم أعده إلى مكانه.
 
 ## المشكلات الشائعة والحلول
 
 | المشكلة | الحل |
 |-------|----------|
-| **الصورة تظهر فارغة** | تأكد من وجود دليل الإخراج ولديك أذونات كتابة. |
-| **التحويلات غير متمركزة** | تذكر أن `Matrix.Rotate` يدور حول الأصل (0,0). قم بترجمة الشكل إلى نقطة المحور المطلوبة قبل التدوير. |
-| **بطء الأداء على الصور الكبيرة** | استخدم `graphics.SmoothingMode = SmoothingMode.AntiAlias;` فقط عند الحاجة، وتخلص من كائنات `Graphics` بسرعة. |
+| **الصورة تظهر فارغة** | تأكد من وجود دليل الإخراج وأن لديك صلاحيات الكتابة. |
+| **التحويلات تبدو غير مركزة** | تذكر أن `Matrix.Rotate` يدور حول الأصل (0,0). إزاح الشكل إلى نقطة المحور المطلوبة قبل التدوير. |
+| **تأخر الأداء على الصور الكبيرة** | استخدم `graphics.SmoothingMode = SmoothingMode.AntiAlias;` فقط عند الحاجة، وتأكد من التخلص من كائنات `Graphics` بسرعة. |
 
 ## الأسئلة المتكررة
 
 **س: أين يمكنني العثور على توثيق Aspose.Drawing؟**  
-ج: التوثيق متاح **[هنا](https://reference.aspose.com/drawing/net/)**.
+ج: التوثيق متاح **[مرجع API Aspose.Drawing .NET](https://reference.aspose.com/drawing/net/)**.
 
 **س: كيف أحصل على ترخيص مؤقت لـ Aspose.Drawing؟**  
-ج: احصل على ترخيص مؤقت **[هنا](https://purchase.aspose.com/temporary-license/)**.
+ج: احصل على ترخيص مؤقت **[صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)**.
 
 **س: أين يمكنني طلب الدعم أو التواصل مع المجتمع؟**  
-ج: زر منتدى Aspose.Drawing **[هنا](https://forum.aspose.com/c/drawing/44)**.
+ج: زر منتدى Aspose.Drawing **[منتدى Aspose.Drawing](https://forum.aspose.com/c/drawing/44)**.
 
-**س: هل يمكنني تنزيل Aspose.Drawing لـ .NET؟**  
-ج: نعم، قم بتنزيله من **[هنا](https://releases.aspose.com/drawing/net/)**.
+**س: هل يمكنني تحميل Aspose.Drawing لـ .NET؟**  
+ج: نعم، حمّله من **[صفحة تحميل Aspose.Drawing](https://releases.aspose.com/drawing/net/)**.
 
 **س: كيف يمكنني شراء Aspose.Drawing؟**  
-ج: اشترِ الترخيص الخاص بك **[هنا](https://purchase.aspose.com/buy)**.
+ج: اشترِ الترخيص من **[صفحة شراء Aspose.Drawing](https://purchase.aspose.com/buy)**.
 
 ## الخلاصة
 
-لقد أكملت الآن دليل **تحويل المصفوفة** الكامل باستخدام Aspose.Drawing لـ .NET. تعرف الآن كيف **ترسم مستطيلًا مدورًا**، **تطبق تدوير المصفوفة**، وتنفذ **تكبير/تصغير المصفوفة C#** على أي شكل. جرّب ربط عدة تحويلات أو استخدام نقاط محور مخصصة لفتح المزيد من التأثيرات الرسومية الإبداعية.
+لقد أكملت الآن درس **تحويل المصفوفة** بالكامل باستخدام Aspose.Drawing لـ .NET. تعرفت على كيفية **رسم مستطيل مدور**، **تطبيق تدوير المصفوفة**، وإجراء **تحجيم المصفوفة C#** على أي شكل. جرّب ربط عدة تحويلات أو استخدام نقاط محورية مخصصة لاكتشاف تأثيرات رسومية إبداعية أكثر.
 
 ---
 
-**آخر تحديث:** 2026-08-28  
-**تم الاختبار مع:** Aspose.Drawing 24.11 لـ .NET  
-**المؤلف:** Aspose
+**آخر تحديث:** 2026-12-29  
+**تم الاختبار مع:** Aspose.Drawing 24.11 for .NET  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

@@ -1,37 +1,36 @@
 ---
-date: 2026-08-28
-description: Seznamte se s tímto návodem na matrix transformation pro Aspose.Drawing
-  .NET, který zahrnuje, jak nakreslit otočený obdélník, aplikovat matrix rotation
-  a provést matrix scaling v C#.
+date: 2026-12-29
+description: Naučte se, jak otočit obdélník pomocí matrix API od Aspose.Drawing v
+  .NET. Tento tutoriál ukazuje, jak nakreslit otočený obdélník a použít matrix rotaci,
+  translaci a škálování v C#.
+images:
+- /net/coordinate-transformations/matrix-transformations/og-image.png
 keywords:
-- matrix transformation tutorial
-- draw rotated rectangle
-- matrix rotation c#
+- how to rotate rectangle
+- apply matrix rotation
 - matrix scaling c#
 - Aspose.Drawing graphics
-lastmod: 2026-08-28
-linktitle: Matrix Transformations v Aspose.Drawing
-og_description: Návod na matrix transformation pro Aspose.Drawing .NET. Naučte se,
-  jak nakreslit otočený obdélník, aplikovat matrix rotation, matrix translation a
-  matrix scaling grafiky v C# během několika minut.
+- matrix transformation tutorial
+lastmod: 2026-12-29
+linktitle: Matrix transformace v Aspose.Drawing
+og_description: Naučte se, jak otočit obdélník pomocí Aspose.Drawing matrix API. Průvodce
+  zahrnuje kreslení otočených obdélníků, použití matrix rotace, translace a škálování
+  v C#.
 og_image_alt: Screenshot of a rotated rectangle created with Aspose.Drawing using
   matrix transformations
-og_title: Návod na matrix transformation – aplikujte matrix rotation, matrix scaling
-  a matrix translation v Aspose.Drawing
+og_title: Jak otočit obdélník pomocí Aspose.Drawing matrix API
 schemas:
 - author: Aspose
-  dateModified: '2026-08-28'
-  description: Learn this matrix transformation tutorial for Aspose.Drawing .NET,
-    covering how to draw rotated rectangle, apply matrix rotation, and perform matrix
-    scaling C#.
-  headline: 'Matrix transformation tutorial: matrix transformations in Aspose.Drawing
-    for .NET'
+  dateModified: '2026-12-29'
+  description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
+    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
+    and scaling in C#.
+  headline: How to rotate rectangle with Aspose.Drawing matrix API
   type: TechArticle
-- description: Learn this matrix transformation tutorial for Aspose.Drawing .NET,
-    covering how to draw rotated rectangle, apply matrix rotation, and perform matrix
-    scaling C#.
-  name: 'Matrix transformation tutorial: matrix transformations in Aspose.Drawing
-    for .NET'
+- description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
+    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
+    and scaling in C#.
+  name: How to rotate rectangle with Aspose.Drawing matrix API
   steps:
   - name: set up the canvas
     text: Create a bitmap that will serve as the drawing surface. We also clear it
@@ -42,7 +41,7 @@ schemas:
     text: This rectangle is the base shape we’ll transform. Its coordinates are chosen
       to keep it well within the canvas bounds.
   - name: rotate the rectangle (draw rotated rectangle)
-    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
+    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
       transformation matrix used for rotation, scaling and translation. We now **apply
       matrix rotation** of 15 degrees around the origin. The helper method `TransformPath`
       (shown later) takes a lambda that receives a `Matrix` instance
@@ -59,26 +58,25 @@ schemas:
       the supplied matrix, and draws the transformed shape. It’s a compact w
   type: HowTo
 - questions:
-  - answer: The documentation is available **[here](https://reference.aspose.com/drawing/net/)**.
+  - answer: The documentation is available **[Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/)**.
     question: Where can I find the Aspose.Drawing documentation?
-  - answer: Obtain a temporary license **[here](https://purchase.aspose.com/temporary-license/)**.
+  - answer: Obtain a temporary license **[temporary license page](https://purchase.aspose.com/temporary-license/)**.
     question: How do I get a temporary license for Aspose.Drawing?
-  - answer: Visit the Aspose.Drawing forum **[here](https://forum.aspose.com/c/drawing/44)**.
+  - answer: Visit the Aspose.Drawing forum **[Aspose.Drawing forum](https://forum.aspose.com/c/drawing/44)**.
     question: Where can I seek support or connect with the community?
-  - answer: Yes, download it from **[here](https://releases.aspose.com/drawing/net/)**.
+  - answer: Yes, download it from **[Aspose.Drawing download page](https://releases.aspose.com/drawing/net/)**.
     question: Can I download Aspose.Drawing for .NET?
-  - answer: Purchase your license **[here](https://purchase.aspose.com/buy)**.
+  - answer: Purchase your license **[Aspose.Drawing purchase page](https://purchase.aspose.com/buy)**.
     question: How can I purchase Aspose.Drawing?
   type: FAQPage
 second_title: Aspose.Drawing .NET API - Alternative to System.Drawing.Common
 tags:
+- how to rotate rectangle
+- apply matrix rotation
 - matrix transformation
 - Aspose.Drawing
 - .NET graphics
-- C# drawing
-- cross‑platform rendering
-title: 'Návod na matrix transformation: matrix transformations v Aspose.Drawing pro
-  .NET'
+title: Jak otočit obdélník pomocí Aspose.Drawing matrix API
 url: /cs/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
@@ -87,36 +85,42 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Tutoriál transformace matic: transformace matic v Aspose.Drawing pro .NET
+# Jak otočit obdélník pomocí Aspose.Drawing matrix API
 
 ## Úvod
 
-V tomto **tutoriálu transformace matic** objevíte, jak třída `Matrix` v Aspose.Drawing umožňuje otáčet, posouvat a měnit měřítko grafických objektů s dokonalou pixelovou přesností. Ať už vytváříte editor diagramů, generujete automatizované zprávy nebo přidáváte vizuální efekty do server‑side služby, zvládnutí transformací matic je nezbytné pro dosažení profesionálního výstupu na Windows, Linuxu i macOS.
+V tomto **tutorialu o maticových transformacích** se naučíte **jak otočit obdélník** pomocí třídy `Matrix` z Aspose.Drawing. Ať už vytváříte editor diagramů, generujete automatizované zprávy nebo přidáváte vizuální efekty do server‑side služby, ovládání maticových transformací je nezbytné pro vytváření profesionálně vypadajícího výstupu na Windows, Linuxu i macOS.
 
 ## Rychlé odpovědi
-- **Co tento tutoriál pokrývá?** Ukazuje, jak otočit, posunout a změnit měřítko obdélníku pomocí matrix API Aspose.Drawing.  
+- **Co tento tutorial pokrývá?** Ukazuje, jak pomocí matrix API Aspose.Drawing otočit, posunout a změnit měřítko obdélníku.  
 - **Potřebuji licenci?** Bezplatná zkušební verze funguje pro vývoj; pro produkční použití je vyžadována komerční licence.  
-- **Které verze .NET jsou podporovány?** .NET Framework 4.5+, .NET Core 3.1+, .NET 5/6/7 a novější.  
+- **Jaké verze .NET jsou podporovány?** .NET Framework 4.5+, .NET Core 3.1+, .NET 5/6/7 a novější.  
 - **Jak dlouho trvá implementace?** Přibližně 10‑15 minut pro kompletní příklad.  
-- **Mohu vidět výstupní obrázek?** Ano – tutoriál uloží PNG, který můžete okamžitě otevřít.
+- **Mohu vidět výstupní obrázek?** Ano – tutorial uloží PNG, který můžete okamžitě otevřít.
 
-## Co je tutoriál transformace matic?
+## Jak otočit obdélník?
 
-Tutoriál transformace matic vysvětluje, jak použít 3 × 3 afinní matici k posunu, otáčení, změně měřítka nebo sklonu grafických primitiv. V Aspose.Drawing třída `Matrix` zapouzdřuje tyto operace, což umožňuje transformovat libovolný `GraphicsPath` nebo tvar pomocí jediného znovupoužitelného objektu.
+Načtěte bitmapu o rozměrech 500 × 500 pixelů, vytvořte `Matrix`, otočte ji o 15 stupňů a vykreslete obdélník – to je podstata otáčení obdélníku v Aspose.Drawing. Následující kroky vás provedou každým řádkem kódu, takže můžete zkopírovat‑vložit a výsledek okamžitě vidět.
 
-## Proč používat Aspose.Drawing pro transformace matic?
+## Co je tutorial o maticových transformacích?
 
-Aspose.Drawing podporuje **tři hlavní operační systémy** (Windows, Linux, macOS) a dokáže vykreslovat obrázky až do **10 000 × 10 000 px** za méně než **200 ms** na typickém serverovém hardware. Knihovna poskytuje **100 % kompatibilitu s GDI+ API**, takže můžete migrovat existující kód System.Drawing bez přepisování logiky a zároveň se vyhnout licenčním omezením, která postihují System.Drawing.Common na ne‑Windows platformách.
+Tutorial o maticových transformacích vysvětluje, jak použít 3 × 3 afinní matici k posunu, otáčení, změně měřítka nebo zkosení grafických primitiv. V Aspose.Drawing třída `Matrix` zapouzdřuje tyto operace a umožňuje libovolnému `GraphicsPath` nebo tvaru být transformován pomocí jediného znovupoužitelného objektu.
+
+## Proč použít Aspose.Drawing pro maticové transformace?
+
+Aspose.Drawing běží na **třech hlavních operačních systémech** (Windows, Linux, macOS) a dokáže vykreslit obrázky až do **10 000 × 10 000 px** za méně než **200 ms** na operaci na typickém serverovém hardware. Knihovna poskytuje **100 % kompatibilitu s GDI+ API**, takže můžete migrovat existující kód System.Drawing bez přepisování logiky a zároveň se vyhnout licenčním omezením, která ovlivňují System.Drawing.Common na ne‑Windows platformách.
 
 ## Požadavky
 
-- Fungující vývojové prostředí C# (Visual Studio, Rider nebo VS Code).  
-- Aspose.Drawing pro .NET nainstalováno – stáhněte jej z oficiálního webu **[zde](https://releases.aspose.com/drawing/net/)** nebo **[tento odkaz](https://releases.aspose.com/drawing/net/)**, pokud jste jej ještě nestáhli.  
+- Funkční vývojové prostředí C# (Visual Studio, Rider nebo VS Code).  
+- Aspose.Drawing pro .NET nainstalováno – stáhněte jej z oficiální stránky **[Stránka ke stažení Aspose.Drawing (primární)](https://releases.aspose.com/drawing/net/)** nebo **[Stránka ke stažení Aspose.Drawing (sekundární)](https://releases.aspose.com/drawing/net/)**, pokud jste jej ještě nestáhli.  
 - Základní pochopení bitmapových pláten, obdélníků a grafických cest.
 
-## Importování jmenných prostorů
+## Importovat jmenné prostory
 
-Nejprve načtěte požadované jmenné prostory do rozsahu:
+`Bitmap` třída představuje obrázek v paměti, na který můžete kreslit.  
+`Graphics` poskytuje kreslicí metody pro tento bitmap.  
+`Matrix` definuje afinní transformace aplikované na grafické objekty.
 
 ```csharp
 using System;
@@ -124,13 +128,13 @@ using System.Drawing;
 using System.Drawing.Drawing2D;
 ```
 
-Tyto jmenné prostory vám poskytují přístup k `Bitmap`, `Graphics` a třídě `Matrix`, která je potřebná pro transformace.
+Tyto jmenné prostory vám poskytují přístup k `Bitmap`, `Graphics` a třídě `Matrix` potřebné pro transformace.
 
 ## Průvodce krok za krokem
 
-Níže je stručný, číslovaný průchod. Každý krok obsahuje krátké vysvětlení následované přesným kódem, který budete potřebovat (kódové bloky zůstávají nezměněny oproti originálnímu tutoriálu).
+Níže je stručný, číslovaný průchod. Každý krok obsahuje krátké vysvětlení následované přesným kódem, který budete potřebovat (kódové bloky zůstávají nezměněny oproti originálnímu tutorialu).
 
-### Krok 1: nastavení plátna
+### Krok 1: nastavit plátno
 
 Vytvořte bitmapu, která bude sloužit jako kreslicí plocha. Také ji vyčistíme neutrálním šedým pozadím, aby transformované tvary vynikly.
 
@@ -143,7 +147,7 @@ graphics.Clear(Color.FromKnownColor(KnownColor.Gray));
 
 > **Tip:** Použití `Format32bppPArgb` zajišťuje správné zacházení s alfa kanálem, když později použijete anti‑aliasing.
 
-### Krok 2: definování původního obdélníku
+### Krok 2: definovat původní obdélník
 
 Tento obdélník je základní tvar, který budeme transformovat. Jeho souřadnice jsou zvoleny tak, aby byl dobře uvnitř hranic plátna.
 
@@ -152,36 +156,36 @@ Tento obdélník je základní tvar, který budeme transformovat. Jeho souřadni
 Rectangle originalRectangle = new Rectangle(300, 300, 300, 200);
 ```
 
-### Krok 3: otočení obdélníku (nakreslit otočený obdélník)
+### Krok 3: otočit obdélník (nakreslit otočený obdélník)
 
-Třída `Matrix` je reprezentací Aspose.Drawing 3 × 3 afinní transformační matice používané pro otáčení, škálování a translaci. Nyní **aplikujeme otáčení matice** o 15 stupňů kolem počátku. Pomocná metoda `TransformPath` (ukázána níže) přijímá lambda výraz, který získá instanci `Matrix`.
+`Matrix` třída je reprezentací 3 × 3 afinní transformační matice v Aspose.Drawing, používané pro otáčení, změnu měřítka a posun. Nyní **aplikujeme rotaci matice** o 15 stupňů kolem počátku. Pomocná metoda `TransformPath` vytvoří `GraphicsPath`, aplikuje zadanou matici a vykreslí transformovaný tvar. Pomocná metoda `TransformPath` (ukázána níže) přijímá lambda výraz, který dostane instanci `Matrix`.
 
 ```csharp
 // Code snippet for rotating the rectangle
 TransformPath(graphics, originalRectangle, (matrix) => matrix.Rotate(15.0f));
 ```
 
-### Krok 4: posunutí obdélníku
+### Krok 4: posunout obdélník
 
-Translace posouvá tvar, aniž by měnila jeho velikost nebo orientaci. Zde ho posuneme vlevo‑nahoru o 250 pixelů.
+Posun přesune tvar, aniž by změnil jeho velikost nebo orientaci. Zde jej posuneme vlevo‑nahoru o 250 pixelů.
 
 ```csharp
 // Code snippet for translating the rectangle
 TransformPath(graphics, originalRectangle, (matrix) => matrix.Translate(-250, -250));
 ```
 
-### Krok 5: změna měřítka obdélníku (matrix scaling C#)
+### Krok 5: změnit měřítko obdélníku (škálování matice C#)
 
-Změna měřítka upravuje rozměry obdélníku. Faktor `0.3f` zmenší jak šířku, tak výšku na 30 % původní velikosti.
+Škálování mění rozměry obdélníku. Faktor `0.3f` sníží jak šířku, tak výšku na 30 % původní velikosti.
 
 ```csharp
 // Code snippet for scaling the rectangle
 TransformPath(graphics, originalRectangle, (matrix) => matrix.Scale(0.3f, 0.3f));
 ```
 
-### Krok 6: uložení výsledku
+### Krok 6: uložit výsledek
 
-Nakonec zapíšeme transformovaný obrázek na disk. Upravte cestu tak, aby ukazovala na složku, která existuje ve vašem systému.
+Nakonec zapíšete transformovaný obrázek na disk. Upravte cestu tak, aby ukazovala na složku, která existuje ve vašem počítači.
 
 ```csharp
 // Code snippet for saving the result
@@ -190,47 +194,50 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Matri
 
 > **Poznámka:** Metoda `TransformPath` (použitá v předchozích krocích) vytvoří `GraphicsPath` z obdélníku, aplikuje poskytnutou matici a vykreslí transformovaný tvar. Je to kompaktní způsob, jak znovu použít stejnou kreslicí logiku pro každou transformaci.
 
+## Jak aplikovat rotaci matice?
+
+Rotaci matice aplikujete voláním `matrix.Rotate(angle, MatrixOrder.Append)`, kde *angle* je úhel ve stupních. Tato metoda vynásobí aktuální transformační matici rotační maticí, čímž otáčí všechny následné kreslicí operace kolem počátku. Pro otočení kolem jiného bodu než je počátek nejprve posuňte tvar k požadovanému pivotu, proveďte rotaci a poté vraťte zpět.
+
 ## Časté problémy a řešení
 
 | Problém | Řešení |
 |-------|----------|
 | **Obrázek je prázdný** | Ujistěte se, že výstupní adresář existuje a máte oprávnění k zápisu. |
-| **Transformace vypadají mimo střed** | Pamatujte, že `Matrix.Rotate` otáčí kolem počátku (0,0). Před otáčením přesuňte tvar na požadovaný pivot bod. |
-| **Zpoždění výkonu u velkých obrázků** | Používejte `graphics.SmoothingMode = SmoothingMode.AntiAlias;` jen když je to nutné a rychle uvolňujte objekty `Graphics`. |
+| **Transformace vypadají mimo střed** | Pamatujte, že `Matrix.Rotate` otáčí kolem počátku (0,0). Posuňte tvar k požadovanému pivotu před rotací. |
+| **Zpoždění výkonu u velkých obrázků** | Používejte `graphics.SmoothingMode = SmoothingMode.AntiAlias;` jen když je potřeba, a rychle uvolňujte objekty `Graphics`. |
 
 ## Často kladené otázky
 
-**Q: Kde najdu dokumentaci k Aspose.Drawing?**  
-A: Dokumentace je k dispozici **[zde](https://reference.aspose.com/drawing/net/)**.
+**Otázka: Kde najdu dokumentaci k Aspose.Drawing?**  
+**Odpověď:** Dokumentace je dostupná **[Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/)**.
 
-**Q: Jak získám dočasnou licenci pro Aspose.Drawing?**  
-A: Dočasnou licenci získáte **[zde](https://purchase.aspose.com/temporary-license/)**.
+**Otázka: Jak získám dočasnou licenci pro Aspose.Drawing?**  
+**Odpověď:** Získejte dočasnou licenci na **[temporary license page](https://purchase.aspose.com/temporary-license/)**.
 
-**Q: Kde mohu získat podporu nebo se spojit s komunitou?**  
-A: Navštivte fórum Aspose.Drawing **[zde](https://forum.aspose.com/c/drawing/44)**.
+**Otázka: Kde mohu získat podporu nebo se spojit s komunitou?**  
+**Odpověď:** Navštivte fórum Aspose.Drawing **[Aspose.Drawing forum](https://forum.aspose.com/c/drawing/44)**.
 
-**Q: Mohu si stáhnout Aspose.Drawing pro .NET?**  
-A: Ano, stáhněte jej **[zde](https://releases.aspose.com/drawing/net/)**.
+**Otázka: Mohu stáhnout Aspose.Drawing pro .NET?**  
+**Odpověď:** Ano, stáhněte jej z **[Aspose.Drawing download page](https://releases.aspose.com/drawing/net/)**.
 
-**Q: Jak mohu zakoupit Aspose.Drawing?**  
-A: Licenci si můžete zakoupit **[zde](https://purchase.aspose.com/buy)**.
+**Otázka: Jak mohu zakoupit Aspose.Drawing?**  
+**Odpověď:** Zakupte si licenci na **[Aspose.Drawing purchase page](https://purchase.aspose.com/buy)**.
 
 ## Závěr
 
-Dokončili jste kompletní **tutoriál transformace matic** pomocí Aspose.Drawing pro .NET. Víte, jak **nakreslit otočený obdélník**, **aplikovat otáčení matice** a provést **matrix scaling C#** na libovolném tvaru. Experimentujte s řetězením více transformací nebo s použitím vlastních pivot bodů a odemkněte tak ještě kreativnější grafické efekty.
+Nyní jste dokončili kompletní **tutorial o maticových transformacích** pomocí Aspose.Drawing pro .NET. Víte, jak **nakreslit otočený obdélník**, **aplikovat rotaci matice** a provést **škálování matice C#** na libovolném tvaru. Experimentujte s řetězením více transformací nebo s použitím vlastních pivotních bodů a odhalte tak ještě kreativnější grafické efekty.
 
 ---
 
-**Poslední aktualizace:** 2026-08-28  
+**Poslední aktualizace:** 2026-12-29  
 **Testováno s:** Aspose.Drawing 24.11 pro .NET  
-**Autor:** Aspose
+**Autor:** Aspose  
 
 ## Související tutoriály
 
 - [Jak nakreslit obdélník – Transformace souřadnicového systému (Transformace stránky) pomocí Aspose.Drawing API pro .NET](/drawing/net/coordinate-transformations/page-transformation/)
 - [Jak uložit PNG s Aspose.Drawing – Světová transformace](/drawing/net/coordinate-transformations/world-transformation/)
 - [Krok za krokem Transformace – Transformace souřadnic](/drawing/net/coordinate-transformations/)
-
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
