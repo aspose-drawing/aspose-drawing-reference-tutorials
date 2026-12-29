@@ -186,9 +186,9 @@ Sie haben nun gelernt, **wie man Bitmap‑Grafiken in C# erstellt**, eine glatte
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-08-11  
+**Getestet mit:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

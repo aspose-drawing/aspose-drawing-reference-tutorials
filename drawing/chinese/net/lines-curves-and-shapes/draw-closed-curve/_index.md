@@ -184,9 +184,9 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawClosedCurve_out.
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-08-11  
+**测试环境：** Aspose.Drawing 24.11 for .NET  
+**作者：** Aspose  
 
 ## 相关教程
 

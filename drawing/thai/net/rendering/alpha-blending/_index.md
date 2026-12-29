@@ -174,9 +174,9 @@ A10: Yes, you can draw the bitmap onto a new `Graphics` surface with a semi‑tr
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-17  
+**ทดสอบด้วย:** Aspose.Drawing 24.12 for .NET  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

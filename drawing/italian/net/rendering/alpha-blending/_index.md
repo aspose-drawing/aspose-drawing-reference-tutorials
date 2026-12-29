@@ -176,9 +176,9 @@ A10: Sì, puoi disegnare il bitmap su una nuova superficie `Graphics` con un pen
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Drawing 24.12 per .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-17  
+**Testato con:** Aspose.Drawing 24.12 per .NET  
+**Autore:** Aspose  
 
 ## Tutorial Correlati
 

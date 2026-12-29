@@ -210,9 +210,9 @@ A: 您可以在 [here](https://purchase.aspose.com/buy) 购买。
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose
+**最后更新：** 2026-11-04  
+**测试环境：** Aspose.Drawing 24.12 for .NET  
+**作者：** Aspose
 
 ## 相关教程
 

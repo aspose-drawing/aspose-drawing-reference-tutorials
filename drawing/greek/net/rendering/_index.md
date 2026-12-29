@@ -141,9 +141,9 @@ A: Ναι. Δημιουργήστε ένα `GraphicsPath` που ορίζει ο
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-06  
+**Δοκιμάστηκε με:** Aspose.Drawing 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

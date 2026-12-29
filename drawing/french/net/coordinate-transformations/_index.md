@@ -192,9 +192,9 @@ Remplacer `System.Drawing.Common` élimine les dépendances GDI+ spécifiques à
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-11-04  
+**Testé avec :** Aspose.Drawing 24.11 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

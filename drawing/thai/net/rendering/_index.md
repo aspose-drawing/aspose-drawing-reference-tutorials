@@ -136,9 +136,9 @@ Alpha blending คือสูตรลับเบื้องหลังเ�
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-06  
+**ทดสอบด้วย:** Aspose.Drawing 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

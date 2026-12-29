@@ -195,9 +195,9 @@ targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png"
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested with:** Aspose.Drawing 24.12 for .NET (latest)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-12-18  
+**Δοκιμάστηκε με:** Aspose.Drawing 24.12 for .NET (latest)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά tutorials
 

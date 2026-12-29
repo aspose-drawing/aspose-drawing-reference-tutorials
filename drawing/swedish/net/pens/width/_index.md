@@ -173,9 +173,9 @@ Du vet nu **hur man ställer in pen**‑tjocklek, hur du **skapar bitmap‑grafi
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.10 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-06  
+**Testad med:** Aspose.Drawing 24.10 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -176,9 +176,9 @@ En esta guía cubrimos cómo **establecer el color de la pluma**, **dibujar lín
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-09-18  
+**Probado con:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

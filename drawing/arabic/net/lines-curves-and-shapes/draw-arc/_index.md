@@ -183,6 +183,6 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawArc_out.png");
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**آخر تحديث:** 2026-05-29  
+**تم الاختبار مع:** Aspose.Drawing 24.11 for .NET  
+**المؤلف:** Aspose

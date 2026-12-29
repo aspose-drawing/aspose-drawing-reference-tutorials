@@ -149,9 +149,9 @@ Explore the world of graphics with Aspose.Drawing for .NET. Learn how to set pen
 
 ---
 
-**Last updated:** 2026-09-23  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-23  
+**Testad med:** Aspose.Drawing 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade tutorialer
 

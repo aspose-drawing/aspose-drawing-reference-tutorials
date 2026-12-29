@@ -168,7 +168,7 @@ A: Unisciti alla discussione sul [Aspose.Drawing Forum](https://forum.aspose.com
 
 ---
 
-**Last Updated:** 2026-08-16  
+**Ultimo aggiornamento:** 2026-08-16  
 **Testato con:** Aspose.Drawing 24.11 per .NET  
 **Autore:** Aspose  
 

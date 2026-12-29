@@ -186,9 +186,9 @@ A: 有，臨時授權可於 [temporary license page](https://purchase.aspose.com
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-08-16  
+**測試環境：** Aspose.Drawing 24.11 for .NET  
+**作者：** Aspose  
 
 ## 相關教學
 

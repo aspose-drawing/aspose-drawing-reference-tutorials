@@ -139,9 +139,9 @@ A: Sí. Crea un `GraphicsPath` que defina cualquier forma—estrella, polígono 
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-08-06  
+**Probado con:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

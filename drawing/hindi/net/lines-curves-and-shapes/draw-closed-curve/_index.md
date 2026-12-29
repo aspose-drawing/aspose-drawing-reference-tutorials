@@ -172,9 +172,9 @@ A: समुदाय और स्टाफ सहायता के लिए
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-11  
+**परीक्षित संस्करण:** Aspose.Drawing 24.11 for .NET  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

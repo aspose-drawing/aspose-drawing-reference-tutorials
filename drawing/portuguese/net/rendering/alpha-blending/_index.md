@@ -176,9 +176,9 @@ A10: Sim, você pode desenhar o bitmap em uma nova superfície `Graphics` com um
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-07-17  
+**Testado com:** Aspose.Drawing 24.12 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

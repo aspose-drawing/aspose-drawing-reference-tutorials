@@ -148,6 +148,6 @@ A: Για λόγους ασφαλείας, αποφύγετε τη δέσμευ�
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-05-24  
+**Δοκιμάστηκε με:** Aspose.Drawing 24.11 for .NET  
+**Συγγραφέας:** Aspose

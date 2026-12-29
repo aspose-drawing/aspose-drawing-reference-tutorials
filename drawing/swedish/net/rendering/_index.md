@@ -137,9 +137,9 @@ A: Antialiasing fungerar för vektorgrafik och text. När du rasteriserar till P
 **Q: Kan jag kombinera klippning med komplexa banor?**  
 A: Ja. Skapa en `GraphicsPath` som definierar vilken form som helst — stjärna, polygon eller frihandskurva — och skicka den till `graphics.SetClip(path)` för att uppnå avancerad maskning och vyport‑effekter.
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.11 för .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-06  
+**Testad med:** Aspose.Drawing 24.11 för .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

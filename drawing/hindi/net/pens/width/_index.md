@@ -171,9 +171,9 @@ A7: ड्रॉइंग शुरू करने से पहले `graphic
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.10 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-06  
+**परीक्षित संस्करण:** Aspose.Drawing 24.10 for .NET  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

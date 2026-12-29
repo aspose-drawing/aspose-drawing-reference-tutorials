@@ -177,6 +177,6 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawBezierSpline_out
 **س: هل يمكنني رسم عدة منحنيات بيزيه على نفس الـ bitmap؟**  
 ج: نعم، ما عليك سوى استدعاء `graphics.DrawBezier` مرة أخرى بنقاط جديدة قبل الحفظ.
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-05-29  
+**تم الاختبار مع:** Aspose.Drawing 24.11 for .NET  
+**المؤلف:** Aspose  

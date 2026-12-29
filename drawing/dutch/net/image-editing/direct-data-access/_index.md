@@ -195,9 +195,9 @@ Verken extra bronnen op de Aspose‑releases‑site [hier](https://releases.aspo
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested with:** Aspose.Drawing 24.12 for .NET (latest)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-12-18  
+**Getest met:** Aspose.Drawing 24.12 for .NET (latest)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

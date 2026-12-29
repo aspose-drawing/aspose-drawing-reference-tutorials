@@ -153,9 +153,9 @@ Aspose.Drawing के साथ .NET ग्राफ़िक मास्टर
 
 ---  
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing for .NET (latest release)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-11-04  
+**परीक्षित संस्करण:** Aspose.Drawing for .NET (latest release)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

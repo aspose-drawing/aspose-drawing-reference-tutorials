@@ -178,9 +178,9 @@ Vous savez maintenant **comment enregistrer un PNG** avec Aspose.Drawing, commen
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-08  
+**Testé avec :** Aspose.Drawing 24.11 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

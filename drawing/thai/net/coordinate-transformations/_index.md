@@ -190,9 +190,9 @@ Aspose.Drawing ให้เอนจินกราฟิกข้ามแพ�
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-11-04  
+**ทดสอบด้วย:** Aspose.Drawing 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

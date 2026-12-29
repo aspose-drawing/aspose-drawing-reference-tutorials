@@ -153,9 +153,9 @@ Ahora sabe **cómo dibujar una elipse girada** y rotar imágenes usando la funci
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-11-04  
+**Probado con:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

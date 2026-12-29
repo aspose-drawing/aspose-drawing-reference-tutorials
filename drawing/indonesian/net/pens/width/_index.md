@@ -172,9 +172,9 @@ Anda sekarang tahu **cara mengatur pena** ketebalan, cara **membuat grafik bitma
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.10 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-06  
+**Diuji Dengan:** Aspose.Drawing 24.10 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -170,9 +170,9 @@ Chúc mừng! Bạn đã học thành công **cách sử dụng GraphicsPath** �
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-22  
+**Kiểm tra với:** Aspose.Drawing 24.12 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

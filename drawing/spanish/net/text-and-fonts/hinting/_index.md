@@ -200,9 +200,9 @@ Ahora sabes cómo **optimizar el renderizado de fuentes** con hinting en Aspose.
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-07-17  
+**Probado con:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

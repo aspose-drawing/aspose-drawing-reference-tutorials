@@ -196,9 +196,9 @@ A: 使用 `AntiAliasGridFit` 通常可比完整抗鋸齒減少約 20‑30 % �
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-07-17  
+**測試環境：** Aspose.Drawing 24.11 for .NET  
+**作者：** Aspose  
 
 ## 相關教學
 

@@ -203,9 +203,9 @@ Durch die Befolgung dieser Schritte haben Sie gelernt, wie man **PNG‑Bild in C
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-23  
+**Getestet mit:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ```csharp
 bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");

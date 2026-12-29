@@ -153,9 +153,9 @@ A: Ein unbefristetes oder Abonnement‑Lizenzmodell von Aspose stellt vollständ
 
 ---  
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing for .NET (latest release)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-11-04  
+**Getestet mit:** Aspose.Drawing for .NET (latest release)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

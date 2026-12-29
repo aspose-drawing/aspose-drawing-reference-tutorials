@@ -177,9 +177,9 @@ Ahora sabes **cómo guardar png** con Aspose.Drawing, cómo dibujar una o varias
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-10-08  
+**Probado con:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

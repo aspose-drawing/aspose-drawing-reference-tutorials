@@ -223,9 +223,9 @@ A: Ano, můžete zakoupit licenci [purchase a license](https://purchase.aspose.c
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-28  
+**Testováno s:** Aspose.Drawing 24.12 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

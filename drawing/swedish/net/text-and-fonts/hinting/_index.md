@@ -198,9 +198,9 @@ Du vet nu hur du **optimerar teckensnittsrendering** med hinting i Aspose.Drawin
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-07-17  
+**Testad med:** Aspose.Drawing 24.11 for .NET  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

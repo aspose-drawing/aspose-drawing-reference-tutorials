@@ -157,9 +157,9 @@ A: Aspose.Drawing fungerar med .NET Framework 4.6+, .NET Core 3.1+, .NET�
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-22  
+**Testad med:** Aspose.Drawing 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

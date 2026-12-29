@@ -153,9 +153,9 @@ Artık **döndürülmüş elips nasıl çizilir** ve Aspose.Drawing'in global d�
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-11-04  
+**Test Edilen:** Aspose.Drawing 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 

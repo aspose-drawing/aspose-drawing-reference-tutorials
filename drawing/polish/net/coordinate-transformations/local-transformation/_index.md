@@ -222,9 +222,9 @@ Korzystając z tego przewodnika, teraz wiesz **how to save bitmap as png** po za
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-29  
+**Testowano z:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

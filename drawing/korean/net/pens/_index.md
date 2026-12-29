@@ -143,9 +143,9 @@ A: 기본값은 `LineJoin.Miter`이며, 마이터 제한을 초과하지 않는 
 **Q: 복잡한 조인을 사용할 때 성능 고려 사항이 있나요?**  
 A: 라운드 또는 베벨 조인은 계산이 더 많이 필요합니다; 대량 렌더링 시 품질과 속도의 균형을 맞추는 스타일을 테스트하고 선택하세요.
 
-**Last updated:** 2026-09-23  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-23  
+**테스트 환경:** Aspose.Drawing 24.11 for .NET  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

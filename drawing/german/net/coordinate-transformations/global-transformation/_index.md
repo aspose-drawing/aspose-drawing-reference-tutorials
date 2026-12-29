@@ -153,9 +153,9 @@ Sie wissen jetzt **wie man eine rotierte Ellipse zeichnet** und Bilder mithilfe 
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-11-04  
+**Getestet mit:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

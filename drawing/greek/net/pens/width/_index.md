@@ -174,9 +174,9 @@ bitmap.Save("Your Document Directory" + @"Pens\Width_out.png");
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.10 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-06  
+**Δοκιμάστηκε με:** Aspose.Drawing 24.10 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

@@ -164,9 +164,9 @@ Gratulálunk! Sikeresen megtanulta, **hogyan használja a GraphicsPath‑t** út
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-22  
+**Tesztelve:** Aspose.Drawing 24.12 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

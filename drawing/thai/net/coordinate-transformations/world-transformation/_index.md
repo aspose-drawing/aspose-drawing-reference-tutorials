@@ -195,9 +195,9 @@ A: ตรวจสอบสตริงพาธ, ยืนยันสิทธ
 
 ---
 
-**Last updated:** 2026-10-18  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-18  
+**ทดสอบด้วย:** Aspose.Drawing 24.11 for .NET  
+**ผู้เขียน:** Aspose  
 **Related resources:** [Aspose.Drawing API reference](https://reference.aspose.com/drawing/net/) | [Download free trial](https://releases.aspose.com/drawing/net/)
 
 ```csharp

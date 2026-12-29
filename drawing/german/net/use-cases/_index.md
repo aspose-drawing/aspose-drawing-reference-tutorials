@@ -184,9 +184,9 @@ A: Aspose bietet unbefristete, Abonnement‑ und cloud‑basierte Lizenzmodelle 
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-27  
+**Getestet mit:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

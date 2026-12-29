@@ -178,9 +178,9 @@ Anda kini tahu **cara menyimpan png** dengan Aspose.Drawing, cara menggambar sat
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-08  
+**Diuji Dengan:** Aspose.Drawing 24.11 for .NET  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

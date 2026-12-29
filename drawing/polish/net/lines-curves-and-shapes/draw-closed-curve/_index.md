@@ -186,9 +186,9 @@ Teraz wiesz, jak **tworzyć grafiki bitmapowe w C#**, rysować płynną zamknię
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-11  
+**Testowano z:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane tutoriale
 

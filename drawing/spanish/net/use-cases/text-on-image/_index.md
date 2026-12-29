@@ -195,9 +195,9 @@ Aspose.Drawing simplifica las tareas de manipulación de imágenes en .NET, ofre
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-09-03  
+**Probado con:** Aspose.Drawing 24.12 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

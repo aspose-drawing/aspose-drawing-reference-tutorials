@@ -189,9 +189,9 @@ Việc điền các region bằng Aspose.Drawing là một kỹ thuật đơn gi
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-16  
+**Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

@@ -190,9 +190,9 @@ Der Ersatz von `System.Drawing.Common` eliminiert plattformspezifische GDI+‑Ab
 **Q:** *Was, wenn ich Text entlang eines Pfades transformieren muss?*  
 **A:** Verwenden Sie `GraphicsPath`, um den Pfad zu definieren, und wenden Sie dann eine Transformationsmatrix auf den Pfad an, bevor Sie den Text zeichnen.
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-11-04  
+**Getestet mit:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

@@ -171,9 +171,9 @@ Gefeliciteerd! Je hebt met succes geleerd **how to use GraphicsPath** om paden t
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-22  
+**Getest met:** Aspose.Drawing 24.12 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

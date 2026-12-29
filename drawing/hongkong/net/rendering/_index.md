@@ -137,9 +137,9 @@ A：可以。建立一個 `GraphicsPath`，定義任意形狀——星形、多�
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-08-06  
+**測試環境：** Aspose.Drawing 24.11 for .NET  
+**作者：** Aspose
 
 ## 相關教學
 

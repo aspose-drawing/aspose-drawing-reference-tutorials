@@ -169,9 +169,9 @@ R : Rejoignez la discussion sur le [forum Aspose.Drawing](https://forum.aspose
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-08-16  
+**Testé avec :** Aspose.Drawing 24.11 for .NET  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

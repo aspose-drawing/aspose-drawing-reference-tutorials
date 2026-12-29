@@ -154,9 +154,9 @@ Most már tudja, **hogyan kell elforgatott ellipszist rajzolni** és képeket fo
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-11-04  
+**Tesztelve:** Aspose.Drawing 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

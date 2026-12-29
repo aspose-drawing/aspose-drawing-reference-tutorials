@@ -194,9 +194,9 @@ A: Efter skalning, sätt `ResolutionX`‑ och `ResolutionY`‑egenskaperna till 
 **Q: Vad händer om jag behöver skala en bild till en icke‑heltalig storlek?**  
 A: Aspose.Drawing accepterar flyttal‑dimensioner, och omprovningsmotorn beräknar de bästa pixelvärdena för att undvika artefakter.
 
-**Last updated:** 2026-09-03  
-**Tested with:** Aspose.Drawing for .NET 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-03  
+**Testad med:** Aspose.Drawing for .NET 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -155,7 +155,7 @@ A: Ano, iterujte přes seznam obrázků, aplikujte stejnou kreslicí logiku uvni
 
 ---
 
-**Last Updated:** 2026-09-28  
+**Poslední aktualizace:** 2026-09-28  
 **Testováno s:** Aspose.Drawing 24.11 pro .NET  
 **Autor:** Aspose
 

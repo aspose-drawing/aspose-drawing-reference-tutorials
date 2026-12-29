@@ -153,9 +153,9 @@ Ja, iterera över din bildlista, applicera samma ritlogik i en loop och spara va
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-28  
+**Testad med:** Aspose.Drawing 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -195,9 +195,9 @@ Aspose रिलीज़ साइट पर अतिरिक्त संस
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested with:** Aspose.Drawing 24.12 for .NET (latest)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-12-18  
+**परीक्षित संस्करण:** Aspose.Drawing 24.12 for .NET (latest)  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

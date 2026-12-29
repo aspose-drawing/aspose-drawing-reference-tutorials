@@ -155,9 +155,9 @@ A: Aspose'dan kalıcı veya abonelik lisansı, tam destek ve güncellemeler sağ
 
 ---  
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing for .NET (latest release)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-11-04  
+**Test Edilen:** Aspose.Drawing for .NET (latest release)  
+**Yazar:** Aspose  
 
 ## İlgili öğreticiler  
 

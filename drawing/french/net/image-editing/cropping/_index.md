@@ -219,6 +219,6 @@ A : Rendez‑vous sur le [Aspose.Drawing Forum](https://forum.aspose.com/c/dra
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-12-12  
+**Testé avec :** Aspose.Drawing 24.11 for .NET  
+**Auteur :** Aspose

@@ -238,6 +238,6 @@ Menguasai cara **menetapkan lisensi Aspose.Drawing**—baik dari file, stream, a
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-29  
+**Diuji Dengan:** Aspose.Drawing 24.11 for .NET  
+**Penulis:** Aspose  

@@ -190,9 +190,9 @@ I den här guiden har vi gått igenom allt du behöver för att **spara bitmap s
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-13  
+**Testad med:** Aspose.Drawing 24.12 for .NET  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

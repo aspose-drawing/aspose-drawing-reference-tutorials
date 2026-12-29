@@ -192,9 +192,9 @@ bitmap.Save("Your Document Directory" + @"Pens\Join_out.png");
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-18  
+**Δοκιμάστηκε με:** Aspose.Drawing 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

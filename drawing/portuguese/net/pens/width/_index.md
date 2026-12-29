@@ -173,9 +173,9 @@ Agora você sabe **como definir a espessura da caneta**, como **criar gráficos 
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.10 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-08-06  
+**Testado com:** Aspose.Drawing 24.10 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

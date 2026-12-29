@@ -206,6 +206,6 @@ A5: La documentation complète est disponible [ici](https://reference.aspose.com
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-24  
+**Testé avec :** Aspose.Drawing 24.11 for .NET  
+**Auteur :** Aspose  

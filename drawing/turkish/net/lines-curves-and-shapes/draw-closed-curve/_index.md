@@ -184,9 +184,9 @@ Artık **C#'ta bitmap grafikleri oluşturmayı**, pürüzsüz bir kapalı eğri 
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-08-11  
+**Test Edilen:** Aspose.Drawing 24.11 for .NET  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

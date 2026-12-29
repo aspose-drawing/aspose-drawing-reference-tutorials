@@ -151,9 +151,9 @@ A: Trvalá nebo předplatitelská licence od Aspose zajišťuje plnou podporu a 
 
 ---  
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing for .NET (latest release)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-11-04  
+**Testováno s:** Aspose.Drawing for .NET (latest release)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

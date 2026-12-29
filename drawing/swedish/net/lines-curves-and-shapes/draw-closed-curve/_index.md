@@ -185,9 +185,9 @@ Du har nu lärt dig hur du **skapar bitmap‑grafik i C#**, ritar en jämn slute
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-11  
+**Testad med:** Aspose.Drawing 24.11 for .NET  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

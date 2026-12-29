@@ -173,9 +173,9 @@ bitmap.Save("Your Document Directory" + @"Images\Display_out.png");
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**最後更新：** 2026-10-08  
+**測試環境：** Aspose.Drawing 24.11 for .NET  
+**作者：** Aspose
 
 ## 相關教學
 

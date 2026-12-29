@@ -198,9 +198,9 @@ In deze tutorial hebben we de end‑to‑end‑workflow voor **hoe bitmap c# te 
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-08  
+**Getest met:** Aspose.Drawing 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

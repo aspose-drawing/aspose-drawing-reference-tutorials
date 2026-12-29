@@ -196,9 +196,9 @@ Anda kini telah mempelajari **how to convert drawing to PNG** dengan Aspose.Draw
 
 ---
 
-**Last updated:** 2026-10-18  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-10-18  
+**Diuji Dengan:** Aspose.Drawing 24.11 for .NET  
+**Penulis:** Aspose  
 **Related resources:** [Aspose.Drawing API reference](https://reference.aspose.com/drawing/net/) | [Download free trial](https://releases.aspose.com/drawing/net/)
 
 ```csharp

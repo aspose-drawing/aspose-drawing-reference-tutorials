@@ -191,9 +191,9 @@ Regio's vullen met Aspose.Drawing is een eenvoudige maar krachtige techniek die 
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-16  
+**Getest met:** Aspose.Drawing 24.11 for .NET  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

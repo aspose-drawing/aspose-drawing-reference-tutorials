@@ -213,9 +213,9 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\PageT
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose
+**آخر تحديث:** 2026-11-04  
+**تم الاختبار مع:** Aspose.Drawing 24.12 for .NET  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

@@ -205,6 +205,6 @@ A5: Den omfattande dokumentationen finns [here](https://reference.aspose.com/dra
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.Drawing 24.11 för .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-24  
+**Testad med:** Aspose.Drawing 24.11 för .NET  
+**Författare:** Aspose  

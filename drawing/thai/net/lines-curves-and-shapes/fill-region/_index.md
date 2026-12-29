@@ -188,9 +188,9 @@ Filling regions with Aspose.Drawing is a straightforward yet powerful technique 
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-08-16  
+**ทดสอบด้วย:** Aspose.Drawing 24.11 for .NET  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

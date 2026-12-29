@@ -184,6 +184,6 @@ Du vet nu **how to draw arc and save image PNG** med Aspose.Drawing, från att s
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-05-29  
+**Testad med:** Aspose.Drawing 24.11 for .NET  
+**Författare:** Aspose

@@ -217,9 +217,9 @@ bitmap.Save("Your Document Directory" + @"Rendering\Clipping_out.png");
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-18  
+**تم الاختبار مع:** Aspose.Drawing 24.11 for .NET  
+**المؤلف:** Aspose
 
 ## الدروس ذات الصلة
 

@@ -151,9 +151,9 @@ Thư viện có thể an toàn xử lý các hình ảnh lên tới **10.000 �
 **Q: Có cách nào để xử lý hàng loạt nhiều hình ảnh với các lớp phủ văn bản khác nhau không?**  
 Có, lặp qua danh sách hình ảnh của bạn, áp dụng cùng một logic vẽ trong vòng lặp, và lưu từng kết quả riêng biệt.
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-28  
+**Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

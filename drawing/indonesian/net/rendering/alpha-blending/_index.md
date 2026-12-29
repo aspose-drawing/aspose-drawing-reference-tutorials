@@ -176,9 +176,9 @@ A10: Ya, Anda dapat menggambar bitmap ke permukaan `Graphics` baru dengan kuas s
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-17  
+**Diuji Dengan:** Aspose.Drawing 24.12 for .NET  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

@@ -147,6 +147,6 @@ A: Por razones de seguridad, evite comprometer el archivo de licencia en reposit
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-05-24  
+**Probado con:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose

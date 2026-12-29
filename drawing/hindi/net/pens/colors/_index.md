@@ -174,9 +174,9 @@ A: Yes, you can explore a free trial **[Aspose.Drawing download page](https://re
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-18  
+**परीक्षित संस्करण:** Aspose.Drawing 24.11 for .NET  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

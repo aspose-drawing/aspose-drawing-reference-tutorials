@@ -193,9 +193,9 @@ Teraz nauczyłeś się **odczytywać piksele** z bitmapy, manipulować tablicą 
 
 Poznaj dodatkowe zasoby na stronie wydań Aspose [tutaj](https://releases.aspose.com/).
 
-**Last Updated:** 2026-12-18  
-**Tested with:** Aspose.Drawing 24.12 for .NET (latest)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-12-18  
+**Testowano z:** Aspose.Drawing 24.12 for .NET (latest)  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

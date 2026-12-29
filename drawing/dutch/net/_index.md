@@ -151,9 +151,9 @@ A: A perpetual or subscription license from Aspose ensures full support and upda
 
 ---  
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing for .NET (latest release)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-11-04  
+**Getest met:** Aspose.Drawing for .NET (latest release)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

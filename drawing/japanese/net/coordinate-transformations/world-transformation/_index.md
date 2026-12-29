@@ -196,9 +196,9 @@ A: パス文字列を確認し、書き込み権限があることを確認し�
 
 ---
 
-**Last updated:** 2026-10-18  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-10-18  
+**テスト環境:** Aspose.Drawing 24.11 for .NET  
+**作者:** Aspose  
 **Related resources:** 関連リソース: [Aspose.Drawing API リファレンス](https://reference.aspose.com/drawing/net/) | [無料トライアルをダウンロード](https://releases.aspose.com/drawing/net/)
 
 ```csharp

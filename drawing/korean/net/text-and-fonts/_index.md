@@ -151,9 +151,9 @@ A: 전체 유니코드 지원이 내장되어 있습니다. 선택한 글꼴에 
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-28  
+**테스트 환경:** Aspose.Drawing 24.11 for .NET  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

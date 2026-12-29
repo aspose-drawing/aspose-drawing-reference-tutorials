@@ -177,9 +177,9 @@ Ora sai **come salvare png** con Aspose.Drawing, come disegnare una o più immag
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-08  
+**Testato con:** Aspose.Drawing 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

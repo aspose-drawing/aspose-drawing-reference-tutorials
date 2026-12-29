@@ -168,6 +168,6 @@ Most már rendelkezik egy stabil, termelés‑kész mintával a **BMP PNG-re kon
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-19  
+**Tesztelve:** Aspose.Drawing 24.12 for .NET  
+**Szerző:** Aspose  

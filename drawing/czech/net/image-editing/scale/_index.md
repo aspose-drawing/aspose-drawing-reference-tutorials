@@ -198,9 +198,9 @@ V tomto tutoriálu jsme prozkoumali kompletní pracovní postup pro **jak změni
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-10-08  
+**Testováno s:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

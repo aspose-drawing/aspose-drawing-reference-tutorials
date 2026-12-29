@@ -154,9 +154,9 @@ Teraz wiesz **jak narysować obróconą elipsę** i obracać obrazy przy użyciu
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-11-04  
+**Testowano z:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

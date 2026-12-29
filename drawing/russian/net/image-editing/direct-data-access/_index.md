@@ -195,9 +195,9 @@ A: Да, при условии, что каждый поток работает 
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested with:** Aspose.Drawing 24.12 for .NET (latest)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-12-18  
+**Тестировано с:** Aspose.Drawing 24.12 for .NET (latest)  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

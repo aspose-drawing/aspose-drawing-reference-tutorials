@@ -222,9 +222,9 @@ Bu kılavuzu izleyerek, Aspose.Drawing for .NET ile yerel bir dönüşüm uygula
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-29  
+**Test Edilen:** Aspose.Drawing 24.11 for .NET  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 

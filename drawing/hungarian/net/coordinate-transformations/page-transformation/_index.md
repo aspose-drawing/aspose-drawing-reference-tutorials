@@ -214,9 +214,9 @@ Most már tudja, **hogyan rajzoljon téglalap** grafikát oldal‑szintű átala
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-11-04  
+**Tesztelve:** Aspose.Drawing 24.12 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

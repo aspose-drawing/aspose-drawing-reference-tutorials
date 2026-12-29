@@ -169,9 +169,9 @@ A: पूरी API रेफ़रेंस [here](https://reference.aspose.com
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-23  
+**परीक्षित संस्करण:** Aspose.Drawing 24.11 for .NET  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

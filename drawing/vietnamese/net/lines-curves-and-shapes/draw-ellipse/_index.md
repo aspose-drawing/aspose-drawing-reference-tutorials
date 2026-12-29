@@ -157,9 +157,9 @@ Thay `"Your Document Directory"` bằng đường dẫn thư mục thực tế n
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-22  
+**Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

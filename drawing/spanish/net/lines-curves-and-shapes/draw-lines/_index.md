@@ -190,9 +190,9 @@ En esta guía cubrimos todo lo que necesitas para **guardar bitmap como PNG mien
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-06-13  
+**Probado con:** Aspose.Drawing 24.12 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

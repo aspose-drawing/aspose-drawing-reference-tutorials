@@ -186,9 +186,9 @@ Vous avez maintenant appris comment **créer des graphiques bitmap en C#**, trac
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-08-11  
+**Testé avec :** Aspose.Drawing 24.11 for .NET  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

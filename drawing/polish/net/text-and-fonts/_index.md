@@ -151,9 +151,9 @@ Biblioteka może bezpiecznie przetwarzać obrazy do **10 000 × 10 000�
 **Q: Czy istnieje sposób na przetwarzanie wsadowe wielu obrazów z różnymi nakładkami tekstowymi?**  
 Tak, iteruj po liście obrazów, zastosuj tę samą logikę rysowania w pętli i zapisz każdy wynik osobno.
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-28  
+**Testowano z:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -178,6 +178,6 @@ A: Berikan `ImageFormat` yang berbeda (mis., `ImageFormat.Jpeg`) ke metode `Save
 **Q: Bisakah saya menggambar beberapa spline Bezier pada bitmap yang sama?**  
 A: Ya, cukup panggil `graphics.DrawBezier` lagi dengan titik baru sebelum menyimpan.
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-29  
+**Diuji Dengan:** Aspose.Drawing 24.11 for .NET  
+**Penulis:** Aspose  

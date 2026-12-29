@@ -222,6 +222,6 @@ C: Yardım almak ve toplulukla iletişime geçmek için [Aspose.Drawing Forum](h
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-12-12  
+**Test Edilen:** Aspose.Drawing 24.11 for .NET  
+**Yazar:** Aspose

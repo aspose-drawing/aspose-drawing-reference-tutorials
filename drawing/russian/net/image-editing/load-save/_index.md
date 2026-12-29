@@ -168,6 +168,6 @@ A5: Приобрести её можно [here](https://purchase.aspose.com/buy)
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-05-19  
+**Тестировано с:** Aspose.Drawing 24.12 for .NET  
+**Автор:** Aspose  

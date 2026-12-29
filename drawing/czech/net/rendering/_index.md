@@ -139,9 +139,9 @@ A: Ano. Vytvořte `GraphicsPath`, který definuje libovolný tvar — hvězd
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-06  
+**Testováno s:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

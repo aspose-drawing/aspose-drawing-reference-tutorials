@@ -172,9 +172,9 @@ Most már tudja, **hogyan állítsuk be a tollat** vastagságát, **hogyan hozzu
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.10 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-06  
+**Tesztelve:** Aspose.Drawing 24.10 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

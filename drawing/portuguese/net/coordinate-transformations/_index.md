@@ -190,9 +190,9 @@ Substituir `System.Drawing.Common` elimina dependências específicas de platafo
 **P:** *E se eu precisar transformar texto ao longo de um caminho?*  
 **R:** Use `GraphicsPath` para definir o caminho, então aplique uma matriz de transformação ao caminho antes de desenhar o texto.
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-11-04  
+**Testado com:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

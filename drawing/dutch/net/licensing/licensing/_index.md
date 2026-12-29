@@ -238,6 +238,6 @@ Het beheersen van hoe je de **Aspose.Drawing-licentie** instelt—of dit nu vanu
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-29  
+**Getest met:** Aspose.Drawing 24.11 for .NET  
+**Auteur:** Aspose  

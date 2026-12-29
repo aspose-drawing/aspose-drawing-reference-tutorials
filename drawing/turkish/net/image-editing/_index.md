@@ -200,9 +200,9 @@ C: Ölçeklendirdikten sonra, kaydetmeden önce `ResolutionX` ve `ResolutionY` �
 **S: Görüntüyü tam sayı olmayan bir boyuta ölçeklendirmem gerekirse ne olur?**  
 C: Aspose.Drawing, kayan nokta boyutlarını kabul eder ve yeniden örnekleme motoru artefaktları önlemek için en iyi piksel değerlerini hesaplar.
 
-**Last updated:** 2026-09-03  
-**Tested with:** Aspose.Drawing for .NET 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-03  
+**Test Edilen:** Aspose.Drawing for .NET 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

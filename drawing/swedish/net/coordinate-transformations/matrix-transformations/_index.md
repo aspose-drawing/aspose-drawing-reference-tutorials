@@ -217,9 +217,9 @@ Du har nu slutfört en fullständig **matrix transformation tutorial** med Aspos
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-28  
+**Testad med:** Aspose.Drawing 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

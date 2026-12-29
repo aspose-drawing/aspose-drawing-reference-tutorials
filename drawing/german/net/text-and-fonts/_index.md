@@ -151,9 +151,9 @@ Die Bibliothek kann sicher Bilder bis zu **10.000 × 10.000 Pixel** auf ty
 **Q: Gibt es eine Möglichkeit, mehrere Bilder mit unterschiedlichen Text‑Overlays stapelweise zu verarbeiten?**  
 Ja, iterieren Sie über Ihre Bildliste, wenden Sie die gleiche Zeichenlogik in einer Schleife an und speichern Sie jedes Ergebnis einzeln.
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-28  
+**Getestet mit:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

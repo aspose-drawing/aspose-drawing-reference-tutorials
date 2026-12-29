@@ -239,6 +239,6 @@ Maîtriser la façon de **définir la licence Aspose.Drawing**—que ce soit à 
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-29  
+**Testé avec :** Aspose.Drawing 24.11 for .NET  
+**Auteur :** Aspose  

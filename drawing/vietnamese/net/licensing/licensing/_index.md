@@ -239,6 +239,6 @@ Việc thành thạo **cài đặt giấy phép Aspose.Drawing**—dù từ tệ
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-29  
+**Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
+**Tác giả:** Aspose  

@@ -151,9 +151,9 @@ Du vet nu **how to draw rotated ellipse** och hur du roterar bilder med Aspose.D
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-11-04  
+**Testad med:** Aspose.Drawing 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

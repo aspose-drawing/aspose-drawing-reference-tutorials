@@ -178,9 +178,9 @@ Most már tudja, **hogyan mentse a PNG‑t** az Aspose.Drawing segítségével, 
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-08  
+**Tesztelve:** Aspose.Drawing 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

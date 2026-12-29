@@ -156,9 +156,9 @@ Selamat! Anda telah berhasil menyelesaikan **cara menggambar persegi panjang** m
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-01  
+**Diuji Dengan:** Aspose.Drawing 24.11 for .NET  
+**Penulis:** Aspose  
 
 ---
 

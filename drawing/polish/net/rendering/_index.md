@@ -141,9 +141,9 @@ A: Tak. Utwórz `GraphicsPath` definiujący dowolny kształt — gwiazdę, wielo
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-06  
+**Testowano z:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

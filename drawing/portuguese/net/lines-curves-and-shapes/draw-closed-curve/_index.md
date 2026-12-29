@@ -183,9 +183,9 @@ Agora você aprendeu como **criar gráficos bitmap em C#**, desenhar uma curva f
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-08-11  
+**Testado com:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

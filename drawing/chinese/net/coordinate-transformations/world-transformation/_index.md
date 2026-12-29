@@ -194,9 +194,9 @@ A: 核实路径字符串，确保拥有写入权限，并在调用 `Save` 前确
 
 ---
 
-**Last updated:** 2026-10-18  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**最后更新：** 2026-10-18  
+**测试环境：** Aspose.Drawing 24.11 for .NET  
+**作者：** Aspose  
 **Related resources:** [Aspose.Drawing API reference](https://reference.aspose.com/drawing/net/) | [Download free trial](https://releases.aspose.com/drawing/net/)
 
 ```csharp

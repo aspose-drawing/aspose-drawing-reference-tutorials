@@ -171,9 +171,9 @@ Gratulujeme! Úspěšně jste se naučili **jak používat GraphicsPath** k vykr
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-22  
+**Testováno s:** Aspose.Drawing 24.12 for .NET  
+**Autor:** Aspose
 
 ## Související tutoriály
 

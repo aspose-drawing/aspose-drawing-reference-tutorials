@@ -166,9 +166,9 @@ Herzlichen Glückwunsch! Sie haben erfolgreich gelernt, **wie man GraphicsPath v
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-22  
+**Getestet mit:** Aspose.Drawing 24.12 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

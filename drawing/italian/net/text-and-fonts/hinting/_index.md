@@ -200,9 +200,9 @@ Ora sai come **ottimizzare il rendering dei font** con hinting in Aspose.Drawing
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-17  
+**Testato con:** Aspose.Drawing 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

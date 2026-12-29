@@ -239,6 +239,6 @@ Dominar cómo **establecer la licencia de Aspose.Drawing**—ya sea desde un arc
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Última actualización:** 2026-05-29  
+**Probado con:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose  

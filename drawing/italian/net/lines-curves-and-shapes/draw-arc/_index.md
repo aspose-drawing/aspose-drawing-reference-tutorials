@@ -185,6 +185,6 @@ Ora sai **come disegnare un arco e salvare l'immagine PNG** usando Aspose.Drawin
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-29  
+**Testato con:** Aspose.Drawing 24.11 for .NET  
+**Autore:** Aspose

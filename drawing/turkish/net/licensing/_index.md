@@ -145,6 +145,6 @@ Unlock the full potential of Aspose.Drawing in .NET. Master licensing for seamle
 **Q: Lisans dosyasını kaynak kontrolünde saklamak güvenli mi?**  
 **A:** For security reasons, avoid committing the license file to public repositories. Use environment‑specific deployment mechanisms instead.
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-24  
+**Test Edilen:** Aspose.Drawing 24.11 for .NET  
+**Yazar:** Aspose

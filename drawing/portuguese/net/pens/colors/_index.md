@@ -175,9 +175,9 @@ Neste guia abordamos como **definir a cor da caneta**, **desenhar linhas colorid
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-09-18  
+**Testado com:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

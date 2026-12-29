@@ -131,5 +131,5 @@ A: Aspose.Drawing はベクトルデータから SVG を作成するのが得意
 A: Aspose.Drawing 製品ページの「Release History」セクション、または NuGet パッケージの説明にあります。
 
 **最終更新日:** 2026-10-29  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**テスト環境:** Aspose.Drawing 24.11 for .NET  
+**作者:** Aspose

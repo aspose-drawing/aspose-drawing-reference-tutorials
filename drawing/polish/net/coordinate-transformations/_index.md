@@ -190,9 +190,9 @@ Zastąpienie `System.Drawing.Common` eliminuje zależności specyficzne dla plat
 **Q:** *Co zrobić, gdy trzeba przekształcić tekst wzdłuż ścieżki?*  
 **A:** Użyj `GraphicsPath` do zdefiniowania ścieżki, a następnie zastosuj macierz transformacji do tej ścieżki przed rysowaniem tekstu.
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-11-04  
+**Testowano z:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

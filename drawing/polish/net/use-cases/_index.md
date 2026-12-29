@@ -183,9 +183,9 @@ A: Aspose oferuje modele licencjonowania wieczystego, subskrypcyjnego i opartego
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-27  
+**Testowano z:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

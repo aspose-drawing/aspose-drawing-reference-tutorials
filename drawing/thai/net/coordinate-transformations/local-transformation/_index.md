@@ -220,9 +220,9 @@ A: ใช่, มีรุ่นทดลองฟรีที่ทำงาน
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-29  
+**ทดสอบด้วย:** Aspose.Drawing 24.11 for .NET  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 

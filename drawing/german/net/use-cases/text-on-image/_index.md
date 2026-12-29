@@ -197,9 +197,9 @@ Aspose.Drawing vereinfacht Bildbearbeitungsaufgaben in .NET und bietet ein robus
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-03  
+**Getestet mit:** Aspose.Drawing 24.12 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

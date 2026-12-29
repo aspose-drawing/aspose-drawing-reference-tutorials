@@ -191,9 +191,9 @@ Ebben az útmutatóban bemutattuk, hogyan **rajzoljunk útvonal** objektumokat, 
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-18  
+**Tesztelve:** Aspose.Drawing 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

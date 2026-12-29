@@ -239,6 +239,6 @@ Mastering how to **set Aspose.Drawing license**—whether from a file, a stream,
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-29  
+**Testato con:** Aspose.Drawing 24.11 for .NET  
+**Autore:** Aspose  

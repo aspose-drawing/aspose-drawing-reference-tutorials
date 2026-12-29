@@ -152,9 +152,9 @@ A: Evet, kütüphane .NET Core, .NET 5, .NET 6 ve sonraki sürümlerle tam
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-08-01  
+**Test Edilen:** Aspose.Drawing 24.11 for .NET  
+**Yazar:** Aspose  
 
 ---
 

@@ -198,9 +198,9 @@ Neste tutorial exploramos o fluxo de trabalho completo para **como redimensionar
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-10-08  
+**Testado com:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

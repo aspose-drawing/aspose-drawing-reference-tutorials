@@ -218,9 +218,9 @@ Du har nu lärt dig hur du **skapar en klippningsväg**, **klipper bild**‑inne
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-18  
+**Testad med:** Aspose.Drawing 24.11 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

@@ -168,6 +168,6 @@ Bạn đã có một mẫu sẵn sàng cho sản xuất để **chuyển đổi 
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-19  
+**Kiểm tra với:** Aspose.Drawing 24.12 for .NET  
+**Tác giả:** Aspose  

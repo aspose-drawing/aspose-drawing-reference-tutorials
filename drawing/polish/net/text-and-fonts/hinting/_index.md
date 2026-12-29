@@ -200,9 +200,9 @@ Teraz wiesz, jak **optymalizować renderowanie czcionek** przy użyciu hintingu 
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-17  
+**Testowano z:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

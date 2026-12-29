@@ -175,6 +175,6 @@ A: `Save` メソッドに別の `ImageFormat`（例: `ImageFormat.Jpeg`）を渡
 **Q: 同じ bitmap 上に複数のベジエスプラインを描くことはできますか？**  
 A: はい。保存する前に新しい点で `graphics.DrawBezier` を再度呼び出すだけです。
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-05-29  
+**テスト環境:** Aspose.Drawing 24.11 for .NET  
+**作者:** Aspose  

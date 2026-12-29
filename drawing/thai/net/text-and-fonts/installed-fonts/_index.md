@@ -200,9 +200,9 @@ for (int i = 0; i < 6 && i < fonts.Families.Length; ++i)
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-23  
+**ทดสอบด้วย:** Aspose.Drawing 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ```csharp
 bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");

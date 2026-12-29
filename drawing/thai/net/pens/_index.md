@@ -142,9 +142,9 @@ Aspose.Drawing ให้ **ความสอดคล้องข้ามแ�
 
 ---
 
-**Last updated:** 2026-09-23  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-23  
+**ทดสอบด้วย:** Aspose.Drawing 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

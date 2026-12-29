@@ -147,9 +147,9 @@ A: Afgeronde of afgekapte verbindingen vereisen meer berekeningen; test bij high
 
 ---
 
-**Last updated:** 2026-09-23  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-23  
+**Getest met:** Aspose.Drawing 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -177,9 +177,9 @@ Je weet nu **hoe je png kunt opslaan** met Aspose.Drawing, hoe je één of meerd
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-08  
+**Getest met:** Aspose.Drawing 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

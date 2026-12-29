@@ -226,6 +226,6 @@ A: Kunjungi [Aspose.Drawing Forum](https://forum.aspose.com/c/drawing/44) untuk 
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-12-12  
+**Diuji Dengan:** Aspose.Drawing 24.11 for .NET  
+**Penulis:** Aspose

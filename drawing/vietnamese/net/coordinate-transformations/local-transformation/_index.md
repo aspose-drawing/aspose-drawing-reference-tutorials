@@ -221,9 +221,9 @@ Bằng cách làm theo hướng dẫn này, bạn giờ đã biết **cách lưu
 
 ---
 
-**Last Updated:** 2026-10-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-29  
+**Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

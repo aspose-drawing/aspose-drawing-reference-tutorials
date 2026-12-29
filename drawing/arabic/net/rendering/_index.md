@@ -139,9 +139,9 @@ weight: 25
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**آخر تحديث:** 2026-08-06  
+**تم الاختبار مع:** Aspose.Drawing 24.11 for .NET  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

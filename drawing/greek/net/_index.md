@@ -163,9 +163,9 @@ A: Μια άδεια perpetual ή συνδρομής από την Aspose εξα
 
 ---  
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing for .NET (latest release)  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-11-04  
+**Δοκιμάστηκε με:** Aspose.Drawing for .NET (latest release)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά tutorials  
 

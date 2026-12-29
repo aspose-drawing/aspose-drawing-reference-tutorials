@@ -154,9 +154,9 @@ A: Uma licença perpétua ou por assinatura da Aspose garante suporte total e at
 
 ---  
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing for .NET (latest release)  
-**Author:** Aspose
+**Última atualização:** 2026-11-04  
+**Testado com:** Aspose.Drawing for .NET (latest release)  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

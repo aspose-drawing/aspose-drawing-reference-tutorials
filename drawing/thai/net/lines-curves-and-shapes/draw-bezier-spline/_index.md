@@ -175,6 +175,6 @@ A: ส่ง `ImageFormat` ที่ต่างออกไป (เช่น `I
 **Q: Can I draw multiple Bezier splines on the same bitmap?**  
 A: ได้, เพียงเรียก `graphics.DrawBezier` อีกครั้งด้วยจุดใหม่ก่อนบันทึก  
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-29  
+**ทดสอบด้วย:** Aspose.Drawing 24.11 for .NET  
+**ผู้เขียน:** Aspose  

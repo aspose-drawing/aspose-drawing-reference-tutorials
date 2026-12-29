@@ -154,9 +154,9 @@ Bây giờ bạn đã biết **cách vẽ ellipse xoay** và xoay hình ảnh b�
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-11-04  
+**Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Các tutorial liên quan
 

@@ -189,9 +189,9 @@ Att fylla regioner med Aspose.Drawing är en enkel men kraftfull teknik som öpp
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-16  
+**Testad med:** Aspose.Drawing 24.11 for .NET  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

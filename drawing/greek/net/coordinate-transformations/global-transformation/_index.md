@@ -139,9 +139,9 @@ A: Χρησιμοποιήστε `PixelFormat.Format32bppPArgb` και εφαρμ
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-11-04  
+**Δοκιμάστηκε με:** Aspose.Drawing 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 

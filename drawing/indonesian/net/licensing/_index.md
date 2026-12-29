@@ -147,6 +147,6 @@ A: Untuk alasan keamanan, hindari meng-commit file lisensi ke repositori publik.
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-24  
+**Diuji Dengan:** Aspose.Drawing 24.11 for .NET  
+**Penulis:** Aspose

@@ -145,6 +145,6 @@ A: 出于安全考虑，避免将许可证文件提交到公共仓库。请使�
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**最后更新：** 2026-05-24  
+**测试环境：** Aspose.Drawing 24.11 for .NET  
+**作者：** Aspose

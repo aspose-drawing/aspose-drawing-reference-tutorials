@@ -198,9 +198,9 @@ A: `AntiAliasGridFit`를 사용하면 전체 안티앨리어싱에 비해 CPU �
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-07-17  
+**테스트 환경:** Aspose.Drawing 24.11 for .NET  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

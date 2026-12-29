@@ -153,9 +153,9 @@ Sim, itere sobre sua lista de imagens, aplique a mesma lógica de desenho dentro
 
 ---
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-09-28  
+**Testado com:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

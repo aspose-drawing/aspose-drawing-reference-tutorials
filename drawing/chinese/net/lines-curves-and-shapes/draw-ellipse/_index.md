@@ -155,9 +155,9 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawEllipse_out.png"
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**最后更新：** 2026-07-22  
+**测试环境：** Aspose.Drawing 24.11 for .NET  
+**作者：** Aspose
 
 ## 相关教程
 

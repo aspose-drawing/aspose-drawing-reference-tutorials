@@ -134,6 +134,6 @@ A: Az Aspose.Drawing termékoldalán a „Release History” szekcióban vagy a 
 
 ---
 
-**Last updated:** 2026-10-29  
-**Tested with:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-29  
+**Tesztelve:** Aspose.Drawing 24.11 for .NET  
+**Szerző:** Aspose

@@ -186,9 +186,9 @@ Aprenda a preencher regiões no Aspose.Drawing para .NET com este tutorial passo
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-07-22  
+**Testado com:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais relacionados
 

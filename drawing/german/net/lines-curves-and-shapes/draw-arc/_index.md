@@ -185,6 +185,6 @@ Sie wissen jetzt, **wie man einen Bogen zeichnet und ein PNG‑Bild speichert** 
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-05-29  
+**Getestet mit:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose

@@ -172,9 +172,9 @@ Sie wissen jetzt **wie man die Stiftdicke** einstellt, wie man **Bitmap‑Grafik
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.10 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-06  
+**Getestet mit:** Aspose.Drawing 24.10 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

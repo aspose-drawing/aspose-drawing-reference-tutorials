@@ -144,6 +144,6 @@ A: `new Aspose.Drawing.License().SetLicense("Aspose.Drawing.lic");` 호출 후 �
 **Q: 라이선스 파일을 소스 컨트롤에 저장해도 안전한가요?**  
 A: 보안상의 이유로 공개 저장소에 라이선스 파일을 커밋하지 않는 것이 좋습니다. 환경별 배포 메커니즘을 사용하세요.
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**마지막 업데이트:** 2026-05-24  
+**테스트 환경:** Aspose.Drawing 24.11 for .NET  
+**작성자:** Aspose

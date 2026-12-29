@@ -202,9 +202,9 @@ Genom att följa dessa steg har du lärt dig hur man **sparar PNG‑bild i C#** 
 
 ---
 
-**Last Updated:** 2026-09-23  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-23  
+**Testad med:** Aspose.Drawing 24.11 for .NET  
+**Författare:** Aspose
 
 ```csharp
 bitmap.Save("Your Document Directory" + @"TextFonts\InstalledFonts_out.png");

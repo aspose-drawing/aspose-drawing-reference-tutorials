@@ -191,9 +191,9 @@ bitmap.Save("Your Document Directory" + @"LinesCurvesShapes\DrawLines_out.png");
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-13  
+**Тестировано с:** Aspose.Drawing 24.12 for .NET  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

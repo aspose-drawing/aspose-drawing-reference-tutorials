@@ -197,9 +197,9 @@ Ebben az útmutatóban mindent lefedtünk, ami szükséges a **bitmap PNG formá
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-13  
+**Tesztelve:** Aspose.Drawing 24.12 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

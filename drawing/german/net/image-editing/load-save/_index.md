@@ -168,6 +168,6 @@ Sie haben nun ein solides, produktionsreifes Muster, um **BMP in PNG zu konverti
 
 ---
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-05-19  
+**Getestet mit:** Aspose.Drawing 24.12 for .NET  
+**Autor:** Aspose  

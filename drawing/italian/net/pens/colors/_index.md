@@ -176,9 +176,9 @@ In questa guida abbiamo coperto come **impostare il colore della penna**, **dise
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-18  
+**Testato con:** Aspose.Drawing 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

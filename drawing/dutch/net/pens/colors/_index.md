@@ -173,9 +173,9 @@ In deze gids hebben we behandeld hoe je **penkleur instelt**, **gekleurde lijnen
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-18  
+**Getest met:** Aspose.Drawing 24.11 for .NET  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

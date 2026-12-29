@@ -173,9 +173,9 @@ In diesem Leitfaden haben wir behandelt, wie man **set pen color**, **draw color
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-18  
+**Getestet mit:** Aspose.Drawing 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

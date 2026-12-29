@@ -174,9 +174,9 @@ Vous savez maintenant **comment définir le crayon**, comment **créer des graph
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Drawing 24.10 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-06  
+**Testé avec :** Aspose.Drawing 24.10 for .NET  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

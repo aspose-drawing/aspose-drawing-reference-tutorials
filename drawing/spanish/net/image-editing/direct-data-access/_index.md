@@ -196,9 +196,9 @@ Explore recursos adicionales en el sitio de lanzamientos de Aspose [aquí](https
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested with:** Aspose.Drawing 24.12 for .NET (latest)  
-**Author:** Aspose  
+**Última actualización:** 2026-12-18  
+**Probado con:** Aspose.Drawing 24.12 for .NET (latest)  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

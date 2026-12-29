@@ -184,9 +184,9 @@ Ora hai imparato a **creare grafica bitmap in C#**, disegnare una curva chiusa l
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-08-11  
+**Testato con:** Aspose.Drawing 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

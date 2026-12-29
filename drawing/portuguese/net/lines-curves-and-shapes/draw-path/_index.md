@@ -170,9 +170,9 @@ Parabéns! Você aprendeu com sucesso **how to use GraphicsPath** para desenhar 
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Drawing 24.12 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-07-22  
+**Testado com:** Aspose.Drawing 24.12 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

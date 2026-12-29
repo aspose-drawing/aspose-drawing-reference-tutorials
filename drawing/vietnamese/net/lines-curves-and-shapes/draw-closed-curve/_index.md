@@ -184,9 +184,9 @@ Bạn đã học cách **tạo đồ họa bitmap trong C#**, vẽ một đườ
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-11  
+**Kiểm tra với:** Aspose.Drawing 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ## Các tutorial liên quan
 

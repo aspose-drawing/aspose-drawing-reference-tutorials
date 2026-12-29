@@ -191,9 +191,9 @@ targetBitmap.Save("Your Document Directory" + @"Images\DirectDataAccess_out.png"
 
 在 Aspose 發行網站[此處](https://releases.aspose.com/)探索更多資源。
 
-**Last Updated:** 2026-12-18  
-**Tested with:** Aspose.Drawing 24.12 for .NET (latest)  
-**Author:** Aspose  
+**最後更新：** 2026-12-18  
+**測試環境：** Aspose.Drawing 24.12 for .NET (latest)  
+**作者：** Aspose  
 
 ## 相關教學
 

@@ -198,9 +198,9 @@ private static void DrawText(Graphics graphics, string familyName, int y)
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Drawing 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-07-17  
+**تم الاختبار مع:** Aspose.Drawing 24.11 for .NET  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 
