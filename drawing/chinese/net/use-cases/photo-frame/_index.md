@@ -80,7 +80,7 @@ weight: 11
 ## 介绍
 在本教程中，您将学习如何 **draw border around image** 并使用 Aspose.Drawing for .NET 将普通图片转换为精致的相框。我们将演示如何加载图像文件、配置图形设置、绘制矩形边框以及保存最终图片。完成后，您即可在任何需要专业外观框架的 .NET 项目中应用相同的技术。
 
-## 常见问题快速解答
+## 快速答案
 - **What does Aspose.Drawing replace?** 它取代 System.Drawing.Common，提供一个完全受支持的跨平台 .NET 库。  
 - **How long does the implementation take?** 基本框架大约需要 10‑15 分钟。  
 - **Which formats are supported?** 支持所有主流光栅格式（JPEG、PNG、BMP、GIF 等）。  
