@@ -1,33 +1,32 @@
 ---
-date: 2026-10-18
-description: Convertissez un dessin en PNG avec Aspose.Drawing tout en appliquant
-  des world transformations. Apprenez les exemples translate, rotate et scale en C#
-  et exportez des PNG transparents.
+date: 2026-12-29
+description: Apprenez à faire pivoter une image en C# et à convertir le dessin en
+  PNG en utilisant Aspose.Drawing, en appliquant des world transformations comme translate,
+  rotate et scale pour obtenir une sortie PNG transparente.
+images:
+- /net/coordinate-transformations/world-transformation/og-image.png
 keywords:
+- rotate image in c#
+- how to export transparent png
 - convert drawing to png
-- save graphics as png
-- rotate image .net
-- scale graphics .net
-- transparent png bitmap
-lastmod: 2026-10-18
-linktitle: Transformation du monde dans Aspose.Drawing
-og_description: Convertissez un dessin en PNG avec Aspose.Drawing, appliquez des world
-  transformations et exportez des PNG transparents. Apprenez les exemples C# translate,
-  rotate et scale pour .NET.
+lastmod: 2026-12-29
+linktitle: World transformation dans Aspose.Drawing
+og_description: Apprenez à faire pivoter une image en C# et à convertir le dessin
+  en PNG en utilisant Aspose.Drawing, en appliquant des world transformations pour
+  obtenir une sortie PNG transparente.
 og_image_alt: Tutorial showing how to convert drawing to PNG using Aspose.Drawing
   with world transformation
-og_title: Comment convertir un dessin en PNG avec Aspose.Drawing – transformation
-  du monde
+og_title: Comment faire pivoter une image en C# et convertir le dessin en PNG
 schemas:
 - author: Aspose
-  dateModified: '2026-10-18'
-  description: Convert drawing to PNG with Aspose.Drawing while applying world transformations.
-    Learn translate, rotate and scale examples in C# and export transparent PNGs.
-  headline: How to convert drawing to PNG with Aspose.Drawing – world transformation
+  dateModified: '2026-12-29'
+  description: Learn how to rotate image in C# and convert drawing to PNG using Aspose.Drawing,
+    applying world transformations for transparent PNG output.
+  headline: How to rotate image in C# and convert drawing to PNG
   type: TechArticle
-- description: Convert drawing to PNG with Aspose.Drawing while applying world transformations.
-    Learn translate, rotate and scale examples in C# and export transparent PNGs.
-  name: How to convert drawing to PNG with Aspose.Drawing – world transformation
+- description: Learn how to rotate image in C# and convert drawing to PNG using Aspose.Drawing,
+    applying world transformations for transparent PNG output.
+  name: How to rotate image in C# and convert drawing to PNG
   steps:
   - name: create a bitmap
     text: '**Definition:** `Bitmap` is Aspose.Drawing’s in‑memory representation of
@@ -68,13 +67,13 @@ schemas:
   type: FAQPage
 second_title: Aspose.Drawing .NET API - Alternative to System.Drawing.Common
 tags:
+- rotate image in c#
 - convert drawing to png
 - Aspose.Drawing
 - .NET graphics
 - PNG export
 - world transformation
-title: Comment convertir un dessin en PNG avec Aspose.Drawing – transformation du
-  monde
+title: Comment faire pivoter une image en C# et convertir le dessin en PNG
 url: /fr/net/coordinate-transformations/world-transformation/
 weight: 15
 ---
@@ -83,99 +82,108 @@ weight: 15
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Comment convertir un dessin en PNG avec Aspose.Drawing – transformation du monde
+# Comment faire pivoter une image en C# et convertir le dessin en PNG
 
-## Enregistrer le bitmap en PNG – introduction
+## Enregistrer un bitmap en PNG – introduction
 
-**Comment convertir un dessin en PNG** avec Aspose.Drawing est une exigence courante lorsque vous avez besoin d'images transparentes de haute qualité générées à la volée. Dans ce tutoriel, vous apprendrez comment **enregistrer le bitmap en PNG**, appliquer des transformations du monde telles que translation, rotation et mise à l'échelle, et enfin convertir les graphiques en PNG — le tout avec du code C# propre et maintenable. Que vous construisiez un moteur de reporting, un composant de graphiques ou un rendu d'interface utilisateur personnalisé, maîtriser ces étapes vous permet de créer des images dynamiques qui ont fière allure sur n'importe quel appareil.
+**Comment faire pivoter une image en C#** et convertir un dessin en PNG à l’aide d’Aspose.Drawing est une exigence courante lorsque vous avez besoin d’images de haute qualité, transparentes, générées à la volée. Dans ce tutoriel, vous apprendrez à **enregistrer un bitmap en PNG**, à appliquer des transformations du monde telles que la translation, la rotation et le redimensionnement, puis à exporter le résultat sous forme de PNG sans perte — le tout avec du code C# propre et maintenable. Que vous construisiez un moteur de rapports, un composant de graphiques ou un rendu UI personnalisé, maîtriser ces étapes vous permet de créer des images dynamiques qui rendent parfaitement sur tout appareil.
+
+Aspose.Drawing prend en charge plus de 30 formats de sortie et peut rendre une toile de 1920 × 1080 en moins de 0,2 seconde sur un ordinateur portable de développeur typique, ce qui le rend idéal pour la génération de graphiques en temps réel.
 
 ## Réponses rapides
-- **Que signifie « transformation du monde » ?** Elle mappe les coordonnées logiques (monde) de votre dessin aux coordonnées de la page (appareil), vous permettant de repositionner, faire pivoter ou mettre à l'échelle tout avec une seule matrice.  
-- **Puis-je exporter le résultat en PNG ?** Oui – après le dessin, il suffit d’appeler `bitmap.Save(...)` avec une extension `.png`.  
+- **Que signifie « world transformation » ?** Elle mappe les coordonnées logiques (monde) de votre dessin aux coordonnées de la page (appareil), vous permettant de repositionner, faire pivoter ou mettre à l’échelle tout avec une seule matrice.  
+- **Puis-je exporter le résultat en PNG ?** Oui – après le dessin, il suffit d’appeler `bitmap.Save(...)` avec l’extension `.png`.  
 - **Ai-je besoin d’une licence pour Aspose.Drawing ?** Un essai gratuit suffit pour le développement ; une licence commerciale est requise pour la production.  
-- **Cette fonctionnalité est‑elle compatible avec .NET 6/7 ?** Absolument – Aspose.Drawing prend en charge .NET Framework 4.5+ et .NET Core/5/6/7, couvrant plus de 90 % des déploiements .NET actuels.  
-- **Combien de transformations puis‑je enchaîner ?** Vous pouvez appliquer **plusieurs transformations graphiques** en séquence (translation, rotation, mise à l'échelle, etc.) sans pénalité de performance.
+- **Cette version est‑elle compatible avec .NET 6/7 ?** Absolument – Aspose.Drawing prend en charge .NET Framework 4.5+ et .NET Core/5/6/7, couvrant plus de 90 % des déploiements .NET actuels.  
+- **Combien de transformations puis‑je enchaîner ?** Vous pouvez appliquer **plusieurs transformations graphiques** en séquence (translation, rotation, mise à l’échelle, etc.) sans pénalité de performance.
 
-## Qu’est‑ce qu’une transformation du monde dans Aspose.Drawing ?
+## Qu’est‑ce qu’une world transformation dans Aspose.Drawing ?
 
-Une transformation du monde modifie le système de coordonnées utilisé par vos commandes de dessin. Par défaut, (0,0) est le coin supérieur gauche du bitmap. Avec `TranslateTransform`, `RotateTransform` ou `ScaleTransform`, vous pouvez repositionner cette origine, faire pivoter les formes ou les redimensionner sans altérer la géométrie originale. Cela vous permet de concevoir une fois et de rendre à n'importe quelle taille ou orientation.
+Une world transformation dans Aspose.Drawing est une matrice qui mappe les coordonnées logiques (monde) aux coordonnées de l’appareil (pixels), vous permettant de repositionner, faire pivoter ou mettre à l’échelle toutes les opérations de dessin avec un seul appel. En modifiant cette matrice, vous pouvez déplacer l’origine, appliquer des angles de rotation ou changer les facteurs d’échelle, affectant chaque forme dessinée par la suite sans altérer leur géométrie d’origine.
 
 ## Comment enregistrer un PNG avec Aspose.Drawing ?
 
-Chargez un objet `Bitmap`, définissez les transformations du monde souhaitées sur son instance `Graphics`, dessinez vos formes, puis appelez finalement `bitmap.Save("output.png", ImageFormat.Png)`. Cette instruction d’enregistrement en une seule ligne écrit un fichier PNG sans perte qui préserve la transparence et la fidélité des couleurs, ce qui le rend idéal pour les ressources web et les superpositions d'interface. L'API gère tout l'encodage bas‑niveau, ainsi vous obtenez un PNG prêt à l'emploi en moins d'une seconde pour des tailles de canevas typiques.
+Vous enregistrez un PNG dans Aspose.Drawing en créant un `Bitmap`, en appliquant les transformations du monde sur son objet `Graphics`, en dessinant vos formes, puis en appelant `bitmap.Save(...)` avec l’extension `.png`. Cet appel unique écrit un PNG sans perte avec prise en charge complète de l’alpha, préservant la transparence et la fidélité des couleurs pour le web ou les interfaces UI.
 
 ## Pourquoi utiliser un exemple de translation graphique ?
 
-Un exemple de translation graphique vous permet de déplacer l'origine du dessin une seule fois au lieu de recalculer chaque point. En déplaçant l'origine au centre du canevas, vous simplifiez la géométrie, réduisez la duplication de code et laissez le moteur graphique effectuer la multiplication de matrices en code natif, ce qui peut améliorer la vitesse de rendu jusqu'à 30 % sur de grands canevas. Ce modèle rend également votre code plus facile à maintenir lorsque vous ajoutez ultérieurement une rotation ou une mise à l'échelle.
+Utiliser un exemple de translation graphique simplifie le positionnement car il déplace l’origine vers un emplacement pratique, vous permettant de dessiner des formes relatives à la nouvelle origine au lieu de calculer des coordonnées absolues à chaque fois. Cela réduit la duplication de code et laisse le moteur gérer les calculs matriciels efficacement, améliorant la vitesse de rendu jusqu’à 30 % sur de grandes toiles.
 
 ## Exemple de translation graphique
 
-Un **exemple de translation graphique** montre comment le déplacement de l'origine simplifie le positionnement. Au lieu de recalculer chaque point, vous déplacez le système de coordonnées une fois et dessinez comme si la nouvelle origine était le centre du canevas.
+Un **exemple de translation graphique** montre comment le déplacement de l’origine simplifie le positionnement. Au lieu de recalculer chaque point, vous décalez le système de coordonnées une fois et dessinez comme si la nouvelle origine était le centre de la toile.
 
 ## Prérequis
 
-- **Bibliothèque Aspose.Drawing** intégrée à votre projet .NET – téléchargez‑la depuis la page officielle [Aspose.Drawing release page](https://releases.aspose.com/drawing/net/).  
-- Un **répertoire de documents** où l'image de sortie sera enregistrée.  
-- Une connaissance de base de la syntaxe **C#** et de Visual Studio ou de votre IDE préféré.  
+Avant de commencer, assurez‑vous d’avoir :
 
-Maintenant, plongeons dans le code !
+- **Bibliothèque Aspose.Drawing** intégrée à votre projet .NET – téléchargez‑la depuis la page officielle [page de publication Aspose.Drawing](https://releases.aspose.com/drawing/net/).  
+- Un **répertoire de documents** où l’image de sortie sera enregistrée.  
+- Familiarité de base avec la syntaxe **C#** et Visual Studio ou votre IDE préféré.  
+
+Passons maintenant au code !
 
 ## Importer les espaces de noms
 
-Les utilitaires `Bitmap`, `Graphics` et Aspose drawing résident dans ces espaces de noms.  
+Le `Bitmap`, le `Graphics` et les utilitaires de dessin Aspose résident dans ces espaces de noms.  
 **Définition :** `System.Drawing` fournit les types GDI+ de base, tandis que `Aspose.Drawing` les étend avec des capacités multiplateformes, vous permettant d’exécuter le même code sous Windows, Linux et macOS sans dépendances supplémentaires.
 
 ## Guide étape par étape
 
-### Étape 1 : créer un bitmap
+### Étape 1 : créer un bitmap
 
-**Définition :** `Bitmap` est la représentation en mémoire d’une image raster d’Aspose.Drawing sur laquelle vous pouvez dessiner ou enregistrer sur le disque.  
+**Définition :** `Bitmap` est la représentation en mémoire d’une image raster dans Aspose.Drawing sur laquelle vous pouvez dessiner ou enregistrer sur disque.  
 
-Nous commençons par créer un canevas vierge qui contiendra notre dessin.
+Nous commençons par créer une toile vierge qui contiendra notre dessin.
 
-`new Bitmap(width, height, PixelFormat.Format32bppPArgb)` crée un bitmap 32 bits par pixel avec alpha prémultiplié, le format optimal pour la sortie PNG car il préserve la transparence sans étapes de conversion supplémentaires.
+`new Bitmap(width, height, PixelFormat.Format32bppPArgb)` crée un bitmap de 32 bits par pixel avec alpha prémultiplié, le format optimal pour la sortie PNG car il préserve la transparence sans étapes de conversion supplémentaires.
 
-- **Pourquoi 32bppPArgb ?** Ce format de pixel prend en charge la transparence alpha et le rendu de couleur haute qualité, parfait pour la sortie PNG.  
-- **Astuce :** Ajustez la largeur/hauteur pour correspondre à la taille cible de l'image ; un canevas 1920 × 1080 s’affiche en moins de 0,2 seconde sur un ordinateur portable de développeur typique.
+- **Pourquoi 32bppPArgb ?** Ce format de pixel prend en charge la transparence alpha et le rendu couleur haute qualité, parfait pour la sortie PNG.  
+- **Astuce :** Ajustez la largeur/hauteur pour correspondre à la taille cible de votre image ; une toile de 1920 × 1080 se rend en moins de 0,2 seconde sur un ordinateur portable de développeur typique.
 
-### Étape 2 : définir la transformation du monde (exemple de translation graphique)
+### Étape 2 : définir la world transformation (exemple de translation graphique)
 
 **Définition :** `Graphics` est la surface de dessin qui rend les formes sur un `Bitmap`.  
 
-`TranslateTransform` déplace l'origine du système de coordonnées vers une nouvelle position.  
-`graphics.TranslateTransform(bitmap.Width / 2, bitmap.Height / 2)` décale le point (0,0) vers le centre du canevas. Après cet appel, toute forme que vous dessinez en utilisant les coordonnées (0,0) apparaîtra au milieu de l'image.
+`TranslateTransform` déplace l’origine du système de coordonnées vers un nouvel emplacement.  
+`graphics.TranslateTransform(bitmap.Width / 2, bitmap.Height / 2)` décale le point (0,0) vers le centre de la toile. Après cet appel, toute forme dessinée avec les coordonnées (0,0) apparaîtra au milieu de l’image.
 
-- Cela déplace le point (0,0) à (500, 400) – le milieu d'un canevas 1000 × 800.  
-- Vous pouvez enchaîner des transformations supplémentaires : `RotateTransform` fait pivoter le système de coordonnées, et `ScaleTransform` le met à l'échelle, permettant **plusieurs transformations graphiques** dans un même pipeline.
+- Cela déplace le point (0,0) vers (500, 400) – le centre d’une toile de 1000 × 800.  
+- Vous pouvez enchaîner d’autres transformations : `RotateTransform` fait pivoter le système de coordonnées, et `ScaleTransform` le redimensionne, permettant **plusieurs transformations graphiques** dans un même pipeline.
 
-### Étape 3 : dessiner un rectangle en utilisant les coordonnées transformées
+### Étape 3 : dessiner un rectangle en utilisant les coordonnées transformées
 
-**Définition :** `DrawRectangle` est une méthode de `Graphics` qui rend le contour ou la forme remplie d'un rectangle en fonction du stylo et des coordonnées fournis.  
+**Définition :** `DrawRectangle` est une méthode de `Graphics` qui rend le contour ou la forme remplie d’un rectangle selon le crayon et les coordonnées fournis.  
 
-`graphics.DrawRectangle(pen, -150, -100, 300, 200)` dessine un rectangle centré sur le canevas car son coin supérieur gauche est décalé de la moitié de sa largeur et de sa hauteur par rapport à l'origine transformée.
+`graphics.DrawRectangle(pen, -150, -100, 300, 200)` dessine un rectangle centré sur la toile car son coin supérieur gauche est décalé de la moitié de sa largeur et de sa hauteur par rapport à l’origine transformée.
 
-- Le coin supérieur gauche du rectangle commence à l'origine transformée (centre de l'image).  
-- N'hésitez pas à expérimenter avec d'autres formes — ellipses, lignes ou chemins personnalisés.
+- Le coin supérieur gauche du rectangle commence à l’origine transformée (centre de l’image).  
+- N’hésitez pas à expérimenter avec d’autres formes : ellipses, lignes ou chemins personnalisés.
 
-### Étape 4 : enregistrer le résultat – convertir les graphiques en PNG
+### Étape 4 : enregistrer le résultat – convertir le graphique en PNG
 
 **Définition :** `ImageFormat` est une énumération qui indique à la méthode `Save` quel format de fichier utiliser.  
 
-`Save` écrit le bitmap dans un fichier au format d'image spécifié.  
-`bitmap.Save(outputPath, ImageFormat.Png)` écrit un fichier PNG sans perte qui peut être utilisé directement dans les pages web ou les composants UI.
+`Save` écrit le bitmap dans un fichier au format d’image spécifié.  
+`bitmap.Save(outputPath, ImageFormat.Png)` crée un fichier PNG sans perte qui peut être utilisé directement dans les pages web ou les composants UI.
 
-- PNG préserve les couleurs exactes et la transparence que nous avons définies précédemment.  
+- PNG préserve exactement les couleurs et la transparence définies précédemment.  
 - Remplacez `"Your Document Directory"` par le chemin réel sur votre machine.  
-- Pour le traitement par lots, parcourez une collection d'objets `Bitmap` et appelez `Save` à l'intérieur de la boucle – la bibliothèque peut gérer des milliers d'images avec moins de 200 Mo de RAM.
+- Pour le traitement par lots, bouclez sur une collection d’objets `Bitmap` et appelez `Save` à l’intérieur de la boucle – la bibliothèque peut gérer des milliers d’images avec moins de 200 Mo de RAM.
+
+## Comment faire pivoter une image en C# avec Aspose.Drawing ?
+
+`RotateTransform` fait pivoter le système de coordonnées de l’angle spécifié.  
+Chargez votre objet `Graphics`, appelez `graphics.RotateTransform(angle)` pour définir l’angle de rotation, dessinez vos formes, puis enregistrez le bitmap en PNG. La rotation s’applique autour de l’origine courante, que vous pouvez repositionner d’abord avec `TranslateTransform` pour un contrôle précis. Cette approche vous permet de faire pivoter n’importe quel élément de dessin sans calculer manuellement les coordonnées tournées.
 
 ## Problèmes courants et solutions
 
 | Problème | Pourquoi cela se produit | Solution |
 |----------|--------------------------|----------|
-| **Erreur fichier introuvable** lors de l'enregistrement | Le dossier cible n'existe pas. | Créez le dossier programmatiquement (`Directory.CreateDirectory`) avant d'appeler `Save`. |
-| **Image vide** après transformation | `TranslateTransform` appelé après le dessin. | Assurez‑vous que la transformation est définie **avant** toute commande de dessin. |
-| **Couleurs déformées** | Utilisation d'un format de pixel incompatible. | Utilisez `Format32bppPArgb` pour la sortie PNG. |
-| **Manque de mémoire sur de grands canevas** | Chargement du bitmap complet en mémoire. | Utilisez les options de streaming de `Bitmap` ou divisez l'image en tuiles ; Aspose.Drawing peut rendre les tuiles indépendamment. |
+| **Erreur fichier introuvable** lors de l’enregistrement | Le dossier cible n’existe pas. | Créez le dossier programmatique (`Directory.CreateDirectory`) avant d’appeler `Save`. |
+| **Image blanche** après transformation | `TranslateTransform` appelé après le dessin. | Assurez‑vous que la transformation est définie **avant** toute commande de dessin. |
+| **Couleurs déformées** | Utilisation d’un format de pixel incompatible. | Utilisez `Format32bppPArgb` pour la sortie PNG. |
+| **Manque de mémoire sur de grandes toiles** | Chargement du bitmap complet en mémoire. | Utilisez les options de streaming du `Bitmap` ou divisez l’image en tuiles ; Aspose.Drawing peut rendre les tuiles indépendamment. |
 
 ## Questions fréquemment posées
 
@@ -189,21 +197,21 @@ R : Un essai gratuit est disponible pour l’évaluation, mais une licence com
 R : Absolument. Aspose.Drawing prend en charge tous les runtimes .NET modernes, y compris .NET Core, .NET 5, .NET 6 et .NET 7.
 
 **Q : Où puis‑je trouver la référence complète de l’API ?**  
-R : La documentation complète est disponible [Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/).
+R : La documentation complète est disponible sur la [référence API .NET d’Aspose.Drawing](https://reference.aspose.com/drawing/net/).
 
 **Q : Comment dépanner un fichier de sortie manquant ?**  
-R : Vérifiez la chaîne de chemin, assurez‑vous des permissions d’écriture, et confirmez que le répertoire existe avant d’appeler `Save`.
+R : Vérifiez la chaîne de chemin, assurez‑vous des permissions d’écriture et confirmez que le répertoire existe avant d’appeler `Save`.
 
 ## Conclusion
 
-Vous avez maintenant appris **comment convertir un dessin en PNG** avec Aspose.Drawing, appliqué une **transformation du monde**, et réalisé un **exemple de translation graphique** qui peut être étendu avec rotation ou mise à l'échelle. En maîtrisant ces blocs de construction, vous pouvez générer des images dynamiques, créer des graphiques personnalisés, ou produire des graphiques à la volée pour toute application .NET. Ensuite, explorez le tutoriel de transformation basée sur les matrices pour combiner plusieurs opérations en une seule matrice et obtenir des performances encore meilleures.
+Vous avez maintenant appris **comment faire pivoter une image en C# et convertir le dessin en PNG** avec Aspose.Drawing, appliqué une **world transformation**, et réalisé un **exemple de translation graphique** qui peut être étendu avec rotation ou mise à l’échelle. En maîtrisant ces blocs de construction, vous pouvez générer des images dynamiques, créer des graphiques personnalisés ou produire des graphiques à la volée pour toute application .NET. Prochaine étape : explorez le tutoriel sur les transformations matricielles pour combiner plusieurs opérations dans une seule matrice et obtenir des performances encore meilleures.
 
 ---
 
-**Dernière mise à jour :** 2026-10-18  
-**Testé avec :** Aspose.Drawing 24.11 pour .NET  
-**Auteur :** Aspose  
-**Ressources associées :** [Aspose.Drawing API reference](https://reference.aspose.com/drawing/net/) | [Download free trial](https://releases.aspose.com/drawing/net/)
+**Last Updated:** 2026-12-29  
+**Tested With:** Aspose.Drawing 24.11 for .NET  
+**Author:** Aspose  
+**Related resources:** [référence API Aspose.Drawing](https://reference.aspose.com/drawing/net/) | [Télécharger l’essai gratuit](https://releases.aspose.com/drawing/net/)
 
 ```csharp
 using System.Drawing;
