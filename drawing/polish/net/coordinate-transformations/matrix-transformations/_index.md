@@ -1,37 +1,36 @@
 ---
-date: 2026-08-28
-description: Poznaj ten samouczek matrix transformation dla Aspose.Drawing .NET, obejmujący
-  sposób rysowania rotated rectangle, zastosowanie matrix rotation oraz wykonanie
-  matrix scaling w C#.
+date: 2026-12-29
+description: Dowiedz się, jak obrócić prostokąt przy użyciu API macierzy Aspose.Drawing
+  w .NET. Ten samouczek pokazuje rysowanie obróconego prostokąta, stosowanie rotacji
+  macierzy, translacji i skalowania w C#.
+images:
+- /net/coordinate-transformations/matrix-transformations/og-image.png
 keywords:
-- matrix transformation tutorial
-- draw rotated rectangle
-- matrix rotation c#
+- how to rotate rectangle
+- apply matrix rotation
 - matrix scaling c#
 - Aspose.Drawing graphics
-lastmod: 2026-08-28
-linktitle: Matrix Transformations w Aspose.Drawing
-og_description: Samouczek matrix transformation dla Aspose.Drawing .NET. Dowiedz się,
-  jak rysować rotated rectangle, zastosować matrix rotation, translate i scale grafikę
-  w C# w kilka minut.
+- matrix transformation tutorial
+lastmod: 2026-12-29
+linktitle: Transformacje macierzy w Aspose.Drawing
+og_description: Dowiedz się, jak obrócić prostokąt przy użyciu API macierzy Aspose.Drawing.
+  Poradnik obejmuje rysowanie obróconych prostokątów, stosowanie rotacji macierzy,
+  translacji i skalowania w C#.
 og_image_alt: Screenshot of a rotated rectangle created with Aspose.Drawing using
   matrix transformations
-og_title: Samouczek matrix transformation – apply rotation, scaling and translation
-  w Aspose.Drawing
+og_title: Jak obrócić prostokąt przy użyciu API macierzy Aspose.Drawing
 schemas:
 - author: Aspose
-  dateModified: '2026-08-28'
-  description: Learn this matrix transformation tutorial for Aspose.Drawing .NET,
-    covering how to draw rotated rectangle, apply matrix rotation, and perform matrix
-    scaling C#.
-  headline: 'Matrix transformation tutorial: matrix transformations in Aspose.Drawing
-    for .NET'
+  dateModified: '2026-12-29'
+  description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
+    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
+    and scaling in C#.
+  headline: How to rotate rectangle with Aspose.Drawing matrix API
   type: TechArticle
-- description: Learn this matrix transformation tutorial for Aspose.Drawing .NET,
-    covering how to draw rotated rectangle, apply matrix rotation, and perform matrix
-    scaling C#.
-  name: 'Matrix transformation tutorial: matrix transformations in Aspose.Drawing
-    for .NET'
+- description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
+    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
+    and scaling in C#.
+  name: How to rotate rectangle with Aspose.Drawing matrix API
   steps:
   - name: set up the canvas
     text: Create a bitmap that will serve as the drawing surface. We also clear it
@@ -42,7 +41,7 @@ schemas:
     text: This rectangle is the base shape we’ll transform. Its coordinates are chosen
       to keep it well within the canvas bounds.
   - name: rotate the rectangle (draw rotated rectangle)
-    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
+    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
       transformation matrix used for rotation, scaling and translation. We now **apply
       matrix rotation** of 15 degrees around the origin. The helper method `TransformPath`
       (shown later) takes a lambda that receives a `Matrix` instance
@@ -59,26 +58,25 @@ schemas:
       the supplied matrix, and draws the transformed shape. It’s a compact w
   type: HowTo
 - questions:
-  - answer: The documentation is available **[here](https://reference.aspose.com/drawing/net/)**.
+  - answer: The documentation is available **[Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/)**.
     question: Where can I find the Aspose.Drawing documentation?
-  - answer: Obtain a temporary license **[here](https://purchase.aspose.com/temporary-license/)**.
+  - answer: Obtain a temporary license **[temporary license page](https://purchase.aspose.com/temporary-license/)**.
     question: How do I get a temporary license for Aspose.Drawing?
-  - answer: Visit the Aspose.Drawing forum **[here](https://forum.aspose.com/c/drawing/44)**.
+  - answer: Visit the Aspose.Drawing forum **[Aspose.Drawing forum](https://forum.aspose.com/c/drawing/44)**.
     question: Where can I seek support or connect with the community?
-  - answer: Yes, download it from **[here](https://releases.aspose.com/drawing/net/)**.
+  - answer: Yes, download it from **[Aspose.Drawing download page](https://releases.aspose.com/drawing/net/)**.
     question: Can I download Aspose.Drawing for .NET?
-  - answer: Purchase your license **[here](https://purchase.aspose.com/buy)**.
+  - answer: Purchase your license **[Aspose.Drawing purchase page](https://purchase.aspose.com/buy)**.
     question: How can I purchase Aspose.Drawing?
   type: FAQPage
 second_title: Aspose.Drawing .NET API - Alternative to System.Drawing.Common
 tags:
+- how to rotate rectangle
+- apply matrix rotation
 - matrix transformation
 - Aspose.Drawing
 - .NET graphics
-- C# drawing
-- cross‑platform rendering
-title: 'Samouczek matrix transformation: matrix transformations w Aspose.Drawing dla
-  .NET'
+title: Jak obrócić prostokąt przy użyciu API macierzy Aspose.Drawing
 url: /pl/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
@@ -87,36 +85,42 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Samouczek transformacji macierzy: transformacje macierzy w Aspose.Drawing dla .NET
+# Jak obrócić prostokąt przy użyciu API macierzy Aspose.Drawing
 
 ## Wprowadzenie
 
-W tym **samouczku transformacji macierzy** odkryjesz, jak klasa `Matrix` w Aspose.Drawing pozwala obracać, przesuwać i skalować obiekty graficzne z dokładnością do pojedynczego piksela. Niezależnie od tego, czy tworzysz edytor diagramów, generujesz automatyczne raporty, czy dodajesz efekty wizualne do usługi po stronie serwera, opanowanie transformacji macierzy jest niezbędne do uzyskania profesjonalnie wyglądających wyników na Windows, Linux i macOS.
+W tym **tutorialu dotyczącym transformacji macierzy** nauczysz się **jak obrócić prostokąt** przy użyciu klasy `Matrix` z Aspose.Drawing. Niezależnie od tego, czy tworzysz edytor diagramów, generujesz automatyczne raporty, czy dodajesz efekty wizualne do usługi po stronie serwera, opanowanie transformacji macierzy jest niezbędne do uzyskania profesjonalnie wyglądających wyników na systemach Windows, Linux i macOS.
 
 ## Szybkie odpowiedzi
-- **Co obejmuje ten samouczek?** Pokazuje, jak obracać, przesuwać i skalować prostokąt przy użyciu API macierzy Aspose.Drawing.  
-- **Czy potrzebna jest licencja?** Darmowa wersja próbna działa w trakcie rozwoju; licencja komercyjna jest wymagana w środowisku produkcyjnym.  
+- **Co obejmuje ten tutorial?** Pokazuje, jak obrócić, przesunąć i skalować prostokąt przy użyciu API macierzy Aspose.Drawing.  
+- **Czy potrzebna jest licencja?** Darmowa wersja próbna działa w środowisku deweloperskim; licencja komercyjna jest wymagana w środowisku produkcyjnym.  
 - **Jakie wersje .NET są obsługiwane?** .NET Framework 4.5+, .NET Core 3.1+, .NET 5/6/7 i nowsze.  
 - **Jak długo potrwa implementacja?** Około 10‑15 minut dla pełnego przykładu.  
-- **Czy mogę zobaczyć obraz wyjściowy?** Tak – samouczek zapisuje plik PNG, który możesz od razu otworzyć.
+- **Czy mogę zobaczyć wynikowy obraz?** Tak – tutorial zapisuje plik PNG, który możesz od razu otworzyć.
 
-## Czym jest samouczek transformacji macierzy?
+## Jak obrócić prostokąt?
 
-Samouczek transformacji macierzy wyjaśnia, jak używać macierzy afinicznej 3 × 3 do przesuwania, obracania, skalowania lub ścinania prymitywów graficznych. W Aspose.Drawing klasa `Matrix` kapsułkuje te operacje, umożliwiając transformację dowolnego `GraphicsPath` lub kształtu przy użyciu jednego wielokrotnego użytku obiektu.
+Załaduj bitmapę o wymiarach 500 × 500 pikseli, utwórz obiekt `Matrix`, obróć go o 15 stopni i narysuj prostokąt – to jest sedno obracania prostokąta w Aspose.Drawing. Poniższe kroki przeprowadzą Cię przez każdy wiersz kodu, abyś mógł skopiować‑wkleić i od razu zobaczyć rezultat.
 
-## Dlaczego używać Aspose.Drawing do transformacji macierzy?
+## Czym jest tutorial transformacji macierzy?
 
-Aspose.Drawing obsługuje **trzy główne systemy operacyjne** (Windows, Linux, macOS) i potrafi renderować obrazy do **10 000 × 10 000 px** w czasie krótszym niż **200 ms** na typowym sprzęcie serwerowym. Biblioteka zapewnia **100 % zgodność z API GDI+**, dzięki czemu możesz migrować istniejący kod System.Drawing bez przepisywania logiki, jednocześnie unikając ograniczeń licencyjnych, które dotyczą System.Drawing.Common na platformach nie‑Windows.
+Tutorial transformacji macierzy wyjaśnia, jak używać macierzy afinicznej 3 × 3 do przesuwania, obracania, skalowania lub ścinania prymitywów graficznych. W Aspose.Drawing klasa `Matrix` kapsułkuje te operacje, umożliwiając przekształcenie dowolnego `GraphicsPath` lub kształtu przy użyciu jednego wielokrotnego użytku obiektu.
+
+## Dlaczego warto używać Aspose.Drawing do transformacji macierzy?
+
+Aspose.Drawing działa na **trzech głównych systemach operacyjnych** (Windows, Linux, macOS) i może renderować obrazy do **10 000 × 10 000 px** w czasie krótszym niż **200 ms** na typowym sprzęcie serwerowym. Biblioteka zapewnia **100 % kompatybilności z API GDI+**, dzięki czemu możesz migrować istniejący kod System.Drawing bez przepisywania logiki, jednocześnie unikając ograniczeń licencyjnych, które dotyczą System.Drawing.Common na platformach nie‑Windows.
 
 ## Wymagania wstępne
 
 - Działające środowisko programistyczne C# (Visual Studio, Rider lub VS Code).  
-- Aspose.Drawing dla .NET zainstalowane – pobierz je z oficjalnej strony **[tutaj](https://releases.aspose.com/drawing/net/)** lub **[ten link](https://releases.aspose.com/drawing/net/)**, jeśli jeszcze go nie pobrałeś.  
+- Zainstalowany Aspose.Drawing dla .NET – pobierz go ze strony oficjalnej **[Aspose.Drawing download page (primary)](https://releases.aspose.com/drawing/net/)** lub **[Aspose.Drawing download page (secondary)](https://releases.aspose.com/drawing/net/)**, jeśli jeszcze go nie pobrałeś.  
 - Podstawowa znajomość bitmapowych płócien, prostokątów i ścieżek graficznych.
 
 ## Importowanie przestrzeni nazw
 
-Najpierw wprowadź wymagane przestrzenie nazw do zasięgu:
+Klasa `Bitmap` reprezentuje obraz w pamięci, na którym możesz rysować.  
+`Graphics` udostępnia metody rysowania dla tego bitmapa.  
+`Matrix` definiuje transformacje afiniczne stosowane do obiektów graficznych.
 
 ```csharp
 using System;
@@ -128,11 +132,11 @@ Te przestrzenie nazw dają dostęp do `Bitmap`, `Graphics` oraz klasy `Matrix` p
 
 ## Przewodnik krok po kroku
 
-Poniżej znajduje się zwięzły, numerowany przewodnik. Każdy krok zawiera krótkie wyjaśnienie, po którym następuje dokładny kod, którego będziesz potrzebować (bloki kodu pozostają niezmienione w stosunku do oryginalnego samouczka).
+Poniżej znajduje się zwięzły, numerowany przewodnik. Każdy krok zawiera krótkie wyjaśnienie oraz dokładny kod, którego będziesz potrzebował (bloki kodu pozostają niezmienione w stosunku do oryginalnego tutorialu).
 
 ### Krok 1: przygotowanie płótna
 
-Utwórz bitmapę, która będzie służyć jako powierzchnia rysowania. Następnie wyczyść ją neutralnym szarym tłem, aby przekształcone kształty się wyróżniały.
+Utwórz bitmapę, która będzie służyć jako powierzchnia rysowania. Następnie wyczyść ją neutralnym szarym tłem, aby przekształcone kształty wyróżniały się.
 
 ```csharp
 // Code snippet for setting up the canvas
@@ -141,11 +145,11 @@ Graphics graphics = Graphics.FromImage(bitmap);
 graphics.Clear(Color.FromKnownColor(KnownColor.Gray));
 ```
 
-> **Wskazówka:** Użycie `Format32bppPArgb` zapewnia prawidłowe obsługiwanie alfa przy późniejszym stosowaniu antyaliasingu.
+> **Porada:** Użycie `Format32bppPArgb` zapewnia prawidłowe obsługiwanie alfa przy późniejszym stosowaniu antyaliasingu.
 
 ### Krok 2: zdefiniowanie pierwotnego prostokąta
 
-Ten prostokąt jest bazowym kształtem, który będziemy transformować. Jego współrzędne zostały dobrane tak, aby znajdował się w pełni w granicach płótna.
+Ten prostokąt jest bazowym kształtem, który będziemy przekształcać. Jego współrzędne zostały dobrane tak, aby znajdował się w pełni w granicach płótna.
 
 ```csharp
 // Code snippet for defining the original rectangle
@@ -154,14 +158,14 @@ Rectangle originalRectangle = new Rectangle(300, 300, 300, 200);
 
 ### Krok 3: obrócenie prostokąta (rysowanie obróconego prostokąta)
 
-Klasa `Matrix` jest reprezentacją w Aspose.Drawing macierzy afinicznej 3 × 3 używanej do rotacji, skalowania i translacji. Teraz **stosujemy rotację macierzy** o 15 stopni wokół początku układu współrzędnych. Metoda pomocnicza `TransformPath` (pokazana później) przyjmuje wyrażenie lambda, które otrzymuje instancję `Matrix`.
+Klasa `Matrix` jest reprezentacją w Aspose.Drawing macierzy transformacji afinicznej 3 × 3 używanej do rotacji, skalowania i translacji. Teraz **stosujemy rotację macierzy** o 15 stopni wokół początku układu współrzędnych. Metoda pomocnicza `TransformPath` tworzy `GraphicsPath`, stosuje podaną macierz i rysuje przekształcony kształt. Metoda pomocnicza `TransformPath` (pokazana później) przyjmuje wyrażenie lambda, które otrzymuje instancję `Matrix`.
 
 ```csharp
 // Code snippet for rotating the rectangle
 TransformPath(graphics, originalRectangle, (matrix) => matrix.Rotate(15.0f));
 ```
 
-### Krok 4: przesunięcie prostokąta
+### Krok 4: translacja prostokąta
 
 Translacja przesuwa kształt bez zmiany jego rozmiaru ani orientacji. Tutaj przesuwamy go w lewo‑górę o 250 pikseli.
 
@@ -179,9 +183,9 @@ Skalowanie zmienia wymiary prostokąta. Współczynnik `0.3f` zmniejsza zarówno
 TransformPath(graphics, originalRectangle, (matrix) => matrix.Scale(0.3f, 0.3f));
 ```
 
-### Krok 6: zapisanie wyniku
+### Krok 6: zapis wyniku
 
-Na koniec zapisz przekształcony obraz na dysku. Dostosuj ścieżkę, aby wskazywała na folder istniejący w Twoim systemie.
+Na koniec zapisz przekształcony obraz na dysku. Dostosuj ścieżkę, aby wskazywała na folder istniejący na Twoim komputerze.
 
 ```csharp
 // Code snippet for saving the result
@@ -190,47 +194,50 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Matri
 
 > **Uwaga:** Metoda `TransformPath` (używana w powyższych krokach) tworzy `GraphicsPath` z prostokąta, stosuje podaną macierz i rysuje przekształcony kształt. To zwięzły sposób na ponowne użycie tej samej logiki rysowania dla każdej transformacji.
 
-## Częste problemy i rozwiązania
+## Jak zastosować rotację macierzy?
+
+Rotację macierzy stosujesz, wywołując `matrix.Rotate(angle, MatrixOrder.Append)`, gdzie *angle* podawany jest w stopniach. Metoda ta mnoży bieżącą macierz transformacji przez macierz rotacji, obracając wszystkie kolejne operacje rysowania wokół początku układu współrzędnych. Dla punktów obrotu niebędących początkiem, przesuń kształt do żądanego punktu obrotu przed rotacją, a następnie przesuń go z powrotem.
+
+## Typowe problemy i rozwiązania
 
 | Problem | Rozwiązanie |
 |-------|----------|
 | **Obraz jest pusty** | Upewnij się, że katalog wyjściowy istnieje i masz uprawnienia do zapisu. |
-| **Transformacje wyglądają na niecentralne** | Pamiętaj, że `Matrix.Rotate` obraca wokół początku układu (0,0). Przesuń kształt do pożądanego punktu obrotu przed rotacją. |
-| **Opóźnienie wydajności przy dużych obrazach** | Używaj `graphics.SmoothingMode = SmoothingMode.AntiAlias;` tylko w razie potrzeby i niezwłocznie zwalniaj obiekty `Graphics`. |
+| **Transformacje są przesunięte** | Pamiętaj, że `Matrix.Rotate` obraca wokół początku układu (0,0). Przesuń kształt do żądanego punktu obrotu przed rotacją. |
+| **Spowolnienie przy dużych obrazach** | Używaj `graphics.SmoothingMode = SmoothingMode.AntiAlias;` tylko w razie potrzeby i niezwłocznie zwalniaj obiekty `Graphics`. |
 
 ## Najczęściej zadawane pytania
 
-**P:** Gdzie mogę znaleźć dokumentację Aspose.Drawing?  
-**O:** Dokumentacja jest dostępna **[tutaj](https://reference.aspose.com/drawing/net/)**.
+**Q: Gdzie mogę znaleźć dokumentację Aspose.Drawing?**  
+A: Dokumentacja jest dostępna **[Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/)**.
 
-**P:** Jak uzyskać tymczasową licencję na Aspose.Drawing?  
-**O:** Uzyskaj tymczasową licencję **[tutaj](https://purchase.aspose.com/temporary-license/)**.
+**Q: Jak uzyskać tymczasową licencję dla Aspose.Drawing?**  
+A: Uzyskaj tymczasową licencję na **[temporary license page](https://purchase.aspose.com/temporary-license/)**.
 
-**P:** Gdzie mogę uzyskać wsparcie lub połączyć się ze społecznością?  
-**O:** Odwiedź forum Aspose.Drawing **[tutaj](https://forum.aspose.com/c/drawing/44)**.
+**Q: Gdzie mogę uzyskać wsparcie lub połączyć się ze społecznością?**  
+A: Odwiedź forum Aspose.Drawing **[Aspose.Drawing forum](https://forum.aspose.com/c/drawing/44)**.
 
-**P:** Czy mogę pobrać Aspose.Drawing dla .NET?  
-**O:** Tak, pobierz go **[tutaj](https://releases.aspose.com/drawing/net/)**.
+**Q: Czy mogę pobrać Aspose.Drawing dla .NET?**  
+A: Tak, pobierz go ze **[Aspose.Drawing download page](https://releases.aspose.com/drawing/net/)**.
 
-**P:** Jak mogę zakupić Aspose.Drawing?  
-**O:** Zakup licencję **[tutaj](https://purchase.aspose.com/buy)**.
+**Q: Jak mogę kupić Aspose.Drawing?**  
+A: Zakup licencję na **[Aspose.Drawing purchase page](https://purchase.aspose.com/buy)**.
 
 ## Zakończenie
 
-Ukończyłeś pełny **samouczek transformacji macierzy** przy użyciu Aspose.Drawing dla .NET. Wiesz, jak **narysować obrócony prostokąt**, **zastosować rotację macierzy** oraz wykonać **skalowanie macierzy C#** na dowolnym kształcie. Eksperymentuj, łącząc wiele transformacji lub używając własnych punktów obrotu, aby odblokować jeszcze więcej kreatywnych efektów graficznych.
+Ukończyłeś pełny **tutorial transformacji macierzy** przy użyciu Aspose.Drawing dla .NET. Wiesz, jak **narysować obrócony prostokąt**, **zastosować rotację macierzy** oraz wykonać **skalowanie macierzy C#** na dowolnym kształcie. Eksperymentuj, łącząc wiele transformacji lub używając własnych punktów obrotu, aby odblokować jeszcze więcej kreatywnych efektów graficznych.
 
 ---
 
-**Ostatnia aktualizacja:** 2026-08-28  
-**Testowano z:** Aspose.Drawing 24.11 dla .NET  
-**Autor:** Aspose
+**Last Updated:** 2026-12-29  
+**Tested with:** Aspose.Drawing 24.11 for .NET  
+**Author:** Aspose  
 
-## Powiązane samouczki
+## Powiązane tutoriale
 
-- [Jak narysować prostokąt – Transformacja układu współrzędnych (Transformacja strony) przy użyciu Aspose.Drawing API dla .NET](/drawing/net/coordinate-transformations/page-transformation/)
-- [Jak zapisać PNG przy użyciu Aspose.Drawing – Transformacja świata](/drawing/net/coordinate-transformations/world-transformation/)
-- [Krok po kroku Transformacja – Transformacje współrzędnych](/drawing/net/coordinate-transformations/)
-
+- [How to Draw Rectangle – Coordinate System Transformation (Page Transformation) using Aspose.Drawing API for .NET](/drawing/net/coordinate-transformations/page-transformation/)
+- [How to Save PNG with Aspose.Drawing – World Transformation](/drawing/net/coordinate-transformations/world-transformation/)
+- [Step by Step Transformation – Coordinate Transformations](/drawing/net/coordinate-transformations/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

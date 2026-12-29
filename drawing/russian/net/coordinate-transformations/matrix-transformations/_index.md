@@ -1,37 +1,36 @@
 ---
-date: 2026-08-28
-description: Изучите этот учебник по преобразованию матриц для Aspose.Drawing .NET,
-  охватывающий рисование повернутого прямоугольника, применение вращения матрицы и
-  масштабирование матрицы на C#.
+date: 2026-12-29
+description: Узнайте, как повернуть прямоугольник, используя Aspose.Drawing matrix
+  API в .NET. Этот учебник показывает, как нарисовать повернутый прямоугольник, применяя
+  матричное вращение, трансляцию и масштабирование в C#.
+images:
+- /net/coordinate-transformations/matrix-transformations/og-image.png
 keywords:
-- matrix transformation tutorial
-- draw rotated rectangle
-- matrix rotation c#
+- how to rotate rectangle
+- apply matrix rotation
 - matrix scaling c#
 - Aspose.Drawing graphics
-lastmod: 2026-08-28
-linktitle: Преобразования матриц в Aspose.Drawing
-og_description: Учебник по преобразованию матриц для Aspose.Drawing .NET. Узнайте,
-  как рисовать повернутый прямоугольник, применять вращение матрицы, перемещать и
-  масштабировать графику с помощью C# за несколько минут.
+- matrix transformation tutorial
+lastmod: 2026-12-29
+linktitle: Матричные преобразования в Aspose.Drawing
+og_description: Узнайте, как повернуть прямоугольник, используя Aspose.Drawing matrix
+  API. Руководство охватывает рисование повернутых прямоугольников, применение матричного
+  вращения, трансляции и масштабирования в C#.
 og_image_alt: Screenshot of a rotated rectangle created with Aspose.Drawing using
   matrix transformations
-og_title: Учебник по преобразованию матриц – применение вращения, масштабирования
-  и переноса в Aspose.Drawing
+og_title: Как повернуть прямоугольник с помощью Aspose.Drawing matrix API
 schemas:
 - author: Aspose
-  dateModified: '2026-08-28'
-  description: Learn this matrix transformation tutorial for Aspose.Drawing .NET,
-    covering how to draw rotated rectangle, apply matrix rotation, and perform matrix
-    scaling C#.
-  headline: 'Matrix transformation tutorial: matrix transformations in Aspose.Drawing
-    for .NET'
+  dateModified: '2026-12-29'
+  description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
+    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
+    and scaling in C#.
+  headline: How to rotate rectangle with Aspose.Drawing matrix API
   type: TechArticle
-- description: Learn this matrix transformation tutorial for Aspose.Drawing .NET,
-    covering how to draw rotated rectangle, apply matrix rotation, and perform matrix
-    scaling C#.
-  name: 'Matrix transformation tutorial: matrix transformations in Aspose.Drawing
-    for .NET'
+- description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
+    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
+    and scaling in C#.
+  name: How to rotate rectangle with Aspose.Drawing matrix API
   steps:
   - name: set up the canvas
     text: Create a bitmap that will serve as the drawing surface. We also clear it
@@ -42,7 +41,7 @@ schemas:
     text: This rectangle is the base shape we’ll transform. Its coordinates are chosen
       to keep it well within the canvas bounds.
   - name: rotate the rectangle (draw rotated rectangle)
-    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
+    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
       transformation matrix used for rotation, scaling and translation. We now **apply
       matrix rotation** of 15 degrees around the origin. The helper method `TransformPath`
       (shown later) takes a lambda that receives a `Matrix` instance
@@ -59,26 +58,25 @@ schemas:
       the supplied matrix, and draws the transformed shape. It’s a compact w
   type: HowTo
 - questions:
-  - answer: The documentation is available **[here](https://reference.aspose.com/drawing/net/)**.
+  - answer: The documentation is available **[Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/)**.
     question: Where can I find the Aspose.Drawing documentation?
-  - answer: Obtain a temporary license **[here](https://purchase.aspose.com/temporary-license/)**.
+  - answer: Obtain a temporary license **[temporary license page](https://purchase.aspose.com/temporary-license/)**.
     question: How do I get a temporary license for Aspose.Drawing?
-  - answer: Visit the Aspose.Drawing forum **[here](https://forum.aspose.com/c/drawing/44)**.
+  - answer: Visit the Aspose.Drawing forum **[Aspose.Drawing forum](https://forum.aspose.com/c/drawing/44)**.
     question: Where can I seek support or connect with the community?
-  - answer: Yes, download it from **[here](https://releases.aspose.com/drawing/net/)**.
+  - answer: Yes, download it from **[Aspose.Drawing download page](https://releases.aspose.com/drawing/net/)**.
     question: Can I download Aspose.Drawing for .NET?
-  - answer: Purchase your license **[here](https://purchase.aspose.com/buy)**.
+  - answer: Purchase your license **[Aspose.Drawing purchase page](https://purchase.aspose.com/buy)**.
     question: How can I purchase Aspose.Drawing?
   type: FAQPage
 second_title: Aspose.Drawing .NET API - Alternative to System.Drawing.Common
 tags:
+- how to rotate rectangle
+- apply matrix rotation
 - matrix transformation
 - Aspose.Drawing
 - .NET graphics
-- C# drawing
-- cross‑platform rendering
-title: 'Учебник по преобразованию матриц: преобразования матриц в Aspose.Drawing для
-  .NET'
+title: Как повернуть прямоугольник с помощью Aspose.Drawing matrix API
 url: /ru/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
@@ -87,36 +85,42 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Учебник по матричным преобразованиям: матричные преобразования в Aspose.Drawing для .NET
+# Как вращать прямоугольник с помощью API матрицы Aspose.Drawing
 
 ## Введение
 
-В этом **учебнике по матричным преобразованиям** вы узнаете, как класс `Matrix` из Aspose.Drawing позволяет вращать, перемещать и масштабировать графические объекты с пиксельной точностью. Независимо от того, создаёте ли вы редактор диаграмм, генерируете автоматические отчёты или добавляете визуальные эффекты в серверный сервис, освоение матричных преобразований необходимо для получения профессионального результата на Windows, Linux и macOS.
+В этом **уроке по преобразованиям матрицы** вы узнаете, **как вращать прямоугольник** с помощью класса `Matrix` из Aspose.Drawing. Независимо от того, создаёте ли вы редактор диаграмм, генерируете автоматические отчёты или добавляете визуальные эффекты в серверный сервис, владение преобразованиями матрицы необходимо для получения профессионального результата на Windows, Linux и macOS.
 
 ## Быстрые ответы
-- **Что покрывает этот учебник?** Он показывает, как вращать, перемещать и масштабировать прямоугольник с помощью API матриц Aspose.Drawing.  
-- **Нужна ли лицензия?** Бесплатная пробная версия подходит для разработки; коммерческая лицензия требуется для использования в продакшене.  
-- **Какие версии .NET поддерживаются?** .NET Framework 4.5+, .NET Core 3.1+, .NET 5/6/7 и более новые.  
+- **Что покрывает данный урок?** Показано, как вращать, перемещать и масштабировать прямоугольник с помощью API матрицы Aspose.Drawing.  
+- **Нужна ли лицензия?** Бесплатная пробная версия подходит для разработки; для продакшн‑использования требуется коммерческая лицензия.  
+- **Какие версии .NET поддерживаются?** .NET Framework 4.5+, .NET Core 3.1+, .NET 5/6/7 и новее.  
 - **Сколько времени займет реализация?** Около 10‑15 минут для полного примера.  
-- **Можно ли увидеть результирующее изображение?** Да — учебник сохраняет PNG, который можно сразу открыть.
+- **Можно ли увидеть результирующее изображение?** Да – урок сохраняет PNG, который можно сразу открыть.
 
-## Что такое учебник по матричным преобразованиям?
+## Как вращать прямоугольник?
 
-Учебник по матричным преобразованиям объясняет, как использовать 3 × 3 аффинную матрицу для перемещения, вращения, масштабирования или сдвига графических примитивов. В Aspose.Drawing класс `Matrix` инкапсулирует эти операции, позволяя любому `GraphicsPath` или фигуре быть преобразованными с помощью одного переиспользуемого объекта.
+Загрузите bitmap размером 500 × 500 пикселей, создайте `Matrix`, поверните её на 15 градусов и нарисуйте прямоугольник – это суть вращения прямоугольника в Aspose.Drawing. Ниже перечислены шаги, которые подробно объясняют каждую строку кода, чтобы вы могли скопировать‑вставить и сразу увидеть результат.
 
-## Зачем использовать Aspose.Drawing для матричных преобразований?
+## Что такое урок по преобразованиям матрицы?
 
-Aspose.Drawing поддерживает **три основных операционных системы** (Windows, Linux, macOS) и может рендерить изображения до **10 000 × 10 000 px** менее чем за **200 ms** за операцию на типичном серверном оборудовании. Библиотека обеспечивает **100 % совместимость с API GDI+**, поэтому вы можете мигрировать существующий код System.Drawing без переписывания логики, одновременно избегая ограничений лицензирования, которые влияют на System.Drawing.Common на платформах, отличных от Windows.
+Урок по преобразованиям матрицы объясняет, как использовать 3 × 3 аффинную матрицу для перемещения, вращения, масштабирования или сдвига графических примитивов. В Aspose.Drawing класс `Matrix` инкапсулирует эти операции, позволяя любому `GraphicsPath` или фигуре преобразовываться с помощью одного переиспользуемого объекта.
+
+## Почему стоит использовать Aspose.Drawing для преобразований матрицы?
+
+Aspose.Drawing работает на **трёх основных операционных системах** (Windows, Linux, macOS) и может отрисовывать изображения до **10 000 × 10 000 px** менее чем за **200 мс** за операцию на типичном серверном оборудовании. Библиотека обеспечивает **100 % совместимость с API GDI+**, поэтому вы можете мигрировать существующий код System.Drawing без переписывания логики, одновременно избегая ограничений лицензирования, которые влияют на System.Drawing.Common на платформах, отличных от Windows.
 
 ## Требования
 
 - Рабочая среда разработки C# (Visual Studio, Rider или VS Code).  
-- Aspose.Drawing для .NET установлен — скачайте его с официального сайта **[здесь](https://releases.aspose.com/drawing/net/)** или **[по этой ссылке](https://releases.aspose.com/drawing/net/)**, если вы ещё не загрузили его.  
-- Базовое понимание битмап‑канвасов, прямоугольников и графических путей.
+- Aspose.Drawing for .NET установлен – скачайте его с официального сайта **[Aspose.Drawing download page (primary)](https://releases.aspose.com/drawing/net/)** или **[Aspose.Drawing download page (secondary)](https://releases.aspose.com/drawing/net/)**, если вы ещё не загрузили.  
+- Базовое понимание bitmap‑канвы, прямоугольников и графических путей.
 
 ## Импорт пространств имён
 
-Сначала подключите необходимые пространства имён:
+Класс `Bitmap` представляет изображение в памяти, на которое можно рисовать.  
+`Graphics` предоставляет методы рисования для этого bitmap.  
+`Matrix` определяет аффинные преобразования, применяемые к графическим объектам.
 
 ```csharp
 using System;
@@ -124,15 +128,15 @@ using System.Drawing;
 using System.Drawing.Drawing2D;
 ```
 
-Эти пространства имён дают вам доступ к `Bitmap`, `Graphics` и классу `Matrix`, необходимым для преобразований.
+Эти пространства имён дают доступ к `Bitmap`, `Graphics` и классу `Matrix`, необходимым для преобразований.
 
 ## Пошаговое руководство
 
-Ниже представлена лаконичная нумерованная пошаговая инструкция. Каждый шаг включает краткое объяснение, за которым следует точный код, который вам понадобится (блоки кода остаются без изменений).
+Ниже представлена краткая, нумерованная последовательность. Каждый шаг включает короткое объяснение и точный код, который вам понадобится (блоки кода остаются без изменений).
 
-### Шаг 1: настройка холста
+### Шаг 1: подготовка холста
 
-Создайте битмап, который будет служить поверхностью для рисования. Мы также очищаем его нейтральным серым фоном, чтобы преобразованные фигуры выделялись.
+Создайте bitmap, который будет служить поверхностью для рисования. Мы также очистим его нейтральным серым фоном, чтобы преобразованные фигуры выделялись.
 
 ```csharp
 // Code snippet for setting up the canvas
@@ -141,20 +145,20 @@ Graphics graphics = Graphics.FromImage(bitmap);
 graphics.Clear(Color.FromKnownColor(KnownColor.Gray));
 ```
 
-> **Совет:** Использование `Format32bppPArgb` обеспечивает корректную обработку альфа‑канала при последующем применении сглаживания.
+> **Совет:** Использование `Format32bppPArgb` обеспечивает корректную работу альфа‑канала при последующем применении сглаживания.
 
 ### Шаг 2: определение исходного прямоугольника
 
-Этот прямоугольник — базовая форма, которую мы будем преобразовывать. Его координаты выбраны так, чтобы он находился полностью внутри границ холста.
+Этот прямоугольник – базовая фигура, которую мы будем преобразовывать. Его координаты выбраны так, чтобы он находился полностью внутри границ холста.
 
 ```csharp
 // Code snippet for defining the original rectangle
 Rectangle originalRectangle = new Rectangle(300, 300, 300, 200);
 ```
 
-### Шаг 3: поворот прямоугольника (рисуем повернутый прямоугольник)
+### Шаг 3: вращение прямоугольника (нарисовать вращённый прямоугольник)
 
-Класс `Matrix` в Aspose.Drawing представляет собой 3 × 3 аффинную матрицу, используемую для вращения, масштабирования и перемещения. Теперь мы **применяем вращение матрицы** на 15 градусов вокруг начала координат. Вспомогательный метод `TransformPath` (показан позже) принимает лямбда‑выражение, получающее экземпляр `Matrix`.
+Класс `Matrix` в Aspose.Drawing представляет 3 × 3 аффинную матрицу, используемую для вращения, масштабирования и трансляции. Теперь мы **применяем вращение матрицы** на 15 градусов вокруг начала координат. Вспомогательный метод `TransformPath` создаёт `GraphicsPath`, применяет переданную матрицу и рисует преобразованную фигуру. Вспомогательный метод `TransformPath` (показан ниже) принимает лямбда‑выражение, получающее экземпляр `Matrix`.
 
 ```csharp
 // Code snippet for rotating the rectangle
@@ -163,16 +167,16 @@ TransformPath(graphics, originalRectangle, (matrix) => matrix.Rotate(15.0f));
 
 ### Шаг 4: перемещение прямоугольника
 
-Перемещение смещает фигуру, не изменяя её размер или ориентацию. Здесь мы сдвигаем её влево‑вверх на 250 пикселей.
+Трансляция перемещает фигуру без изменения её размеров или ориентации. Здесь мы сдвигаем её влево‑вверх на 250 пикселей.
 
 ```csharp
 // Code snippet for translating the rectangle
 TransformPath(graphics, originalRectangle, (matrix) => matrix.Translate(-250, -250));
 ```
 
-### Шаг 5: масштабирование прямоугольника (масштабирование матрицы C#)
+### Шаг 5: масштабирование прямоугольника (matrix scaling C#)
 
-Масштабирование изменяет размеры прямоугольника. Коэффициент `0.3f` уменьшает как ширину, так и высоту до 30 % от исходного размера.
+Масштабирование изменяет размеры прямоугольника. Коэффициент `0.3f` уменьшает как ширину, так и высоту до 30 % от исходных размеров.
 
 ```csharp
 // Code snippet for scaling the rectangle
@@ -181,56 +185,59 @@ TransformPath(graphics, originalRectangle, (matrix) => matrix.Scale(0.3f, 0.3f))
 
 ### Шаг 6: сохранение результата
 
-Наконец, запишите преобразованное изображение на диск. Отрегулируйте путь так, чтобы он указывал на существующую папку на вашем компьютере.
+Наконец, запишите преобразованное изображение на диск. Отредактируйте путь, чтобы он указывал на существующую папку на вашем компьютере.
 
 ```csharp
 // Code snippet for saving the result
 bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\MatrixTransformations_out.png");
 ```
 
-> **Примечание:** Метод `TransformPath` (использованный в шагах выше) создаёт `GraphicsPath` из прямоугольника, применяет переданную матрицу и рисует преобразованную фигуру. Это компактный способ переиспользовать одну и ту же логику рисования для каждого преобразования.
+> **Примечание:** Метод `TransformPath` (используемый в шагах выше) создаёт `GraphicsPath` из прямоугольника, применяет переданную матрицу и рисует преобразованную фигуру. Это компактный способ переиспользовать одну и ту же логику рисования для каждого преобразования.
+
+## Как применить вращение матрицы?
+
+Вращение матрицы выполняется вызовом `matrix.Rotate(angle, MatrixOrder.Append)`, где *angle* задаётся в градусах. Этот метод умножает текущую матрицу преобразования на матрицу вращения, вращая все последующие операции рисования вокруг начала координат. Для вращения вокруг точки, отличной от начала, сначала переместите фигуру к нужной точке поворота, выполните вращение, затем верните её обратно.
 
 ## Распространённые проблемы и решения
 
 | Проблема | Решение |
 |----------|---------|
 | **Изображение пустое** | Убедитесь, что каталог вывода существует и у вас есть права записи. |
-| **Преобразования смещены** | Помните, что `Matrix.Rotate` вращает вокруг начала координат (0,0). Переместите фигуру к желаемой точке вращения перед вращением. |
-| **Падение производительности на больших изображениях** | Используйте `graphics.SmoothingMode = SmoothingMode.AntiAlias;` только при необходимости и своевременно освобождайте объекты `Graphics`. |
+| **Преобразования смещены от центра** | Помните, что `Matrix.Rotate` вращает вокруг начала координат (0,0). Переместите фигуру к нужной точке поворота перед вращением. |
+| **Падение производительности при больших изображениях** | Используйте `graphics.SmoothingMode = SmoothingMode.AntiAlias;` только при необходимости и своевременно освобождайте объекты `Graphics`. |
 
 ## Часто задаваемые вопросы
 
-**В: Где я могу найти документацию Aspose.Drawing?**  
-Ответ: Документация доступна **[здесь](https://reference.aspose.com/drawing/net/)**.
+**В: Где найти документацию Aspose.Drawing?**  
+О: Документация доступна в **[Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/)**.
 
 **В: Как получить временную лицензию для Aspose.Drawing?**  
-Ответ: Получите временную лицензию **[здесь](https://purchase.aspose.com/temporary-license/)**.
+О: Получите временную лицензию на **[temporary license page](https://purchase.aspose.com/temporary-license/)**.
 
-**В: Где я могу получить поддержку или связаться с сообществом?**  
-Ответ: Посетите форум Aspose.Drawing **[здесь](https://forum.aspose.com/c/drawing/44)**.
+**В: Где можно получить поддержку или связаться с сообществом?**  
+О: Посетите форум Aspose.Drawing **[Aspose.Drawing forum](https://forum.aspose.com/c/drawing/44)**.
 
 **В: Можно ли скачать Aspose.Drawing для .NET?**  
-Ответ: Да, скачайте его **[здесь](https://releases.aspose.com/drawing/net/)**.
+О: Да, скачайте его со страницы **[Aspose.Drawing download page](https://releases.aspose.com/drawing/net/)**.
 
-**В: Как я могу приобрести Aspose.Drawing?**  
-Ответ: Приобретите лицензию **[здесь](https://purchase.aspose.com/buy)**.
+**В: Как приобрести Aspose.Drawing?**  
+О: Приобретите лицензию на **[Aspose.Drawing purchase page](https://purchase.aspose.com/buy)**.
 
 ## Заключение
 
-Вы завершили полный **учебник по матричным преобразованиям** с использованием Aspose.Drawing для .NET. Вы знаете, как **рисовать повернутый прямоугольник**, **применять вращение матрицы**, и выполнять **масштабирование матрицы C#** для любой фигуры. Экспериментируйте, комбинируя несколько преобразований или используя пользовательские точки вращения, чтобы открыть ещё более креативные графические эффекты.
+Вы завершили полный **урок по преобразованиям матрицы** с использованием Aspose.Drawing для .NET. Теперь вы умеете **рисовать вращённый прямоугольник**, **применять вращение матрицы** и выполнять **масштабирование матрицы C#** для любой фигуры. Поэкспериментируйте, комбинируя несколько преобразований или используя пользовательские точки поворота, чтобы открыть ещё больше возможностей для креативных графических эффектов.
 
 ---
 
-**Последнее обновление:** 2026-08-28  
+**Последнее обновление:** 2026-12-29  
 **Тестировано с:** Aspose.Drawing 24.11 for .NET  
-**Автор:** Aspose
+**Автор:** Aspose  
 
-## Связанные учебники
+## Связанные руководства
 
-- [Как нарисовать прямоугольник – преобразование системы координат (преобразование страницы) с использованием Aspose.Drawing API для .NET](/drawing/net/coordinate-transformations/page-transformation/)
-- [Как сохранить PNG с Aspose.Drawing – глобальное преобразование](/drawing/net/coordinate-transformations/world-transformation/)
-- [Пошаговое преобразование – преобразования координат](/drawing/net/coordinate-transformations/)
-
+- [How to Draw Rectangle – Coordinate System Transformation (Page Transformation) using Aspose.Drawing API for .NET](/drawing/net/coordinate-transformations/page-transformation/)
+- [How to Save PNG with Aspose.Drawing – World Transformation](/drawing/net/coordinate-transformations/world-transformation/)
+- [Step by Step Transformation – Coordinate Transformations](/drawing/net/coordinate-transformations/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

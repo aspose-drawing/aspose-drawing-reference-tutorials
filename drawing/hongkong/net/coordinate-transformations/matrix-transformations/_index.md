@@ -1,32 +1,32 @@
 ---
-date: 2026-08-28
-description: 學習此 Aspose.Drawing .NET 的矩陣變換教學，內容包括如何繪製旋轉矩形、套用矩陣旋轉以及執行矩陣縮放（C#）。
+date: 2026-12-29
+description: 了解如何在 .NET 中使用 Aspose.Drawing 的 matrix API 旋轉矩形。本教學示範如何繪製旋轉矩形、在 C# 中套用矩陣旋轉、平移與縮放。
+images:
+- /net/coordinate-transformations/matrix-transformations/og-image.png
 keywords:
-- matrix transformation tutorial
-- draw rotated rectangle
-- matrix rotation c#
+- how to rotate rectangle
+- apply matrix rotation
 - matrix scaling c#
 - Aspose.Drawing graphics
-lastmod: 2026-08-28
-linktitle: Aspose.Drawing 的矩陣變換
-og_description: Aspose.Drawing .NET 的矩陣變換教學。學習如何繪製旋轉矩形、套用矩陣旋轉、平移與縮放圖形（C#），只需數分鐘。
+- matrix transformation tutorial
+lastmod: 2026-12-29
+linktitle: Aspose.Drawing 中的矩陣變換
+og_description: 了解如何使用 Aspose.Drawing matrix API 旋轉矩形。本指南涵蓋在 C# 中繪製旋轉矩形、套用矩陣旋轉、平移與縮放。
 og_image_alt: Screenshot of a rotated rectangle created with Aspose.Drawing using
   matrix transformations
-og_title: 矩陣變換教學 – 在 Aspose.Drawing 中套用旋轉、縮放與平移
+og_title: 如何使用 Aspose.Drawing matrix API 旋轉矩形
 schemas:
 - author: Aspose
-  dateModified: '2026-08-28'
-  description: Learn this matrix transformation tutorial for Aspose.Drawing .NET,
-    covering how to draw rotated rectangle, apply matrix rotation, and perform matrix
-    scaling C#.
-  headline: 'Matrix transformation tutorial: matrix transformations in Aspose.Drawing
-    for .NET'
+  dateModified: '2026-12-29'
+  description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
+    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
+    and scaling in C#.
+  headline: How to rotate rectangle with Aspose.Drawing matrix API
   type: TechArticle
-- description: Learn this matrix transformation tutorial for Aspose.Drawing .NET,
-    covering how to draw rotated rectangle, apply matrix rotation, and perform matrix
-    scaling C#.
-  name: 'Matrix transformation tutorial: matrix transformations in Aspose.Drawing
-    for .NET'
+- description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
+    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
+    and scaling in C#.
+  name: How to rotate rectangle with Aspose.Drawing matrix API
   steps:
   - name: set up the canvas
     text: Create a bitmap that will serve as the drawing surface. We also clear it
@@ -37,7 +37,7 @@ schemas:
     text: This rectangle is the base shape we’ll transform. Its coordinates are chosen
       to keep it well within the canvas bounds.
   - name: rotate the rectangle (draw rotated rectangle)
-    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
+    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
       transformation matrix used for rotation, scaling and translation. We now **apply
       matrix rotation** of 15 degrees around the origin. The helper method `TransformPath`
       (shown later) takes a lambda that receives a `Matrix` instance
@@ -54,25 +54,25 @@ schemas:
       the supplied matrix, and draws the transformed shape. It’s a compact w
   type: HowTo
 - questions:
-  - answer: The documentation is available **[here](https://reference.aspose.com/drawing/net/)**.
+  - answer: The documentation is available **[Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/)**.
     question: Where can I find the Aspose.Drawing documentation?
-  - answer: Obtain a temporary license **[here](https://purchase.aspose.com/temporary-license/)**.
+  - answer: Obtain a temporary license **[temporary license page](https://purchase.aspose.com/temporary-license/)**.
     question: How do I get a temporary license for Aspose.Drawing?
-  - answer: Visit the Aspose.Drawing forum **[here](https://forum.aspose.com/c/drawing/44)**.
+  - answer: Visit the Aspose.Drawing forum **[Aspose.Drawing forum](https://forum.aspose.com/c/drawing/44)**.
     question: Where can I seek support or connect with the community?
-  - answer: Yes, download it from **[here](https://releases.aspose.com/drawing/net/)**.
+  - answer: Yes, download it from **[Aspose.Drawing download page](https://releases.aspose.com/drawing/net/)**.
     question: Can I download Aspose.Drawing for .NET?
-  - answer: Purchase your license **[here](https://purchase.aspose.com/buy)**.
+  - answer: Purchase your license **[Aspose.Drawing purchase page](https://purchase.aspose.com/buy)**.
     question: How can I purchase Aspose.Drawing?
   type: FAQPage
 second_title: Aspose.Drawing .NET API - Alternative to System.Drawing.Common
 tags:
+- how to rotate rectangle
+- apply matrix rotation
 - matrix transformation
 - Aspose.Drawing
 - .NET graphics
-- C# drawing
-- cross‑platform rendering
-title: 矩陣變換教學：Aspose.Drawing 在 .NET 中的矩陣變換
+title: 如何使用 Aspose.Drawing matrix API 旋轉矩形
 url: /zh-hant/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
@@ -81,36 +81,42 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# 矩陣變換教學：在 Aspose.Drawing for .NET 中的矩陣變換
+# 如何使用 Aspose.Drawing 矩陣 API 旋轉矩形
 
-## 介紹
+## 簡介
 
-在本 **矩陣變換教學** 中，您將了解 Aspose.Drawing 的 `Matrix` 類別如何以像素級精準度旋轉、平移與縮放圖形物件。無論您是構建圖表編輯器、產生自動化報告，或為伺服器端服務加入視覺效果，精通矩陣變換都是在 Windows、Linux 與 macOS 上產出專業外觀輸出的關鍵。
+在本 **矩陣變換教學** 中，您將學習如何使用 Aspose.Drawing 的 `Matrix` 類別 **旋轉矩形**。無論您是在構建圖表編輯器、生成自動化報告，或為伺服器端服務加入視覺效果，精通矩陣變換對於在 Windows、Linux 與 macOS 上產生專業外觀的輸出都是必不可少的。
 
 ## 快速解答
-- **此教學涵蓋什麼內容？** 它示範如何使用 Aspose.Drawing 的矩陣 API 旋轉、平移和縮放矩形。  
-- **我需要授權嗎？** 免費試用可用於開發；商業授權則是正式環境的必需。  
-- **支援哪些 .NET 版本？** .NET Framework 4.5 以上、 .NET Core 3.1 以上、 .NET 5/6/7 及更高版本。  
-- **實作大約需要多久？** 完整範例大約 10‑15 分鐘即可完成。  
-- **我可以看到輸出圖像嗎？** 可以——教學會儲存 PNG，您可立即開啟。
+- **這個教學涵蓋什麼內容？** 它示範如何使用 Aspose.Drawing 的矩陣 API 旋轉、平移和縮放矩形。  
+- **我需要授權嗎？** 免費試用可用於開發；商業授權在正式環境中是必需的。  
+- **支援哪些 .NET 版本？** .NET Framework 4.5+、.NET Core 3.1+、.NET 5/6/7 及更高版本。  
+- **實作需要多長時間？** 完整範例大約需要 10‑15 分鐘。  
+- **我可以看到輸出圖像嗎？** 可以 — 教學會儲存 PNG，您可以立即開啟。
+
+## 如何旋轉矩形？
+
+載入一個 500 × 500 像素的 bitmap，建立一個 `Matrix`，將其旋轉 15 度，然後繪製矩形 —— 這就是在 Aspose.Drawing 中旋轉矩形的核心。以下步驟會逐行說明程式碼，讓您可以直接複製貼上並立即看到結果。
 
 ## 什麼是矩陣變換教學？
 
-矩陣變換教學說明如何使用 3 × 3 仿射矩陣來移動、旋轉、縮放或剪切圖形基元。在 Aspose.Drawing 中，`Matrix` 類別封裝了這些操作，讓任何 `GraphicsPath` 或形狀都能以單一可重用物件進行變換。
+矩陣變換教學說明如何使用 3 × 3 仿射矩陣來移動、旋轉、縮放或剪切圖形基元。在 Aspose.Drawing 中，`Matrix` 類別封裝了這些操作，允許任何 `GraphicsPath` 或形狀以單一可重用的物件進行變換。
 
-## 為何使用 Aspose.Drawing 進行矩陣變換？
+## 為什麼使用 Aspose.Drawing 進行矩陣變換？
 
-Aspose.Drawing 支援 **三大作業系統**（Windows、Linux、macOS），且可在典型伺服器硬體上於 **200 ms** 內渲染最高 **10,000 × 10,000 px** 的圖像。此函式庫提供 **100 % GDI+ API 相容性**，因此您可在不重寫邏輯的情況下遷移現有 System.Drawing 程式碼，同時避免 System.Drawing.Common 在非 Windows 平台上的授權限制。
+Aspose.Drawing 可在 **三大作業系統**（Windows、Linux、macOS）上執行，且在一般伺服器硬體上，每次操作可在 **200 ms** 內渲染最高 **10,000 × 10,000 px** 的圖像。此函式庫提供 **100 % GDI+ API 相容性**，因此您可以在不重新編寫程式邏輯的情況下遷移現有 System.Drawing 程式碼，同時避免在非 Windows 平台上 System.Drawing.Common 所受的授權限制。
 
-## 前置條件
+## 先決條件
 
-- 可運作的 C# 開發環境（Visual Studio、Rider 或 VS Code）。  
-- 已安裝 Aspose.Drawing for .NET —— 從官方網站 **[此處](https://releases.aspose.com/drawing/net/)** 或 **[此連結](https://releases.aspose.com/drawing/net/)** 下載（若尚未下載）。  
-- 具備位圖畫布、矩形與圖形路徑的基本概念。
+- 一個可正常運作的 C# 開發環境（Visual Studio、Rider 或 VS Code）。  
+- 已安裝 Aspose.Drawing for .NET — 從官方網站下載 **[Aspose.Drawing 下載頁面（主要）](https://releases.aspose.com/drawing/net/)** 或 **[Aspose.Drawing 下載頁面（次要）](https://releases.aspose.com/drawing/net/)**（若尚未下載）。  
+- 基本了解 bitmap 畫布、矩形與圖形路徑。
 
 ## 匯入命名空間
 
-首先，將所需的命名空間匯入作用域：
+`Bitmap` 類別代表可在記憶體中的影像，您可以在其上繪圖。  
+`Graphics` 為該 bitmap 提供繪圖方法。  
+`Matrix` 定義套用於圖形物件的仿射變換。
 
 ```csharp
 using System;
@@ -118,15 +124,15 @@ using System.Drawing;
 using System.Drawing.Drawing2D;
 ```
 
-這些命名空間讓您能存取 `Bitmap`、`Graphics` 與執行變換所需的 `Matrix` 類別。
+這些命名空間讓您取得用於變換的 `Bitmap`、`Graphics` 與 `Matrix` 類別。
 
-## 步驟說明
+## 逐步指南
 
-以下是一個簡潔的編號式導覽。每一步都包含簡短說明，並附上您需要的完整程式碼（程式碼區塊保持原樣）。
+以下是一個簡潔的編號步驟說明。每一步都包含簡短說明以及您需要的完整程式碼（程式碼區塊保持原樣）。
 
 ### 步驟 1：設定畫布
 
-建立一個作為繪圖表面的位圖。我們同時以中性灰色背景清除畫布，使變換後的形狀更為突出。
+建立一個 bitmap 作為繪圖表面。我們同時以中性灰色背景清除它，使變換後的形狀更為突出。
 
 ```csharp
 // Code snippet for setting up the canvas
@@ -135,7 +141,7 @@ Graphics graphics = Graphics.FromImage(bitmap);
 graphics.Clear(Color.FromKnownColor(KnownColor.Gray));
 ```
 
-> **專業提示：** 使用 `Format32bppPArgb` 可確保在之後套用抗鋸齒時正確處理 Alpha 通道。
+> **小技巧：** 使用 `Format32bppPArgb` 可確保在稍後套用抗鋸齒時正確處理 alpha。
 
 ### 步驟 2：定義原始矩形
 
@@ -146,9 +152,9 @@ graphics.Clear(Color.FromKnownColor(KnownColor.Gray));
 Rectangle originalRectangle = new Rectangle(300, 300, 300, 200);
 ```
 
-### 步驟 3：旋轉矩形（繪製旋轉矩形）
+### 步驟 3：旋轉矩形（繪製旋轉後的矩形）
 
-`Matrix` 類別是 Aspose.Drawing 用於旋轉、縮放與平移的 3 × 3 仿射變換矩陣的表示。我們現在 **套用 15 度的矩陣旋轉**，以原點為中心。稍後示範的 `TransformPath` 輔助方法接受一個 Lambda，該 Lambda 會收到一個 `Matrix` 實例。
+`Matrix` 類別是 Aspose.Drawing 用於旋轉、縮放與平移的 3 × 3 仿射變換矩陣的表示。我們現在 **套用矩陣旋轉**，將 15 度繞原點旋轉。輔助方法 `TransformPath` 會建立 `GraphicsPath`，套用給定的矩陣，並繪製變換後的形狀。稍後顯示的 `TransformPath` 輔助方法接受一個傳入 `Matrix` 實例的 lambda。
 
 ```csharp
 // Code snippet for rotating the rectangle
@@ -157,7 +163,7 @@ TransformPath(graphics, originalRectangle, (matrix) => matrix.Rotate(15.0f));
 
 ### 步驟 4：平移矩形
 
-平移會在不改變大小或方向的情況下移動形狀。此處我們將其向左上方平移 250 像素。
+平移會在不改變尺寸或方向的情況下移動形狀。此處我們將其向左上平移 250 像素。
 
 ```csharp
 // Code snippet for translating the rectangle
@@ -166,7 +172,7 @@ TransformPath(graphics, originalRectangle, (matrix) => matrix.Translate(-250, -2
 
 ### 步驟 5：縮放矩形（矩陣縮放 C#）
 
-縮放會改變矩形的尺寸。`0.3f` 的因子將寬度與高度同時縮小至原始的 30 %。
+縮放會改變矩形的尺寸。`0.3f` 的因子將寬度與高度皆縮減至原始的 30 %。
 
 ```csharp
 // Code snippet for scaling the rectangle
@@ -175,56 +181,59 @@ TransformPath(graphics, originalRectangle, (matrix) => matrix.Scale(0.3f, 0.3f))
 
 ### 步驟 6：儲存結果
 
-最後，將變換後的圖像寫入磁碟。請調整路徑以指向您機器上已存在的資料夾。
+最後，將變換後的影像寫入磁碟。請調整路徑指向您機器上已存在的資料夾。
 
 ```csharp
 // Code snippet for saving the result
 bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\MatrixTransformations_out.png");
 ```
 
-> **注意：** `TransformPath` 方法（在上述步驟中使用）會從矩形建立 `GraphicsPath`，套用提供的矩陣，並繪製變換後的形狀。這是一種緊湊的方式，可在每次變換時重複使用相同的繪圖邏輯。
+> **注意：** 在上述步驟中使用的 `TransformPath` 方法會從矩形建立 `GraphicsPath`，套用提供的矩陣，並繪製變換後的形狀。這是一種簡潔的方式，可在每次變換時重複使用相同的繪圖邏輯。
+
+## 如何套用矩陣旋轉？
+
+您可以透過呼叫 `matrix.Rotate(angle, MatrixOrder.Append)` 來套用矩陣旋轉，其中 *angle* 為角度（度）。此方法將目前的變換矩陣與旋轉矩陣相乘，使所有後續的繪圖操作繞原點旋轉。若旋轉中心非原點，請先將形狀平移至目標樞紐點，旋轉後再平移回去。
 
 ## 常見問題與解決方案
 
 | 問題 | 解決方案 |
-|------|----------|
-| **圖像顯示為空白** | 確保輸出目錄已存在且您具有寫入權限。 |
-| **變換看起來偏移** | 請記住 `Matrix.Rotate` 會繞原點 (0,0) 旋轉。於旋轉前先將圖形平移至所需的中心點。 |
-| **大型圖像效能下降** | 僅在需要時使用 `graphics.SmoothingMode = SmoothingMode.AntiAlias;`，並及時釋放 `Graphics` 物件。 |
+|-------|----------|
+| **圖像顯示空白** | 確保輸出目錄存在且您具有寫入權限。 |
+| **變換看起來偏移中心** | 記得 `Matrix.Rotate` 會繞原點 (0,0) 旋轉。旋轉前先將形狀平移至目標樞紐點。 |
+| **大型圖像效能延遲** | 僅在需要時使用 `graphics.SmoothingMode = SmoothingMode.AntiAlias;`，並及時釋放 `Graphics` 物件。 |
 
-## 常見問答
+## 常見問題
 
-**問：在哪裡可以找到 Aspose.Drawing 文件？**  
-答：文件可於 **[此處](https://reference.aspose.com/drawing/net/)** 取得。
+**Q: 我可以在哪裡找到 Aspose.Drawing 文件？**  
+A: 文件可在 **[Aspose.Drawing .NET API 參考](https://reference.aspose.com/drawing/net/)** 取得。
 
-**問：如何取得 Aspose.Drawing 的臨時授權？**  
-答：可於 **[此處](https://purchase.aspose.com/temporary-license/)** 取得臨時授權。
+**Q: 我如何取得 Aspose.Drawing 的臨時授權？**  
+A: 請在 **[臨時授權頁面](https://purchase.aspose.com/temporary-license/)** 取得臨時授權。
 
-**問：在哪裡可以尋求支援或與社群聯繫？**  
-答：請造訪 Aspose.Drawing 論壇 **[此處](https://forum.aspose.com/c/drawing/44)**。
+**Q: 我可以在哪裡尋求支援或加入社群？**  
+A: 請造訪 Aspose.Drawing 論壇 **[Aspose.Drawing 論壇](https://forum.aspose.com/c/drawing/44)**。
 
-**問：我可以下載 Aspose.Drawing for .NET 嗎？**  
-答：可以，請從 **[此處](https://releases.aspose.com/drawing/net/)** 下載。
+**Q: 我可以下載 Aspose.Drawing for .NET 嗎？**  
+A: 可以，請從 **[Aspose.Drawing 下載頁面](https://releases.aspose.com/drawing/net/)** 下載。
 
-**問：如何購買 Aspose.Drawing？**  
-答：請於 **[此處](https://purchase.aspose.com/buy)** 購買授權。
+**Q: 我該如何購買 Aspose.Drawing？**  
+A: 請在 **[Aspose.Drawing 購買頁面](https://purchase.aspose.com/buy)** 購買授權。
 
 ## 結論
 
-您已完成使用 Aspose.Drawing for .NET 的完整 **矩陣變換教學**。現在您知道如何 **繪製旋轉矩形**、**套用矩陣旋轉**，以及在任意形狀上執行 **矩陣縮放 C#**。可嘗試串接多個變換或使用自訂中心點，釋放更多創意圖形效果。
+您已完成使用 Aspose.Drawing for .NET 的完整 **矩陣變換教學**。您已了解如何 **繪製旋轉矩形**、**套用矩陣旋轉**，以及在任意形狀上執行 **矩陣縮放 C#**。可嘗試串接多個變換或使用自訂樞紐點，以發掘更多創意圖形效果。
 
 ---
 
-**最後更新：** 2026-08-28  
-**測試環境：** Aspose.Drawing 24.11 for .NET  
-**作者：** Aspose
+**Last Updated:** 2026-12-29  
+**Tested with:** Aspose.Drawing 24.11 for .NET  
+**Author:** Aspose  
 
 ## 相關教學
 
-- [如何繪製矩形 – 使用 Aspose.Drawing API for .NET 進行座標系統變換（頁面變換）](/drawing/net/coordinate-transformations/page-transformation/)
+- [如何使用 Aspose.Drawing API for .NET 繪製矩形 – 坐標系統變換（頁面變換）](/drawing/net/coordinate-transformations/page-transformation/)
 - [如何使用 Aspose.Drawing 儲存 PNG – 世界變換](/drawing/net/coordinate-transformations/world-transformation/)
-- [逐步變換 – 座標變換](/drawing/net/coordinate-transformations/)
-
+- [逐步變換 – 坐標變換](/drawing/net/coordinate-transformations/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

@@ -1,37 +1,36 @@
 ---
-date: 2026-08-28
-description: Aspose.Drawing .NET için bu matrix transformation tutorial'ını öğrenin;
-  döndürülmüş dikdörtgen çizmeyi, matrix rotation uygulamayı ve matrix scaling'i C#
-  ile gerçekleştirmeyi kapsar.
+date: 2026-12-29
+description: Aspose.Drawing'in matrix API'sini .NET'te kullanarak dikdörtgeni nasıl
+  döndüreceğinizi öğrenin. Bu öğreticide, C#'ta bir döndürülmüş dikdörtgen çizimi,
+  matrix rotation, translation ve scaling uygulanması gösterilmektedir.
+images:
+- /net/coordinate-transformations/matrix-transformations/og-image.png
 keywords:
-- matrix transformation tutorial
-- draw rotated rectangle
-- matrix rotation c#
+- how to rotate rectangle
+- apply matrix rotation
 - matrix scaling c#
 - Aspose.Drawing graphics
-lastmod: 2026-08-28
-linktitle: Aspose.Drawing'de Matrix Transformations
-og_description: Aspose.Drawing .NET için Matrix transformation tutorial. Döndürülmüş
-  dikdörtgen çizmeyi, matrix rotation uygulamayı, grafiklerde translate ve scale işlemlerini
-  C# ile dakikalar içinde öğrenin.
+- matrix transformation tutorial
+lastmod: 2026-12-29
+linktitle: Aspose.Drawing'de Matrix Dönüşümleri
+og_description: Aspose.Drawing matrix API'sini kullanarak dikdörtgeni nasıl döndüreceğinizi
+  öğrenin. Rehber, C#'ta döndürülmüş dikdörtgenler çizimi, matrix rotation, translation
+  ve scaling uygulanmasını kapsar.
 og_image_alt: Screenshot of a rotated rectangle created with Aspose.Drawing using
   matrix transformations
-og_title: Matrix transformation tutorial – Aspose.Drawing'de rotation, scaling ve
-  translation uygulayın
+og_title: Aspose.Drawing matrix API kullanarak dikdörtgeni nasıl döndürürsünüz
 schemas:
 - author: Aspose
-  dateModified: '2026-08-28'
-  description: Learn this matrix transformation tutorial for Aspose.Drawing .NET,
-    covering how to draw rotated rectangle, apply matrix rotation, and perform matrix
-    scaling C#.
-  headline: 'Matrix transformation tutorial: matrix transformations in Aspose.Drawing
-    for .NET'
+  dateModified: '2026-12-29'
+  description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
+    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
+    and scaling in C#.
+  headline: How to rotate rectangle with Aspose.Drawing matrix API
   type: TechArticle
-- description: Learn this matrix transformation tutorial for Aspose.Drawing .NET,
-    covering how to draw rotated rectangle, apply matrix rotation, and perform matrix
-    scaling C#.
-  name: 'Matrix transformation tutorial: matrix transformations in Aspose.Drawing
-    for .NET'
+- description: Learn how to rotate rectangle using Aspose.Drawing's matrix API in
+    .NET, covering drawing rotated rectangle, applying matrix rotation, translation
+    and scaling in C#.
+  name: How to rotate rectangle with Aspose.Drawing matrix API
   steps:
   - name: set up the canvas
     text: Create a bitmap that will serve as the drawing surface. We also clear it
@@ -42,7 +41,7 @@ schemas:
     text: This rectangle is the base shape we’ll transform. Its coordinates are chosen
       to keep it well within the canvas bounds.
   - name: rotate the rectangle (draw rotated rectangle)
-    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
+    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine
       transformation matrix used for rotation, scaling and translation. We now **apply
       matrix rotation** of 15 degrees around the origin. The helper method `TransformPath`
       (shown later) takes a lambda that receives a `Matrix` instance
@@ -59,25 +58,25 @@ schemas:
       the supplied matrix, and draws the transformed shape. It’s a compact w
   type: HowTo
 - questions:
-  - answer: The documentation is available **[here](https://reference.aspose.com/drawing/net/)**.
+  - answer: The documentation is available **[Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/)**.
     question: Where can I find the Aspose.Drawing documentation?
-  - answer: Obtain a temporary license **[here](https://purchase.aspose.com/temporary-license/)**.
+  - answer: Obtain a temporary license **[temporary license page](https://purchase.aspose.com/temporary-license/)**.
     question: How do I get a temporary license for Aspose.Drawing?
-  - answer: Visit the Aspose.Drawing forum **[here](https://forum.aspose.com/c/drawing/44)**.
+  - answer: Visit the Aspose.Drawing forum **[Aspose.Drawing forum](https://forum.aspose.com/c/drawing/44)**.
     question: Where can I seek support or connect with the community?
-  - answer: Yes, download it from **[here](https://releases.aspose.com/drawing/net/)**.
+  - answer: Yes, download it from **[Aspose.Drawing download page](https://releases.aspose.com/drawing/net/)**.
     question: Can I download Aspose.Drawing for .NET?
-  - answer: Purchase your license **[here](https://purchase.aspose.com/buy)**.
+  - answer: Purchase your license **[Aspose.Drawing purchase page](https://purchase.aspose.com/buy)**.
     question: How can I purchase Aspose.Drawing?
   type: FAQPage
 second_title: Aspose.Drawing .NET API - Alternative to System.Drawing.Common
 tags:
+- how to rotate rectangle
+- apply matrix rotation
 - matrix transformation
 - Aspose.Drawing
 - .NET graphics
-- C# drawing
-- cross‑platform rendering
-title: 'Matrix transformation tutorial: Aspose.Drawing için .NET''te matrix transformations'
+title: Aspose.Drawing matrix API kullanarak dikdörtgeni nasıl döndürürsünüz
 url: /tr/net/coordinate-transformations/matrix-transformations/
 weight: 12
 ---
@@ -86,36 +85,42 @@ weight: 12
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Matrix dönüşüm öğreticisi: Aspose.Drawing için .NET'te matris dönüşümleri
+# Aspose.Drawing matrix API ile dikdörtgeni nasıl döndürürsünüz
 
 ## Giriş
 
-Bu **matrix transformation tutorial**'da Aspose.Drawing'in `Matrix` sınıfının grafik nesnelerini piksel‑tam doğrulukla döndürmenize, taşımanıza ve ölçeklemenize nasıl izin verdiğini keşfedeceksiniz. İster bir diyagram editörü oluşturuyor olun, otomatik raporlar üretiyor olun ya da sunucu‑taraflı bir hizmete görsel efektler ekliyor olun, matris dönüşümlerinde uzmanlaşmak, Windows, Linux ve macOS üzerinde profesyonel görünümlü çıktı üretmek için gereklidir.
+Bu **matris dönüşüm öğreticisi** içinde Aspose.Drawing’in `Matrix` sınıfını kullanarak **dikdörtgenin nasıl döndürüleceğini** öğreneceksiniz. İster bir diyagram editörü oluşturuyor olun, otomatik raporlar üretiyor olun ya da sunucu‑tarafı bir hizmete görsel efektler ekliyor olun, matris dönüşümlerine hâkim olmak Windows, Linux ve macOS üzerinde profesyonel görünümlü çıktı üretmek için gereklidir.
 
 ## Hızlı cevaplar
-- **Bu öğretici neyi kapsıyor?** Aspose.Drawing'in matris API'sini kullanarak bir dikdörtgeni nasıl döndüreceğinizi, taşıyacağınızı ve ölçekleyeceğinizi gösterir.  
-- **Bir lisansa ihtiyacım var mı?** Geliştirme için ücretsiz deneme sürümü çalışır; üretim kullanımı için ticari lisans gereklidir.  
+- **Bu öğretici neyi kapsıyor?** Aspose.Drawing’in matris API'sını kullanarak bir dikdörtgeni döndürme, taşıma ve ölçekleme yollarını gösterir.  
+- **Bir lisansa ihtiyacım var mı?** Geliştirme için ücretsiz deneme sürümü çalışır; üretim kullanımı için ticari bir lisans gereklidir.  
 - **Hangi .NET sürümleri destekleniyor?** .NET Framework 4.5+, .NET Core 3.1+, .NET 5/6/7 ve sonrası.  
 - **Uygulama ne kadar sürecek?** Tam örnek için yaklaşık 10‑15 dakika.  
 - **Çıktı görüntüsünü görebilir miyim?** Evet – öğretici, anında açabileceğiniz bir PNG kaydeder.
 
-## Matrix dönüşüm öğreticisi nedir?
+## Dikdörtgeni nasıl döndürürsünüz?
 
-Bir matrix transformation tutorial, 3 × 3 affine matrisini kullanarak grafik primitive'lerini taşıma, döndürme, ölçekleme veya kaydırma (shear) nasıl yapılacağını açıklar. Aspose.Drawing'de `Matrix` sınıfı bu işlemleri kapsüller ve herhangi bir `GraphicsPath` veya şeklin tek bir yeniden kullanılabilir nesne ile dönüştürülmesini sağlar.
+500 × 500 piksel bir bitmap yükleyin, bir `Matrix` oluşturun, 15 derece döndürün ve dikdörtgeni çizin – bu, Aspose.Drawing'de bir dikdörtgeni döndürmenin özüdür. Aşağıdaki adımlar, kodun her satırını size anlatır, böylece kopyala‑yapıştır yapıp sonucu anında görebilirsiniz.
 
-## Neden matris dönüşümleri için Aspose.Drawing kullanmalı?
+## Matris dönüşüm öğreticisi nedir?
 
-Aspose.Drawing, **üç büyük işletim sistemini** (Windows, Linux, macOS) destekler ve tipik sunucu donanımında her işlem için **200 ms** altında **10.000 × 10.000 px**'e kadar görüntü işleyebilir. Kütüphane **%100 GDI+ API uyumluluğu** sağlar, böylece mevcut System.Drawing kodunu mantığı yeniden yazmadan taşıyabilir ve Windows dışı platformlarda System.Drawing.Common'ı etkileyen lisans kısıtlamalarından kaçınabilirsiniz.
+Bir matris dönüşüm öğreticisi, 3 × 3 boyutundaki bir affine matrisi kullanarak grafik primitive'lerini taşıma, döndürme, ölçekleme veya kaydırma (shear) nasıl yapılır açıklamaktadır. Aspose.Drawing'de `Matrix` sınıfı bu işlemleri kapsüller ve herhangi bir `GraphicsPath` veya şeklin tek bir yeniden kullanılabilir nesne ile dönüştürülmesini sağlar.
+
+## Matris dönüşümleri için Aspose.Drawing'i neden kullanmalısınız?
+
+Aspose.Drawing **üç ana işletim sisteminde** (Windows, Linux, macOS) çalışır ve tipik sunucu donanımında her işlem için **200 ms** altında **10.000 × 10.000 px** kadar görüntüyü işleyebilir. Kütüphane **%100 GDI+ API uyumluluğu** sağlar, böylece mevcut System.Drawing kodunu mantığı yeniden yazmadan taşıyabilir, aynı zamanda Windows dışı platformlarda System.Drawing.Common'ı etkileyen lisans kısıtlamalarından kaçınabilirsiniz.
 
 ## Önkoşullar
 
 - Çalışan bir C# geliştirme ortamı (Visual Studio, Rider veya VS Code).  
-- Aspose.Drawing for .NET yüklü – resmi siteden **[here](https://releases.aspose.com/drawing/net/)** veya **[this link](https://releases.aspose.com/drawing/net/)** adresinden henüz indirmediyseniz indirin.  
+- Aspose.Drawing for .NET yüklü – henüz indirmediyseniz resmi siteden **[Aspose.Drawing download page (primary)](https://releases.aspose.com/drawing/net/)** veya **[Aspose.Drawing download page (secondary)](https://releases.aspose.com/drawing/net/)** indiriniz.  
 - Bitmap kanvasları, dikdörtgenler ve grafik yolları hakkında temel anlayış.
 
 ## Ad alanlarını içe aktar
 
-İlk olarak, gerekli ad alanlarını kapsam içine getirin:
+`Bitmap` sınıfı, üzerine çizebileceğiniz bellek içi bir görüntüyü temsil eder.  
+`Graphics` bu bitmap için çizim yöntemleri sağlar.  
+`Matrix` grafik nesnelerine uygulanan affine dönüşümleri tanımlar.
 
 ```csharp
 using System;
@@ -123,15 +128,15 @@ using System.Drawing;
 using System.Drawing.Drawing2D;
 ```
 
-Bu ad alanları, dönüşümler için gereken `Bitmap`, `Graphics` ve `Matrix` sınıfına erişim sağlar.
+Bu ad alanları, dönüşümler için gereken `Bitmap`, `Graphics` ve `Matrix` sınıflarına erişim sağlar.
 
 ## Adım adım kılavuz
 
-Aşağıda öz, numaralı bir yürütme bulunmaktadır. Her adım kısa bir açıklama ve ihtiyacınız olan tam kodu içerir (kod blokları orijinal öğreticideki gibi değiştirilmemiştir).
+Aşağıda özlü, numaralı bir yürütme bulunmaktadır. Her adım kısa bir açıklama ve ihtiyacınız olan tam kodu içerir (kod blokları orijinal öğreticiden değiştirilmemiştir).
 
 ### Adım 1: tuvali ayarla
 
-Create a bitmap that will serve as the drawing surface. We also clear it with a neutral gray background so the transformed shapes stand out.
+Çizim yüzeyi olarak hizmet edecek bir bitmap oluşturun. Ayrıca, dönüştürülmüş şekillerin öne çıkması için nötr gri bir arka planla temizliyoruz.
 
 ```csharp
 // Code snippet for setting up the canvas
@@ -140,7 +145,7 @@ Graphics graphics = Graphics.FromImage(bitmap);
 graphics.Clear(Color.FromKnownColor(KnownColor.Gray));
 ```
 
-> **İpucu:** `Format32bppPArgb` kullanmak, daha sonra anti‑aliasing uyguladığınızda doğru alfa işleme garantiler.
+> **Pro ipucu:** `Format32bppPArgb` kullanmak, daha sonra anti‑aliasing uyguladığınızda doğru alfa işleme garantiler.
 
 ### Adım 2: orijinal dikdörtgeni tanımla
 
@@ -153,7 +158,7 @@ Rectangle originalRectangle = new Rectangle(300, 300, 300, 200);
 
 ### Adım 3: dikdörtgeni döndür (döndürülmüş dikdörtgeni çiz)
 
-`Matrix` sınıfı, Aspose.Drawing'in döndürme, ölçekleme ve taşıma için kullanılan 3 × 3 affine dönüşüm matrisinin temsilidir. Şimdi orijinin etrafında 15 derece **matris döndürmesi uygular**. Yardımcı metod `TransformPath` (daha sonra gösterilir) bir `Matrix` örneği alan bir lambda alır.
+`Matrix` sınıfı, Aspose.Drawing'in döndürme, ölçekleme ve taşıma için kullanılan 3 × 3 affine dönüşüm matrisinin temsilidir. Şimdi, orijine göre 15 derece **matris döndürmesi uygularız**. Yardımcı metod `TransformPath`, bir `GraphicsPath` oluşturur, verilen matrisi uygular ve dönüştürülmüş şekli çizer. Yardımcı metod `TransformPath` (daha sonra gösterilir) bir `Matrix` örneği alan bir lambda alır.
 
 ```csharp
 // Code snippet for rotating the rectangle
@@ -189,46 +194,50 @@ bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\Matri
 
 > **Not:** Yukarıdaki adımlarda kullanılan `TransformPath` metodu, dikdörtgenden bir `GraphicsPath` oluşturur, verilen matrisi uygular ve dönüştürülmüş şekli çizer. Her dönüşüm için aynı çizim mantığını yeniden kullanmanın kompakt bir yoludur.
 
+## Matris döndürmesi nasıl uygulanır?
+
+Matris döndürmesini, `matrix.Rotate(angle, MatrixOrder.Append)` çağrısı yaparak uygularsınız; burada *angle* derece cinsindendir. Bu metod, mevcut dönüşüm matrisini bir döndürme matrisiyle çarpar ve sonraki tüm çizim işlemlerini orijine göre döndürür. Orijin dışı dönme noktaları için, döndürmeden önce şekli istenen dönme noktasına taşıyın, ardından geri taşıyın.
+
 ## Yaygın sorunlar ve çözümler
 
 | Sorun | Çözüm |
 |-------|----------|
-| **Görüntü boş görünüyor** | Çıktı dizininin mevcut olduğundan ve yazma izninizin olduğundan emin olun. |
-| **Dönüşümler merkezin dışında görünüyor** | `Matrix.Rotate`'ın orijinde (0,0) döndürdüğünü unutmayın. Döndürmeden önce şekli istenen pivot noktasına taşıyın. |
-| **Büyük görüntülerde performans gecikmesi** | İhtiyaç duyulduğunda sadece `graphics.SmoothingMode = SmoothingMode.AntiAlias;` kullanın ve `Graphics` nesnelerini hemen serbest bırakın. |
+| **Görüntü boş görünüyor** | Çıktı dizininin mevcut olduğundan ve yazma izinlerinizin olduğundan emin olun. |
+| **Dönüşümler merkezin dışında görünüyor** | `Matrix.Rotate`'ın orijin (0,0) etrafında döndürdüğünü unutmayın. Döndürmeden önce şekli istenen dönme noktasına taşıyın. |
+| **Büyük görüntülerde performans gecikmesi** | `graphics.SmoothingMode = SmoothingMode.AntiAlias;` kodunu yalnızca gerektiğinde kullanın ve `Graphics` nesnelerini hemen serbest bırakın. |
 
 ## Sıkça sorulan sorular
 
-**S: Aspose.Drawing belgelerini nerede bulabilirim?**  
-C: Belgeler **[here](https://reference.aspose.com/drawing/net/)** adresinde mevcuttur.
+**S: Aspose.Drawing belgelerini nereden bulabilirim?**  
+C: Dokümantasyon **[Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/)** adresinde mevcuttur.
 
 **S: Aspose.Drawing için geçici bir lisans nasıl alabilirim?**  
-C: Geçici bir lisansı **[here](https://purchase.aspose.com/temporary-license/)** adresinden edinebilirsiniz.
+C: **[geçici lisans sayfası](https://purchase.aspose.com/temporary-license/)** üzerinden geçici bir lisans edinin.
 
 **S: Destek nasıl alabilirim veya toplulukla nasıl iletişime geçebilirim?**  
-C: Aspose.Drawing forumunu **[here](https://forum.aspose.com/c/drawing/44)** adresinde ziyaret edin.
+C: Aspose.Drawing forumunu **[Aspose.Drawing forum](https://forum.aspose.com/c/drawing/44)** ziyaret edin.
 
-**S: Aspose.Drawing for .NET'i indirebilir miyim?**  
-C: Evet, **[here](https://releases.aspose.com/drawing/net/)** adresinden indirebilirsiniz.
+**S: Aspose.Drawing'i .NET için indirebilir miyim?**  
+C: Evet, **[Aspose.Drawing indirme sayfasından](https://releases.aspose.com/drawing/net/)** indirebilirsiniz.
 
 **S: Aspose.Drawing'i nasıl satın alabilirim?**  
-C: Lisansınızı **[here](https://purchase.aspose.com/buy)** adresinden satın alın.
+C: Lisansınızı **[Aspose.Drawing satın alma sayfasından](https://purchase.aspose.com/buy)** satın alın.
 
 ## Sonuç
 
-Artık Aspose.Drawing for .NET kullanarak tam bir **matrix transformation tutorial** tamamladınız. **Döndürülmüş dikdörtgen çizmeyi**, **matris döndürmesini uygulamayı** ve herhangi bir şekil üzerinde **matrix scaling C#** yapmayı biliyorsunuz. Daha fazla yaratıcı grafik etkisi elde etmek için birden fazla dönüşümü zincirleyerek veya özel pivot noktaları kullanarak deneyler yapın.
+Artık Aspose.Drawing for .NET kullanarak tam bir **matris dönüşüm öğreticisini** tamamladınız. **Döndürülmüş dikdörtgen çizmeyi**, **matris döndürmesini uygulamayı** ve herhangi bir şekil üzerinde **matris ölçekleme C#** yapmayı biliyorsunuz. Birden fazla dönüşümü zincirleyerek veya özel dönme noktaları kullanarak daha yaratıcı grafik efektleri keşfedebilirsiniz.
 
 ---
 
-**Son Güncelleme:** 2026-08-28  
+**Son Güncelleme:** 2026-12-29  
 **Test Edilen:** Aspose.Drawing 24.11 for .NET  
-**Yazar:** Aspose
+**Yazar:** Aspose  
 
-## İlgili Öğreticiler
+## İlgili öğreticiler
 
-- [How to Draw Rectangle – Coordinate System Transformation (Page Transformation) using Aspose.Drawing API for .NET](/drawing/net/coordinate-transformations/page-transformation/)
-- [How to Save PNG with Aspose.Drawing – World Transformation](/drawing/net/coordinate-transformations/world-transformation/)
-- [Step by Step Transformation – Coordinate Transformations](/drawing/net/coordinate-transformations/)
+- [Dikdörtgen Çizme – Koordinat Sistemi Dönüşümü (Sayfa Dönüşümü) Aspose.Drawing API for .NET kullanarak](/drawing/net/coordinate-transformations/page-transformation/)
+- [Aspose.Drawing ile PNG Kaydetme – Dünya Dönüşümü](/drawing/net/coordinate-transformations/world-transformation/)
+- [Adım Adım Dönüşüm – Koordinat Dönüşümleri](/drawing/net/coordinate-transformations/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
