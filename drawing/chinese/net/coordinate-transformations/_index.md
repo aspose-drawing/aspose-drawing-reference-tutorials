@@ -111,7 +111,7 @@ Aspose.Drawing 提供一致的跨平台图形引擎，在 Windows、Linux 和 ma
 局部转换在图形设计中起关键作用，允许您精确地增强特定元素。深入我们的 Aspose.Drawing for .NET 局部转换教程，我们将过程拆解为易于跟随的步骤。通过掌握局部转换的艺术，提升您的图形水平，使设计真正脱颖而出。
 
 ## Aspose.Drawing 中的矩阵转换
-[矩阵转换教程](./matrix-transformation/)
+[矩阵转换教程](./matrix-transformations/)
 
 矩阵转换是图形设计的基础，为创意操作提供强大工具集。我们在 Aspose.Drawing for .NET 中的矩阵转换逐步指南确保您掌握要点。释放矩阵转换的潜能，利用其能力实现您的艺术愿景。
 

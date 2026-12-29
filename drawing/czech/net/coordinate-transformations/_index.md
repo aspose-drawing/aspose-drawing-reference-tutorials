@@ -113,7 +113,7 @@ Globální transformace ovlivňují každou následující kreslicí operaci. N�
 Lokální transformace hrají klíčovou roli v grafickém designu, umožňují precizně vylepšit konkrétní prvky. Ponořte se do našeho tutoriálu o lokálních transformacích v Aspose.Drawing pro .NET, kde rozkládáme proces na snadno sledovatelné kroky. Pozvedněte své grafiky ovládnutím umění lokálních transformací a získejte dovednosti, které vaše návrhy skutečně odliší.
 
 ## Maticové transformace v Aspose.Drawing
-[Matrix Transformations Tutorial](./matrix-transformation/)
+[Matrix Transformations Tutorial](./matrix-transformations/)
 
 Maticové transformace jsou základním aspektem grafického designu, poskytují výkonný soubor nástrojů pro kreativní manipulaci. Náš krok‑za‑krokem průvodce maticovými transformacemi v Aspose.Drawing pro .NET vám zajistí pochopení základů. Odemkněte potenciál maticových transformací a využijte jejich schopnosti k oživení vaší umělecké vize.
 

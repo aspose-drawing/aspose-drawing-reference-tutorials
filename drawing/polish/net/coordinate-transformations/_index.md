@@ -115,7 +115,7 @@ Globalne transformacje wpływają na każdą operację rysowania, która następ
 Lokalne transformacje odgrywają kluczową rolę w projektowaniu graficznym, pozwalając precyzyjnie ulepszać wybrane elementy. Zanurz się w naszym samouczku dotyczącym lokalnych transformacji w Aspose.Drawing dla .NET, gdzie krok po kroku wyjaśniamy proces. Podnieś jakość swoich grafik, opanowując sztukę lokalnych transformacji i zdobywając umiejętności, które wyróżnią Twoje projekty.
 
 ## Transformacje macierzy w Aspose.Drawing
-[Matrix Transformations Tutorial](./matrix-transformation/)
+[Matrix Transformations Tutorial](./matrix-transformations/)
 
 Transformacje macierzy są podstawowym elementem projektowania graficznego, oferując potężny zestaw narzędzi do kreatywnej manipulacji. Nasz przewodnik krok po kroku po transformacjach macierzy w Aspose.Drawing dla .NET zapewnia pełne zrozumienie tematu. Odkryj możliwości transformacji macierzy i wykorzystaj je, aby ożywić swoją artystyczną wizję.
 

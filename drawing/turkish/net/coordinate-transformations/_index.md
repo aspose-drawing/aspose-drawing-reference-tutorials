@@ -113,7 +113,7 @@ Global dönüşümler, ardından gelen her çizim işlemini etkiler. Aspose.Draw
 Yerel dönüşümler, grafik tasarımda kritik bir rol oynar ve belirli öğeleri hassas bir şekilde geliştirmenizi sağlar. Aspose.Drawing for .NET'te yerel dönüşümler üzerine tutorialimize dalın; süreç adım adım, kolay takip edilebilir şekilde açıklanmıştır. Yerel dönüşüm sanatını ustalaştırarak grafiklerinizi yükseltin ve tasarımlarınızı gerçekten öne çıkarmak için gerekli becerileri edinin.
 
 ## Aspose.Drawing'de Matrix dönüşümleri
-[Matrix Transformations Tutorial](./matrix-transformation/)
+[Matrix Transformations Tutorial](./matrix-transformations/)
 
 Matrix dönüşümleri, grafik tasarımın temel bir yönüdür ve yaratıcı manipülasyon için güçlü bir araç seti sunar. Aspose.Drawing for .NET'te matrix dönüşümleri üzerine adım adım rehberimiz, temel kavramları kavramanızı sağlar. Matrix dönüşümlerinin potansiyelini ortaya çıkarın ve yeteneklerini kullanarak sanatsal vizyonunuzu hayata geçirin.
 

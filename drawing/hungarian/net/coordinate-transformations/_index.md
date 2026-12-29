@@ -115,7 +115,7 @@ A globális transzformációk minden azt követő rajzolási műveletet befolyá
 A lokális transzformációk kulcsfontosságú szerepet játszanak a grafikai tervezésben, lehetővé téve egyes elemek precíz fokozását. Merülj el az Aspose.Drawing for .NET lokális transzformációkról szóló oktatóanyagunkban, ahol a folyamatot könnyen követhető lépésekre bontjuk. Emeld a grafikáidat a lokális transzformációk művészetének elsajátításával, és szerezz olyan képességeket, amelyekkel a terveid valóban kitűnnek.
 
 ## Mátrix transzformációk az Aspose.Drawing‑ban
-[Matrix Transformations Tutorial](./matrix-transformation/)
+[Matrix Transformations Tutorial](./matrix-transformations/)
 
 A mátrix transzformációk a grafikai tervezés alapvető elemei, erőteljes eszköztárat biztosítva a kreatív manipulációhoz. Az Aspose.Drawing for .NET mátrix transzformációkról szóló lépésről‑lépésre útmutatója segít megérteni az alapokat. Szabadítsd fel a mátrix transzformációk lehetőségeit, és használd ki képességeiket, hogy művészi elképzelésed életre keljen.
 

@@ -113,7 +113,7 @@ Các chuyển đổi toàn cục ảnh hưởng đến mọi thao tác vẽ ti�
 Chuyển đổi cục bộ đóng vai trò quan trọng trong thiết kế đồ họa, cho phép bạn tinh chỉnh các yếu tố cụ thể một cách chính xác. Khám phá hướng dẫn của chúng tôi về chuyển đổi cục bộ trong Aspose.Drawing cho .NET, nơi chúng tôi chia nhỏ quy trình thành các bước dễ theo dõi. Nâng cao đồ họa của bạn bằng cách thành thạo nghệ thuật chuyển đổi cục bộ và sở hữu kỹ năng làm cho thiết kế của bạn thực sự nổi bật.
 
 ## Chuyển đổi ma trận trong Aspose.Drawing
-[Matrix Transformations Tutorial](./matrix-transformation/)
+[Matrix Transformations Tutorial](./matrix-transformations/)
 
 Chuyển đổi ma trận là một khía cạnh nền tảng của thiết kế đồ họa, cung cấp một bộ công cụ mạnh mẽ để thao tác sáng tạo. Hướng dẫn từng bước của chúng tôi về chuyển đổi ma trận trong Aspose.Drawing cho .NET sẽ giúp bạn nắm bắt các kiến thức cơ bản. Khai thác tiềm năng của chuyển đổi ma trận và tận dụng khả năng của chúng để hiện thực hoá tầm nhìn nghệ thuật của bạn.
 

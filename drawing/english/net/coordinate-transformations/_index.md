@@ -115,7 +115,7 @@ Global transformations affect every drawing operation that follows them. Our tut
 Local transformations play a crucial role in graphic design, allowing you to enhance specific elements with precision. Dive into our tutorial on local transformations in Aspose.Drawing for .NET, where we break down the process into easy‑to‑follow steps. Elevate your graphics by mastering the art of local transformations and gain the skills to make your designs truly stand out.
 
 ## Matrix transformations in Aspose.Drawing
-[Matrix Transformations Tutorial](./matrix-transformation/)
+[Matrix Transformations Tutorial](./matrix-transformations/)
 
 Matrix transformations are a fundamental aspect of graphic design, providing a powerful toolset for creative manipulation. Our step‑by‑step guide on matrix transformations in Aspose.Drawing for .NET ensures you grasp the essentials. Unlock the potential of matrix transformations and harness their capabilities to bring your artistic vision to life.
 

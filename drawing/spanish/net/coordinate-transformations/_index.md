@@ -115,7 +115,7 @@ Las transformaciones globales afectan a cada operación de dibujo que les sigue.
 Las transformaciones locales juegan un papel crucial en el diseño gráfico, permitiéndote realzar elementos específicos con precisión. Sumérgete en nuestro tutorial sobre transformaciones locales en Aspose.Drawing para .NET, donde desglosamos el proceso en pasos fáciles de seguir. Eleva tus gráficos dominando el arte de las transformaciones locales y adquiere las habilidades para que tus diseños realmente destaquen.
 
 ## Transformaciones de matrices en Aspose.Drawing
-[Tutorial de Transformaciones de Matrices](./matrix-transformation/)
+[Tutorial de Transformaciones de Matrices](./matrix-transformations/)
 
 Las transformaciones de matrices son un aspecto fundamental del diseño gráfico, proporcionando un conjunto de herramientas potente para la manipulación creativa. Nuestra guía paso a paso sobre transformaciones de matrices en Aspose.Drawing para .NET asegura que comprendas los conceptos esenciales. Desbloquea el potencial de las transformaciones de matrices y aprovecha sus capacidades para dar vida a tu visión artística.
 

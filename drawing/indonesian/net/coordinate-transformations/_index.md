@@ -115,7 +115,7 @@ Transformasi global memengaruhi setiap operasi menggambar yang mengikutinya. Tut
 Transformasi lokal memainkan peran penting dalam desain grafis, memungkinkan Anda meningkatkan elemen tertentu dengan presisi. Selami tutorial kami tentang transformasi lokal di Aspose.Drawing untuk .NET, di mana kami memecah proses menjadi langkah‑langkah yang mudah diikuti. Tingkatkan grafis Anda dengan menguasai seni transformasi lokal dan peroleh keterampilan untuk membuat desain Anda benar‑benar menonjol.
 
 ## Transformasi matriks di Aspose.Drawing
-[Matrix Transformations Tutorial](./matrix-transformation/)
+[Matrix Transformations Tutorial](./matrix-transformations/)
 
 Transformasi matriks adalah aspek fundamental desain grafis, menyediakan seperangkat alat yang kuat untuk manipulasi kreatif. Panduan langkah demi langkah kami tentang transformasi matriks di Aspose.Drawing untuk .NET memastikan Anda memahami dasar‑dasarnya. Buka potensi transformasi matriks dan manfaatkan kemampuannya untuk mewujudkan visi artistik Anda.
 

@@ -113,7 +113,7 @@ Aspose.Drawing은 Windows, Linux, macOS에서 동일하게 동작하는 일관�
 로컬 변환은 그래픽 디자인에서 중요한 역할을 하며, 특정 요소를 정밀하게 향상시킬 수 있게 해줍니다. Aspose.Drawing for .NET의 로컬 변환 튜토리얼에서 과정을 쉽게 따라 할 수 있는 단계로 나누어 설명합니다. 로컬 변환 기술을 마스터하여 그래픽을 한층 돋보이게 만들 수 있습니다.
 
 ## Aspose.Drawing의 매트릭스 변환
-[Matrix Transformations Tutorial](./matrix-transformation/)
+[Matrix Transformations Tutorial](./matrix-transformations/)
 
 매트릭스 변환은 그래픽 디자인의 기본 요소로, 창의적인 조작을 위한 강력한 도구 세트를 제공합니다. Aspose.Drawing for .NET의 매트릭스 변환 단계‑별 가이드를 통해 핵심 개념을 파악하고, 매트릭스 변환의 잠재력을 활용하여 예술적 비전을 구현하세요.
 

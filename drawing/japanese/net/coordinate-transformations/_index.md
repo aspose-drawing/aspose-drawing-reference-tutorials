@@ -113,7 +113,7 @@ Aspose.Drawing は、Windows、Linux、macOS で同じ動作をする一貫し�
 ローカル変換は、特定の要素を精密に強化するために重要です。Aspose.Drawing for .NET のローカル変換チュートリアルでは、プロセスを分かりやすい手順に分解し、グラフィックを高める方法を学べます。ローカル変換の技術をマスターして、デザインを際立たせるスキルを身につけましょう。
 
 ## Aspose.Drawing のマトリックス変換
-[Matrix Transformations Tutorial](./matrix-transformation/)
+[Matrix Transformations Tutorial](./matrix-transformations/)
 
 マトリックス変換はグラフィックデザインの基礎であり、強力な操作ツールキットを提供します。Aspose.Drawing for .NET のマトリックス変換ステップバイステップガイドで、基本を確実に理解し、創造的な操作を実現できるようになります。
 

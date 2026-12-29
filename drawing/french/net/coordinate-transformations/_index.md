@@ -115,7 +115,7 @@ Les transformations globales affectent chaque opération de dessin qui les suit.
 Les transformations locales jouent un rôle crucial dans la conception graphique, vous permettant d’améliorer des éléments spécifiques avec précision. Plongez dans notre tutoriel sur les transformations locales dans Aspose.Drawing pour .NET, où nous décomposons le processus en étapes faciles à suivre. Élevez vos graphiques en maîtrisant l’art des transformations locales et acquérez les compétences pour que vos conceptions se démarquent réellement.
 
 ## Transformations matricielles dans Aspose.Drawing
-[Tutoriel des transformations matricielles](./matrix-transformation/)
+[Tutoriel des transformations matricielles](./matrix-transformations/)
 
 Les transformations matricielles sont un aspect fondamental de la conception graphique, offrant un ensemble d’outils puissants pour la manipulation créative. Notre guide étape par étape sur les transformations matricielles dans Aspose.Drawing pour .NET vous assure de maîtriser les bases. Débloquez le potentiel des transformations matricielles et exploitez leurs capacités pour donner vie à votre vision artistique.
 
