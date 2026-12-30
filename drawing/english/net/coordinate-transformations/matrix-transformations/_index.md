@@ -28,13 +28,13 @@ schemas:
   - name: define the original rectangle
     text: This rectangle is the base shape we’ll transform. Its coordinates are chosen to keep it well within the canvas bounds.
   - name: rotate the rectangle (draw rotated rectangle)
-    text: The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine transformation matrix used for rotation, scaling and translation. We now **apply matrix rotation** of 15 degrees around the origin. The helper method `TransformPath` (shown later) takes a lambda that receives a `Matrix` instance
+    text: The `Aspose.Drawing.Drawing2D.Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine transformation matrix used for rotation, scaling and translation. We now **apply matrix rotation** of 15 degrees around the origin. The helper method `TransformPath` (shown later) takes a lambda that receives a `Matrix` instance
   - name: translate the rectangle
     text: Translation moves the shape without altering its size or orientation. Here we shift it left‑up by 250 pixels.
   - name: scale the rectangle (matrix scaling C#)
     text: Scaling changes the rectangle’s dimensions. A factor of `0.3f` reduces both width and height to 30 % of the original size.
   - name: save the result
-    text: Finally, write the transformed image to disk. Adjust the path to point to a folder that exists on your machine. > **Note:** The `TransformPath` method (used in the steps above) creates a `GraphicsPath` from the rectangle, applies the supplied matrix, and draws the transformed shape. It’s a compact w
+    text: Finally, write the transformed image to disk. Adjust the path to point to a folder that exists on your machine. > **Note:** The `TransformPath` method (used in the steps above) creates a `Aspose.Drawing.Drawing2D.GraphicsPath` from the rectangle, applies the supplied matrix, and draws the transformed shape. It’s a compact w
   type: HowTo
 - questions:
   - answer: The documentation is available **[Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/)**.
@@ -83,7 +83,7 @@ Load a 500 × 500 pixel bitmap, create a `Matrix`, rotate it 15 degrees,
 
 ## What is a matrix transformation tutorial?
 
-A matrix transformation tutorial explains how to use a 3 × 3 affine matrix to move, rotate, scale or shear graphic primitives. In Aspose.Drawing the `Matrix` class encapsulates these operations, allowing any `GraphicsPath` or shape to be transformed with a single reusable object.
+A matrix transformation tutorial explains how to use a 3 × 3 affine matrix to move, rotate, scale or shear graphic primitives. In Aspose.Drawing the `Aspose.Drawing.Drawing2D.Matrix` class encapsulates these operations, allowing any `Aspose.Drawing.Drawing2D.GraphicsPath` or shape to be transformed with a single reusable object.
 
 ## Why use Aspose.Drawing for matrix transformations?
 
@@ -135,7 +135,7 @@ Rectangle originalRectangle = new Rectangle(300, 300, 300, 200);
 
 ### Step 3: rotate the rectangle (draw rotated rectangle)
 
-The `Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine transformation matrix used for rotation, scaling and translation. We now **apply matrix rotation** of 15 degrees around the origin. The helper method `TransformPath` creates a `GraphicsPath`, applies the given matrix, and draws the transformed shape. The helper method `TransformPath` (shown later) takes a lambda that receives a `Matrix` instance.
+The `Aspose.Drawing.Drawing2D.Matrix` class is Aspose.Drawing's representation of a 3 × 3 affine transformation matrix used for rotation, scaling and translation. We now **apply matrix rotation** of 15 degrees around the origin. The helper method `TransformPath` creates a `GraphicsPath`, applies the given matrix, and draws the transformed shape. The helper method `TransformPath` (shown later) takes a lambda that receives a `Matrix` instance.
 
 ```csharp
 // Code snippet for rotating the rectangle
@@ -169,7 +169,7 @@ Finally, write the transformed image to disk. Adjust the path to point to a fold
 bitmap.Save("Your Document Directory" + @"CoordinateSystemsTransformations\MatrixTransformations_out.png");
 ```
 
-> **Note:** The `TransformPath` method (used in the steps above) creates a `GraphicsPath` from the rectangle, applies the supplied matrix, and draws the transformed shape. It’s a compact way to reuse the same drawing logic for each transformation.
+> **Note:** The `TransformPath` method (used in the steps above) creates a `Aspose.Drawing.Drawing2D.GraphicsPath` from the rectangle, applies the supplied matrix, and draws the transformed shape. It’s a compact way to reuse the same drawing logic for each transformation.
 
 ## How to apply matrix rotation?
 

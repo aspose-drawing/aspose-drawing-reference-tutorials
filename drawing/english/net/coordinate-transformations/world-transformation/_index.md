@@ -1,8 +1,6 @@
 ---
 date: 2026-12-29
-description: Learn how to rotate image in C# and convert drawing to PNG using Aspose.Drawing,
-  applying world transformations like translate, rotate and scale for transparent
-  PNG output.
+description: Learn how to rotate image in C# and convert drawing to PNG using Aspose.Drawing, applying world transformations like translate, rotate and scale for transparent PNG output.
 images:
 - /net/coordinate-transformations/world-transformation/og-image.png
 keywords:
@@ -11,57 +9,37 @@ keywords:
 - convert drawing to png
 lastmod: 2026-12-29
 linktitle: World transformation in Aspose.Drawing
-og_description: Learn how to rotate image in C# and convert drawing to PNG using Aspose.Drawing,
-  applying world transformations for transparent PNG output.
-og_image_alt: Tutorial showing how to convert drawing to PNG using Aspose.Drawing
-  with world transformation
+og_description: Learn how to rotate image in C# and convert drawing to PNG using Aspose.Drawing, applying world transformations for transparent PNG output.
+og_image_alt: Tutorial showing how to convert drawing to PNG using Aspose.Drawing with world transformation
 og_title: How to rotate image in C# and convert drawing to PNG
 schemas:
 - author: Aspose
   dateModified: '2026-12-29'
-  description: Learn how to rotate image in C# and convert drawing to PNG using Aspose.Drawing,
-    applying world transformations for transparent PNG output.
+  description: Learn how to rotate image in C# and convert drawing to PNG using Aspose.Drawing, applying world transformations for transparent PNG output.
   headline: How to rotate image in C# and convert drawing to PNG
   type: TechArticle
-- description: Learn how to rotate image in C# and convert drawing to PNG using Aspose.Drawing,
-    applying world transformations for transparent PNG output.
+- description: Learn how to rotate image in C# and convert drawing to PNG using Aspose.Drawing, applying world transformations for transparent PNG output.
   name: How to rotate image in C# and convert drawing to PNG
   steps:
   - name: create a bitmap
-    text: '**Definition:** `Bitmap` is Aspose.Drawing’s in‑memory representation of
-      a raster image that you can draw on or save to disk. We start by creating a
-      blank canvas that will hold our drawing. `new Bitmap(width, height, PixelFormat.Format32bppPArgb)`
-      creates a 32‑bit per pixel bitmap with premultiplied'
+    text: '**Definition:** `Bitmap` is Aspose.Drawing’s in‑memory representation of a raster image that you can draw on or save to disk. We start by creating a blank canvas that will hold our drawing. `new Bitmap(width, height, PixelFormat.Format32bppPArgb)` creates a 32‑bit per pixel bitmap with premultiplied alpha using `Aspose.Drawing.Imaging.PixelFormat`, which is optimal for PNG output.'
   - name: set the world transformation (graphics translate example)
-    text: '**Definition:** `Graphics` is the drawing surface that renders shapes onto
-      a `Bitmap`. `TranslateTransform` moves the origin of the coordinate system to
-      a new location. `graphics.TranslateTransform(bitmap.Width / 2, bitmap.Height
-      / 2)` shifts the (0,0) point to the canvas centre. After this call, an'
+    text: '**Definition:** `Graphics` is the drawing surface that renders shapes onto a `Bitmap`. `TranslateTransform` moves the origin of the coordinate system to a new location. `graphics.TranslateTransform(bitmap.Width / 2, bitmap.Height / 2)` shifts the (0,0) point to the canvas centre. After this call, an'
   - name: draw a rectangle using the transformed coordinates
-    text: '**Definition:** `DrawRectangle` is a method of `Graphics` that renders
-      a rectangular outline or filled shape based on the supplied pen and coordinates.
-      `graphics.DrawRectangle(pen, -150, -100, 300, 200)` draws a rectangle centered
-      on the canvas because its top‑left corner is offset by half its width'
+    text: '**Definition:** `DrawRectangle` is a method of `Graphics` that renders a rectangular outline or filled shape based on the supplied pen and coordinates. `graphics.DrawRectangle(pen, -150, -100, 300, 200)` draws a rectangle centered on the canvas because its top‑left corner is offset by half its width'
   - name: save the result – convert graphics to PNG
-    text: '**Definition:** `ImageFormat` is an enumeration that tells the `Save` method
-      which file format to use. `Save` writes the bitmap to a file in the specified
-      image format. `bitmap.Save(outputPath, ImageFormat.Png)` writes a lossless PNG
-      file that can be used directly in web pages or UI components. - PN'
+    text: '**Definition:** `ImageFormat` is an enumeration in `Aspose.Drawing.Imaging` that tells the `Save` method which file format to use. `bitmap.Save(outputPath, ImageFormat.Png)` writes a lossless PNG file that can be used directly in web pages or UI components. - PN'
   type: HowTo
 - questions:
-  - answer: Yes – you can chain `TranslateTransform`, `RotateTransform`, and `ScaleTransform`
-      to achieve complex effects in a single graphics pipeline.
+  - answer: Yes – you can chain `TranslateTransform`, `RotateTransform`, and `ScaleTransform` to achieve complex effects in a single graphics pipeline.
     question: Can I apply more than one transformation?
-  - answer: A free trial is available for evaluation, but a commercial license is
-      required for production use.
+  - answer: A free trial is available for evaluation, but a commercial license is required for production use.
     question: Is Aspose.Drawing free for commercial projects?
-  - answer: Absolutely. Aspose.Drawing supports all modern .NET runtimes, including
-      .NET Core, .NET 5, .NET 6, and .NET 7.
+  - answer: Absolutely. Aspose.Drawing supports all modern .NET runtimes, including .NET Core, .NET 5, .NET 6, and .NET 7.
     question: Does this work with .NET Core and .NET 5/6/7?
   - answer: The complete documentation is available [Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/).
     question: Where can I find the full API reference?
-  - answer: Verify the path string, ensure write permissions, and confirm the directory
-      exists before calling `Save`.
+  - answer: Verify the path string, ensure write permissions, and confirm the directory exists before calling `Save`.
     question: How do I troubleshoot a missing output file?
   type: FAQPage
 second_title: Aspose.Drawing .NET API - Alternative to System.Drawing.Common
@@ -161,7 +139,7 @@ We start by creating a blank canvas that will hold our drawing.
 
 ### Step 4: save the result – convert graphics to PNG
 
-**Definition:** `ImageFormat` is an enumeration that tells the `Save` method which file format to use.  
+**Definition:** `ImageFormat` is an enumeration in `Aspose.Drawing.Imaging` that tells the `Save` method which file format to use.  
 
 `Save` writes the bitmap to a file in the specified image format.  
 `bitmap.Save(outputPath, ImageFormat.Png)` writes a lossless PNG file that can be used directly in web pages or UI components.
@@ -193,7 +171,7 @@ A: Yes – you can chain `TranslateTransform`, `RotateTransform`, and `ScaleTran
 A: A free trial is available for evaluation, but a commercial license is required for production use.
 
 **Q: Does this work with .NET Core and .NET 5/6/7?**  
-A: Absolutely. Aspose.Drawing supports all modern .NET runtimes, including .NET Core, .NET 5, .NET 6, and .NET 7.
+A: Absolutely – Aspose.Drawing supports all modern .NET runtimes, including .NET Core, .NET 5, .NET 6, and .NET 7.
 
 **Q: Where can I find the full API reference?**  
 A: The complete documentation is available [Aspose.Drawing .NET API reference](https://reference.aspose.com/drawing/net/).
