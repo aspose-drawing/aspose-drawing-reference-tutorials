@@ -191,13 +191,12 @@ You’ve now learned **how to rotate image in C# and convert drawing to PNG** wi
 **Related resources:** [Aspose.Drawing API reference](https://reference.aspose.com/drawing/net/) | [Download free trial](https://releases.aspose.com/drawing/net/)
 
 ```csharp
-using System.Drawing;
 using Aspose.Drawing;
+using Aspose.Drawing.Imaging;
 ```
 
 ```csharp
-//ExStart: WorldTransformation
-Bitmap bitmap = new Bitmap(1000, 800, System.Drawing.Imaging.PixelFormat.Format32bppPArgb);
+Bitmap bitmap = new Bitmap(1000, 800, PixelFormat.Format32bppPArgb);
 Graphics graphics = Graphics.FromImage(bitmap);
 graphics.Clear(Color.FromKnownColor(KnownColor.Gray));
 ```
