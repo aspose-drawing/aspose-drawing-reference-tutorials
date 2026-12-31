@@ -222,4 +222,3 @@ A: Вы можете купить её [здесь](https://purchase.aspose.co
 
 - [Как установить единицу измерения в Aspose.Drawing для .NET – Единицы измерения](/drawing/net/coordinate-transformations/units-of-measure/)
 - [Глобальное преобразование](/drawing/net/coordinate-transformations/global-transformation/)
-- [Пошаговое преобразование – Преобразования координат](/drawing/net/coordinate-transformations/step-by-step-transformation/)
